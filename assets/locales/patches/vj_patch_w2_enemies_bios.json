@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w2_enemies_bios_hydrogen_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 96,
+  "entries": {
+    "W2_ENEMY_BIANKY_NAME": {
+      "zh_CN": "比亚基（Bianky）",
+      "en_US": "Bianky",
+      "ja_JP": "ビアンキー",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_BIANKY_TITLE": {
+      "zh_CN": "杰多底层杂兵",
+      "en_US": "Jadow Grunt",
+      "ja_JP": "ジャドー戦闘員",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_BIANKY_BIO": {
+      "zh_CN": "杰多军团最常见的步兵杂兵，擅长近身直拳与结阵突袭。",
+      "en_US": "Standard Jadow foot soldier specializing in straight punches and group rushes.",
+      "ja_JP": "ジャドー軍団の基本歩兵。近距離のストレートと集団突撃を得意とする。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_BIANKY_TACTIC_MAIN": {
+      "zh_CN": "观察其头顶骷髅高低提示，反向闪避后接 Slow 重拳即可一击击飞！",
+      "en_US": "Watch the skull cue above its head, dodge in the opposite direction, and counter with Slow!",
+      "ja_JP": "頭上のドクロ予告を見て上下に回避し、スローの反撃で一気に吹き飛ばそう！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_BIANKY_TACTIC_ADV": {
+      "zh_CN": "多名比亚基并排时可用 Zoom 震飞或连锁击飞赚取高额 V 点数。",
+      "en_US": "Chain-launch clustered Biankies with Zoom shockwaves for massive V-Points.",
+      "ja_JP": "複数のビアンキーが並んだらズーム衝撃波や連鎖吹き飛ばしで大量Vポイントを狙える。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_BIANKY_MOVESET": {
+      "zh_CN": "代表招式：常规格斗（拳击、飞踢、盾牌格挡）。",
+      "en_US": "Signature Moves: Basic melee (straight punch, dropkick, shield guard).",
+      "ja_JP": "代表技：基本格闘（ストレート、ドロップキック、ガード）。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_BIANKY_STAGE_LORE": {
+      "zh_CN": "在所有章节均频繁登场，是磨炼闪避与连击手感的最佳陪练。",
+      "en_US": "Appears across all episodes as the ideal sparring foe for dodging and combos.",
+      "ja_JP": "全エピソードに登場し、回避とコンボ練習に最適な基礎敵。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_BIANKY_QUOTE": {
+      "zh_CN": "“杂兵也要有杂兵的骨气，快上！”",
+      "en_US": "\"Even grunts have pride—charge!\"",
+      "ja_JP": "「雑魚にも意地があるんだ、突撃だ！」",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_KROMARTY_NAME": {
+      "zh_CN": "克罗马蒂（Kromarty）",
+      "en_US": "Kromarty",
+      "ja_JP": "クロマティ",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_KROMARTY_TITLE": {
+      "zh_CN": "重装炮击兵",
+      "en_US": "Armored Trooper",
+      "ja_JP": "重装砲撃兵",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_KROMARTY_BIO": {
+      "zh_CN": "装备重型装甲与大口径火炮的精锐士兵，防御力远超普通比亚基。",
+      "en_US": "Heavily armored Jadow trooper armed with heavy cannons and reinforced plating.",
+      "ja_JP": "重装甲と大型火砲を備えたジャドー精鋭兵。防御力はビアンキーを大きく上回る。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_KROMARTY_TACTIC_MAIN": {
+      "zh_CN": "切勿正面硬拼护盾，开启 Slow 绕背或以破防重击瓦解其装甲！",
+      "en_US": "Avoid frontal shield clashes; flank in Slow or shatter its armor with heavy strikes!",
+      "ja_JP": "正面からの強攻は避け、スローで背後に回るか重撃で装甲を砕こう！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_KROMARTY_TACTIC_ADV": {
+      "zh_CN": "面对克罗马蒂发射的炮弹，在 Slow 下出拳即可将炮弹精准反弹回敌阵。",
+      "en_US": "Punch incoming shells during Slow to deflect them straight back at Kromarty.",
+      "ja_JP": "発射された砲弾はスロー中に殴り返すことで敵陣へ正確に跳ね返せる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_KROMARTY_MOVESET": {
+      "zh_CN": "代表招式：重盾冲击、定时炮击、近距离肩撞。",
+      "en_US": "Signature Moves: Heavy shield bash, cannon volley, close-range shoulder tackle.",
+      "ja_JP": "代表技：重盾突進、砲撃、近距離タックル。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_KROMARTY_STAGE_LORE": {
+      "zh_CN": "常镇守关键胶片章节门前，是检验破防技巧的守门重兵。",
+      "en_US": "Frequently guards film chapter gates as a mid-tier armor-breaking test.",
+      "ja_JP": "フィルムゲートの前に配備されることが多く、ガード崩しの腕を試す重装兵。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_KROMARTY_QUOTE": {
+      "zh_CN": "“区区红衣小子，休想突破我的铁壁！”",
+      "en_US": "\"No red-suited rookie is breaking through my iron wall!\"",
+      "ja_JP": "「赤い小僧ごとき、俺の鉄壁は破れん！」",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_ROSKY_NAME": {
+      "zh_CN": "罗斯基（Rosky）",
+      "en_US": "Rosky",
+      "ja_JP": "ロスキー",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_ROSKY_TITLE": {
+      "zh_CN": "空降突击兵",
+      "en_US": "Aerial Striker",
+      "ja_JP": "空挺突撃兵",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_ROSKY_BIO": {
+      "zh_CN": "身姿矫健的空中巡逻兵，依靠喷气背包盘旋于战场上方伺机俯冲。",
+      "en_US": "Agile aerial patrol unit hovering with a jetpack to launch diving ambushes.",
+      "ja_JP": "ジェットパックで戦場上空を旋回し、急降下奇襲を仕掛ける航空兵。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_ROSKY_TACTIC_MAIN": {
+      "zh_CN": "使用 Air Joe 跃至空中拦截，或在 Slow 中精准反击其俯冲突刺！",
+      "en_US": "Intercept mid-air with Air Joe or counter its diving lunge in Slow!",
+      "ja_JP": "エアジョーで空中迎撃するか、急降下をスローで的確にカウンターしよう！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_ROSKY_TACTIC_ADV": {
+      "zh_CN": "用回旋镖（Voomerang）可轻松击落高空盘旋的罗斯基并打断其投弹。",
+      "en_US": "Toss a Voomerang to knock hovering Roskies out of the sky and cancel bombs.",
+      "ja_JP": "ブーメランを投げれば高空のロスキーを撃墜し、爆撃を中断させられる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_ROSKY_MOVESET": {
+      "zh_CN": "代表招式：高空俯冲、微型投弹、侧翼机动射击。",
+      "en_US": "Signature Moves: Aerial dive, micro-bomb drop, flanking strafe.",
+      "ja_JP": "代表技：急降下攻撃、小型爆弾投下、側面機銃掃射。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_ROSKY_STAGE_LORE": {
+      "zh_CN": "常在城市高楼与战舰甲板章节出现，考验立体空战节奏。",
+      "en_US": "Common in city rooftops and warship decks, testing aerial combat rhythm.",
+      "ja_JP": "都市の屋上や戦艦甲板で出現し、立体的な空中戦のリズムを試す。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_ROSKY_QUOTE": {
+      "zh_CN": "“制空权归我，地上的人只管仰望吧！”",
+      "en_US": "\"The skies belong to me—keep looking up!\"",
+      "ja_JP": "「制空権は俺のものだ、下から見上げてな！」",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_JOKER_NAME": {
+      "zh_CN": "小丑（Joker）",
+      "en_US": "Joker",
+      "ja_JP": "ジョーカー",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_JOKER_TITLE": {
+      "zh_CN": "诡谲暗影斥候",
+      "en_US": "Trickster Scout",
+      "ja_JP": "幻惑の斥候",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_JOKER_BIO": {
+      "zh_CN": "神出鬼没的杰多斥候，身手诡谲且总带着戏谑的狂笑戏弄对手。",
+      "en_US": "Elusive Jadow scout who taunts heroes with erratic acrobatics and manic laughter.",
+      "ja_JP": "神出鬼没なジャドーの斥候。トリッキーな体術と不気味な笑い声で翻弄する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_JOKER_TACTIC_MAIN": {
+      "zh_CN": "不要被其假动作迷惑，等骷髅闪光瞬间再执行闪避并开启 Mach Speed 追击！",
+      "en_US": "Ignore its feints; dodge on the true skull flash and chase down with Mach Speed!",
+      "ja_JP": "フェイントに惑わされず、ドクロが光った瞬間に回避してマッハスピードで追撃せよ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_JOKER_TACTIC_ADV": {
+      "zh_CN": "小丑防御姿态下会弹开轻击，先用 Zoom 震慑或炸弹破局更稳妥。",
+      "en_US": "Joker parries light strikes when guarded; open it up with Zoom or Shocking Pink.",
+      "ja_JP": "ガード状態のジョーカーは弱攻撃を弾くため、ズームや爆弾で崩すのが有効。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_JOKER_MOVESET": {
+      "zh_CN": "代表招式：飞牌投掷、残影瞬步、诡谲滑铲。",
+      "en_US": "Signature Moves: Razor card toss, afterimage dash, tricky slide kick.",
+      "ja_JP": "代表技：カード投擲、残像ステップ、変則スライディング。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_JOKER_STAGE_LORE": {
+      "zh_CN": "在多处剧情伏击战中现身，擅长打乱玩家的 VFX 能量节奏。",
+      "en_US": "Appears in story ambushes to disrupt the player's VFX gauge rhythm.",
+      "ja_JP": "物語の待ち伏せ戦で登場し、プレイヤーのVFXゲージ管理を揺さぶる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_JOKER_QUOTE": {
+      "zh_CN": "“嘻嘻嘻，这场特摄大戏才刚刚开场呢！”",
+      "en_US": "\"Hee-hee, this tokusatsu blockbuster is only getting started!\"",
+      "ja_JP": "「ヒヒヒ、この特撮ショーはまだ始まったばかりさ！」",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_HULK_DAVIDSON_NAME": {
+      "zh_CN": "浩克·戴维森（Hulk Davidson）",
+      "en_US": "Hulk Davidson",
+      "ja_JP": "ハルク・デビッドソン",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_HULK_DAVIDSON_TITLE": {
+      "zh_CN": "Six Majin·暴斧犀魔",
+      "en_US": "Six Majin: Axe Rhino",
+      "ja_JP": "シックス魔神・剛斧の怪人",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_HULK_DAVIDSON_BIO": {
+      "zh_CN": "Six Majin 首位强敌，扛着巨型战斧的暴躁犀牛怪人，力量足以震裂地面。",
+      "en_US": "First of the Six Majin—a furious rhino brute wielding a massive battle axe.",
+      "ja_JP": "シックス魔神の一角。巨大な戦斧を振るう剛腕のサイ怪人。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_HULK_DAVIDSON_TACTIC_MAIN": {
+      "zh_CN": "他在战斧横扫后会有短暂硬直，开启 Slow 重击其头部并把飞弹打回！",
+      "en_US": "Punish the recovery after his axe sweep with Slow headshots and deflected missiles!",
+      "ja_JP": "戦斧の振り切り後の隙にスローで頭部を叩き、ミサイルを跳ね返そう！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_HULK_DAVIDSON_TACTIC_ADV": {
+      "zh_CN": "当浩克召唤火焰突进时，迅速跳至高处或用 Mach Speed 绕后避开灼烧路径。",
+      "en_US": "When Hulk charges in flames, leap high or dash behind with Mach Speed.",
+      "ja_JP": "炎を纏った突進は高所へ跳ぶかマッハスピードで背後に回り込んで回避せよ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_HULK_DAVIDSON_MOVESET": {
+      "zh_CN": "代表招式：巨斧劈斩、追踪飞弹、烈焰冲锋。",
+      "en_US": "Signature Moves: Giant axe cleave, homing missiles, blazing charge.",
+      "ja_JP": "代表技：大斧叩きつけ、追尾ミサイル、火炎突進。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_HULK_DAVIDSON_STAGE_LORE": {
+      "zh_CN": "第 2 话“赤热惊魂”核心头目，见证乔伊真正觉醒 VFX 战力的试金石。",
+      "en_US": "Episode 2 centerpiece boss and Joe's first true test of VFX mastery.",
+      "ja_JP": "第2話のボスとして立ちはだかり、ジョーのVFX覚醒を試す強敵。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_HULK_DAVIDSON_QUOTE": {
+      "zh_CN": "“敢抢我的镜头？把你连同片场一起劈成两半！”",
+      "en_US": "\"Stealing my spotlight? I'll cleave you and the whole set in two!\"",
+      "ja_JP": "「俺の主役を奪う気か？セットごと真っ二つにしてやる！」",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_CHARLES_THIRD_NAME": {
+      "zh_CN": "查尔斯三世（Charles III）",
+      "en_US": "Charles III",
+      "ja_JP": "チャールズ三世",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_CHARLES_THIRD_TITLE": {
+      "zh_CN": "Six Majin·暗夜蝠爵",
+      "en_US": "Six Majin: Night Count",
+      "ja_JP": "シックス魔神・暗夜の伯爵",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_CHARLES_THIRD_BIO": {
+      "zh_CN": "Six Majin 中的吸血鬼伯爵，优雅却致命，擅长操纵蝙蝠群与高速空袭。",
+      "en_US": "Aristocratic bat vampire of the Six Majin, commanding bat swarms and aerial dives.",
+      "ja_JP": "シックス魔神に属する吸血蝙蝠の伯爵。蝙蝠の群れと高速空襲を操る。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_CHARLES_THIRD_TACTIC_MAIN": {
+      "zh_CN": "在他倒挂蓄力或化作蝙蝠群散开时，用 Mach Speed 连打可快速削减其血量！",
+      "en_US": "Use Mach Speed combos when he hangs to charge or scatters into bats!",
+      "ja_JP": "逆さ吊りの溜めや蝙蝠分離時にマッハスピード連打で一気に削ろう！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_CHARLES_THIRD_TACTIC_ADV": {
+      "zh_CN": "面对高速音爆俯冲，看准高低提示闪避后立刻接 Slow+Zoom 空中重击。",
+      "en_US": "Dodge his sonic dive on cue and follow up with a Slow+Zoom aerial strike.",
+      "ja_JP": "高速の音波急降下を見切って回避し、即座にスロー＋ズーム空中強撃を決めよ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_CHARLES_THIRD_MOVESET": {
+      "zh_CN": "代表招式：音爆俯冲、蝙蝠风暴、华丽披风斩。",
+      "en_US": "Signature Moves: Sonic dive, bat tempest, sweeping cape slash.",
+      "ja_JP": "代表技：ソニックダイブ、蝙蝠の嵐、マント斬撃。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_CHARLES_THIRD_STAGE_LORE": {
+      "zh_CN": "第 1 话与第 6 话的重要对手，高速机动战让新手初次领略空战魅力。",
+      "en_US": "Key rival in Episodes 1 and 6, introducing high-speed aerial boss duels.",
+      "ja_JP": "第1話および第6話で立ち塞がり、高速空中戦の醍醐味を叩き込む。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_CHARLES_THIRD_QUOTE": {
+      "zh_CN": "“多么粗鲁的红衣演员，让本伯爵教你何为优雅！”",
+      "en_US": "\"How uncouth! Allow the Count to demonstrate true elegance!\"",
+      "ja_JP": "「無作法な赤い役者め、伯爵たる余が優雅さを教えてやろう！」",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_GRAN_BRUCE_NAME": {
+      "zh_CN": "巨鲨布鲁斯（Gran Bruce）",
+      "en_US": "Gran Bruce",
+      "ja_JP": "グラン・ブルース",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_GRAN_BRUCE_TITLE": {
+      "zh_CN": "Six Majin·深海巨鲨",
+      "en_US": "Six Majin: Abyss Shark",
+      "ja_JP": "シックス魔神・深海の巨鮫",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_GRAN_BRUCE_BIO": {
+      "zh_CN": "Six Majin 的深海霸主，在海底基地兴风作浪的巨型机械鲨鱼怪人。",
+      "en_US": "Deep-sea tyrant of the Six Majin—a colossal cybernetic shark ruling the undersea base.",
+      "ja_JP": "シックス魔神の深海王者。海底基地を支配する巨大な機械鮫怪人。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_GRAN_BRUCE_TACTIC_MAIN": {
+      "zh_CN": "布鲁斯张嘴咬合前开启 Slow，将场地水雷击飞塞入其口中即可造成巨额硬直！",
+      "en_US": "Trigger Slow as Bruce opens his jaws and knock sea mines into his mouth for huge stuns!",
+      "ja_JP": "ブルースが大口を開けたらスローを発動し、機雷を口へ叩き込んで大ダメージを与えよ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_GRAN_BRUCE_TACTIC_ADV": {
+      "zh_CN": "水下重力较轻，善用二段跳与 Air Joe 滞空可轻松躲避其高速冲咬。",
+      "en_US": "Leverage low underwater gravity with double jumps and Air Joe to evade lunging bites.",
+      "ja_JP": "水中の低重力を活かした二段ジャンプとエアジョーで突進噛みつきをかわそう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_GRAN_BRUCE_MOVESET": {
+      "zh_CN": "代表招式：深海冲咬、水雷齐射、漩涡吞噬。",
+      "en_US": "Signature Moves: Abyssal lunge, sea-mine barrage, whirlpool suction.",
+      "ja_JP": "代表技：深海突進噛みつき、機雷斉射、渦潮吸引。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_GRAN_BRUCE_STAGE_LORE": {
+      "zh_CN": "第 3 话“海底两百万里”终极头目，将地形水雷与慢镜玩法完美融合。",
+      "en_US": "Episode 3 boss blending aquatic physics with Slow-motion mine counters.",
+      "ja_JP": "第3話のボス。水中物理とスロー機雷カウンターが見事に融合した一戦。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_GRAN_BRUCE_QUOTE": {
+      "zh_CN": "“在我的深海片场里，谁都逃不过这口钢牙！”",
+      "en_US": "\"In my undersea studio, nobody escapes these steel jaws!\"",
+      "ja_JP": "「俺の深海スタジオでは、この鋼の牙から誰も逃げられん！」",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_ALASTOR_NAME": {
+      "zh_CN": "阿拉斯托（Alastor）",
+      "en_US": "Alastor",
+      "ja_JP": "アラストル",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_ALASTOR_TITLE": {
+      "zh_CN": "Six Majin·雷鸣剑魔",
+      "en_US": "Six Majin: Thunder Blade",
+      "ja_JP": "シックス魔神・雷鳴の剣魔",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_ALASTOR_BIO": {
+      "zh_CN": "Six Majin 中最具宿敌气质的雷鸣剑魔，追求纯粹的华丽对决与极速剑技。",
+      "en_US": "Thunder-blade rival of the Six Majin who craves pure, stylish duels at blinding speed.",
+      "ja_JP": "シックス魔神随一の宿敵・雷鳴の剣魔。純粋で華麗な真剣勝負を求める。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_ALASTOR_TACTIC_MAIN": {
+      "zh_CN": "阿拉斯托攻势极快，切忌盲目抢攻；连续闪避触发反击窗口再以 Slow+Zoom 压制！",
+      "en_US": "Alastor is blindingly fast—chain dodges for the counter window, then punish with Slow+Zoom!",
+      "ja_JP": "アラストルの連撃は極めて速い。連続回避から反撃窓を作り、スロー＋ズームで押し込め！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_ALASTOR_TACTIC_ADV": {
+      "zh_CN": "当他进入魔人形态释放落雷时，保持移动并用 Mach Speed 打断分身剑影。",
+      "en_US": "Stay mobile during his devil-trigger lightning and disrupt clone blades with Mach Speed.",
+      "ja_JP": "魔人形態の落雷中は移動を止めず、マッハスピードで分身剣影を打ち消そう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_ALASTOR_MOVESET": {
+      "zh_CN": "代表招式：雷光居合、落雷斩击、魔人分身连舞。",
+      "en_US": "Signature Moves: Thunder iai slash, lightning plunge, devil-clone flurry.",
+      "ja_JP": "代表技：雷光居合、落雷斬り、魔人分身乱舞。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_ALASTOR_STAGE_LORE": {
+      "zh_CN": "贯穿多话的宿命劲敌，通关高难度后更可作为可操控角色加入战局。",
+      "en_US": "Recurring rival across episodes who becomes playable after clearing higher difficulties.",
+      "ja_JP": "複数話にわたり激突する宿命のライバル。高難度クリア後は操作キャラとして参戦。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_ALASTOR_QUOTE": {
+      "zh_CN": "“让我看看吧，红侠乔伊——你的特效究竟配不配得上这把闪电刃！”",
+      "en_US": "\"Show me, Viewtiful Joe—are your VFX worthy of this thunder blade!\"",
+      "ja_JP": "「見せてみろ、ビューティフル ジョー――お前のVFXはこの雷剣に相応しいか！」",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_ANOTHER_JOE_NAME": {
+      "zh_CN": "另一个乔伊（Another Joe）",
+      "en_US": "Another Joe",
+      "ja_JP": "アナザー・ジョー",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_ANOTHER_JOE_TITLE": {
+      "zh_CN": "暗影镜像复刻体",
+      "en_US": "Shadow Doppelganger",
+      "ja_JP": "漆黒の鏡像体",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_ANOTHER_JOE_BIO": {
+      "zh_CN": "身穿暗色战衣的神秘复制体，完整复刻了乔伊的格斗招式与电影特效风格。",
+      "en_US": "Shadow-clad doppelganger mirroring Joe's martial arts and cinematic VFX combat style.",
+      "ja_JP": "漆黒のスーツを纏う謎の複製体。ジョーの体術とVFX戦法を完全に再現する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_ANOTHER_JOE_TACTIC_MAIN": {
+      "zh_CN": "他召唤分身围攻时，注意辨别带有本体发光特效的真身并用 Slow 集中打断！",
+      "en_US": "When clones surround you, spot the glowing real body and interrupt him in Slow!",
+      "ja_JP": "分身に囲まれたら発光する本体を見極め、スローで集中攻撃して中断させよ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_ANOTHER_JOE_TACTIC_ADV": {
+      "zh_CN": "他会反制你的回旋镖与炸弹，保持近中距离以闪避反击稳扎稳打最为安全。",
+      "en_US": "He counters careless items; stay mid-range and rely on crisp dodge-counters.",
+      "ja_JP": "安易なアイテム投擲は返されるため、中距離で回避カウンターを軸に戦うのが安全。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_ANOTHER_JOE_MOVESET": {
+      "zh_CN": "代表招式：暗影六号机召唤、镜像连拳、幻影分身术。",
+      "en_US": "Signature Moves: Shadow Six Machine call, mirror combo, phantom clones.",
+      "ja_JP": "代表技：シャドウシックス召喚、ミラーコンボ、幻影分身。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_ANOTHER_JOE_STAGE_LORE": {
+      "zh_CN": "第 4 话与第 6 话的镜像强敌，检验玩家是否真正读懂乔伊自身的招式破绽。",
+      "en_US": "Mirror boss in Episodes 4 and 6 testing mastery of Joe's own move-set openings.",
+      "ja_JP": "第4話・第6話の鏡像ボス。ジョー自身の技の隙を熟知しているかが問われる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_ANOTHER_JOE_QUOTE": {
+      "zh_CN": "“英雄的光芒越耀眼，身后的影子就越深邃！”",
+      "en_US": "\"The brighter the hero's spotlight, the darker the shadow behind him!\"",
+      "ja_JP": "「ヒーローの光が眩しいほど、背後の影は濃くなるものさ！」",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_FIRE_LEO_NAME": {
+      "zh_CN": "烈焰雄狮（Fire Leo）",
+      "en_US": "Fire Leo",
+      "ja_JP": "ファイヤー・レオ",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_FIRE_LEO_TITLE": {
+      "zh_CN": "Six Majin·赤焰狮王",
+      "en_US": "Six Majin: Flame Lion",
+      "ja_JP": "シックス魔神・赤炎の獅子王",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_FIRE_LEO_BIO": {
+      "zh_CN": "Six Majin 最强猛兽战士，周身包裹炽热炎铠，速度与爆发力均臻化境。",
+      "en_US": "Fiercest warrior of the Six Majin—clad in blazing armor with unmatched speed and fury.",
+      "ja_JP": "シックス魔神最強の炎獣戦士。灼熱の炎鎧を纏い、速度と破壊力ともに極致に達する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_FIRE_LEO_TACTIC_MAIN": {
+      "zh_CN": "必须先用 Mach Speed 高速连击扑灭其周身烈焰护盾，随后立即切换 Slow 倾泻连招！",
+      "en_US": "Extinguish his flame shield with rapid Mach Speed hits, then switch to Slow to unload!",
+      "ja_JP": "まずはマッハスピードの高速連打で炎鎧を消し、直後にスローへ切り替えて叩き込め！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_FIRE_LEO_TACTIC_ADV": {
+      "zh_CN": "面对流星火球雨与超高速爪击，切忌贪刀，保持五连闪避节奏方能立于不败之地。",
+      "en_US": "Respect his meteor rain and five-hit claw flurry—never overcommit before dodging.",
+      "ja_JP": "流星火球と高速連続爪撃は欲張らず、5連回避のリズムを刻むことが勝利の鍵。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_FIRE_LEO_MOVESET": {
+      "zh_CN": "代表招式：烈焰护盾、流星火雨、赤红超速爪舞。",
+      "en_US": "Signature Moves: Flame barrier, meteor shower, crimson hyper-claw flurry.",
+      "ja_JP": "代表技：火炎障壁、流星火球雨、紅蓮超速爪乱舞。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_FIRE_LEO_STAGE_LORE": {
+      "zh_CN": "第 5 话与第 6 话的终极试炼，被公认为影都最具挑战性的巅峰头目战之一。",
+      "en_US": "Ultimate crucible in Episodes 5 and 6, famed as one of Movieland's toughest duels.",
+      "ja_JP": "第5話・第6話の極限試練。ムービーランド屈指の難関ボスとして知られる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_FIRE_LEO_QUOTE": {
+      "zh_CN": "“燃尽吧，无名之辈！只有真正的猛火才配主宰银幕！”",
+      "en_US": "\"Burn to ash! Only true wildfire deserves to rule the silver screen!\"",
+      "ja_JP": "「燃え尽きろ！真の猛火こそが銀幕を支配するのだ！」",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_KING_BLUE_NAME": {
+      "zh_CN": "蓝王（King Blue）",
+      "en_US": "King Blue",
+      "ja_JP": "キング・ブルー",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_KING_BLUE_TITLE": {
+      "zh_CN": "影都终极支配者",
+      "en_US": "Supreme Sovereign",
+      "ja_JP": "ムービーランドの支配者",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_KING_BLUE_BIO": {
+      "zh_CN": "掌控影都幕后风暴的终极统治者，与蓝队长有着千丝万缕宿命纠葛的王者。",
+      "en_US": "Supreme mastermind behind Movieland's chaos, bound by destiny to Captain Blue.",
+      "ja_JP": "ムービーランドの嵐を統べる最終支配者。キャプテン・ブルーと深き宿命で結ばれる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_KING_BLUE_TACTIC_MAIN": {
+      "zh_CN": "面对大范围雷电光束与巨型战舰支援，善用 Slow 精确躲避弹幕并反弹核心能量球！",
+      "en_US": "Use Slow to weave through lightning beams and deflect his core energy orbs back!",
+      "ja_JP": "広範囲の雷撃ビームをスローで正確に見切り、コアエネルギー弾を跳ね返せ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_KING_BLUE_TACTIC_ADV": {
+      "zh_CN": "战斗进入最终阶段后，结合 Zoom 特写终结与希尔维娅的声援节奏可迅速瓦解其护罩。",
+      "en_US": "In the final phase, combine Zoom finishers with steady gauge pacing to shatter his shield.",
+      "ja_JP": "最終フェーズではズームフィニッシュと堅実なゲージ管理で障壁を打ち砕こう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_KING_BLUE_MOVESET": {
+      "zh_CN": "代表招式：王座雷霆、银幕重压、终极星际轰炸。",
+      "en_US": "Signature Moves: Throne thunderbolt, silver-screen crush, orbital barrage.",
+      "ja_JP": "代表技：王座の雷霆、銀幕プレッシャー、最終軌道砲撃。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_KING_BLUE_STAGE_LORE": {
+      "zh_CN": "第 7 话终极决战的核心头目，决定影都与现实世界命运的收官大戏。",
+      "en_US": "Episode 7 final climax boss deciding the fate of both Movieland and reality.",
+      "ja_JP": "第7話の最終決戦ボス。ムービーランドと現実世界の命運を懸けた大一番。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_KING_BLUE_QUOTE": {
+      "zh_CN": "“英雄时代早已落幕，如今由我来改写全人类的剧本！”",
+      "en_US": "\"The age of heroes is over—now I rewrite the script for all humanity!\"",
+      "ja_JP": "「ヒーローの時代は終わった。今こそ私が人類の脚本を書き換える！」",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_SIX_MAJIN_NAME": {
+      "zh_CN": "六魔神（Six Majin）",
+      "en_US": "Six Majin",
+      "ja_JP": "シックス魔神",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_SIX_MAJIN_TITLE": {
+      "zh_CN": "杰多精锐头目军团",
+      "en_US": "Jadow Elite Syndicate",
+      "ja_JP": "ジャドー精鋭幹部軍団",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_SIX_MAJIN_BIO": {
+      "zh_CN": "由杰多帝国精英头目组成的精锐军团，掌控影都各大片场与核心胶片通道。",
+      "en_US": "Elite boss syndicate of Jadow controlling Movieland's studios and core film gates.",
+      "ja_JP": "ジャドー帝国の精鋭幹部で構成された軍団。各スタジオとフィルムゲートを掌握する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_SIX_MAJIN_TACTIC_MAIN": {
+      "zh_CN": "车轮战中切记保留足够 VFX 能量，利用每场间隙拾取补给并及时切换战术节奏！",
+      "en_US": "Conserve VFX gauge during gauntlets, grab intermission pickups, and adapt your tempo!",
+      "ja_JP": "連戦ではVFXゲージを温存し、合間の回復アイテムを確実に拾って戦術を切り替えよう！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_SIX_MAJIN_TACTIC_ADV": {
+      "zh_CN": "逐一击破 Six Majin 后将迎来终幕高潮，建议提前在 V-Watch 商店点满生命与充能。",
+      "en_US": "Upgrade Life Up and VFX Turbo Charger at the V-Watch Shop before the Six Majin gauntlet.",
+      "ja_JP": "シックス魔神連戦の前に、VウォッチショップでライフとVFX回復を強化しておこう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_SIX_MAJIN_MOVESET": {
+      "zh_CN": "代表招式：多属性协同压制、片场结界封锁、连续头目车轮战。",
+      "en_US": "Signature Moves: Multi-element synergy, studio barrier lock, sequential boss gauntlet.",
+      "ja_JP": "代表技：多属性連携、スタジオ結界封鎖、連続ボスラッシュ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_ENEMY_SIX_MAJIN_STAGE_LORE": {
+      "zh_CN": "第 6 话“华丽五人组”与终章的灵魂所在，串联起整部特摄英雄史诗。",
+      "en_US": "The heart of Episode 6's boss rush, tying together the entire tokusatsu epic.",
+      "ja_JP": "第6話ボスラッシュの中核を成し、特撮ヒーロー叙事詩のクライマックスを飾る。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_ENEMY_SIX_MAJIN_QUOTE": {
+      "zh_CN": "“踏入我们的片场，就准备好迎接最盛大的谢幕吧！”",
+      "en_US": "\"Step onto our stage and prepare for the grandest curtain call!\"",
+      "ja_JP": "「我らのスタジオに踏み入れたなら、最高の幕引きを覚悟せよ！」",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

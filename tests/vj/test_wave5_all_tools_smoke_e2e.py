@@ -85,6 +85,8 @@ class TestWave5AllToolsSmokeE2E(unittest.TestCase):
         script = TOOLS_DIR / "vj_re_anchor_cross_check.py"
         if not script.is_file():
             self.skipTest("tools/vj_re_anchor_cross_check.py not present")
+        if not (REPO_ROOT / "re_data" / "re_anchors_phase4_gameplay.json").is_file():
+            self.skipTest("local re_data/re_anchors_phase4_gameplay.json not present in clean-room CI checkout")
 
         proc = run_cli([str(script), "--repo", str(REPO_ROOT)])
         self.assertEqual(proc.returncode, 0, f"vj_re_anchor_cross_check failed:\n{proc.stdout}\n{proc.stderr}")

@@ -32,7 +32,7 @@ FORBIDDEN_NAMES_RE = re.compile(
 )
 DRIVE_PATH_RE = re.compile(r"(?<![A-Za-z0-9_])[A-Za-z]:(?:\\\\|[/\\])(?![\"'nrt])")
 DRIVE_PATH_ALLOW_MARKER = "ngc-audit: allow-drive-path"
-DRIVE_PATH_SCAN_PREFIXES = ("src/", "config/")
+DRIVE_PATH_SCAN_PREFIXES = ("src/", "tests/", "config/")
 DRIVE_PATH_SCAN_EXTS = {
     ".c", ".cc", ".cpp", ".cxx", ".h", ".hh", ".hpp", ".hxx",
     ".py", ".json", ".toml", ".ini", ".cfg", ".yml", ".yaml",

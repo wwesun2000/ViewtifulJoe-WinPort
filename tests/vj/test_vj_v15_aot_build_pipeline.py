@@ -100,8 +100,8 @@ class TestVjV15AotBuildPipeline(unittest.TestCase):
             bat = (out / "build_aot_lib.bat").read_text(encoding="utf-8")
             rsp = (out / "aot_shards.rsp").read_text(encoding="utf-8")
             self.assertIn("vswhere.exe", bat)
-            self.assertNotIn("C:\\", bat)
-            self.assertNotIn("D:\\", bat)
+            self.assertNotIn("C:\\", bat)  # ngc-audit: allow-drive-path
+            self.assertNotIn("D:\\", bat)  # ngc-audit: allow-drive-path
             self.assertIn("/std:c++20", rsp)
             self.assertIn("/MP", rsp)
 

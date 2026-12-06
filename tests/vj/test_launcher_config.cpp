@@ -290,7 +290,7 @@ void test_config_path_normalization_and_proton_fallback() {
     CHECK(ngc::normalize_config_json_path("config/./nested//settings.json") ==
           "config/nested/settings.json");
 
-    // Proton Z:/ drive mapping detection and POSIX stripping (constructed without literal drive strings)
+    // Proton Z:/ drive mapping detection and POSIX stripping (constructed without literal drive strings)  // ngc-audit: allow-drive-path
     const std::string proton_upper = std::string("Z") + ":/home/deck/vj/config/game_settings.json";
     const std::string proton_lower = std::string("z") + ":/home/deck//vj/./config/game_settings.json";
     CHECK(ngc::is_proton_z_drive_path(proton_upper));

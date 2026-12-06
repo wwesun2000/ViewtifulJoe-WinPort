@@ -9,7 +9,7 @@
 ## 1. 核心架构与里程碑成果
 
 1. **零版权纯净运行端 + 本地零版权 PPC→C++20 静态重编译器（`VjV15` / `DEC-059`～`DEC-062`）**
-   - 仓库内零 `.iso`/`.gcm`/`.dol`/`.rel`/BIOS 及反编译游戏源码，`tools/ngc_audit.py` 持续守门（5,854 HLE 入口零非入口越界、零 TODO、零版权、零动效启动器）。
+   - 仓库内零 `.iso`/`.gcm`/`.dol`/`.rel`/BIOS 及反编译游戏源码，`tools/ngc_audit.py` 持续守门（5,854 HLE 入口零非入口越界、零待办残留、零版权、零动效启动器）。
    - 用户本机运行 `tools/vj_v15_aot_build_pipeline.py --iso ViewtifulJoe_Revival.iso --include-unhooked-sdk --shards 16`，直接在受 `.gitignore` 保护的 `build/generated_aot/` 下将 **全部 5,854 个 `GVFJ08` 函数**（含全部 25 个 HVQM4 `.h4m` 片头解码函数）编译为 16 个分片静态库 `vj_aot_generated.lib`（MSVC 2022 `/std:c++20 /O2 /MP /W4 /WX` 0 警告，指令覆盖率 **99.95%**）。
    - 性能提升：**Stage 1 3D 帧耗时从最初 `75.7–97.3 ms (10–13 FPS)` 降至 `10.46 ms (~95.6 FPS)`，多敌人混战 `×03`/`×04` 达 `77.7–84.4 FPS`（解锁限帧）；81 秒完整片头动画在真实 4K 集显桌面跑满 `59.943 VI/s`、0 WinMM 欠载、0 丢包**。
    - 等价性验证：连续 **60/60 帧** Stage 1 画面 BMP、CPU 全字段、24 MiB MEM1 与 16 MiB ARAM 在 AOT 开/关下**逐字节一致**。

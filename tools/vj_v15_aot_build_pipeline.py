@@ -233,6 +233,10 @@ def select_target_entries(
 def write_msvc_build_scripts(out_dir: Path, manifest: dict[str, Any]) -> None:
     """Emit aot_shards.rsp and build_aot_lib.bat with vswhere-based VS 2022 detection."""
     sources = [s["file"] for s in manifest["shards"]] + [manifest["registry_file"]]
+    try:
+        runtime_inc = os.path.relpath(_THIS_DIR.parent / "src/runtime", out_dir)
+    except ValueError:
+        runtime_inc = os.path.join("..", "..", "src", "runtime")
     rsp_lines = [
         "/nologo",
         "/std:c++20",
@@ -245,7 +249,7 @@ def write_msvc_build_scripts(out_dir: Path, manifest: dict[str, Any]) -> None:
         "/MP",
         "/EHsc",
         "/c",
-        f'/I"{os.path.relpath(_THIS_DIR.parent / "src/runtime", out_dir)}"',
+        f'/I"{runtime_inc}"',
         *sources,
     ]
     (out_dir / "aot_shards.rsp").write_text("\n".join(rsp_lines) + "\n", encoding="utf-8")

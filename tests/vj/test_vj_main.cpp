@@ -52,7 +52,7 @@ int main() {
     logger.shutdown();
     std::filesystem::remove_all(lc.log_dir);
 
-    if (normalize_config_json_path("Z:\\games\\vj.iso") != "Z:/games/vj.iso") {
+    if (normalize_config_json_path("Z:\\games\\vj.iso") != "Z:/games/vj.iso") {  // ngc-audit: allow-drive-path
         std::fprintf(stderr, "FAIL: normalize_config_json_path mismatch\n");
         return 1;
     }

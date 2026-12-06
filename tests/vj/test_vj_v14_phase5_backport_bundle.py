@@ -71,7 +71,7 @@ class TestVjV14Phase5BackportBundle(unittest.TestCase):
             cases = [
                 ("src/a.hpp", "const char* id = \"GVFJ08\";\n", "hardcoded_game_id:GVFJ08"),
                 ("src/b.cpp", "uint32_t ptr = 0x803F1234u;\n", "hardcoded_mem1_address:0x80xxxxxx"),
-                ("src/c.cpp", "// file: C:\\Users\\dev\\game.iso\n", "local_host_path_detected"),
+                ("src/c.cpp", "// file: C:\\Users\\dev\\game.iso\n", "local_host_path_detected"),  # ngc-audit: allow-drive-path
                 ("src/d.hpp", "#include <windows.h>\n", "windows_h_in_header"),
                 ("src/f.hpp", "#include <WINDOWS.H>\n", "windows_h_in_header"),
                 ("src/g.cpp", 'auto id = "GVFP08";\n', "hardcoded_game_id:GVFP08"),

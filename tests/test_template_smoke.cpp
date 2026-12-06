@@ -46,7 +46,7 @@ int main() {
     logger.shutdown();
     std::filesystem::remove_all(lc.log_dir);
 
-    if (normalize_config_json_path("Z:\\home\\deck\\game.iso") != "Z:/home/deck/game.iso") {
+    if (normalize_config_json_path("Z:\\home\\deck\\game.iso") != "Z:/home/deck/game.iso") {  // ngc-audit: allow-drive-path
         std::fprintf(stderr, "FAIL: config path normalization mismatch\n");
         return 1;
     }

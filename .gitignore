@@ -17,6 +17,7 @@
 *.img
 *.rom
 *bios*
+!assets/locales/patches/vj_patch_w2_enemies_bios.json
 IPL*.bin
 dsp_*.bin
 GAME_EXTRACTED/

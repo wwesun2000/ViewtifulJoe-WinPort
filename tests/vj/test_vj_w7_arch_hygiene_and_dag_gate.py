@@ -101,7 +101,7 @@ class TestVjW7ArchHygieneAndDagGate(unittest.TestCase):
         self.assertIn("AnimateWindow", tokens)
 
     def test_11_drive_letter_path_leak_flagged(self) -> None:
-        self._write("src/runtime/leak.cpp", 'const char* p = "C:\\\\Users\\\\dev\\\\game.iso";\n')
+        self._write("src/runtime/leak.cpp", 'const char* p = "C:\\\\Users\\\\dev\\\\game.iso";\n')  # ngc-audit: allow-drive-path
         rep = gate.scan_repository(self.repo)
         self.assertFalse(rep["hygiene_ok"])
         self.assertEqual(len(rep["drive_path_leaks"]), 1)
