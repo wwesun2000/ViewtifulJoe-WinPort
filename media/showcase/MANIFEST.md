@@ -73,24 +73,24 @@
 
 | ID | 类型 | 状态 | 来源 | 分辨率 / 后端 | 说明 |
 |---|---|---|---|---|---|
-| SC-W7-GPU-VK | GPU-Smoke | Verified | `vj_gfx_smoke` | 640×360 / Vulkan 1.3 | [16:9 合成基准](raw/wave7_gpu/gpu_smoke_16x9_vulkan.png)，本地忽略目录 |
-| SC-W7-GPU-D3D | GPU-Smoke | Verified | `vj_gfx_smoke` | 640×360 / D3D11 | [16:9 合成基准](raw/wave7_gpu/gpu_smoke_16x9_d3d11.png)，本地忽略目录 |
-| SC-W7-FILM-VK | VFX-Transition | Verified | `--mcp-stdio screenshot` | 2562×1440 / Vulkan 1.3 | [Stage 1 过渡帧](raw/wave7_gpu/forest_16x9_vulkan.png)，本地忽略目录 |
-| SC-W7-FILM-D3D | VFX-Transition | Verified | `--mcp-stdio screenshot` | 2562×1440 / D3D11 | [Stage 1 过渡帧](raw/wave7_gpu/forest_16x9_d3d11.png)，本地忽略目录 |
+| SC-W7-GPU-VK | GPU-Smoke | Verified | `vj_gfx_smoke` | 640×360 / Vulkan 1.3 | 16:9 合成基准（`raw/wave7_gpu/gpu_smoke_16x9_vulkan.png`，本地忽略目录） |
+| SC-W7-GPU-D3D | GPU-Smoke | Verified | `vj_gfx_smoke` | 640×360 / D3D11 | 16:9 合成基准（`raw/wave7_gpu/gpu_smoke_16x9_d3d11.png`，本地忽略目录） |
+| SC-W7-FILM-VK | VFX-Transition | Verified | `--mcp-stdio screenshot` | 2562×1440 / Vulkan 1.3 | Stage 1 过渡帧（`raw/wave7_gpu/forest_16x9_vulkan.png`，本地忽略目录） |
+| SC-W7-FILM-D3D | VFX-Transition | Verified | `--mcp-stdio screenshot` | 2562×1440 / D3D11 | Stage 1 过渡帧（`raw/wave7_gpu/forest_16x9_d3d11.png`，本地忽略目录） |
 
 ## Wave 11 基本块 AOT 实机对照（2026-12-05）
 
 | ID | 类型 | 状态 | 来源 | 分辨率 / 后端 | 说明 |
 |---|---|---|---|---|---|
-| SC-W11-AOT-ST1 | Stage 1 3D | Verified | `--mcp-stdio screenshot` | 1708×960 / Vulkan 1.3 | 帧 3390 的无损截图，AOT ON/OFF 逐字节相同。前 60 帧窗口内 PPC 均值分别为 7.295 和 12.735 ms。 [本机截图](raw/wave11_v15/stage1_frame3390.png) |
+| SC-W11-AOT-ST1 | Stage 1 3D | Verified | `--mcp-stdio screenshot` | 1708×960 / Vulkan 1.3 | 帧 3390 的无损截图，AOT ON/OFF 逐字节相同。前 60 帧窗口内 PPC 均值分别为 7.295 和 12.735 ms（本地忽略目录 `raw/wave11_v15/stage1_frame3390.png`）。 |
 
 ## Desktop EFB feedback regression (2026-12-05)
 
 | Capture | Output | Context |
 |---|---|---|
-| [Forest transition](raw/stage1_feedback/forest_feedback_16x9.png) | Vulkan 1708×960 | Full-EFB feedback during the Stage 1 forest fade |
-| [Combat HUD](raw/stage1_feedback/combat_16x9.png) | Vulkan 1708×960 | Stage 1, generated AOT, centered LIFE and VFX |
-| [Ultrawide combat HUD](raw/stage1_feedback/combat_21x9.png) | Vulkan 2240×960 | Same Stage 1 route at 21:9 |
+| Forest transition (`raw/stage1_feedback/forest_feedback_16x9.png`) | Vulkan 1708×960 | Full-EFB feedback during the Stage 1 forest fade (local gitignored raw capture) |
+| Combat HUD (`raw/stage1_feedback/combat_16x9.png`) | Vulkan 1708×960 | Stage 1, generated AOT, centered LIFE and VFX (local gitignored raw capture) |
+| Ultrawide combat HUD (`raw/stage1_feedback/combat_21x9.png`) | Vulkan 2240×960 | Same Stage 1 route at 21:9 (local gitignored raw capture) |
 
 ## Desktop frame pacing (2026-12-05, DEC-063)
 
