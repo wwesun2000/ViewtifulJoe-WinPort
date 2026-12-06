@@ -1,0 +1,903 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_patch_w6_25_achievements_bio",
+  "game_id": "GVFJ08",
+  "entries": {
+    "W6_TROP_TITLE_MAIN": {
+      "zh_CN": "电影世界荣誉殿堂与里程碑",
+      "en_US": "Movieland Hall of Fame & Milestones",
+      "ja_JP": "ムービーランド栄誉殿堂＆マイルストーン",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_SUBTITLE_GVFJ": {
+      "zh_CN": "《红侠乔》全章节挑战、无伤首领与隐藏结局",
+      "en_US": "Viewtiful Joe Challenges, No-Damage Bosses & Endings",
+      "ja_JP": "ビューティフル ジョー挑戦・無傷ボス＆隠し結末",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_TAB_STORY": {
+      "zh_CN": "主线里程碑",
+      "en_US": "Campaign Milestones",
+      "ja_JP": "キャンペーン実績",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_TAB_COMBAT": {
+      "zh_CN": "VFX 动作大师",
+      "en_US": "VFX Combat Mastery",
+      "ja_JP": "VFXアクション極意",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_TAB_NODMG": {
+      "zh_CN": "无伤首领讨伐",
+      "en_US": "No-Damage Boss Clears",
+      "ja_JP": "ボス無傷撃破",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_TAB_ENDINGS": {
+      "zh_CN": "隐藏角色结局档案",
+      "en_US": "Secret Character Endings",
+      "ja_JP": "隠しキャラ結末アーカイブ",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_STATUS_UNLOCKED": {
+      "zh_CN": "已达成",
+      "en_US": "Unlocked",
+      "ja_JP": "達成済み",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_STATUS_LOCKED": {
+      "zh_CN": "未达成",
+      "en_US": "Locked",
+      "ja_JP": "未達成",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_STATUS_SECRET": {
+      "zh_CN": "隐藏挑战（达成后揭晓详情）",
+      "en_US": "Secret Challenge (Revealed on Unlock)",
+      "ja_JP": "隠し実績（達成後に詳細公開）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_PROGRESS_TOTAL": {
+      "zh_CN": "总达成度：{done} / {total}（{pct} percent）",
+      "en_US": "Overall Progress: {done} / {total} ({pct} percent)",
+      "ja_JP": "総合達成率：{done} / {total}（{pct} percent）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_TOAST_PREFIX": {
+      "zh_CN": "荣誉达成！",
+      "en_US": "Milestone Unlocked!",
+      "ja_JP": "マイルストーン達成！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_TROP_TIER_BRONZE": {
+      "zh_CN": "级别：银幕新秀",
+      "en_US": "Tier: Silver Screen Rookie",
+      "ja_JP": "ランク：スクリーン新人",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_TIER_SILVER": {
+      "zh_CN": "级别：特技明星",
+      "en_US": "Tier: Action Stunt Star",
+      "ja_JP": "ランク：アクションスター",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_TIER_GOLD": {
+      "zh_CN": "级别：红侠传奇",
+      "en_US": "Tier: Viewtiful Legend",
+      "ja_JP": "ランク：ビューティフル伝説",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_TIER_RAINBOW": {
+      "zh_CN": "级别：彩虹 V 殿堂",
+      "en_US": "Tier: Rainbow-V Pantheon",
+      "ja_JP": "ランク：レインボーV殿堂",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_REWARD_VPOINTS": {
+      "zh_CN": "里程碑奖励：{vp} V 点数",
+      "en_US": "Milestone Reward: {vp} V-Points",
+      "ja_JP": "達成報酬：{vp} Vポイント",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_EP1_TITLE": {
+      "zh_CN": "第一章：银幕英雄诞生",
+      "en_US": "Episode 1: Birth of a Screen Hero",
+      "ja_JP": "第1章：スクリーンヒーロー誕生",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_EP1_DESC": {
+      "zh_CN": "击败查尔斯三世，正式踏入电影世界。",
+      "en_US": "Defeat Charles III and begin Joe's Movieland journey.",
+      "ja_JP": "チャールズ3世を撃破しムービーランドの冒険を開始。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_EP2_TITLE": {
+      "zh_CN": "第二章：烈焰铁骑突围",
+      "en_US": "Episode 2: Blazing Rhino Breakout",
+      "ja_JP": "第2章：爆炎の鉄騎突破",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_EP2_DESC": {
+      "zh_CN": "在城市剧场击溃浩克·戴维森的装甲攻势。",
+      "en_US": "Overcome Hulk Davidson's armored assault downtown.",
+      "ja_JP": "街の劇場でハルク・デビッドソンの猛攻を撃退。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_EP3_TITLE": {
+      "zh_CN": "第三章：深海潜艇激战",
+      "en_US": "Episode 3: Deep-Sea Submersible Clash",
+      "ja_JP": "第3章：深海潜水艦の激闘",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_EP3_DESC": {
+      "zh_CN": "粉碎格兰·布鲁斯的深海鲨鱼舰队与水雷阵。",
+      "en_US": "Shatter Gran Bruce's submarine fleet and sea mines.",
+      "ja_JP": "グラン・ブルースの潜水艦隊と機雷陣を粉砕。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_EP4_TITLE": {
+      "zh_CN": "第四章：镜像对决",
+      "en_US": "Episode 4: Mirror Match Showdown",
+      "ja_JP": "第4章：鏡合わせの宿命対決",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_EP4_DESC": {
+      "zh_CN": "战胜另一位乔，证明真正的红侠之魂。",
+      "en_US": "Best Another Joe and prove the true Viewtiful spirit.",
+      "ja_JP": "アナザージョーを打ち破り真のヒーローを証明。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_EP5_TITLE": {
+      "zh_CN": "第五章：火山熔岩试炼",
+      "en_US": "Episode 5: Magma Forge Trial",
+      "ja_JP": "第5章：灼熱マグマの試練",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_EP5_DESC": {
+      "zh_CN": "击破烈焰狮子王的护体烈焰并夺回主动权。",
+      "en_US": "Extinguish Fire Leo's flame shield and claim victory.",
+      "ja_JP": "ファイヤーレオの炎の障壁を破り勝利を掴む。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_EP6_TITLE": {
+      "zh_CN": "第六章：Six Majin 车轮战",
+      "en_US": "Episode 6: Six Majin Gauntlet",
+      "ja_JP": "第6章：Six Majin連続決戦",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_EP6_DESC": {
+      "zh_CN": "一口气突破旧敌重逢的连续首领车轮战。",
+      "en_US": "Survive the consecutive Six Majin rematch gauntlet.",
+      "ja_JP": "Six Majinとの連続再戦ラッシュを制覇する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_EP7_TITLE": {
+      "zh_CN": "终章：超越蓝王之巅",
+      "en_US": "Finale: Beyond King Blue",
+      "ja_JP": "最終章：キング・ブルーを超えて",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_EP7_DESC": {
+      "zh_CN": "在宇宙决战中击败蓝王，救出希尔维娅。",
+      "en_US": "Defeat King Blue in orbit and rescue Silvia.",
+      "ja_JP": "宇宙決戦でキング・ブルーを倒しシルヴィアを救出。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_CMB_FIRST_V_TITLE": {
+      "zh_CN": "初露锋芒的 V 评价",
+      "en_US": "First Taste of Viewtiful",
+      "ja_JP": "初めてのV評価",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_CMB_FIRST_V_DESC": {
+      "zh_CN": "任意章节获得总评 V 级。",
+      "en_US": "Earn an overall V Rank on any episode.",
+      "ja_JP": "いずれかの章で総合Vランクを獲得する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_CMB_RAINBOW_TITLE": {
+      "zh_CN": "彩虹 V 完美演出",
+      "en_US": "Rainbow-V Perfection",
+      "ja_JP": "レインボーV完全演出",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_CMB_RAINBOW_DESC": {
+      "zh_CN": "在单章内时间、防御、V 点数三项全获 V 级。",
+      "en_US": "Achieve triple V Ranks for Time, Defense, and V-Points.",
+      "ja_JP": "タイム・防御・Vポイント全項目でVランク達成。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_CMB_ALL_RAINBOW_TITLE": {
+      "zh_CN": "全章彩虹 V 导演剪辑版",
+      "en_US": "All-Episode Rainbow-V Director's Cut",
+      "ja_JP": "全章レインボーV完全制覇",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_CMB_ALL_RAINBOW_DESC": {
+      "zh_CN": "在 Adult 或更高难度下全七章达成 Rainbow-V。",
+      "en_US": "Earn Rainbow-V on all seven episodes in Adult or higher.",
+      "ja_JP": "Adult以上の難易度で全7章レインボーVを達成。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_CMB_DODGE_50_TITLE": {
+      "zh_CN": "骷髅预警克星",
+      "en_US": "Skull Telegraph Nemesis",
+      "ja_JP": "ドクロ予兆の天敵",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_CMB_DODGE_50_DESC": {
+      "zh_CN": "累计成功触发 50 次高低闪避反击。",
+      "en_US": "Land 50 successful high/low dodge counters.",
+      "ja_JP": "上下回避カウンターを累計50回成功させる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_CMB_BOWLING_TITLE": {
+      "zh_CN": "电影院全中保龄球",
+      "en_US": "Movieland Strike",
+      "ja_JP": "ムービーランドストライク",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_CMB_BOWLING_DESC": {
+      "zh_CN": "单次击飞撞倒至少 4 名连环敌人。",
+      "en_US": "Bowl through at least 4 enemies with one launch.",
+      "ja_JP": "1回の吹き飛ばしで4体以上の敵を巻き込む。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_CMB_MACH_FLAME_TITLE": {
+      "zh_CN": "音速燃焰",
+      "en_US": "Mach Speed Ignition",
+      "ja_JP": "マッハスピード着火",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_CMB_MACH_FLAME_DESC": {
+      "zh_CN": "在 Mach Speed 连续命中下引燃自身火焰斗气。",
+      "en_US": "Ignite Joe's flame aura through sustained Mach Speed hits.",
+      "ja_JP": "マッハスピード連打で炎のオーラを発火させる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_CMB_REDHOT_100_TITLE": {
+      "zh_CN": "炽热百烈拳大师",
+      "en_US": "Red Hot One Hundred Master",
+      "ja_JP": "レッドホット百烈拳の達人",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_CMB_REDHOT_100_DESC": {
+      "zh_CN": "使用炽热百烈拳在单次特写内命中 30 连击。",
+      "en_US": "Land a 30-hit flurry in one Red Hot One Hundred.",
+      "ja_JP": "1回のレッドホット百烈拳で30連撃を叩き込む。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_CMB_VF_LOCK_TITLE": {
+      "zh_CN": "永恒红侠大合奏",
+      "en_US": "Viewtiful Forever Ensemble",
+      "ja_JP": "ビューティフルフォーエバー大合奏",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_CMB_VF_LOCK_DESC": {
+      "zh_CN": "用永恒红侠同时锁定并击溃 4 名眩晕敌人。",
+      "en_US": "Lock onto and blast 4 dizzy foes with Viewtiful Forever.",
+      "ja_JP": "気絶中の敵4体を同時ロックし永恒紅侠で一掃。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_CMB_UKEMI_20_TITLE": {
+      "zh_CN": "凌空受身专家",
+      "en_US": "Aerial Ukemi Specialist",
+      "ja_JP": "空中ウケミの達人",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_CMB_UKEMI_20_DESC": {
+      "zh_CN": "累计触发 20 次空中受身并规避落地伤害。",
+      "en_US": "Execute 20 Ukemi air recoveries to negate knockdown.",
+      "ja_JP": "空中ウケミを累計20回成功させダウンを回避。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_CMB_NO_BURNOUT_TITLE": {
+      "zh_CN": "胶片精算师",
+      "en_US": "Film Reel Economist",
+      "ja_JP": "フィルム残量の魔術師",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_CMB_NO_BURNOUT_DESC": {
+      "zh_CN": "在不触发能量过载的前提下通关任意章节。",
+      "en_US": "Clear any full episode without triggering VFX Burnout.",
+      "ja_JP": "VFXバーンアウトを一度も起こさず章をクリア。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_CMB_SHOP_MAX_TITLE": {
+      "zh_CN": "V-Watch 商店大满贯",
+      "en_US": "V-Watch Shop Completionist",
+      "ja_JP": "Vウォッチショップ完全制覇",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_CMB_SHOP_MAX_DESC": {
+      "zh_CN": "购齐全部技能招式、生命上限与 VFX 涡轮充能器。",
+      "en_US": "Purchase every ability, Life Up, and VFX Turbo Charger.",
+      "ja_JP": "全技・ライフアップ・VFXターボを完全購入。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_CMB_CHROMY_CRACK_TITLE": {
+      "zh_CN": "镜面装甲粉碎者",
+      "en_US": "Mirror Armor Shatterer",
+      "ja_JP": "鏡面装甲ブレイカー",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_CMB_CHROMY_CRACK_DESC": {
+      "zh_CN": "利用 Mach Speed 击碎 10 名金属装甲敌人的护甲。",
+      "en_US": "Crack 10 metallic Chromy armors using Mach Speed.",
+      "ja_JP": "マッハスピードで金属装甲の敵を10体破甲する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_ND_CHARLES_TITLE": {
+      "zh_CN": "无伤讨伐：查尔斯三世",
+      "en_US": "No-Damage Clear: Charles III",
+      "ja_JP": "無傷撃破：チャールズ3世",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_ND_CHARLES_DESC": {
+      "zh_CN": "全程零受击击败查尔斯三世（不消耗 Take 2）。",
+      "en_US": "Defeat Charles III without taking a single hit.",
+      "ja_JP": "一撃も受けずにチャールズ3世を撃破する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_ND_HULK_TITLE": {
+      "zh_CN": "无伤讨伐：浩克·戴维森",
+      "en_US": "No-Damage Clear: Hulk Davidson",
+      "ja_JP": "無傷撃破：ハルク・デビッドソン",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_ND_HULK_DESC": {
+      "zh_CN": "零受击击溃浩克·戴维森并反弹其飞弹。",
+      "en_US": "Defeat Hulk Davidson unscathed while deflecting missiles.",
+      "ja_JP": "無傷のままミサイルを弾きハルクを撃破する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_ND_BRUCE_TITLE": {
+      "zh_CN": "无伤讨伐：格兰·布鲁斯",
+      "en_US": "No-Damage Clear: Gran Bruce",
+      "ja_JP": "無傷撃破：グラン・ブルース",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_ND_BRUCE_DESC": {
+      "zh_CN": "零受击征服深海巨鲨格兰·布鲁斯。",
+      "en_US": "Conquer deep-sea shark Gran Bruce without taking damage.",
+      "ja_JP": "深海ザメのグラン・ブルースを無傷で制圧する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_ND_AJ_TITLE": {
+      "zh_CN": "无伤讨伐：另一位乔",
+      "en_US": "No-Damage Clear: Another Joe",
+      "ja_JP": "無傷撃破：アナザージョー",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_ND_AJ_DESC": {
+      "zh_CN": "识破全部分身，零受击战胜另一位乔。",
+      "en_US": "Read every decoy and beat Another Joe without a scratch.",
+      "ja_JP": "全分身を見切りアナザージョーを無傷で撃破。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_ND_LEO_TITLE": {
+      "zh_CN": "无伤讨伐：烈焰狮子王",
+      "en_US": "No-Damage Clear: Fire Leo",
+      "ja_JP": "無傷撃破：ファイヤーレオ",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_ND_LEO_DESC": {
+      "zh_CN": "在岩浆与流星雨中零受击降服烈焰狮子王。",
+      "en_US": "Tame Fire Leo unscathed amid magma and meteors.",
+      "ja_JP": "マグマと隕石の嵐を無傷で制し獅子王を撃破。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_ND_KINGBLUE_TITLE": {
+      "zh_CN": "无伤讨伐：蓝王",
+      "en_US": "No-Damage Clear: King Blue",
+      "ja_JP": "無傷撃破：キング・ブルー",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_ND_KINGBLUE_DESC": {
+      "zh_CN": "在最终雷电决战中零受击击败蓝王。",
+      "en_US": "Defeat King Blue in the lightning finale without damage.",
+      "ja_JP": "最終雷撃決戦でキング・ブルーを無傷撃破する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_ND_GAUNTLET_TITLE": {
+      "zh_CN": "无伤制霸：Six Majin 连战",
+      "en_US": "No-Damage Clear: Six Majin Gauntlet",
+      "ja_JP": "無傷制覇：Six Majin連続決戦",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_ND_GAUNTLET_DESC": {
+      "zh_CN": "第六章全部首领连战全程零受击通关。",
+      "en_US": "Complete the entire Episode 6 boss rush with zero hits.",
+      "ja_JP": "第6章の全ボス連戦をノーダメージで突破する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_ND_VRATED_TITLE": {
+      "zh_CN": "V-Rated 铁壁影帝",
+      "en_US": "V-Rated Untouchable Star",
+      "ja_JP": "V-Rated鉄壁のスター",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_ND_VRATED_DESC": {
+      "zh_CN": "在 V-Rated 难度下无伤击败任意三位 Six Majin。",
+      "en_US": "No-damage any three Six Majin bosses on V-Rated.",
+      "ja_JP": "V-Rated難易度でSix Majin3体を無傷撃破する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_ND_ULTRA_TITLE": {
+      "zh_CN": "Ultra V-Rated 盲闪宗师",
+      "en_US": "Ultra V-Rated Blind-Dodge Grandmaster",
+      "ja_JP": "Ultra V-Rated無予兆の達人",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_ND_ULTRA_DESC": {
+      "zh_CN": "在无骷髅提示的 Ultra V-Rated 下无伤击败任意首领。",
+      "en_US": "Clear any boss hitless on Ultra V-Rated without skulls.",
+      "ja_JP": "ドクロ表示なしのUltra V-Ratedでボス無傷撃破。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_ND_SWEET_TITLE": {
+      "zh_CN": "复活版 Sweet Mode 全无伤首领",
+      "en_US": "Revival Sweet Mode Hitless Bosses",
+      "ja_JP": "リバイバルSweet Mode全ボス無傷",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_ND_SWEET_DESC": {
+      "zh_CN": "在复活版专属 Sweet Mode 下完成全首领无伤演练。",
+      "en_US": "Complete hitless boss clears across Revival Sweet Mode.",
+      "ja_JP": "リバイバル版Sweet Modeで全ボス無傷を達成。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_ND_SPEED_LEO_TITLE": {
+      "zh_CN": "极速驯狮",
+      "en_US": "Speedrun Lion Tamer",
+      "ja_JP": "最速の獅子使い",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_ND_SPEED_LEO_DESC": {
+      "zh_CN": "两分钟内无伤击败烈焰狮子王。",
+      "en_US": "Defeat Fire Leo hitless in under two minutes.",
+      "ja_JP": "2分以内にファイヤーレオを無傷で撃破する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_ND_SPEED_BLUE_TITLE": {
+      "zh_CN": "雷霆终幕速胜",
+      "en_US": "Thunder Finale Blitz",
+      "ja_JP": "雷鳴フィナーレ速攻",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_ND_SPEED_BLUE_DESC": {
+      "zh_CN": "三分钟内无伤击败蓝王。",
+      "en_US": "Defeat King Blue hitless in under three minutes.",
+      "ja_JP": "3分以内にキング・ブルーを無傷で撃破する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_DIFF_ADULT_TITLE": {
+      "zh_CN": "标准银幕英雄",
+      "en_US": "Adult Mode Champion",
+      "ja_JP": "Adultモード制覇",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_DIFF_ADULT_DESC": {
+      "zh_CN": "通关 Adult 难度，解锁 V-Rated 挑战与希尔维娅。",
+      "en_US": "Clear Adult difficulty to unlock V-Rated and Silvia.",
+      "ja_JP": "Adult難易度をクリアしV-Ratedとシルヴィア解放。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_DIFF_VRATED_TITLE": {
+      "zh_CN": "高难红侠认证",
+      "en_US": "V-Rated Certified Hero",
+      "ja_JP": "V-Rated認定ヒーロー",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_DIFF_VRATED_DESC": {
+      "zh_CN": "通关 V-Rated 难度，解锁 Ultra V-Rated 与魔剑阿拉斯托尔。",
+      "en_US": "Clear V-Rated to unlock Ultra V-Rated and Alastor.",
+      "ja_JP": "V-RatedをクリアしUltra V-Ratedとアラストル解放。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_DIFF_ULTRA_TITLE": {
+      "zh_CN": "终极红侠加冕",
+      "en_US": "Ultra V-Rated Sovereign",
+      "ja_JP": "Ultra V-Ratedの覇者",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_DIFF_ULTRA_DESC": {
+      "zh_CN": "征服 Ultra V-Rated 难度，解锁传奇英雄蓝队长。",
+      "en_US": "Conquer Ultra V-Rated to unlock legendary Captain Blue.",
+      "ja_JP": "Ultra V-Ratedを制覇しキャプテン・ブルーを解放。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_END_JOE_TITLE": {
+      "zh_CN": "结局档案：红侠乔的谢幕",
+      "en_US": "Ending Bio: Viewtiful Joe's Curtain Call",
+      "ja_JP": "結末記録：ビューティフル ジョーの閉幕",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_END_JOE_BIO": {
+      "zh_CN": "红侠乔与希尔维娅携手告别危机，电影世界的放映机再度点亮。<04>属于热血影迷的下一场冒险正等待开拍！",
+      "en_US": "Joe and Silvia walk off into the spotlight as Movieland shines.<04>Another heroic reel awaits the ultimate movie fan!",
+      "ja_JP": "ジョーとシルヴィアが笑顔で凱旋し映写機が再び輝く。<04>映画ファン最高の英雄の次なる冒険が幕を開ける！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_END_SILVIA_TITLE": {
+      "zh_CN": "隐藏结局：希尔维娅的领衔主演",
+      "en_US": "Secret Ending: Silvia Takes Center Stage",
+      "ja_JP": "隠し結末：シルヴィアの主役抜擢",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_END_SILVIA_BIO": {
+      "zh_CN": "使用希尔维娅通关全章！<04>凭精准的回放 VFX 与爽快连射，她用实力证明自己同样是银幕主角。",
+      "en_US": "Cleared the campaign as Silvia!<04>With Replay VFX and sharp combos, she proves she owns the screen.",
+      "ja_JP": "シルヴィアで全章クリア！<04>リプレイVFXと鮮烈な連撃で自らが主役であることを証明した。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_END_ALASTOR_TITLE": {
+      "zh_CN": "隐藏结局：魔剑阿拉斯托尔的狂雷独奏",
+      "en_US": "Secret Ending: Alastor's Thunder Solo",
+      "ja_JP": "隠し結末：アラストルの雷鳴独奏",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_END_ALASTOR_BIO": {
+      "zh_CN": "使用魔剑阿拉斯托尔通关全章！<04>雷电剑客在电影世界留下孤高传说，并向乔发出再次交锋的战书。",
+      "en_US": "Cleared the campaign as Alastor!<04>The lightning blade leaves a proud legend and vows a rematch with Joe.",
+      "ja_JP": "アラストルで全章クリア！<04>雷撃の剣士は孤高の伝説を刻み、ジョーとの再戦を誓う。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_END_BLUE_TITLE": {
+      "zh_CN": "隐藏结局：蓝队长的传奇回归",
+      "en_US": "Secret Ending: Captain Blue's Legendary Encore",
+      "ja_JP": "隠し結末：キャプテン・ブルーの伝説再臨",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_END_BLUE_BIO": {
+      "zh_CN": "使用蓝队长通关全章！<04>昔日银幕偶像重披战袍，凭借雷霆与浮空绝技再度点燃所有观众的梦想。",
+      "en_US": "Cleared the campaign as Captain Blue!<04>The classic silver-screen icon dons his cape to inspire fans anew.",
+      "ja_JP": "キャプテン・ブルーで全章クリア！<04>伝説の銀幕スターが再びマントを翻し観客の夢を灯す。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_END_ALL_CAST_TITLE": {
+      "zh_CN": "全明星导演谢幕",
+      "en_US": "All-Star Cast Finale",
+      "ja_JP": "オールスター完全閉幕",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_END_ALL_CAST_DESC": {
+      "zh_CN": "分别使用红侠乔、希尔维娅、魔剑阿拉斯托尔与蓝队长通关。",
+      "en_US": "Clear the campaign with Joe, Silvia, Alastor, and Captain Blue.",
+      "ja_JP": "ジョー・シルヴィア・アラストル・ブルー全員で制覇。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_END_SWEET_BONUS": {
+      "zh_CN": "复活版特典：Sweet Mode 隐藏花絮已解锁。",
+      "en_US": "Revival Bonus: Sweet Mode Behind-the-Scenes Unlocked.",
+      "ja_JP": "リバイバル特典：Sweet Mode特別映像を解放。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_TROP_END_GALLERY_READY": {
+      "zh_CN": "可在主菜单观赏已解锁的全部角色结局档案与剧照。",
+      "en_US": "Review all unlocked character endings from the Gallery.",
+      "ja_JP": "解放済みの全キャラ結末アーカイブをギャラリーで閲覧可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_END_CREDITS_SKIP": {
+      "zh_CN": "按 Start 键可跳过已观赏过的演职员表。",
+      "en_US": "Press Start to skip previously viewed end credits.",
+      "ja_JP": "一度見たスタッフロールはStartボタンでスキップ可能。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_END_SAVE_CLEAR": {
+      "zh_CN": "通关星标已记录至记忆卡，可继承道具开启二周目！",
+      "en_US": "Clear star saved to Memory Card: New Game+ unlocked!",
+      "ja_JP": "クリア星印を保存しました。引き継ぎ周回が可能です！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_TROP_END_HERO_QUOTE_JOE": {
+      "zh_CN": "Henshin-a-Go-Go, Baby！下一部大片见！",
+      "en_US": "Henshin-a-Go-Go, Baby! See you in the sequel!",
+      "ja_JP": "ヘンシン・ア・ゴー・ゴー、ベイビー！次回作で会おう！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_END_HERO_QUOTE_BLUE": {
+      "zh_CN": "真正的英雄永不谢幕，乔，干得漂亮！",
+      "en_US": "A true hero never fades. Well done, Joe!",
+      "ja_JP": "真のヒーローに幕引きはない。見事だ、ジョー！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TROP_STAT_PLAYTIME": {
+      "zh_CN": "总游玩时长：{hours} 小时 {mins} 分",
+      "en_US": "Total Playtime: {hours}h {mins}m",
+      "ja_JP": "総プレイ時間：{hours}時間{mins}分",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_STAT_VPOINTS_LIFE": {
+      "zh_CN": "生涯累计获得 V 点数：{vp}",
+      "en_US": "Lifetime V-Points Earned: {vp}",
+      "ja_JP": "累計獲得Vポイント：{vp}",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_STAT_MAX_COMBO": {
+      "zh_CN": "最高连击倍率记录：{mult} 倍",
+      "en_US": "Highest Combo Multiplier: {mult}x",
+      "ja_JP": "最大コンボ倍率記録：{mult}倍",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_STAT_DODGES_LIFE": {
+      "zh_CN": "生涯精准闪避反击总数：{count}",
+      "en_US": "Lifetime Dodge Counters: {count}",
+      "ja_JP": "累計回避カウンター数：{count}回",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_STAT_BOSS_KILLS": {
+      "zh_CN": "累计击破首领次数：{count}",
+      "en_US": "Total Bosses Defeated: {count}",
+      "ja_JP": "累計ボス撃破数：{count}体",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_STAT_NODMG_COUNT": {
+      "zh_CN": "已达成无伤首领数：{count} / 6",
+      "en_US": "No-Damage Bosses Cleared: {count} / 6",
+      "ja_JP": "無傷撃破ボス数：{count} / 6",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_STAT_ENDINGS_SEEN": {
+      "zh_CN": "已收集角色结局数：{count} / 4",
+      "en_US": "Character Endings Collected: {count} / 4",
+      "ja_JP": "収集済みキャラ結末：{count} / 4",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_STAT_EXPORT_CARD": {
+      "zh_CN": "导出个人荣誉成绩单（JSON）",
+      "en_US": "Export Personal Hall of Fame Card (JSON)",
+      "ja_JP": "個人戦績カードをJSON出力",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_STAT_EXPORT_OK": {
+      "zh_CN": "成绩单已导出至本地存档目录。",
+      "en_US": "Hall of Fame card exported to local save folder.",
+      "ja_JP": "戦績カードをローカル保存フォルダへ出力しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_TROP_STAT_RTA_BADGE": {
+      "zh_CN": "纯净无辅助通关认证徽章",
+      "en_US": "Unassisted Pure-Clear Verification Badge",
+      "ja_JP": "アシスト無し純粋クリア認定バッジ",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_STAT_ZERO_TAKE2": {
+      "zh_CN": "单周目零消耗 Take 2 通关",
+      "en_US": "Zero Take-2 Consumed Campaign Clear",
+      "ja_JP": "テイク2未使用でキャンペーン完全制覇",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TROP_STAT_VIEWTIFUL_END": {
+      "zh_CN": "恭喜达成全部里程碑，你就是电影世界的传说！",
+      "en_US": "All milestones cleared! You are Movieland's legend!",
+      "ja_JP": "全マイルストーン制覇！君こそムービーランドの伝説だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

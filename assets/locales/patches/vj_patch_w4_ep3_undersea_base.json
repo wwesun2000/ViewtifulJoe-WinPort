@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w4_ep3_undersea_base_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 96,
+  "entries": {
+    "W4_EP3_SUB_01": {
+      "zh_CN": "第 3 幕：海底两百万里！<04>Jadow 深海潜艇基地警报长鸣。",
+      "en_US": "Episode 3: 2,000,000 Leagues Under the Sea!<04>Alarms echo across the Jadow sub base.",
+      "ja_JP": "第3話：海底200万マイル！<04>ジャドーの深海潜水艦基地に警報が鳴り響く。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_SUB_02": {
+      "zh_CN": "红侠乔：这里的水压真够劲！幸好英雄战衣自带全天候防水涂层！",
+      "en_US": "Viewtiful Joe: Serious water pressure down here! Good thing this hero suit is waterproof!",
+      "ja_JP": "ビューティフル ジョー：すごい水圧だな！ヒーローの勝負服が完全防水で助かったぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_SUB_03": {
+      "zh_CN": "前方密封舱门被三道液压锁封死，寻找走廊顶部的红色阀门吧。",
+      "en_US": "Three hydraulic locks seal the bulkhead—locate the crimson valve above the deck.",
+      "ja_JP": "前方の隔壁ハッチが3重の油圧ロックで閉ざされている。天井の赤いバルブを探せ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_SUB_04": {
+      "zh_CN": "潜艇声呐探测到入侵者！自动炮塔正从甲板下方缓缓升起！",
+      "en_US": "Sonar detects an intruder! Automated deck turrets rise from the floor panels!",
+      "ja_JP": "ソナーが侵入者を感知！自動砲塔が甲板の下からせり上がってきたぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_SUB_05": {
+      "zh_CN": "提示：在慢动作下精准回击炮塔激光球，即可瞬间摧毁固定炮位！",
+      "en_US": "Tip: Punch turret energy orbs back during Slow to wreck emplacements in one shot!",
+      "ja_JP": "ヒント：砲塔のエネルギー弾をスローで弾き返せば、固定砲台を一撃で破壊できるぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_SUB_06": {
+      "zh_CN": "潜艇轮机舱蒸汽弥漫，滚烫的管道随时会喷出高压气柱。",
+      "en_US": "Thick steam fills the engine room as hot pipes vent sudden high-pressure jets.",
+      "ja_JP": "機関室に蒸気が立ち込め、灼熱の配管から高圧ジェットが噴き出すぞ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_SUB_07": {
+      "zh_CN": "利用慢动作减速旋转中的涡轮扇叶，看准空隙敏捷穿过通风道！",
+      "en_US": "Use Slow on the spinning turbine blades and dart cleanly through the gap!",
+      "ja_JP": "回転するタービン翼にスローをかけ、隙を見極めて通風ダクトを駆け抜けろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_SUB_08": {
+      "zh_CN": "水下走廊的重力明显减轻，红侠乔的跳跃高度与滞空时间大幅提升！",
+      "en_US": "Water buoyancy lightens gravity—Viewtiful Joe jumps higher and hangs longer!",
+      "ja_JP": "水中通路では浮力が働き、ジョーのジャンプ高度と滞空時間が大きく伸びるぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_SUB_09": {
+      "zh_CN": "注意水下氧气与压舱水闸：若走廊注水，可先击碎排水泵控制箱。",
+      "en_US": "Watch the ballast sluice: if the hall floods, smash the bilge pump control box.",
+      "ja_JP": "バラスト水門に注意しろ。通路が浸水したら排水ポンプの制御盤を壊せ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_SUB_10": {
+      "zh_CN": "鱼雷发射管内藏着大量红色 V 胶片，但小心定时发射的演习鱼雷！",
+      "en_US": "Red V-Films line the torpedo bay—watch out for timed dummy torpedoes!",
+      "ja_JP": "魚雷発射管に赤いVフィルムが並んでいるが、定期発射される訓練魚雷に気をつけろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_SUB_11": {
+      "zh_CN": "用 Mach Speed 连续击打潜艇发电机，将备用照明电源重新充满！",
+      "en_US": "Hammer the sub dynamo with Mach Speed to recharge the emergency deck lights!",
+      "ja_JP": "マッハスピードで発電機を連打し、非常用照明の電力をフルチャージしろ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_SUB_12": {
+      "zh_CN": "应急灯亮起，舷窗外游过一道巨大的鲨鱼黑影！",
+      "en_US": "Emergency lamps flicker on as a massive shark silhouette glides past the porthole!",
+      "ja_JP": "非常灯が点いた瞬間、丸窓の外を巨大なサメの影が横切った！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_SUB_13": {
+      "zh_CN": "红侠乔：刚才游过去的是不是一只戴墨镜的大白鲨？我的眼睛没花吧！",
+      "en_US": "Viewtiful Joe: Did a giant shark in shades just swim by? Tell me I am not seeing things!",
+      "ja_JP": "ビューティフル ジョー：今サングラスをかけた大ザメが泳いでいかなかったか！？",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_SUB_14": {
+      "zh_CN": "走廊广播响起希尔维娅的声音：乔！我被关在巨型潜艇的舰桥里！",
+      "en_US": "Silvia's voice crackles over the intercom: Joe! They locked me on the submarine bridge!",
+      "ja_JP": "艦内放送からシルヴィアの声が響く：ジョー！私、巨大潜水艦の艦橋に閉じ込められてるわ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_SUB_15": {
+      "zh_CN": "蓝队长通讯：保持冷静，乔！先突破机库闸门，再直取指挥舰桥！",
+      "en_US": "Captain Blue on comms: Stay sharp, Joe! Breach the hangar bulkhead and head for the bridge!",
+      "ja_JP": "キャプテン・ブルー通信：落ち着け、ジョー！まずはハンガー隔壁を突破し艦橋を目指せ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_SUB_16": {
+      "zh_CN": "潜艇货舱里堆积着 Jadow 军火箱，小心潜伏在箱后的双刀小丑。",
+      "en_US": "Jadow ammo crates pack the cargo hold—watch for Jokers lunging from cover.",
+      "ja_JP": "貨物室にはジャドーの弾薬箱が山積みだ。陰から飛び出すジョーカーに気をつけろ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_SUB_17": {
+      "zh_CN": "一记精准滑铲钻过低矮货架，顺手拿走藏在尽头的芝士汉堡！",
+      "en_US": "Slide right beneath the low cargo rack to snag the cheeseburger waiting inside!",
+      "ja_JP": "低い貨物棚をスライディングでくぐり抜け、奥のチーズバーガーを手に入れろ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_SUB_18": {
+      "zh_CN": "开启慢动作击飞浮游水雷，炸塌挡住通道的厚重防爆钢板！",
+      "en_US": "Launch a floating sea mine in Slow to blast through the reinforced blast bulkhead!",
+      "ja_JP": "浮遊機雷をスローで吹き飛ばし、通路を塞ぐ分厚い防爆鋼板を粉砕しろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_SUB_19": {
+      "zh_CN": "潜艇升降梯正在下潜至深海机库，准备迎战多波次敌军伏击！",
+      "en_US": "The deck lift descends toward the deep hangar—brace for multi-wave ambushes!",
+      "ja_JP": "デッキリフトが深海ハンガーへ降下中だ。連続する敵の奇襲に備えろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_SUB_20": {
+      "zh_CN": "升降梯激战胜利！高能 V 胶片如雨点般落下！",
+      "en_US": "Elevator brawl cleared! High-value V-Films shower across the platform!",
+      "ja_JP": "リフト戦に勝利！大量のVフィルムが雨のように降り注ぐ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_SUB_21": {
+      "zh_CN": "机库闸门缓缓开启，扑面而来的是灼热的燃油与机油气味。",
+      "en_US": "The hangar doors part, releasing a wave of hot exhaust and heavy grease.",
+      "ja_JP": "ハンガーの扉が開くと、灼熱の排気ガスとオイルの匂いが押し寄せた。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_SUB_22": {
+      "zh_CN": "潜艇机库检查点已记录，当前状态已安全存档。",
+      "en_US": "Submarine hangar checkpoint active—progress safely recorded.",
+      "ja_JP": "潜水艦ハンガーのチェックポイント起動。進行状況が記録された。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP3_SUB_23": {
+      "zh_CN": "沉重的铁蹄声震得钢板嗡嗡作响，一头扛着巨斧的烈焰犀牛堵住了出口！",
+      "en_US": "Heavy hooves rattle the steel deck as a flaming rhino with a giant axe blocks the exit!",
+      "ja_JP": "重い足音が鋼板を揺らし、大斧を担いだ炎のサイが出口を塞いだ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_SUB_24": {
+      "zh_CN": "浩克·戴维森：哈哈哈哈！查尔斯那家伙太软弱了，让我把你烤成焦炭吧！",
+      "en_US": "Hulk Davidson: Hahaha! Charles was too soft—let me roast you crisp right here!",
+      "ja_JP": "ハルク・デビッドソン：ハハハハ！チャールズの奴は甘すぎたぜ、俺が丸焼きにしてやる！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_HULK_01": {
+      "zh_CN": "Six Majin 烈焰先锋——浩克·戴维森，怒吼登场！",
+      "en_US": "Fiery vanguard of the Six Majin—Hulk Davidson charges into frame!",
+      "ja_JP": "Six Majin（六魔人）の猛炎先鋒——ハルク・デビッドソン、咆哮とともに登場！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_HULK_02": {
+      "zh_CN": "红侠乔：大块头，在潜艇里玩火可不安全啊——让我帮你降降温！",
+      "en_US": "Viewtiful Joe: Big guy, playing with fire inside a submarine? Let me cool you off!",
+      "ja_JP": "ビューティフル ジョー：デカブツ、潜水艦の中で火遊びは危ないぜ！俺が冷やしてやるよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_HULK_03": {
+      "zh_CN": "浩克·戴维森：少废话！吃我一记烈焰重斧横扫！",
+      "en_US": "Hulk Davidson: Shut your trap! Eat my Blazing Greataxe Sweep!",
+      "ja_JP": "ハルク・デビッドソン：うるせえ！俺様の業火の大斧を食らいやがれ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_HULK_04": {
+      "zh_CN": "Boss 战术：重斧横扫属于低位攻击，看准骷髅标记向上闪避即可破招！",
+      "en_US": "Boss Tip: The axe sweep strikes low—watch the skull cue and dodge upward to counter!",
+      "ja_JP": "ボス戦術：大斧の薙ぎ払いは下段攻撃だ。ドクロを見て上回避でカウンターしろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_HULK_05": {
+      "zh_CN": "浩克·戴维森喷出浓烈火焰并在走廊全速冲锋，引诱他撞上钢铁舱壁！",
+      "en_US": "Hulk Davidson ignites and charges full tilt—lure him straight into the steel wall!",
+      "ja_JP": "ハルク・デビッドソンが炎を噴いて猛突進！鋼鉄の隔壁へ誘い込んで激突させろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_HULK_06": {
+      "zh_CN": "轰隆！浩克·戴维森一头撞在舱壁上，犀牛角卡住并陷入长时间眩晕！",
+      "en_US": "Crash! Hulk Davidson slams headfirst into the bulkhead and staggers wide open!",
+      "ja_JP": "ドゴォン！ハルク・デビッドソンが壁に激突し、角が刺さって大チャンスだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_HULK_07": {
+      "zh_CN": "浩克·戴维森：痛痛痛……这艘潜艇的钢板怎么修得这么结实！",
+      "en_US": "Hulk Davidson: Ouch! Who built these submarine bulkheads so ridiculously thick?!",
+      "ja_JP": "ハルク・デビッドソン：痛てて……この潜水艦の装甲、誰がこんなに頑丈に作ったんだ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_HULK_08": {
+      "zh_CN": "趁现在发动慢动作加特写连击，疯狂削减浩克·戴维森的护甲槽！",
+      "en_US": "Unleash Slow plus Zoom In combos now to shred Hulk Davidson's armor gauge!",
+      "ja_JP": "今こそスローとズームインのコンボを叩き込み、装甲ゲージを一気に削れ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_HULK_09": {
+      "zh_CN": "小心！浩克·戴维森掏出肩扛火箭筒，连续发射跟踪导弹！",
+      "en_US": "Watch out! Hulk Davidson pulls a bazooka and fires homing rockets!",
+      "ja_JP": "危ない！ハルク・デビッドソンがバズーカを構え、ホーミングミサイルを放った！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_HULK_10": {
+      "zh_CN": "开启慢动作贴近导弹并将其击回，利用爆炸把浩克·戴维森炸翻在地！",
+      "en_US": "Trigger Slow to punch the rocket back and blast Hulk Davidson off his feet!",
+      "ja_JP": "スローでミサイルを殴り返し、爆風でハルク・デビッドソンを吹き飛ばせ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_HULK_11": {
+      "zh_CN": "红侠乔：特快退货服务！请签收你自己的火箭弹，大犀牛！",
+      "en_US": "Viewtiful Joe: Express return delivery! Sign for your own rocket, rhino!",
+      "ja_JP": "ビューティフル ジョー：特急返品サービスだ！自分のミサイルをしっかり受け取れよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_HULK_12": {
+      "zh_CN": "注意：当浩克·戴维森全身燃起紫红烈焰时，普通拳脚会触发灼伤反伤。",
+      "en_US": "Warning: When Hulk Davidson blazes crimson, raw punches without Slow risk burnback.",
+      "ja_JP": "警告：全身が紅蓮の炎に包まれている時は、生身で殴ると火傷するぞ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_HULK_13": {
+      "zh_CN": "先用慢动作或特写吹散他的护体火焰，再接上炽热百烈拳收割伤害！",
+      "en_US": "Quench his flame cloak with Slow or Zoom, then unload Red Hot One Hundred!",
+      "ja_JP": "スローやズームで炎の鎧を吹き消してから、レッドホットワンハンドレッドを決めろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_HULK_14": {
+      "zh_CN": "浩克·戴维森：可恶！我的招牌火焰大斧怎么打不中这个红影子？！",
+      "en_US": "Hulk Davidson: Curse it! Why can my blazing axe not land a scratch on this red blur?!",
+      "ja_JP": "ハルク・デビッドソン：クソッ！俺の必殺斧がこの赤い影にかすりもしねえだと！？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_HULK_15": {
+      "zh_CN": "红侠乔：因为我的动作戏帧率比你高太多啦——再来一记特写飞踢！",
+      "en_US": "Viewtiful Joe: Because my action choreography runs circles around you—Zoom Kick!",
+      "ja_JP": "ビューティフル ジョー：俺のアクションのキレが段違いだからな——ズームキックを食らえ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_HULK_16": {
+      "zh_CN": "浩克·戴维森进入狂暴阶段：双连冲锋后紧接跳劈地震波！",
+      "en_US": "Hulk Davidson goes berserk: twin wall charges followed by a leaping quake slam!",
+      "ja_JP": "ハルク・デビッドソンが激昂！連続突進の直後にジャンプ地震攻撃が来るぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_HULK_17": {
+      "zh_CN": "二段跳躲过震地火浪，空中用空中连击（Air Joe）压制他的收招硬直！",
+      "en_US": "Double Jump over the shockwave and punish his recovery with Air Joe!",
+      "ja_JP": "二段ジャンプで衝撃波をかわし、着地の隙をエアジョーで叩き潰せ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_HULK_18": {
+      "zh_CN": "浩克·戴维森：不可能……俺的钢铁肌肉居然扛不住这小子的重拳！",
+      "en_US": "Hulk Davidson: No way... my iron muscles cannot take this kid's punches!",
+      "ja_JP": "ハルク・デビッドソン：バカな……俺様の鋼鉄ボディがこの小僧の拳に負けるだと！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_HULK_19": {
+      "zh_CN": "最后一击！红侠乔一记满蓄力慢动作重拳将浩克·戴维森轰进货箱堆！",
+      "en_US": "Final blow! A charged Slow punch sends Hulk Davidson crashing into the crates!",
+      "ja_JP": "トドメの一撃！フルチャージのスローパンチがハルクを木箱の山へ叩き込んだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_HULK_20": {
+      "zh_CN": "K.O.! 浩克·戴维森冒着黑烟倒地不起，深海机库警报解除！",
+      "en_US": "K.O.! Hulk Davidson collapses in a plume of smoke as hangar alarms fall silent!",
+      "ja_JP": "K.O.! ハルク・デビッドソンが黒煙を上げて撃沈！ハンガーの警報が止んだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_HULK_21": {
+      "zh_CN": "红侠乔：呼，总算把这台人形喷火炉给熄火了！继续冲向舰桥！",
+      "en_US": "Viewtiful Joe: Phew, finally extinguished that walking furnace! Onward to the bridge!",
+      "ja_JP": "ビューティフル ジョー：ふう、人間火炎放射器をようやく鎮火したぜ！艦橋へ急ぐぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_HULK_22": {
+      "zh_CN": "击败浩克·戴维森获得丰厚 V 点数奖励，潜艇主通道闸门已解锁！",
+      "en_US": "Generous V-Points awarded for defeating Hulk Davidson—main hull hatch unlocked!",
+      "ja_JP": "ハルク・デビッドソン撃破ボーナス獲得！主通路ハッチが開放された！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP3_HULK_23": {
+      "zh_CN": "就在此时，整艘潜艇猛然剧震，海水灌入下层船坞！",
+      "en_US": "Suddenly the entire submarine shudders as seawater floods the lower drydock!",
+      "ja_JP": "その瞬間、潜水艦全体が大きく揺れ、下層ドックに海水が流れ込んできた！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_HULK_24": {
+      "zh_CN": "广播里传来低沉而嚣张的笑声：看来轮到深海霸主登场收场了！",
+      "en_US": "A deep, cocky laugh booms over the PA: Looks like the ocean king takes over now!",
+      "ja_JP": "艦内放送に不敵な笑い声が響く：どうやら深海の覇者が出張る番のようだな！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_HULK_25": {
+      "zh_CN": "巨大观测窗外，穿着海盗风背心的巨鲨格兰·布鲁斯正磨着利齿！",
+      "en_US": "Beyond the dome glass, giant shark Gran Bruce grins and flashes razor teeth!",
+      "ja_JP": "巨大観測窓の外で、サメの怪物グラン・ブルースが不敵に牙を鳴らしている！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_HULK_26": {
+      "zh_CN": "红侠乔：又来一只 Six Majin？！今天剧组的反派排班表可真满啊！",
+      "en_US": "Viewtiful Joe: Another Six Majin already?! Today's villain call sheet is packed!",
+      "ja_JP": "ビューティフル ジョー：またSix Majin（六魔人）か！？今日の悪役シフトは過密だな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_HULK_27": {
+      "zh_CN": "穿过水下透明隧道，前方就是格兰·布鲁斯的深海竞技水池！",
+      "en_US": "Cross the glass tunnel ahead to reach Gran Bruce's underwater arena!",
+      "ja_JP": "海中ガラスのトンネルを抜ければ、グラン・ブルースの深海アリーナだ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_HULK_28": {
+      "zh_CN": "水下决战前检查点已更新，深吸一口气迎接深海巨鲨吧！",
+      "en_US": "Pre-boss underwater checkpoint updated—take a deep breath for the shark duel!",
+      "ja_JP": "決戦前の海底チェックポイント更新。深呼吸して深海ザメとの勝負に挑め！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP3_BRUCE_01": {
+      "zh_CN": "Six Majin 深海暴君——格兰·布鲁斯，破浪登场！",
+      "en_US": "Abyssal tyrant of the Six Majin—Gran Bruce breaches the arena!",
+      "ja_JP": "Six Majin（六魔人）の深海暴君——グラン・ブルース、波を割って登場！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_BRUCE_02": {
+      "zh_CN": "格兰·布鲁斯：欢迎来到我的水族馆，小红鱼！今天就拿你当晚餐吧！",
+      "en_US": "Gran Bruce: Welcome to my aquarium, little red fish! You are tonight's main course!",
+      "ja_JP": "グラン・ブルース：俺の水族館へようこそ、赤い小魚！今夜のディナーはお前だ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_BRUCE_03": {
+      "zh_CN": "红侠乔：小红鱼？不好意思，我可是专啃大鲨鱼的电影超级英雄！",
+      "en_US": "Viewtiful Joe: Little red fish? Sorry pal, I am the hero who turns sharks into sushi!",
+      "ja_JP": "ビューティフル ジョー：小魚だと？悪いな、俺はデカいサメを寿司にしちまうヒーローだぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_BRUCE_04": {
+      "zh_CN": "格兰·布鲁斯潜入水下高速巡游，注意观察背鳍划过的方向！",
+      "en_US": "Gran Bruce dives for a high-speed swim—track his dorsal fin across the water!",
+      "ja_JP": "グラン・ブルースが水中へ潜って高速遊泳！背びれの進路をしっかり見極めろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_BRUCE_05": {
+      "zh_CN": "Boss 战术：当格兰·布鲁斯张开巨口扑咬时，精准闪避并用慢动作反击下颚！",
+      "en_US": "Boss Tip: Dodge Gran Bruce's jaws cleanly, then counter his chin with Slow!",
+      "ja_JP": "ボス戦術：グラン・ブルースの噛みつきを回避し、スローでアゴを打ち上げろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_BRUCE_06": {
+      "zh_CN": "格兰·布鲁斯投放了带刺浮游水雷！千万不要直接碰触引爆它！",
+      "en_US": "Gran Bruce deploys spiked sea mines! Do not bump straight into them!",
+      "ja_JP": "グラン・ブルースがトゲ付き機雷をばら撒いた！直接触れて自爆するなよ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_BRUCE_07": {
+      "zh_CN": "绝妙技巧：在格兰·布鲁斯靠近水雷时开启慢动作，将水雷轰向他嘴里！",
+      "en_US": "Pro Trick: Trigger Slow as Gran Bruce nears a sea mine and knock it into his jaws!",
+      "ja_JP": "必殺テク：グラン・ブルースが機雷に近づいた瞬間、スローで口の中へ叩き込め！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_BRUCE_08": {
+      "zh_CN": "轰隆！水雷在慢动作下释放双倍水下冲击波，炸得格兰·布鲁斯晕头转向！",
+      "en_US": "Boom! Slow doubles the sea-mine blast, leaving Gran Bruce spinning dizzy!",
+      "ja_JP": "ドォォン！スローで増幅された機雷の衝撃波がグラン・ブルースを気絶させた！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_BRUCE_09": {
+      "zh_CN": "格兰·布鲁斯：咳咳……哪来的混蛋往本大爷嘴里塞铁刺球？！",
+      "en_US": "Gran Bruce: Cough! Who shoved a spiked iron ball down my throat?!",
+      "ja_JP": "グラン・ブルース：ゲホッ……誰だ俺様の口にトゲ鉄球を放り込んだ奴は！？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_BRUCE_10": {
+      "zh_CN": "红侠乔：免费赠送深海薄荷糖！顺便再吃我一套特写连打！",
+      "en_US": "Viewtiful Joe: Complimentary deep-sea mint! Now take this Zoom flurry for dessert!",
+      "ja_JP": "ビューティフル ジョー：深海ミントのサービスだぜ！ついでにズーム連撃もおかわりしな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_BRUCE_11": {
+      "zh_CN": "小心漩涡吸力！格兰·布鲁斯甩尾制造巨型水龙卷，按反方向游动挣脱！",
+      "en_US": "Watch the whirlpool pull! Swim against Gran Bruce's tail vortex to stay clear!",
+      "ja_JP": "渦潮の吸引力に注意！尻尾の竜巻に逆らって泳ぎ、巻き込まれるのを防げ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_BRUCE_12": {
+      "zh_CN": "格兰·布鲁斯跃出水面砸下巨浪，利用浮力跃至高处躲过冲击！",
+      "en_US": "Gran Bruce breaches and slams down—ride the buoyancy high to clear the wave!",
+      "ja_JP": "グラン・ブルースが跳ね上がって巨波を起こす！浮力を活かして高所へ逃げろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_BRUCE_13": {
+      "zh_CN": "蓝队长通讯：保持压制，乔！水下慢动作是你扭转战局的最大王牌！",
+      "en_US": "Captain Blue on comms: Keep the pressure on, Joe! Underwater Slow is your trump card!",
+      "ja_JP": "キャプテン・ブルー通信：その調子だ、ジョー！水中スローこそ逆転の切り札だ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_BRUCE_14": {
+      "zh_CN": "格兰·布鲁斯怒吼着连续发射三枚水雷，整片水池危机四伏！",
+      "en_US": "Gran Bruce roars and scatters three sea mines at once across the pool!",
+      "ja_JP": "グラン・ブルースが咆哮し、3発の機雷を一気に放出！周囲は危険地帯だ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_BRUCE_15": {
+      "zh_CN": "连锁引爆！一枚水雷牵动相邻水雷连环炸裂，巨鲨护甲瞬间碎裂！",
+      "en_US": "Chain detonation! One mine triggers the next, shattering the shark's guard!",
+      "ja_JP": "連鎖爆破！1発の機雷が次々と誘爆し、大ザメのガードが一瞬で吹き飛んだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_BRUCE_16": {
+      "zh_CN": "格兰·布鲁斯：我的墨镜裂了！你这家伙居然敢毁掉本大爷的帅气造型！",
+      "en_US": "Gran Bruce: My shades cracked! How dare you ruin my killer look!",
+      "ja_JP": "グラン・ブルース：俺のサングラスにヒビが！よくもイカしたスタイルを台無しにしたな！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_BRUCE_17": {
+      "zh_CN": "红侠乔：论造型帅气，整个 Movieland 没人比得过红侠乔！",
+      "en_US": "Viewtiful Joe: When it comes to style, nobody in Movieland beats Viewtiful Joe!",
+      "ja_JP": "ビューティフル ジョー：カッコよさならムービーランドで俺に勝てる奴はいねえぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_BRUCE_18": {
+      "zh_CN": "格兰·布鲁斯血量见底，正准备发动最后的深海狂咬冲刺！",
+      "en_US": "Gran Bruce is down to his last bar and lines up a desperate abyssal chomp!",
+      "ja_JP": "グラン・ブルースの体力は残りわずか！最後の必死な突進噛みつきが来るぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_BRUCE_19": {
+      "zh_CN": "完美闪避加慢动作回旋踢！格兰·布鲁斯被一脚踢飞撞破潜艇顶棚！",
+      "en_US": "Clean dodge into Slow roundhouse! Gran Bruce rockets straight out of the pool!",
+      "ja_JP": "ジャスト回避からのスロー回し蹴り！グラン・ブルースが天井を突き破って吹っ飛んだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_BRUCE_20": {
+      "zh_CN": "K.O.! 深海暴君格兰·布鲁斯彻底败北，潜艇舰桥大门轰然洞开！",
+      "en_US": "K.O.! Abyssal tyrant Gran Bruce is defeated as the submarine bridge doors fly open!",
+      "ja_JP": "K.O.! 深海暴君グラン・ブルース完全撃破！潜水艦の艦橋ハッチが大きく開いた！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_BRUCE_21": {
+      "zh_CN": "红侠乔冲进舰桥，却只看到大屏幕上另一位神秘黑影挟持着希尔维娅！",
+      "en_US": "Viewtiful Joe storms the bridge—only to see a shadow rival holding Silvia on screen!",
+      "ja_JP": "艦橋へ駆け込んだジョーの前に映ったのは、シルヴィアを連れた謎の黒い影だった！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_BRUCE_22": {
+      "zh_CN": "希尔维娅：乔！小心那个长得跟你一模一样的家伙，他也有 VFX 能力！",
+      "en_US": "Silvia: Joe! Watch out for that guy who looks just like you—he has VFX powers too!",
+      "ja_JP": "シルヴィア：ジョー！あなたにそっくりな男に気をつけて、彼もVFXの力を使うわ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_BRUCE_23": {
+      "zh_CN": "神秘黑影：哼，冒牌英雄，我们在下个片场一决胜负吧！",
+      "en_US": "Shadow Rival: Hmph, amateur hero—let us settle who is the real star on the next set!",
+      "ja_JP": "謎の影：ふん、二流ヒーローめ。どちらが本物の主役か次のセットで決着をつけよう！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_BRUCE_24": {
+      "zh_CN": "潜艇开始启动自毁倒计时，必须立刻启动紧急逃生舱浮出水面！",
+      "en_US": "Submarine self-destruct countdown started—launch the escape pod to the surface now!",
+      "ja_JP": "潜水艦の自爆カウントダウンが始まった！今すぐ緊急脱出ポッドで浮上しろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_BRUCE_25": {
+      "zh_CN": "逃生舱破水而出，在夕阳海面上划出耀眼的彩虹水花！",
+      "en_US": "The escape pod bursts through the waves, throwing a glittering rainbow spray at dusk!",
+      "ja_JP": "脱出ポッドが海面を突き破り、夕暮れの空に虹色の水しぶきを描いた！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_BRUCE_26": {
+      "zh_CN": "蓝队长通讯：漂亮的深海大逃亡，乔！下一站是 Jadow 的绝密潜艇基地！",
+      "en_US": "Captain Blue on comms: What a deep-sea escape, Joe! Next stop: Jadow's secret base!",
+      "ja_JP": "キャプテン・ブルー通信：見事な深海脱出だ、ジョー！次はジャドーの秘密基地だぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_BRUCE_27": {
+      "zh_CN": "第 3 幕“海底两百万里”拍摄杀青！正在统计本幕双 Boss 战评价。",
+      "en_US": "Episode 3 '2,000,000 Leagues' wrapped! Tallying your twin-boss Clear Rank.",
+      "ja_JP": "第3話「海底200万マイル」クランクアップ！2大ボス戦のクリア評価を集計中。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP3_BRUCE_28": {
+      "zh_CN": "按确认键进入结算与 V-Watch 商店，为迎战另一位乔做好充分准备！",
+      "en_US": "Press Confirm for tally and the V-Watch Shop—gear up to face Another Joe!",
+      "ja_JP": "決定ボタンで集計とVウォッチショップへ。アナザージョーとの決戦に備えよう！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_CLEAR_01": {
+      "zh_CN": "本幕击败浩克·戴维森与格兰·布鲁斯，获得双倍 Boss 额外 V 点数！",
+      "en_US": "Double Boss V-Points bonus awarded for defeating Hulk Davidson and Gran Bruce!",
+      "ja_JP": "ハルク・デビッドソン＆グラン・ブルース撃破でWボスボーナスVポイント獲得！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP3_CLEAR_02": {
+      "zh_CN": "V-Watch 商店新上架：“粉红冲击炸弹”与“回旋镖（Voomerang）”现已开放购买！",
+      "en_US": "New in V-Watch Shop: Shocking Pink and Voomerang are now ready to buy!",
+      "ja_JP": "Vウォッチショップ新入荷：「ショッキングピンク」と「ブーメラン」が購入可能！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP3_CLEAR_03": {
+      "zh_CN": "提示：回旋镖在慢动作下可远距离打断敌人蓄力，非常适合对付空中与远程目标。",
+      "en_US": "Tip: Voomerang in Slow interrupts distant chargers—ideal for aerial and ranged foes.",
+      "ja_JP": "ヒント：スロー中のブーメランは遠距離の敵の溜めを止められる強力な武器だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_CLEAR_04": {
+      "zh_CN": "提示：受身可在被击飞时迅速空中调整姿态，避免摔落硬直并保持连击评价。",
+      "en_US": "Tip: Ukemi recovers midair from knockback, preventing hard landings and saving rank.",
+      "ja_JP": "ヒント：ウケミを覚えれば吹き飛ばしから素早く体勢を立て直せるぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_CLEAR_05": {
+      "zh_CN": "是否将第 3 幕通关记录保存至记忆卡插槽 A？",
+      "en_US": "Save your Episode 3 clear record to Memory Card Slot A?",
+      "ja_JP": "第3話のクリア記録をメモリーカード スロットAに保存しますか？",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP3_CLEAR_06": {
+      "zh_CN": "记忆卡插槽 A 存档校验通过，CRC32 完整无误。",
+      "en_US": "Memory Card Slot A save verified—CRC32 checksum intact.",
+      "ja_JP": "メモリーカード スロットAのセーブ検証完了。CRC32チェックサム正常。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP3_CLEAR_07": {
+      "zh_CN": "下集预告：第 4 幕“蓝队长潜艇大逃亡”！",
+      "en_US": "Next Episode Preview: Episode 4 'Submarine Blue'!",
+      "ja_JP": "次回予告：第4話「サブマリン・ブルー大脱出」！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_CLEAR_08": {
+      "zh_CN": "神秘的“另一位乔”正操控着幻影分身与六连炮台等待红侠乔上门！",
+      "en_US": "Mysterious Another Joe awaits with shadow decoys and Six Cannon locks!",
+      "ja_JP": "謎のライバル「アナザージョー」が影分身とシックスキャノンで待ち受ける！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_CLEAR_09": {
+      "zh_CN": "红侠乔：冒牌货竟然敢偷用我的招牌台词？我一定要当面拆穿他！",
+      "en_US": "Viewtiful Joe: That copycat stole my signature catchphrase? I will expose him myself!",
+      "ja_JP": "ビューティフル ジョー：偽物が俺の決め台詞をパクるなんて許せねえ！正体を暴いてやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_CLEAR_10": {
+      "zh_CN": "蓝队长通讯：另一位乔能看穿普通攻击，善用闪避与特写才能分辨真身！",
+      "en_US": "Captain Blue on comms: Another Joe reads basic strikes—dodge and Zoom to spot the real one!",
+      "ja_JP": "キャプテン・ブルー通信：アナザージョーは通常の攻撃を見切る。回避とズームで本物を見抜け！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_CLEAR_11": {
+      "zh_CN": "潜艇秘密码头坐标已锁定，准备迎接紧张刺激的限时逃生关卡！",
+      "en_US": "Secret dock coordinates locked—prepare for a high-stakes timed escape!",
+      "ja_JP": "秘密ドックの座標をロック！スリル満点の制限時間付き脱出劇に備えろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_CLEAR_12": {
+      "zh_CN": "小贴士：在商店购入“Take 2”可在意外倒地时立即满血复活一次。",
+      "en_US": "Tip: Buying Take 2 from the shop grants one instant full-health revival on defeat.",
+      "ja_JP": "豆知識：ショップでテイク2を買っておけば、倒れても一度だけ全回復で復活できるぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_CLEAR_13": {
+      "zh_CN": "本幕时间评价、防御评价与 V 点数评价已全部登记至档案。",
+      "en_US": "Time, Defense, and V-Points ratings for Episode 3 are logged to your profile.",
+      "ja_JP": "第3話のタイム・ディフェンス・Vポイント評価をプロフィールへ記録しました。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP3_CLEAR_14": {
+      "zh_CN": "距离救出希尔维娅越来越近了，保持高昂斗志继续前进吧！",
+      "en_US": "You are closing in on Silvia—keep the heroic momentum burning bright!",
+      "ja_JP": "シルヴィア救出まであと一歩だ！燃えるヒーロー魂で突き進め！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP3_CLEAR_15": {
+      "zh_CN": "按确认键开启第 4 幕，或返回 V-Watch 商店选购更多强力道具。",
+      "en_US": "Press Confirm to begin Episode 4, or return to the V-Watch Shop for more gear.",
+      "ja_JP": "決定ボタンで第4話へ進むか、Vウォッチショップで装備を充実させよう。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP3_CLEAR_16": {
+      "zh_CN": "第 3 幕全剧终！潜望镜升起，下一幕大逃亡即刻开拍！",
+      "en_US": "End of Episode 3! Periscope up—the next great escape rolls now!",
+      "ja_JP": "第3話完！潜望鏡アップ、次なる大脱出劇が今クランクイン！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

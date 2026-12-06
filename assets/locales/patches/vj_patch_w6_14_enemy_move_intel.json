@@ -1,0 +1,903 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_patch_w6_14_enemy_move_intel",
+  "game_id": "GVFJ08",
+  "entries": {
+    "W6_ENMY_BIANCKY_WEAK": {
+      "zh_CN": "【比安奇步兵·弱点解析】正面硬拼容易弹刀，先以闪避反击破除架势再切慢动作特写输出。",
+      "en_US": "[Bianky Trooper - Weak Point] Frontal rushes bounce off; trigger a dodge counter first, then Slow Zoom.",
+      "ja_JP": "【ビアンキー・弱点分析】正面からの強攻は弾かれやすい。回避カウンター後にスローズームで畳み掛けよう。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_BIANCKY_SKULL": {
+      "zh_CN": "【比安奇步兵·骷髅闪避提示】头顶出现高位骷髅时向下闪避，出现低位骷髅时向上闪避可立刻令其眩晕。",
+      "en_US": "[Bianky Trooper - Skull Dodge Cue] Dodge down on high skulls and up on low skulls to leave the enemy dizzy.",
+      "ja_JP": "【ビアンキー・ドクロ回避ヒント】上段ドクロは下回避、下段ドクロは上回避で即座に気絶を奪える。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_BIANCKY_PINK": {
+      "zh_CN": "【比安奇步兵·粉红冲击炸弹对策】脚边放置粉红冲击炸弹并用慢动作放大引爆，可一次剥离护甲并吹飞周边敌兵。",
+      "en_US": "[Bianky Trooper - Shocking Pink Counter] Drop Shocking Pink and trigger Slow on detonation to strip armor and clear adds.",
+      "ja_JP": "【ビアンキー・ショッキングピンク対策】ショッキングピンクを置いてスロー起爆すれば装甲を剥がしつつ周囲も吹き飛ばせる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_BIANCKY_SLOW": {
+      "zh_CN": "【比安奇步兵·慢动作压制策略】在敌兵起手前摇开启慢动作能清晰读出攻击轨迹，便于顺手反击远程弹幕。",
+      "en_US": "[Bianky Trooper - Slow VFX Tactic] Activating Slow during startup telegraphs trajectories and lets you reflect shots.",
+      "ja_JP": "【ビアンキー・スロー戦術】敵の予備動作でスローを発動すれば弾道を見切り、弾返しも容易に狙える。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_BIANCKY_MACH": {
+      "zh_CN": "【比安奇步兵·Mach Speed 追击法】陷入多目标围攻时使用 Mach Speed 点燃残影，可高速收割残血并维持连击倍率。",
+      "en_US": "[Bianky Trooper - Mach Speed Rush] Ignite Mach Speed afterimages when surrounded to sweep low-HP squads quickly.",
+      "ja_JP": "【ビアンキー・マッハスピード追撃】囲まれた時はマッハスピードの炎上分身で一気に殲滅しコンボを維持しよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_BIANCKY_SCORE": {
+      "zh_CN": "【比安奇步兵·高分收割要点】触发连锁晕眩后对主目标发动特写连击，可让整波小队同步弹出高额 Viewtiful 加分。",
+      "en_US": "[Bianky Trooper - V-Point Farming] Chain-stun the squad and finish with Zoom In strikes for huge Viewtiful scores.",
+      "ja_JP": "【ビアンキー・Vポイント稼ぎ要点】連鎖気絶を発生させてズームイン連撃を叩き込めば大量のVポイントが入る。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_CROMARTY_WEAK": {
+      "zh_CN": "【重甲克罗马蒂·弱点解析】正面硬拼容易弹刀，先以闪避反击破除架势再切慢动作特写输出。",
+      "en_US": "[Armored Cromarty - Weak Point] Frontal rushes bounce off; trigger a dodge counter first, then Slow Zoom.",
+      "ja_JP": "【クロマティ・弱点分析】正面からの強攻は弾かれやすい。回避カウンター後にスローズームで畳み掛けよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_CROMARTY_SKULL": {
+      "zh_CN": "【重甲克罗马蒂·骷髅闪避提示】头顶出现高位骷髅时向下闪避，出现低位骷髅时向上闪避可立刻令其眩晕。",
+      "en_US": "[Armored Cromarty - Skull Dodge Cue] Dodge down on high skulls and up on low skulls to leave the enemy dizzy.",
+      "ja_JP": "【クロマティ・ドクロ回避ヒント】上段ドクロは下回避、下段ドクロは上回避で即座に気絶を奪える。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_CROMARTY_PINK": {
+      "zh_CN": "【重甲克罗马蒂·粉红冲击炸弹对策】脚边放置粉红冲击炸弹并用慢动作放大引爆，可一次剥离护甲并吹飞周边敌兵。",
+      "en_US": "[Armored Cromarty - Shocking Pink Counter] Drop Shocking Pink and trigger Slow on detonation to strip armor and clear adds.",
+      "ja_JP": "【クロマティ・ショッキングピンク対策】ショッキングピンクを置いてスロー起爆すれば装甲を剥がしつつ周囲も吹き飛ばせる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_CROMARTY_SLOW": {
+      "zh_CN": "【重甲克罗马蒂·慢动作压制策略】在敌兵起手前摇开启慢动作能清晰读出攻击轨迹，便于顺手反击远程弹幕。",
+      "en_US": "[Armored Cromarty - Slow VFX Tactic] Activating Slow during startup telegraphs trajectories and lets you reflect shots.",
+      "ja_JP": "【クロマティ・スロー戦術】敵の予備動作でスローを発動すれば弾道を見切り、弾返しも容易に狙える。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_CROMARTY_MACH": {
+      "zh_CN": "【重甲克罗马蒂·Mach Speed 追击法】陷入多目标围攻时使用 Mach Speed 点燃残影，可高速收割残血并维持连击倍率。",
+      "en_US": "[Armored Cromarty - Mach Speed Rush] Ignite Mach Speed afterimages when surrounded to sweep low-HP squads quickly.",
+      "ja_JP": "【クロマティ・マッハスピード追撃】囲まれた時はマッハスピードの炎上分身で一気に殲滅しコンボを維持しよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_CROMARTY_SCORE": {
+      "zh_CN": "【重甲克罗马蒂·高分收割要点】触发连锁晕眩后对主目标发动特写连击，可让整波小队同步弹出高额 Viewtiful 加分。",
+      "en_US": "[Armored Cromarty - V-Point Farming] Chain-stun the squad and finish with Zoom In strikes for huge Viewtiful scores.",
+      "ja_JP": "【クロマティ・Vポイント稼ぎ要点】連鎖気絶を発生させてズームイン連撃を叩き込めば大量のVポイントが入る。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_GOLD_CROM_WEAK": {
+      "zh_CN": "【黄金克罗马蒂·弱点解析】正面硬拼容易弹刀，先以闪避反击破除架势再切慢动作特写输出。",
+      "en_US": "[Golden Cromarty - Weak Point] Frontal rushes bounce off; trigger a dodge counter first, then Slow Zoom.",
+      "ja_JP": "【ゴールドクロマティ・弱点分析】正面からの強攻は弾かれやすい。回避カウンター後にスローズームで畳み掛けよう。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_GOLD_CROM_SKULL": {
+      "zh_CN": "【黄金克罗马蒂·骷髅闪避提示】头顶出现高位骷髅时向下闪避，出现低位骷髅时向上闪避可立刻令其眩晕。",
+      "en_US": "[Golden Cromarty - Skull Dodge Cue] Dodge down on high skulls and up on low skulls to leave the enemy dizzy.",
+      "ja_JP": "【ゴールドクロマティ・ドクロ回避ヒント】上段ドクロは下回避、下段ドクロは上回避で即座に気絶を奪える。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_GOLD_CROM_PINK": {
+      "zh_CN": "【黄金克罗马蒂·粉红冲击炸弹对策】脚边放置粉红冲击炸弹并用慢动作放大引爆，可一次剥离护甲并吹飞周边敌兵。",
+      "en_US": "[Golden Cromarty - Shocking Pink Counter] Drop Shocking Pink and trigger Slow on detonation to strip armor and clear adds.",
+      "ja_JP": "【ゴールドクロマティ・ショッキングピンク対策】ショッキングピンクを置いてスロー起爆すれば装甲を剥がしつつ周囲も吹き飛ばせる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_GOLD_CROM_SLOW": {
+      "zh_CN": "【黄金克罗马蒂·慢动作压制策略】在敌兵起手前摇开启慢动作能清晰读出攻击轨迹，便于顺手反击远程弹幕。",
+      "en_US": "[Golden Cromarty - Slow VFX Tactic] Activating Slow during startup telegraphs trajectories and lets you reflect shots.",
+      "ja_JP": "【ゴールドクロマティ・スロー戦術】敵の予備動作でスローを発動すれば弾道を見切り、弾返しも容易に狙える。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_GOLD_CROM_MACH": {
+      "zh_CN": "【黄金克罗马蒂·Mach Speed 追击法】陷入多目标围攻时使用 Mach Speed 点燃残影，可高速收割残血并维持连击倍率。",
+      "en_US": "[Golden Cromarty - Mach Speed Rush] Ignite Mach Speed afterimages when surrounded to sweep low-HP squads quickly.",
+      "ja_JP": "【ゴールドクロマティ・マッハスピード追撃】囲まれた時はマッハスピードの炎上分身で一気に殲滅しコンボを維持しよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_GOLD_CROM_SCORE": {
+      "zh_CN": "【黄金克罗马蒂·高分收割要点】触发连锁晕眩后对主目标发动特写连击，可让整波小队同步弹出高额 Viewtiful 加分。",
+      "en_US": "[Golden Cromarty - V-Point Farming] Chain-stun the squad and finish with Zoom In strikes for huge Viewtiful scores.",
+      "ja_JP": "【ゴールドクロマティ・Vポイント稼ぎ要点】連鎖気絶を発生させてズームイン連撃を叩き込めば大量のVポイントが入る。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_METALLICA_WEAK": {
+      "zh_CN": "【金属盾卫·弱点解析】正面硬拼容易弹刀，先以闪避反击破除架势再切慢动作特写输出。",
+      "en_US": "[Metallica Shielder - Weak Point] Frontal rushes bounce off; trigger a dodge counter first, then Slow Zoom.",
+      "ja_JP": "【メタリカ・弱点分析】正面からの強攻は弾かれやすい。回避カウンター後にスローズームで畳み掛けよう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_METALLICA_SKULL": {
+      "zh_CN": "【金属盾卫·骷髅闪避提示】头顶出现高位骷髅时向下闪避，出现低位骷髅时向上闪避可立刻令其眩晕。",
+      "en_US": "[Metallica Shielder - Skull Dodge Cue] Dodge down on high skulls and up on low skulls to leave the enemy dizzy.",
+      "ja_JP": "【メタリカ・ドクロ回避ヒント】上段ドクロは下回避、下段ドクロは上回避で即座に気絶を奪える。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_METALLICA_PINK": {
+      "zh_CN": "【金属盾卫·粉红冲击炸弹对策】脚边放置粉红冲击炸弹并用慢动作放大引爆，可一次剥离护甲并吹飞周边敌兵。",
+      "en_US": "[Metallica Shielder - Shocking Pink Counter] Drop Shocking Pink and trigger Slow on detonation to strip armor and clear adds.",
+      "ja_JP": "【メタリカ・ショッキングピンク対策】ショッキングピンクを置いてスロー起爆すれば装甲を剥がしつつ周囲も吹き飛ばせる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_METALLICA_SLOW": {
+      "zh_CN": "【金属盾卫·慢动作压制策略】在敌兵起手前摇开启慢动作能清晰读出攻击轨迹，便于顺手反击远程弹幕。",
+      "en_US": "[Metallica Shielder - Slow VFX Tactic] Activating Slow during startup telegraphs trajectories and lets you reflect shots.",
+      "ja_JP": "【メタリカ・スロー戦術】敵の予備動作でスローを発動すれば弾道を見切り、弾返しも容易に狙える。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_METALLICA_MACH": {
+      "zh_CN": "【金属盾卫·Mach Speed 追击法】陷入多目标围攻时使用 Mach Speed 点燃残影，可高速收割残血并维持连击倍率。",
+      "en_US": "[Metallica Shielder - Mach Speed Rush] Ignite Mach Speed afterimages when surrounded to sweep low-HP squads quickly.",
+      "ja_JP": "【メタリカ・マッハスピード追撃】囲まれた時はマッハスピードの炎上分身で一気に殲滅しコンボを維持しよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_METALLICA_SCORE": {
+      "zh_CN": "【金属盾卫·高分收割要点】触发连锁晕眩后对主目标发动特写连击，可让整波小队同步弹出高额 Viewtiful 加分。",
+      "en_US": "[Metallica Shielder - V-Point Farming] Chain-stun the squad and finish with Zoom In strikes for huge Viewtiful scores.",
+      "ja_JP": "【メタリカ・Vポイント稼ぎ要点】連鎖気絶を発生させてズームイン連撃を叩き込めば大量のVポイントが入る。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_JOKER_GUN_WEAK": {
+      "zh_CN": "【枪手比安奇·弱点解析】正面硬拼容易弹刀，先以闪避反击破除架势再切慢动作特写输出。",
+      "en_US": "[Gunner Bianky - Weak Point] Frontal rushes bounce off; trigger a dodge counter first, then Slow Zoom.",
+      "ja_JP": "【銃ビアンキー・弱点分析】正面からの強攻は弾かれやすい。回避カウンター後にスローズームで畳み掛けよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_JOKER_GUN_SKULL": {
+      "zh_CN": "【枪手比安奇·骷髅闪避提示】头顶出现高位骷髅时向下闪避，出现低位骷髅时向上闪避可立刻令其眩晕。",
+      "en_US": "[Gunner Bianky - Skull Dodge Cue] Dodge down on high skulls and up on low skulls to leave the enemy dizzy.",
+      "ja_JP": "【銃ビアンキー・ドクロ回避ヒント】上段ドクロは下回避、下段ドクロは上回避で即座に気絶を奪える。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_JOKER_GUN_PINK": {
+      "zh_CN": "【枪手比安奇·粉红冲击炸弹对策】脚边放置粉红冲击炸弹并用慢动作放大引爆，可一次剥离护甲并吹飞周边敌兵。",
+      "en_US": "[Gunner Bianky - Shocking Pink Counter] Drop Shocking Pink and trigger Slow on detonation to strip armor and clear adds.",
+      "ja_JP": "【銃ビアンキー・ショッキングピンク対策】ショッキングピンクを置いてスロー起爆すれば装甲を剥がしつつ周囲も吹き飛ばせる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_JOKER_GUN_SLOW": {
+      "zh_CN": "【枪手比安奇·慢动作压制策略】在敌兵起手前摇开启慢动作能清晰读出攻击轨迹，便于顺手反击远程弹幕。",
+      "en_US": "[Gunner Bianky - Slow VFX Tactic] Activating Slow during startup telegraphs trajectories and lets you reflect shots.",
+      "ja_JP": "【銃ビアンキー・スロー戦術】敵の予備動作でスローを発動すれば弾道を見切り、弾返しも容易に狙える。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_JOKER_GUN_MACH": {
+      "zh_CN": "【枪手比安奇·Mach Speed 追击法】陷入多目标围攻时使用 Mach Speed 点燃残影，可高速收割残血并维持连击倍率。",
+      "en_US": "[Gunner Bianky - Mach Speed Rush] Ignite Mach Speed afterimages when surrounded to sweep low-HP squads quickly.",
+      "ja_JP": "【銃ビアンキー・マッハスピード追撃】囲まれた時はマッハスピードの炎上分身で一気に殲滅しコンボを維持しよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_JOKER_GUN_SCORE": {
+      "zh_CN": "【枪手比安奇·高分收割要点】触发连锁晕眩后对主目标发动特写连击，可让整波小队同步弹出高额 Viewtiful 加分。",
+      "en_US": "[Gunner Bianky - V-Point Farming] Chain-stun the squad and finish with Zoom In strikes for huge Viewtiful scores.",
+      "ja_JP": "【銃ビアンキー・Vポイント稼ぎ要点】連鎖気絶を発生させてズームイン連撃を叩き込めば大量のVポイントが入る。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_BLACK_BIANKY_WEAK": {
+      "zh_CN": "【黑衣比安奇·弱点解析】正面硬拼容易弹刀，先以闪避反击破除架势再切慢动作特写输出。",
+      "en_US": "[Black Bianky - Weak Point] Frontal rushes bounce off; trigger a dodge counter first, then Slow Zoom.",
+      "ja_JP": "【黒ビアンキー・弱点分析】正面からの強攻は弾かれやすい。回避カウンター後にスローズームで畳み掛けよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_BLACK_BIANKY_SKULL": {
+      "zh_CN": "【黑衣比安奇·骷髅闪避提示】头顶出现高位骷髅时向下闪避，出现低位骷髅时向上闪避可立刻令其眩晕。",
+      "en_US": "[Black Bianky - Skull Dodge Cue] Dodge down on high skulls and up on low skulls to leave the enemy dizzy.",
+      "ja_JP": "【黒ビアンキー・ドクロ回避ヒント】上段ドクロは下回避、下段ドクロは上回避で即座に気絶を奪える。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_BLACK_BIANKY_PINK": {
+      "zh_CN": "【黑衣比安奇·粉红冲击炸弹对策】脚边放置粉红冲击炸弹并用慢动作放大引爆，可一次剥离护甲并吹飞周边敌兵。",
+      "en_US": "[Black Bianky - Shocking Pink Counter] Drop Shocking Pink and trigger Slow on detonation to strip armor and clear adds.",
+      "ja_JP": "【黒ビアンキー・ショッキングピンク対策】ショッキングピンクを置いてスロー起爆すれば装甲を剥がしつつ周囲も吹き飛ばせる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_BLACK_BIANKY_SLOW": {
+      "zh_CN": "【黑衣比安奇·慢动作压制策略】在敌兵起手前摇开启慢动作能清晰读出攻击轨迹，便于顺手反击远程弹幕。",
+      "en_US": "[Black Bianky - Slow VFX Tactic] Activating Slow during startup telegraphs trajectories and lets you reflect shots.",
+      "ja_JP": "【黒ビアンキー・スロー戦術】敵の予備動作でスローを発動すれば弾道を見切り、弾返しも容易に狙える。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_BLACK_BIANKY_MACH": {
+      "zh_CN": "【黑衣比安奇·Mach Speed 追击法】陷入多目标围攻时使用 Mach Speed 点燃残影，可高速收割残血并维持连击倍率。",
+      "en_US": "[Black Bianky - Mach Speed Rush] Ignite Mach Speed afterimages when surrounded to sweep low-HP squads quickly.",
+      "ja_JP": "【黒ビアンキー・マッハスピード追撃】囲まれた時はマッハスピードの炎上分身で一気に殲滅しコンボを維持しよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_BLACK_BIANKY_SCORE": {
+      "zh_CN": "【黑衣比安奇·高分收割要点】触发连锁晕眩后对主目标发动特写连击，可让整波小队同步弹出高额 Viewtiful 加分。",
+      "en_US": "[Black Bianky - V-Point Farming] Chain-stun the squad and finish with Zoom In strikes for huge Viewtiful scores.",
+      "ja_JP": "【黒ビアンキー・Vポイント稼ぎ要点】連鎖気絶を発生させてズームイン連撃を叩き込めば大量のVポイントが入る。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_BOMB_BIANKY_WEAK": {
+      "zh_CN": "【爆弹兵·弱点解析】正面硬拼容易弹刀，先以闪避反击破除架势再切慢动作特写输出。",
+      "en_US": "[Bomber Bianky - Weak Point] Frontal rushes bounce off; trigger a dodge counter first, then Slow Zoom.",
+      "ja_JP": "【爆弾ビアンキー・弱点分析】正面からの強攻は弾かれやすい。回避カウンター後にスローズームで畳み掛けよう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_BOMB_BIANKY_SKULL": {
+      "zh_CN": "【爆弹兵·骷髅闪避提示】头顶出现高位骷髅时向下闪避，出现低位骷髅时向上闪避可立刻令其眩晕。",
+      "en_US": "[Bomber Bianky - Skull Dodge Cue] Dodge down on high skulls and up on low skulls to leave the enemy dizzy.",
+      "ja_JP": "【爆弾ビアンキー・ドクロ回避ヒント】上段ドクロは下回避、下段ドクロは上回避で即座に気絶を奪える。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_BOMB_BIANKY_PINK": {
+      "zh_CN": "【爆弹兵·粉红冲击炸弹对策】脚边放置粉红冲击炸弹并用慢动作放大引爆，可一次剥离护甲并吹飞周边敌兵。",
+      "en_US": "[Bomber Bianky - Shocking Pink Counter] Drop Shocking Pink and trigger Slow on detonation to strip armor and clear adds.",
+      "ja_JP": "【爆弾ビアンキー・ショッキングピンク対策】ショッキングピンクを置いてスロー起爆すれば装甲を剥がしつつ周囲も吹き飛ばせる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_BOMB_BIANKY_SLOW": {
+      "zh_CN": "【爆弹兵·慢动作压制策略】在敌兵起手前摇开启慢动作能清晰读出攻击轨迹，便于顺手反击远程弹幕。",
+      "en_US": "[Bomber Bianky - Slow VFX Tactic] Activating Slow during startup telegraphs trajectories and lets you reflect shots.",
+      "ja_JP": "【爆弾ビアンキー・スロー戦術】敵の予備動作でスローを発動すれば弾道を見切り、弾返しも容易に狙える。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_BOMB_BIANKY_MACH": {
+      "zh_CN": "【爆弹兵·Mach Speed 追击法】陷入多目标围攻时使用 Mach Speed 点燃残影，可高速收割残血并维持连击倍率。",
+      "en_US": "[Bomber Bianky - Mach Speed Rush] Ignite Mach Speed afterimages when surrounded to sweep low-HP squads quickly.",
+      "ja_JP": "【爆弾ビアンキー・マッハスピード追撃】囲まれた時はマッハスピードの炎上分身で一気に殲滅しコンボを維持しよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_BOMB_BIANKY_SCORE": {
+      "zh_CN": "【爆弹兵·高分收割要点】触发连锁晕眩后对主目标发动特写连击，可让整波小队同步弹出高额 Viewtiful 加分。",
+      "en_US": "[Bomber Bianky - V-Point Farming] Chain-stun the squad and finish with Zoom In strikes for huge Viewtiful scores.",
+      "ja_JP": "【爆弾ビアンキー・Vポイント稼ぎ要点】連鎖気絶を発生させてズームイン連撃を叩き込めば大量のVポイントが入る。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_ROSETTA_WEAK": {
+      "zh_CN": "【武装直升机罗塞塔·弱点解析】正面硬拼容易弹刀，先以闪避反击破除架势再切慢动作特写输出。",
+      "en_US": "[Rosetta Chopper - Weak Point] Frontal rushes bounce off; trigger a dodge counter first, then Slow Zoom.",
+      "ja_JP": "【ロゼッタ・弱点分析】正面からの強攻は弾かれやすい。回避カウンター後にスローズームで畳み掛けよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_ROSETTA_SKULL": {
+      "zh_CN": "【武装直升机罗塞塔·骷髅闪避提示】头顶出现高位骷髅时向下闪避，出现低位骷髅时向上闪避可立刻令其眩晕。",
+      "en_US": "[Rosetta Chopper - Skull Dodge Cue] Dodge down on high skulls and up on low skulls to leave the enemy dizzy.",
+      "ja_JP": "【ロゼッタ・ドクロ回避ヒント】上段ドクロは下回避、下段ドクロは上回避で即座に気絶を奪える。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_ROSETTA_PINK": {
+      "zh_CN": "【武装直升机罗塞塔·粉红冲击炸弹对策】脚边放置粉红冲击炸弹并用慢动作放大引爆，可一次剥离护甲并吹飞周边敌兵。",
+      "en_US": "[Rosetta Chopper - Shocking Pink Counter] Drop Shocking Pink and trigger Slow on detonation to strip armor and clear adds.",
+      "ja_JP": "【ロゼッタ・ショッキングピンク対策】ショッキングピンクを置いてスロー起爆すれば装甲を剥がしつつ周囲も吹き飛ばせる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_ROSETTA_SLOW": {
+      "zh_CN": "【武装直升机罗塞塔·慢动作压制策略】在敌兵起手前摇开启慢动作能清晰读出攻击轨迹，便于顺手反击远程弹幕。",
+      "en_US": "[Rosetta Chopper - Slow VFX Tactic] Activating Slow during startup telegraphs trajectories and lets you reflect shots.",
+      "ja_JP": "【ロゼッタ・スロー戦術】敵の予備動作でスローを発動すれば弾道を見切り、弾返しも容易に狙える。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_ROSETTA_MACH": {
+      "zh_CN": "【武装直升机罗塞塔·Mach Speed 追击法】陷入多目标围攻时使用 Mach Speed 点燃残影，可高速收割残血并维持连击倍率。",
+      "en_US": "[Rosetta Chopper - Mach Speed Rush] Ignite Mach Speed afterimages when surrounded to sweep low-HP squads quickly.",
+      "ja_JP": "【ロゼッタ・マッハスピード追撃】囲まれた時はマッハスピードの炎上分身で一気に殲滅しコンボを維持しよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_ROSETTA_SCORE": {
+      "zh_CN": "【武装直升机罗塞塔·高分收割要点】触发连锁晕眩后对主目标发动特写连击，可让整波小队同步弹出高额 Viewtiful 加分。",
+      "en_US": "[Rosetta Chopper - V-Point Farming] Chain-stun the squad and finish with Zoom In strikes for huge Viewtiful scores.",
+      "ja_JP": "【ロゼッタ・Vポイント稼ぎ要点】連鎖気絶を発生させてズームイン連撃を叩き込めば大量のVポイントが入る。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_JAW_BOT_WEAK": {
+      "zh_CN": "【重型坦克机甲·弱点解析】正面硬拼容易弹刀，先以闪避反击破除架势再切慢动作特写输出。",
+      "en_US": "[Armored Tank Bot - Weak Point] Frontal rushes bounce off; trigger a dodge counter first, then Slow Zoom.",
+      "ja_JP": "【重装甲タンク・弱点分析】正面からの強攻は弾かれやすい。回避カウンター後にスローズームで畳み掛けよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_JAW_BOT_SKULL": {
+      "zh_CN": "【重型坦克机甲·骷髅闪避提示】头顶出现高位骷髅时向下闪避，出现低位骷髅时向上闪避可立刻令其眩晕。",
+      "en_US": "[Armored Tank Bot - Skull Dodge Cue] Dodge down on high skulls and up on low skulls to leave the enemy dizzy.",
+      "ja_JP": "【重装甲タンク・ドクロ回避ヒント】上段ドクロは下回避、下段ドクロは上回避で即座に気絶を奪える。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_JAW_BOT_PINK": {
+      "zh_CN": "【重型坦克机甲·粉红冲击炸弹对策】脚边放置粉红冲击炸弹并用慢动作放大引爆，可一次剥离护甲并吹飞周边敌兵。",
+      "en_US": "[Armored Tank Bot - Shocking Pink Counter] Drop Shocking Pink and trigger Slow on detonation to strip armor and clear adds.",
+      "ja_JP": "【重装甲タンク・ショッキングピンク対策】ショッキングピンクを置いてスロー起爆すれば装甲を剥がしつつ周囲も吹き飛ばせる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_JAW_BOT_SLOW": {
+      "zh_CN": "【重型坦克机甲·慢动作压制策略】在敌兵起手前摇开启慢动作能清晰读出攻击轨迹，便于顺手反击远程弹幕。",
+      "en_US": "[Armored Tank Bot - Slow VFX Tactic] Activating Slow during startup telegraphs trajectories and lets you reflect shots.",
+      "ja_JP": "【重装甲タンク・スロー戦術】敵の予備動作でスローを発動すれば弾道を見切り、弾返しも容易に狙える。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_JAW_BOT_MACH": {
+      "zh_CN": "【重型坦克机甲·Mach Speed 追击法】陷入多目标围攻时使用 Mach Speed 点燃残影，可高速收割残血并维持连击倍率。",
+      "en_US": "[Armored Tank Bot - Mach Speed Rush] Ignite Mach Speed afterimages when surrounded to sweep low-HP squads quickly.",
+      "ja_JP": "【重装甲タンク・マッハスピード追撃】囲まれた時はマッハスピードの炎上分身で一気に殲滅しコンボを維持しよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_JAW_BOT_SCORE": {
+      "zh_CN": "【重型坦克机甲·高分收割要点】触发连锁晕眩后对主目标发动特写连击，可让整波小队同步弹出高额 Viewtiful 加分。",
+      "en_US": "[Armored Tank Bot - V-Point Farming] Chain-stun the squad and finish with Zoom In strikes for huge Viewtiful scores.",
+      "ja_JP": "【重装甲タンク・Vポイント稼ぎ要点】連鎖気絶を発生させてズームイン連撃を叩き込めば大量のVポイントが入る。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_SHARK_DRONE_WEAK": {
+      "zh_CN": "【深海鱼雷无人机·弱点解析】正面硬拼容易弹刀，先以闪避反击破除架势再切慢动作特写输出。",
+      "en_US": "[Torpedo Drone - Weak Point] Frontal rushes bounce off; trigger a dodge counter first, then Slow Zoom.",
+      "ja_JP": "【魚雷ドローン・弱点分析】正面からの強攻は弾かれやすい。回避カウンター後にスローズームで畳み掛けよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_SHARK_DRONE_SKULL": {
+      "zh_CN": "【深海鱼雷无人机·骷髅闪避提示】头顶出现高位骷髅时向下闪避，出现低位骷髅时向上闪避可立刻令其眩晕。",
+      "en_US": "[Torpedo Drone - Skull Dodge Cue] Dodge down on high skulls and up on low skulls to leave the enemy dizzy.",
+      "ja_JP": "【魚雷ドローン・ドクロ回避ヒント】上段ドクロは下回避、下段ドクロは上回避で即座に気絶を奪える。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_SHARK_DRONE_PINK": {
+      "zh_CN": "【深海鱼雷无人机·粉红冲击炸弹对策】脚边放置粉红冲击炸弹并用慢动作放大引爆，可一次剥离护甲并吹飞周边敌兵。",
+      "en_US": "[Torpedo Drone - Shocking Pink Counter] Drop Shocking Pink and trigger Slow on detonation to strip armor and clear adds.",
+      "ja_JP": "【魚雷ドローン・ショッキングピンク対策】ショッキングピンクを置いてスロー起爆すれば装甲を剥がしつつ周囲も吹き飛ばせる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_SHARK_DRONE_SLOW": {
+      "zh_CN": "【深海鱼雷无人机·慢动作压制策略】在敌兵起手前摇开启慢动作能清晰读出攻击轨迹，便于顺手反击远程弹幕。",
+      "en_US": "[Torpedo Drone - Slow VFX Tactic] Activating Slow during startup telegraphs trajectories and lets you reflect shots.",
+      "ja_JP": "【魚雷ドローン・スロー戦術】敵の予備動作でスローを発動すれば弾道を見切り、弾返しも容易に狙える。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_SHARK_DRONE_MACH": {
+      "zh_CN": "【深海鱼雷无人机·Mach Speed 追击法】陷入多目标围攻时使用 Mach Speed 点燃残影，可高速收割残血并维持连击倍率。",
+      "en_US": "[Torpedo Drone - Mach Speed Rush] Ignite Mach Speed afterimages when surrounded to sweep low-HP squads quickly.",
+      "ja_JP": "【魚雷ドローン・マッハスピード追撃】囲まれた時はマッハスピードの炎上分身で一気に殲滅しコンボを維持しよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_SHARK_DRONE_SCORE": {
+      "zh_CN": "【深海鱼雷无人机·高分收割要点】触发连锁晕眩后对主目标发动特写连击，可让整波小队同步弹出高额 Viewtiful 加分。",
+      "en_US": "[Torpedo Drone - V-Point Farming] Chain-stun the squad and finish with Zoom In strikes for huge Viewtiful scores.",
+      "ja_JP": "【魚雷ドローン・Vポイント稼ぎ要点】連鎖気絶を発生させてズームイン連撃を叩き込めば大量のVポイントが入る。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_BAT_SCOUT_WEAK": {
+      "zh_CN": "【蝙蝠侦察兵·弱点解析】正面硬拼容易弹刀，先以闪避反击破除架势再切慢动作特写输出。",
+      "en_US": "[Bat Scout - Weak Point] Frontal rushes bounce off; trigger a dodge counter first, then Slow Zoom.",
+      "ja_JP": "【コウモリ偵察兵・弱点分析】正面からの強攻は弾かれやすい。回避カウンター後にスローズームで畳み掛けよう。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_BAT_SCOUT_SKULL": {
+      "zh_CN": "【蝙蝠侦察兵·骷髅闪避提示】头顶出现高位骷髅时向下闪避，出现低位骷髅时向上闪避可立刻令其眩晕。",
+      "en_US": "[Bat Scout - Skull Dodge Cue] Dodge down on high skulls and up on low skulls to leave the enemy dizzy.",
+      "ja_JP": "【コウモリ偵察兵・ドクロ回避ヒント】上段ドクロは下回避、下段ドクロは上回避で即座に気絶を奪える。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_BAT_SCOUT_PINK": {
+      "zh_CN": "【蝙蝠侦察兵·粉红冲击炸弹对策】脚边放置粉红冲击炸弹并用慢动作放大引爆，可一次剥离护甲并吹飞周边敌兵。",
+      "en_US": "[Bat Scout - Shocking Pink Counter] Drop Shocking Pink and trigger Slow on detonation to strip armor and clear adds.",
+      "ja_JP": "【コウモリ偵察兵・ショッキングピンク対策】ショッキングピンクを置いてスロー起爆すれば装甲を剥がしつつ周囲も吹き飛ばせる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_BAT_SCOUT_SLOW": {
+      "zh_CN": "【蝙蝠侦察兵·慢动作压制策略】在敌兵起手前摇开启慢动作能清晰读出攻击轨迹，便于顺手反击远程弹幕。",
+      "en_US": "[Bat Scout - Slow VFX Tactic] Activating Slow during startup telegraphs trajectories and lets you reflect shots.",
+      "ja_JP": "【コウモリ偵察兵・スロー戦術】敵の予備動作でスローを発動すれば弾道を見切り、弾返しも容易に狙える。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_BAT_SCOUT_MACH": {
+      "zh_CN": "【蝙蝠侦察兵·Mach Speed 追击法】陷入多目标围攻时使用 Mach Speed 点燃残影，可高速收割残血并维持连击倍率。",
+      "en_US": "[Bat Scout - Mach Speed Rush] Ignite Mach Speed afterimages when surrounded to sweep low-HP squads quickly.",
+      "ja_JP": "【コウモリ偵察兵・マッハスピード追撃】囲まれた時はマッハスピードの炎上分身で一気に殲滅しコンボを維持しよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_BAT_SCOUT_SCORE": {
+      "zh_CN": "【蝙蝠侦察兵·高分收割要点】触发连锁晕眩后对主目标发动特写连击，可让整波小队同步弹出高额 Viewtiful 加分。",
+      "en_US": "[Bat Scout - V-Point Farming] Chain-stun the squad and finish with Zoom In strikes for huge Viewtiful scores.",
+      "ja_JP": "【コウモリ偵察兵・Vポイント稼ぎ要点】連鎖気絶を発生させてズームイン連撃を叩き込めば大量のVポイントが入る。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_FIRE_IMP_WEAK": {
+      "zh_CN": "【炎魔小队·弱点解析】正面硬拼容易弹刀，先以闪避反击破除架势再切慢动作特写输出。",
+      "en_US": "[Flame Imp - Weak Point] Frontal rushes bounce off; trigger a dodge counter first, then Slow Zoom.",
+      "ja_JP": "【フレイムインプ・弱点分析】正面からの強攻は弾かれやすい。回避カウンター後にスローズームで畳み掛けよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_FIRE_IMP_SKULL": {
+      "zh_CN": "【炎魔小队·骷髅闪避提示】头顶出现高位骷髅时向下闪避，出现低位骷髅时向上闪避可立刻令其眩晕。",
+      "en_US": "[Flame Imp - Skull Dodge Cue] Dodge down on high skulls and up on low skulls to leave the enemy dizzy.",
+      "ja_JP": "【フレイムインプ・ドクロ回避ヒント】上段ドクロは下回避、下段ドクロは上回避で即座に気絶を奪える。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_FIRE_IMP_PINK": {
+      "zh_CN": "【炎魔小队·粉红冲击炸弹对策】脚边放置粉红冲击炸弹并用慢动作放大引爆，可一次剥离护甲并吹飞周边敌兵。",
+      "en_US": "[Flame Imp - Shocking Pink Counter] Drop Shocking Pink and trigger Slow on detonation to strip armor and clear adds.",
+      "ja_JP": "【フレイムインプ・ショッキングピンク対策】ショッキングピンクを置いてスロー起爆すれば装甲を剥がしつつ周囲も吹き飛ばせる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_FIRE_IMP_SLOW": {
+      "zh_CN": "【炎魔小队·慢动作压制策略】在敌兵起手前摇开启慢动作能清晰读出攻击轨迹，便于顺手反击远程弹幕。",
+      "en_US": "[Flame Imp - Slow VFX Tactic] Activating Slow during startup telegraphs trajectories and lets you reflect shots.",
+      "ja_JP": "【フレイムインプ・スロー戦術】敵の予備動作でスローを発動すれば弾道を見切り、弾返しも容易に狙える。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_FIRE_IMP_MACH": {
+      "zh_CN": "【炎魔小队·Mach Speed 追击法】陷入多目标围攻时使用 Mach Speed 点燃残影，可高速收割残血并维持连击倍率。",
+      "en_US": "[Flame Imp - Mach Speed Rush] Ignite Mach Speed afterimages when surrounded to sweep low-HP squads quickly.",
+      "ja_JP": "【フレイムインプ・マッハスピード追撃】囲まれた時はマッハスピードの炎上分身で一気に殲滅しコンボを維持しよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_FIRE_IMP_SCORE": {
+      "zh_CN": "【炎魔小队·高分收割要点】触发连锁晕眩后对主目标发动特写连击，可让整波小队同步弹出高额 Viewtiful 加分。",
+      "en_US": "[Flame Imp - V-Point Farming] Chain-stun the squad and finish with Zoom In strikes for huge Viewtiful scores.",
+      "ja_JP": "【フレイムインプ・Vポイント稼ぎ要点】連鎖気絶を発生させてズームイン連撃を叩き込めば大量のVポイントが入る。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_LASER_TURRET_WEAK": {
+      "zh_CN": "【激光防御炮台·弱点解析】正面硬拼容易弹刀，先以闪避反击破除架势再切慢动作特写输出。",
+      "en_US": "[Laser Turret - Weak Point] Frontal rushes bounce off; trigger a dodge counter first, then Slow Zoom.",
+      "ja_JP": "【レーザー砲台・弱点分析】正面からの強攻は弾かれやすい。回避カウンター後にスローズームで畳み掛けよう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_LASER_TURRET_SKULL": {
+      "zh_CN": "【激光防御炮台·骷髅闪避提示】头顶出现高位骷髅时向下闪避，出现低位骷髅时向上闪避可立刻令其眩晕。",
+      "en_US": "[Laser Turret - Skull Dodge Cue] Dodge down on high skulls and up on low skulls to leave the enemy dizzy.",
+      "ja_JP": "【レーザー砲台・ドクロ回避ヒント】上段ドクロは下回避、下段ドクロは上回避で即座に気絶を奪える。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_LASER_TURRET_PINK": {
+      "zh_CN": "【激光防御炮台·粉红冲击炸弹对策】脚边放置粉红冲击炸弹并用慢动作放大引爆，可一次剥离护甲并吹飞周边敌兵。",
+      "en_US": "[Laser Turret - Shocking Pink Counter] Drop Shocking Pink and trigger Slow on detonation to strip armor and clear adds.",
+      "ja_JP": "【レーザー砲台・ショッキングピンク対策】ショッキングピンクを置いてスロー起爆すれば装甲を剥がしつつ周囲も吹き飛ばせる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_LASER_TURRET_SLOW": {
+      "zh_CN": "【激光防御炮台·慢动作压制策略】在敌兵起手前摇开启慢动作能清晰读出攻击轨迹，便于顺手反击远程弹幕。",
+      "en_US": "[Laser Turret - Slow VFX Tactic] Activating Slow during startup telegraphs trajectories and lets you reflect shots.",
+      "ja_JP": "【レーザー砲台・スロー戦術】敵の予備動作でスローを発動すれば弾道を見切り、弾返しも容易に狙える。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_LASER_TURRET_MACH": {
+      "zh_CN": "【激光防御炮台·Mach Speed 追击法】陷入多目标围攻时使用 Mach Speed 点燃残影，可高速收割残血并维持连击倍率。",
+      "en_US": "[Laser Turret - Mach Speed Rush] Ignite Mach Speed afterimages when surrounded to sweep low-HP squads quickly.",
+      "ja_JP": "【レーザー砲台・マッハスピード追撃】囲まれた時はマッハスピードの炎上分身で一気に殲滅しコンボを維持しよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_LASER_TURRET_SCORE": {
+      "zh_CN": "【激光防御炮台·高分收割要点】触发连锁晕眩后对主目标发动特写连击，可让整波小队同步弹出高额 Viewtiful 加分。",
+      "en_US": "[Laser Turret - V-Point Farming] Chain-stun the squad and finish with Zoom In strikes for huge Viewtiful scores.",
+      "ja_JP": "【レーザー砲台・Vポイント稼ぎ要点】連鎖気絶を発生させてズームイン連撃を叩き込めば大量のVポイントが入る。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_SWORD_ELITE_WEAK": {
+      "zh_CN": "【利刃精英兵·弱点解析】正面硬拼容易弹刀，先以闪避反击破除架势再切慢动作特写输出。",
+      "en_US": "[Blade Elite - Weak Point] Frontal rushes bounce off; trigger a dodge counter first, then Slow Zoom.",
+      "ja_JP": "【ブレードエリート・弱点分析】正面からの強攻は弾かれやすい。回避カウンター後にスローズームで畳み掛けよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_SWORD_ELITE_SKULL": {
+      "zh_CN": "【利刃精英兵·骷髅闪避提示】头顶出现高位骷髅时向下闪避，出现低位骷髅时向上闪避可立刻令其眩晕。",
+      "en_US": "[Blade Elite - Skull Dodge Cue] Dodge down on high skulls and up on low skulls to leave the enemy dizzy.",
+      "ja_JP": "【ブレードエリート・ドクロ回避ヒント】上段ドクロは下回避、下段ドクロは上回避で即座に気絶を奪える。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_SWORD_ELITE_PINK": {
+      "zh_CN": "【利刃精英兵·粉红冲击炸弹对策】脚边放置粉红冲击炸弹并用慢动作放大引爆，可一次剥离护甲并吹飞周边敌兵。",
+      "en_US": "[Blade Elite - Shocking Pink Counter] Drop Shocking Pink and trigger Slow on detonation to strip armor and clear adds.",
+      "ja_JP": "【ブレードエリート・ショッキングピンク対策】ショッキングピンクを置いてスロー起爆すれば装甲を剥がしつつ周囲も吹き飛ばせる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_SWORD_ELITE_SLOW": {
+      "zh_CN": "【利刃精英兵·慢动作压制策略】在敌兵起手前摇开启慢动作能清晰读出攻击轨迹，便于顺手反击远程弹幕。",
+      "en_US": "[Blade Elite - Slow VFX Tactic] Activating Slow during startup telegraphs trajectories and lets you reflect shots.",
+      "ja_JP": "【ブレードエリート・スロー戦術】敵の予備動作でスローを発動すれば弾道を見切り、弾返しも容易に狙える。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_SWORD_ELITE_MACH": {
+      "zh_CN": "【利刃精英兵·Mach Speed 追击法】陷入多目标围攻时使用 Mach Speed 点燃残影，可高速收割残血并维持连击倍率。",
+      "en_US": "[Blade Elite - Mach Speed Rush] Ignite Mach Speed afterimages when surrounded to sweep low-HP squads quickly.",
+      "ja_JP": "【ブレードエリート・マッハスピード追撃】囲まれた時はマッハスピードの炎上分身で一気に殲滅しコンボを維持しよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_SWORD_ELITE_SCORE": {
+      "zh_CN": "【利刃精英兵·高分收割要点】触发连锁晕眩后对主目标发动特写连击，可让整波小队同步弹出高额 Viewtiful 加分。",
+      "en_US": "[Blade Elite - V-Point Farming] Chain-stun the squad and finish with Zoom In strikes for huge Viewtiful scores.",
+      "ja_JP": "【ブレードエリート・Vポイント稼ぎ要点】連鎖気絶を発生させてズームイン連撃を叩き込めば大量のVポイントが入る。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_SHIELD_CAP_WEAK": {
+      "zh_CN": "【重盾队长·弱点解析】正面硬拼容易弹刀，先以闪避反击破除架势再切慢动作特写输出。",
+      "en_US": "[Heavy Shield Captain - Weak Point] Frontal rushes bounce off; trigger a dodge counter first, then Slow Zoom.",
+      "ja_JP": "【重盾キャプテン・弱点分析】正面からの強攻は弾かれやすい。回避カウンター後にスローズームで畳み掛けよう。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_SHIELD_CAP_SKULL": {
+      "zh_CN": "【重盾队长·骷髅闪避提示】头顶出现高位骷髅时向下闪避，出现低位骷髅时向上闪避可立刻令其眩晕。",
+      "en_US": "[Heavy Shield Captain - Skull Dodge Cue] Dodge down on high skulls and up on low skulls to leave the enemy dizzy.",
+      "ja_JP": "【重盾キャプテン・ドクロ回避ヒント】上段ドクロは下回避、下段ドクロは上回避で即座に気絶を奪える。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_SHIELD_CAP_PINK": {
+      "zh_CN": "【重盾队长·粉红冲击炸弹对策】脚边放置粉红冲击炸弹并用慢动作放大引爆，可一次剥离护甲并吹飞周边敌兵。",
+      "en_US": "[Heavy Shield Captain - Shocking Pink Counter] Drop Shocking Pink and trigger Slow on detonation to strip armor and clear adds.",
+      "ja_JP": "【重盾キャプテン・ショッキングピンク対策】ショッキングピンクを置いてスロー起爆すれば装甲を剥がしつつ周囲も吹き飛ばせる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_SHIELD_CAP_SLOW": {
+      "zh_CN": "【重盾队长·慢动作压制策略】在敌兵起手前摇开启慢动作能清晰读出攻击轨迹，便于顺手反击远程弹幕。",
+      "en_US": "[Heavy Shield Captain - Slow VFX Tactic] Activating Slow during startup telegraphs trajectories and lets you reflect shots.",
+      "ja_JP": "【重盾キャプテン・スロー戦術】敵の予備動作でスローを発動すれば弾道を見切り、弾返しも容易に狙える。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_SHIELD_CAP_MACH": {
+      "zh_CN": "【重盾队长·Mach Speed 追击法】陷入多目标围攻时使用 Mach Speed 点燃残影，可高速收割残血并维持连击倍率。",
+      "en_US": "[Heavy Shield Captain - Mach Speed Rush] Ignite Mach Speed afterimages when surrounded to sweep low-HP squads quickly.",
+      "ja_JP": "【重盾キャプテン・マッハスピード追撃】囲まれた時はマッハスピードの炎上分身で一気に殲滅しコンボを維持しよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_SHIELD_CAP_SCORE": {
+      "zh_CN": "【重盾队长·高分收割要点】触发连锁晕眩后对主目标发动特写连击，可让整波小队同步弹出高额 Viewtiful 加分。",
+      "en_US": "[Heavy Shield Captain - V-Point Farming] Chain-stun the squad and finish with Zoom In strikes for huge Viewtiful scores.",
+      "ja_JP": "【重盾キャプテン・Vポイント稼ぎ要点】連鎖気絶を発生させてズームイン連撃を叩き込めば大量のVポイントが入る。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_CLONE_TROOP_WEAK": {
+      "zh_CN": "【暗影复制兵·弱点解析】正面硬拼容易弹刀，先以闪避反击破除架势再切慢动作特写输出。",
+      "en_US": "[Shadow Clone Trooper - Weak Point] Frontal rushes bounce off; trigger a dodge counter first, then Slow Zoom.",
+      "ja_JP": "【シャドウ複製兵・弱点分析】正面からの強攻は弾かれやすい。回避カウンター後にスローズームで畳み掛けよう。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_CLONE_TROOP_SKULL": {
+      "zh_CN": "【暗影复制兵·骷髅闪避提示】头顶出现高位骷髅时向下闪避，出现低位骷髅时向上闪避可立刻令其眩晕。",
+      "en_US": "[Shadow Clone Trooper - Skull Dodge Cue] Dodge down on high skulls and up on low skulls to leave the enemy dizzy.",
+      "ja_JP": "【シャドウ複製兵・ドクロ回避ヒント】上段ドクロは下回避、下段ドクロは上回避で即座に気絶を奪える。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_CLONE_TROOP_PINK": {
+      "zh_CN": "【暗影复制兵·粉红冲击炸弹对策】脚边放置粉红冲击炸弹并用慢动作放大引爆，可一次剥离护甲并吹飞周边敌兵。",
+      "en_US": "[Shadow Clone Trooper - Shocking Pink Counter] Drop Shocking Pink and trigger Slow on detonation to strip armor and clear adds.",
+      "ja_JP": "【シャドウ複製兵・ショッキングピンク対策】ショッキングピンクを置いてスロー起爆すれば装甲を剥がしつつ周囲も吹き飛ばせる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_CLONE_TROOP_SLOW": {
+      "zh_CN": "【暗影复制兵·慢动作压制策略】在敌兵起手前摇开启慢动作能清晰读出攻击轨迹，便于顺手反击远程弹幕。",
+      "en_US": "[Shadow Clone Trooper - Slow VFX Tactic] Activating Slow during startup telegraphs trajectories and lets you reflect shots.",
+      "ja_JP": "【シャドウ複製兵・スロー戦術】敵の予備動作でスローを発動すれば弾道を見切り、弾返しも容易に狙える。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_CLONE_TROOP_MACH": {
+      "zh_CN": "【暗影复制兵·Mach Speed 追击法】陷入多目标围攻时使用 Mach Speed 点燃残影，可高速收割残血并维持连击倍率。",
+      "en_US": "[Shadow Clone Trooper - Mach Speed Rush] Ignite Mach Speed afterimages when surrounded to sweep low-HP squads quickly.",
+      "ja_JP": "【シャドウ複製兵・マッハスピード追撃】囲まれた時はマッハスピードの炎上分身で一気に殲滅しコンボを維持しよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_CLONE_TROOP_SCORE": {
+      "zh_CN": "【暗影复制兵·高分收割要点】触发连锁晕眩后对主目标发动特写连击，可让整波小队同步弹出高额 Viewtiful 加分。",
+      "en_US": "[Shadow Clone Trooper - V-Point Farming] Chain-stun the squad and finish with Zoom In strikes for huge Viewtiful scores.",
+      "ja_JP": "【シャドウ複製兵・Vポイント稼ぎ要点】連鎖気絶を発生させてズームイン連撃を叩き込めば大量のVポイントが入る。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_NOTE_01_CROM_ARMOR": {
+      "zh_CN": "重甲克罗马蒂笔记：厚重铠甲免疫普通轻拳，请先用闪避反击或慢动作重击震裂外壳。",
+      "en_US": "Armored Cromarty Note: Heavy plate shrugs off light jabs; use counters or Slow blows.",
+      "ja_JP": "クロマティ記録：重装甲は通常攻撃を弾く。回避カウンターかスロー強打で崩そう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_NOTE_02_CROM_UPPER": {
+      "zh_CN": "重甲克罗马蒂笔记：其重拳挥击分为高段横扫与低段勾拳，盯紧骷髅位置切勿提前乱闪。",
+      "en_US": "Armored Cromarty Note: Reads alternate high sweeps and low hooks; wait for skull cues.",
+      "ja_JP": "クロマティ記録：大振りの上下段攻撃を使い分けるため、ドクロを見て冷静に回避。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_NOTE_03_CROM_PINK": {
+      "zh_CN": "重甲克罗马蒂笔记：贴身引爆慢动作粉红冲击炸弹，可直接打断其霸体冲锋并制造大硬直。",
+      "en_US": "Armored Cromarty Note: Slow-boosted Shocking Pink cancels armored charges instantly.",
+      "ja_JP": "クロマティ記録：スロー強化ショッキングピンクで突進を止め、大きな隙を作れる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_NOTE_04_GOLD_CROM": {
+      "zh_CN": "黄金克罗马蒂笔记：生命极厚且附带高额 V 点数奖励，优先清掉周围杂兵再专注单挑。",
+      "en_US": "Golden Cromarty Note: High vitality with huge V-Point payout; clear escorts first.",
+      "ja_JP": "ゴールドクロマティ記録：耐久力は高いがVポイント報酬も莫大。取り巻きを先に倒そう。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_NOTE_05_PINK_CHAIN": {
+      "zh_CN": "粉红炸弹联爆：当爆弹兵投出定时炸弹时，用慢动作踢回敌阵可触发双重爆炸。",
+      "en_US": "Pink Bomb Chain: Kick enemy timed bombs back in Slow to detonate entire squads.",
+      "ja_JP": "爆弾連鎖：敵が投げた爆弾をスローで蹴り返せば、敵陣ごと一網打尽にできる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_NOTE_06_SKULL_HIGH": {
+      "zh_CN": "骷髅提示规则：上方红骷髅代表高段打击，向下推摇杆闪避即可无伤反打。",
+      "en_US": "Skull Cue Rule: High red skull signals an upper strike; tilt down to dodge cleanly.",
+      "ja_JP": "ドクロ規則：上段の赤ドクロは高い攻撃。下入力で回避して反撃に転じよう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_ENMY_NOTE_07_SKULL_LOW": {
+      "zh_CN": "骷髅提示规则：下方红骷髅代表低段扫腿，向上推摇杆跃起闪避可触发眩晕。",
+      "en_US": "Skull Cue Rule: Low red skull signals a sweep; tilt up to evade and stun the attacker.",
+      "ja_JP": "ドクロ規則：下段の赤ドクロは足元攻撃。上入力で回避すると敵が気絶する。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_ENMY_NOTE_08_SKULL_ULTRA": {
+      "zh_CN": "无骷髅警示：在 Ultra V-Rated 模式下需通过敌兵双臂抬起与蹲伏动作判断上下段。",
+      "en_US": "No-Skull Alert: On Ultra V-Rated, read raised arms versus crouch windups directly.",
+      "ja_JP": "ドクロ非表示警告：Ultra V-Ratedでは腕の振り上げとしゃがみ動作から直接見切る。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_NOTE_09_GUNNER_DEFLECT": {
+      "zh_CN": "枪手反制：慢动作下迎面拳击子弹，可将高速弹头原路反弹并击落远端狙击手。",
+      "en_US": "Gunner Counter: Punch slowed bullets head-on to ricochet them into distant snipers.",
+      "ja_JP": "銃兵対策：スロー中に弾丸を殴り返せば、遠距離の狙撃手を安全に撃破できる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_NOTE_10_CHOPPER_MISSILE": {
+      "zh_CN": "直升机对策：跳至半空用慢动作把导弹击回机体，可一举打断机枪扫射并重创装甲。",
+      "en_US": "Chopper Tactic: Jump and knock slowed missiles back into the hull for massive damage.",
+      "ja_JP": "ヘリ対策：空中でスローミサイルを打ち返せば機銃掃射を止めつつ大ダメージを与えられる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_NOTE_11_SHIELD_BREAK": {
+      "zh_CN": "金属盾破防：使用回旋镖绕后击晕或以特写升龙拳震开护盾，即可开启完整连段。",
+      "en_US": "Shield Break: Curve Voomerang behind shields or shatter guards with Zoom Uppercut.",
+      "ja_JP": "盾破壊：ブーメランの背後攻撃かズームアッパーで盾を弾けば連撃が通る。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_NOTE_12_BOMB_DROP": {
+      "zh_CN": "炸弹引信管理：放下粉红冲击炸弹后切勿急于远离，保持在慢动作有效范围内引爆。",
+      "en_US": "Bomb Fuse Tip: Stay in range when triggering Slow so Shocking Pink swells to full size.",
+      "ja_JP": "爆弾起爆コツ：ショッキングピンク設置後はスローの有効範囲内で起爆タイミングを合わせよう。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_NOTE_13_SQUAD_PRIORITY": {
+      "zh_CN": "小队击破顺序：远程枪手优先于爆弹兵，最后留出充足 VFX 槽收割重甲克罗马蒂。",
+      "en_US": "Squad Priority: Eliminate gunners and bombers first, saving VFX for Armored Cromarty.",
+      "ja_JP": "撃破優先順：銃兵と爆弾兵を先に片付け、十分なVFXを残してクロマティへ挑もう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_NOTE_14_CHAIN_DIZZY": {
+      "zh_CN": "连锁眩晕机制：攻击一名头晕敌人会放出粉色震波，将附近敌兵一并纳入晕眩状态。",
+      "en_US": "Chain Dizzy: Striking one dizzy foe sends pink shockwaves that stun adjacent enemies.",
+      "ja_JP": "連鎖気絶：気絶した敵を殴ると衝撃波が広がり、周囲の敵もまとめて気絶する。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_NOTE_15_BLACK_COUNTER": {
+      "zh_CN": "黑衣精英警告：黑衣比安奇会在受击中途强行反击，见其闪红光请立刻停止贪刀。",
+      "en_US": "Black Bianky Warning: Elite troopers counter mid-combo; halt swings on red flashes.",
+      "ja_JP": "黒ビアンキー警告：コンボ中に割り込み反撃を行うため、赤く光ったら即座に回避へ。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ENMY_NOTE_16_SIX_MAJIN_SCOUT": {
+      "zh_CN": "希尔维娅情报：Six Majin 已在片场各幕部署混编小队，请红侠乔随时留意空中与背后。",
+      "en_US": "Silvia Intel: The Six Majin deployed mixed squads across every set; watch your flanks.",
+      "ja_JP": "シルヴィア情報：Six Majinの混成部隊が各セットに展開中。背後と上空に注意して！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

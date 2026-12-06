@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w4_gallery_movies_extras_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 96,
+  "entries": {
+    "W4_EXTRA_ART_01": {
+      "zh_CN": "【原画集 01】红侠乔初期人设草图：夸张的漫画轮廓与标志性猩红围巾。",
+      "en_US": "[Gallery 01] Early Viewtiful Joe sketch: bold comic ink outlines and crimson scarf.",
+      "ja_JP": "【設定画01】ジョー初期ラフ：大胆なアメコミ輪郭線と真紅のマフラーが特徴。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_02": {
+      "zh_CN": "【原画集 02】红侠乔头盔细节：V 字护目镜与黄金翼饰的立体三视图。",
+      "en_US": "[Gallery 02] Viewtiful Joe helmet breakdown: V-visor and golden wing crest turnaround.",
+      "ja_JP": "【設定画02】ジョーのヘルメット三面図：V字バイザーと黄金の翼飾りの詳細設計。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_03": {
+      "zh_CN": "【原画集 03】V-Watch 变身器构造图：表盘内置微缩胶片齿轮与 VFX 指示灯。",
+      "en_US": "[Gallery 03] V-Watch blueprint: miniature celluloid gears and VFX glow bezel.",
+      "ja_JP": "【設定画03】Vウォッチ設計図：文字盤内部の小型フィルム歯車とVFX発光ランプ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_04": {
+      "zh_CN": "【原画集 04】希尔维娅日常造型：复古波点发带与 Movieland 影院爆米花装扮。",
+      "en_US": "[Gallery 04] Silvia casual outfit: retro headband and Movieland popcorn night look.",
+      "ja_JP": "【設定画04】シルヴィア私服案：レトロなヘアバンドと映画館デートコーデ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_05": {
+      "zh_CN": "【原画集 05】粉红英雄希尔维娅：轻便拉风的粉红战衣与双联手枪设计稿。",
+      "en_US": "[Gallery 05] Heroine Silvia: sleek pink battle suit and twin blaster concept sheet.",
+      "ja_JP": "【設定画05】ヒーロー衣装シルヴィア：軽快なピンクスーツと専用銃のデザイン画。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_06": {
+      "zh_CN": "【原画集 06】蓝队长黄金时代海报：经典特摄英雄披风与星条光泽肩甲。",
+      "en_US": "[Gallery 06] Captain Blue vintage poster: classic tokusatsu cape and star pauldrons.",
+      "ja_JP": "【設定画06】キャプテン・ブルー黄金期ポスター：王道特撮マントと星型肩当て。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_07": {
+      "zh_CN": "【原画集 07】蓝王雷霆战甲稿：暗蓝皇袍与高压雷电权杖的威严造型。",
+      "en_US": "[Gallery 07] King Blue armor sheet: royal storm mantle and high-voltage scepter.",
+      "ja_JP": "【設定画07】キング・ブルー雷装稿：威厳ある暗青の皇衣と高圧雷杖のデザイン。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_08": {
+      "zh_CN": "【原画集 08】魔剑阿拉斯托尔：漆黑风衣与苍蓝雷霆大剑的剪影比例研究。",
+      "en_US": "[Gallery 08] Alastor concept: dark trench silhouette paired with the azure thunder blade.",
+      "ja_JP": "【設定画08】アラストル設定画：漆黒のコートと蒼雷の大剣のシルエット対比研究。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_09": {
+      "zh_CN": "【原画集 09】另一位乔：暗红配色反差与冷酷反光护目镜设定。",
+      "en_US": "[Gallery 09] Another Joe: dark crimson inversion palette and mirrored visor study.",
+      "ja_JP": "【設定画09】アナザージョー：暗紅の反転配色とクールな反射バイザーの設定画。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_10": {
+      "zh_CN": "【原画集 10】查尔斯三世：礼服燕尾与银色蝙蝠翼变形结构草图。",
+      "en_US": "[Gallery 10] Charles III: tailored tuxedo tails folding into silver bat wings.",
+      "ja_JP": "【設定画10】チャールズ3世：タキシードの燕尾から銀のコウモリ翼へ変形する機構図。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_11": {
+      "zh_CN": "【原画集 11】浩克·戴维森：烈焰犀牛重甲与喷射式火焰巨斧设定。",
+      "en_US": "[Gallery 11] Hulk Davidson: blazing rhino plate armor and jet-powered greataxe.",
+      "ja_JP": "【設定画11】ハルク・デビッドソン：炎のサイ重装甲とジェット噴射大斧の設定。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_12": {
+      "zh_CN": "【原画集 12】格兰·布鲁斯：深海巨鲨墨镜表情集与背鳍推进器草稿。",
+      "en_US": "[Gallery 12] Gran Bruce: giant shark shades expression sheet and dorsal fin thrusters.",
+      "ja_JP": "【設定画12】グラン・ブルース：サングラス表情集と背びれスラスターのラフ画。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_13": {
+      "zh_CN": "【原画集 13】烈焰狮子王：五重火焰光环动态层次与熔岩鬃毛笔触研究。",
+      "en_US": "[Gallery 13] Fire Leo: five-ring flame aura layers and molten mane brushwork.",
+      "ja_JP": "【設定画13】ファイヤーレオ：5重炎環のレイヤー構成と溶岩タテガミの筆致研究。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_14": {
+      "zh_CN": "【原画集 14】比安基杂兵系列：从步兵、炮手到太空卫队的制服演变图。",
+      "en_US": "[Gallery 14] Bianky lineage: uniform variations from street grunt to orbital trooper.",
+      "ja_JP": "【設定画14】ビアンキー系統図：市街地歩兵から宇宙衛兵までの制服バリエーション。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_15": {
+      "zh_CN": "【原画集 15】双刀小丑与盾兵罗司基：夸张肢体比例与漫画阴影分区。",
+      "en_US": "[Gallery 15] Joker and Rosky: exaggerated silhouettes and bold cel-shaded shadow blocks.",
+      "ja_JP": "【設定画15】ジョーカー＆ロスキー：誇張された体格比とアメコミ調ベタ影分割。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_16": {
+      "zh_CN": "【原画集 16】重炮兵克罗玛蒂与悬浮兵格尔哈特：重火力与空中兵种设定。",
+      "en_US": "[Gallery 16] Cromarty and Gelhart: heavy artillery and aerial hover-unit blueprints.",
+      "ja_JP": "【設定画16】クロマティ＆ゲルハルト：重砲ユニットと空中飛行兵の武装図解。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_17": {
+      "zh_CN": "【原画集 17】六号机甲（Six Machine）：变身跑车与太空战机三形态拆解。",
+      "en_US": "[Gallery 17] Six Machine: convertible roadster to orbital fighter mode breakdown.",
+      "ja_JP": "【設定画17】シックスマジン：スポーツカーから宇宙戦闘機への3形態変形図解。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_18": {
+      "zh_CN": "【原画集 18】Jadow 武装直升机：片场微缩模型质感与导弹挂架设计。",
+      "en_US": "[Gallery 18] Jadow Gunship: studio miniature texture study and missile pod mounts.",
+      "ja_JP": "【設定画18】ジャドー武装ヘリ：特撮ミニチュア質感とミサイルポッド設計図。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_19": {
+      "zh_CN": "【原画集 19】Movieland 复古影院：霓虹门头、红色绒帘与放映室氛围图。",
+      "en_US": "[Gallery 19] Movieland Theater: neon marquee, velvet curtains, and projection booth mood.",
+      "ja_JP": "【設定画19】ムービーランド劇場：ネオン看板、赤い幕、映写室のコンセプトアート。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_20": {
+      "zh_CN": "【原画集 20】城市大道霓虹街景：高对比度美漫色块与屋顶广告牌布局。",
+      "en_US": "[Gallery 20] City Avenue night scene: high-contrast comic color blocks and rooftops.",
+      "ja_JP": "【設定画20】シティ大通り夜景：高コントラストのアメコミ配色と屋上看板レイアウト。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_21": {
+      "zh_CN": "【原画集 21】银色古堡与风车塔：哥特尖顶剪影与巨型齿轮纵剖面图。",
+      "en_US": "[Gallery 21] Silver Castle and Windmill Tower: gothic spires and gear cross-section.",
+      "ja_JP": "【設定画21】シルバー城＆風車塔：ゴシック尖塔シルエットと巨大歯車の断面図。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_22": {
+      "zh_CN": "【原画集 22】深海潜艇基地：透明海底隧道与水下船坞光影色板。",
+      "en_US": "[Gallery 22] Undersea Base: glass ocean tunnel and flooded drydock lighting key.",
+      "ja_JP": "【設定画22】海底潜水艦基地：海中ガラス道と浸水ドックのライティング配色。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_23": {
+      "zh_CN": "【原画集 23】蓝港海上监狱：探照灯光束、集装箱龙门吊与灯塔要塞。",
+      "en_US": "[Gallery 23] Blue Harbor Prison: searchlight beams, crane docks, and lighthouse keep.",
+      "ja_JP": "【設定画23】ブルーハーバー監獄：サーチライト、クレーン埠頭、灯台要塞の背景画。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_24": {
+      "zh_CN": "【原画集 24】午夜雷霆之塔：闪电乌云与熔岩穹顶祭坛对比草图。",
+      "en_US": "[Gallery 24] Midnight Thunder Tower: storm clouds contrasted against the lava dome.",
+      "ja_JP": "【設定画24】ミッドナイトサンダー塔：雷雲と溶岩ドーム祭壇の対比コンセプト。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_25": {
+      "zh_CN": "【原画集 25】暗黑剧场五连战舞台：可旋转切换的五幕背景幕布机构。",
+      "en_US": "[Gallery 25] Dark Theater Gauntlet Stage: rotating five-act backdrop rigging.",
+      "ja_JP": "【設定画25】暗黒劇場5連戦ステージ：5幕の背景が回転切替する舞台機構図。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_26": {
+      "zh_CN": "【原画集 26】Omni-Six 宇宙空间站：胶片卷轴形态的巨型轨道要塞外观。",
+      "en_US": "[Gallery 26] Omni-Six Space Station: giant film-reel orbital fortress exterior.",
+      "ja_JP": "【設定画26】オムニ・シックス宇宙基地：巨大フィルムリール型の軌道要塞外観。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_27": {
+      "zh_CN": "【原画集 27】漫画特效拟声词库：POW、BOOM、VIEWTIFUL! 矢量网点字样。",
+      "en_US": "[Gallery 27] Comic SFX lettering: POW, BOOM, and VIEWTIFUL! halftone callouts.",
+      "ja_JP": "【設定画27】アメコミ擬音ロゴ集：POW・BOOM・VIEWTIFUL!の網点デザイン。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_28": {
+      "zh_CN": "【原画集 28】VFX 胶片边框与网点滤镜：慢动作暖黄、极速灼红与特写聚焦。",
+      "en_US": "[Gallery 28] VFX film frames: Slow amber, Mach Speed blaze, and Zoom In focus.",
+      "ja_JP": "【設定画28】VFXフィルム枠：スローの琥珀、マッハの紅蓮、ズームの集中線研究。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_29": {
+      "zh_CN": "【原画集 29】V-Watch 商店界面草图：胶片清单排版与芝士汉堡图标集。",
+      "en_US": "[Gallery 29] V-Watch Shop UI sheet: filmstrip item list and cheeseburger icons.",
+      "ja_JP": "【設定画29】VウォッチショップUI案：フィルム風リストと回復バーガーアイコン集。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_30": {
+      "zh_CN": "【原画集 30】通关评级徽章设计：从 D 到 Rainbow-V（彩虹 V）的烫金印章。",
+      "en_US": "[Gallery 30] Rank emblems: foil-stamped badges ranging from D to Rainbow-V.",
+      "ja_JP": "【設定画30】クリア評価エンブレム：DからレインボーVまでの箔押しスタンプ図案。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_31": {
+      "zh_CN": "【原画集 31】复活版（GVFJ08）新增封面主视觉：全员集结星光剧场。",
+      "en_US": "[Gallery 31] Revival (GVFJ08) key art: full cast united beneath the starlight stage.",
+      "ja_JP": "【設定画31】リバイバル版（GVFJ08）キービジュアル：星空の劇場に集う全キャスト。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_ART_32": {
+      "zh_CN": "【原画集 32】开发者手绘贺图：感谢每一位支持《红侠乔》的动作游戏玩家！",
+      "en_US": "[Gallery 32] Staff tribute illustration: thank you to every Viewtiful Joe fan!",
+      "ja_JP": "【設定画32】スタッフ記念イラスト：『ビューティフル ジョー』を愛する皆様へ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_01": {
+      "zh_CN": "【影片鉴赏 01】开场动画：Movieland 影院之夜，希尔维娅被神秘黑影拖入银幕。",
+      "en_US": "[View Movie 01] Opening: Movieland theater night as a shadow drags Silvia onscreen.",
+      "ja_JP": "【ムービー01】オープニング：ムービーランド劇場の夜、シルヴィアが銀幕へさらわれる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_02": {
+      "zh_CN": "【影片鉴赏 02】英雄诞生：蓝队长赐予 V-Watch，红侠乔喊出经典变身台词！",
+      "en_US": "[View Movie 02] A Hero is Born: Captain Blue grants the V-Watch and Joe transforms!",
+      "ja_JP": "【ムービー02】ヒーロー誕生：キャプテン・ブルーからVウォッチを託され初変身！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_03": {
+      "zh_CN": "【影片鉴赏 03】蓝队长特训：慢动作与闪避保龄球示范短片。",
+      "en_US": "[View Movie 03] Captain Blue's Lesson: Slow-motion and dodge-bowling showcase reel.",
+      "ja_JP": "【ムービー03】ブルー師匠の特訓：スローと回避ボウリングのお手本映像。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_04": {
+      "zh_CN": "【影片鉴赏 04】直升机伏击战：城市广场夜空下的导弹弹反名场面。",
+      "en_US": "[View Movie 04] Gunship Ambush: Downtown plaza missile-deflection highlight reel.",
+      "ja_JP": "【ムービー04】武装ヘリ奇襲：夜の広場で繰り広げられるミサイル迎撃の名場面。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_05": {
+      "zh_CN": "【影片鉴赏 05】银色古堡开篇：满月下的哥特吊桥与风车塔启动。",
+      "en_US": "[View Movie 05] Silver Castle Intro: Moonlit drawbridge and towering windmill startup.",
+      "ja_JP": "【ムービー05】シルバー城開幕：満月の跳ね橋と巨大風車塔の起動シーン。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_06": {
+      "zh_CN": "【影片鉴赏 06】查尔斯三世登场：暗夜礼堂吊灯倒挂与银翼华尔兹开场。",
+      "en_US": "[View Movie 06] Charles III Enters: Midnight Ballroom chandelier reveal and waltz.",
+      "ja_JP": "【ムービー06】チャールズ3世登場：暗夜礼堂のシャンデリアから舞い降りる銀翼紳士。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_07": {
+      "zh_CN": "【影片鉴赏 07】查尔斯三世退场：银翼伯爵灰头土脸化烟逃离的搞笑瞬间。",
+      "en_US": "[View Movie 07] Charles III Retreats: The dusty count vanishes in a comic puff.",
+      "ja_JP": "【ムービー07】チャールズ3世退散：埃まみれで煙のように逃げ出すコミカルな一幕。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_08": {
+      "zh_CN": "【影片鉴赏 08】深海潜艇潜航：红侠乔潜入海底两百万里秘密要塞。",
+      "en_US": "[View Movie 08] Deep Dive: Viewtiful Joe infiltrates the undersea submarine fortress.",
+      "ja_JP": "【ムービー08】深海潜航：海底200万マイルの秘密要塞へ潜入するジョー。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_09": {
+      "zh_CN": "【影片鉴赏 09】浩克·戴维森登场：烈焰重斧劈开钢板的震撼特写。",
+      "en_US": "[View Movie 09] Hulk Davidson Enters: Blazing greataxe cleaving steel deck plates.",
+      "ja_JP": "【ムービー09】ハルク登場：業火の大斧が鋼鉄甲板を叩き割るド迫力カット。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_10": {
+      "zh_CN": "【影片鉴赏 10】格兰·布鲁斯登场：戴墨镜深海巨鲨跃出水面的霸气宣言。",
+      "en_US": "[View Movie 10] Gran Bruce Enters: Giant shark in shades breaching the arena pool.",
+      "ja_JP": "【ムービー10】グラン・ブルース登場：サングラスの大ザメが水飛沫を上げて吠える。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_11": {
+      "zh_CN": "【影片鉴赏 11】潜艇紧急逃生：自毁倒计时中逃生舱破浪冲向夕阳海面。",
+      "en_US": "[View Movie 11] Sub Escape: Escape pod bursting through waves into a crimson sunset.",
+      "ja_JP": "【ムービー11】潜水艦緊急脱出：自爆寸前に脱出ポッドが夕暮れの海面へ飛び出す。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_12": {
+      "zh_CN": "【影片鉴赏 12】蓝港监狱大逃亡：激光防线与龙门吊码头极速狂飙。",
+      "en_US": "[View Movie 12] Blue Harbor Breakout: Laser grid and gantry pier high-speed sprint.",
+      "ja_JP": "【ムービー12】ブルーハーバー脱獄：レーザー網とクレーン埠頭を駆け抜ける疾走劇。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_13": {
+      "zh_CN": "【影片鉴赏 13】另一位乔现身：紫黑闪电下真假红侠的宿命初遇。",
+      "en_US": "[View Movie 13] Another Joe Appears: Violet lightning frames the rival's first clash.",
+      "ja_JP": "【ムービー13】アナザージョー現る：紫電の下、真偽のジョーが初めて対峙する。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_14": {
+      "zh_CN": "【影片鉴赏 14】六连炮齐射与反击：蓝港灯塔广场的宿命终结一击。",
+      "en_US": "[View Movie 14] Six Cannon Counter: The decisive blow across Lighthouse Plaza.",
+      "ja_JP": "【ムービー14】シックスキャノン返し：灯台広場を揺るがす宿命の決着シーン。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_15": {
+      "zh_CN": "【影片鉴赏 15】午夜雷霆之塔：高压电梯直冲云霄与火箭点火破门。",
+      "en_US": "[View Movie 15] Midnight Thunder Tower: Express shaft climb and booster launch.",
+      "ja_JP": "【ムービー15】ミッドナイトサンダー塔：高圧リフト上昇とロケット点火突破。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_16": {
+      "zh_CN": "【影片鉴赏 16】烈焰狮子王降临：火山穹顶五重火环震撼觉醒。",
+      "en_US": "[View Movie 16] Fire Leo Awakens: Five blazing rings ignite atop the magma dome.",
+      "ja_JP": "【ムービー16】ファイヤーレオ降臨：溶岩ドームで5重の炎環が燃え上がる名シーン。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_17": {
+      "zh_CN": "【影片鉴赏 17】烈焰熄灭：红侠乔吹散漫天火浪赢得猛兽敬意。",
+      "en_US": "[View Movie 17] Flames Quenched: Viewtiful Joe disperses the inferno and earns respect.",
+      "ja_JP": "【ムービー17】業火鎮火：炎の嵐を吹き消し、猛獣から敬意を勝ち取る決着。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_18": {
+      "zh_CN": "【影片鉴赏 18】华丽五魔人返场：暗黑剧场连续车轮战开幕式。",
+      "en_US": "[View Movie 18] Magnificent Five Encore: Curtain rise on the Dark Theater gauntlet.",
+      "ja_JP": "【ムービー18】五大ボス総出演：暗黒劇場での連続ボス戦オープニング演出。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_19": {
+      "zh_CN": "【影片鉴赏 19】午夜剑契：魔剑阿拉斯托尔于雷光中现身邀战。",
+      "en_US": "[View Movie 19] Midnight Pact: Alastor steps from thunder to issue his duel.",
+      "ja_JP": "【ムービー19】真夜中の剣契：雷光の中から魔剣アラストルが現れ決闘を挑む。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_20": {
+      "zh_CN": "【影片鉴赏 20】苍雷收鞘：剑圣认可红侠乔并敞开宇宙轨道大门。",
+      "en_US": "[View Movie 20] Thunder Sheathed: The blade master honors Joe and opens the orbital gate.",
+      "ja_JP": "【ムービー20】蒼雷納刀：剣聖がジョーを認め、宇宙エレベーターへの門を開く。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_21": {
+      "zh_CN": "【影片鉴赏 21】六号机甲出击：冲破大气层迎击 Jadow 宇宙舰队。",
+      "en_US": "[View Movie 21] Six Machine Launch: Piercing the atmosphere to face the Jadow fleet.",
+      "ja_JP": "【ムービー21】シックスマジン発進：大気圏を突破しジャドー宇宙艦隊へ突撃！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_22": {
+      "zh_CN": "【影片鉴赏 22】蓝王真相揭晓：昔日英雄偶像摘下披风显露真容。",
+      "en_US": "[View Movie 22] King Blue Revealed: The veteran star unveils his thunder regalia.",
+      "ja_JP": "【ムービー22】キング・ブルーの正体：憧れの英雄が雷霆の衣で立ち塞がる衝撃。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_23": {
+      "zh_CN": "【影片鉴赏 23】帝王蓝机甲大战：星海甲板上的终极激光球对波。",
+      "en_US": "[View Movie 23] Mecha King Blue Duel: The cosmic energy-orb clash atop Omni-Six.",
+      "ja_JP": "【ムービー23】巨大ロボ決戦：星海の甲板で繰り広げられる究極光球の押し合い。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_24": {
+      "zh_CN": "【影片鉴赏 24】信念重逢：蓝队长释怀微笑，希尔维娅重回乔的怀抱。",
+      "en_US": "[View Movie 24] Reunion of Hearts: Captain Blue smiles as Silvia rushes to Joe.",
+      "ja_JP": "【ムービー24】心からの再会：ブルーの笑顔と、ジョーの胸へ飛び込むシルヴィア。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_25": {
+      "zh_CN": "【影片鉴赏 25】暗黑霸主决战：赤金光芒粉碎暗黑胶片守护两个世界。",
+      "en_US": "[View Movie 25] Dark Overlord Finale: Red-gold light shatters the dark reel forever.",
+      "ja_JP": "【ムービー25】最終決戦：紅金の閃光が暗黒フィルムを砕き、二つの世界を救う。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_26": {
+      "zh_CN": "【影片鉴赏 26】影院大结局：夕阳下携手离开影院，续集片约就此开启。",
+      "en_US": "[View Movie 26] Theater Epilogue: Walking into the sunset as the sequel awaits.",
+      "ja_JP": "【ムービー26】劇場エピローグ：夕焼けの街へ踏み出す二人、続編への予感。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_27": {
+      "zh_CN": "【预告片 01】《红侠乔》经典宣传片：美漫渲染与 VFX 电影动作革新！",
+      "en_US": "[Trailer 01] Classic Launch Trailer: Cel-shaded comic style meets VFX cinema action!",
+      "ja_JP": "【予告編01】オリジナルPV：トゥーン表現とVFXシネマアクションの衝撃！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_28": {
+      "zh_CN": "【预告片 02】复活版（GVFJ08）Sweet Mode 介绍宣传片。",
+      "en_US": "[Trailer 02] Revival (GVFJ08) Sweet Mode featurette and difficulty overview.",
+      "ja_JP": "【予告編02】リバイバル版（GVFJ08）Sweet Mode紹介プロモーション映像。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_29": {
+      "zh_CN": "【预告片 03】希尔维娅、魔剑阿拉斯托尔与蓝队长可操作角色演示集锦。",
+      "en_US": "[Trailer 03] Playable Silvia, Alastor, and Captain Blue combo showcase reel.",
+      "ja_JP": "【予告編03】シルヴィア・アラストル・ブルー操作キャラ華麗コンボ集。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_MOV_30": {
+      "zh_CN": "【播放提示】本片采用原汁原味 4:3 胶片画幅锁定，左右配以影院黑边护框。",
+      "en_US": "[Playback Note] Locked to authentic 4:3 film framing with theater pillarbox bars.",
+      "ja_JP": "【再生ヒント】オリジナル4:3フィルム比率に固定し、左右に劇場ピラーボックスを表示。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EXTRA_MOV_31": {
+      "zh_CN": "【播放提示】播放过程中按 START 键可立即返回影片鉴赏列表并清空字幕。",
+      "en_US": "[Playback Note] Press START anytime to return to the View Movie list and clear subtitles.",
+      "ja_JP": "【再生ヒント】再生中にSTARTボタンで即座に一覧へ戻り字幕を消去できます。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EXTRA_MOV_32": {
+      "zh_CN": "【播放提示】支持中文、英文、日文三语帧同步字幕实时切换。",
+      "en_US": "[Playback Note] Supports live trilingual frame-synced subtitles (zh_CN / en_US / ja_JP).",
+      "ja_JP": "【再生ヒント】日本語・英語・中国語の3言語フレーム同期字幕に完全対応。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EXTRA_BGM_01": {
+      "zh_CN": "【原声点唱机 01】Brighter Side — 《红侠乔》热血开场主题曲",
+      "en_US": "[Jukebox 01] Brighter Side — Viewtiful Joe Main Opening Theme",
+      "ja_JP": "【BGM 01】Brighter Side — 『ビューティフル ジョー』メインテーマ",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_02": {
+      "zh_CN": "【原声点唱机 02】Movieland Theater — 复古影院序幕旋律",
+      "en_US": "[Jukebox 02] Movieland Theater — Retro Cinema Curtain Call",
+      "ja_JP": "【BGM 02】Movieland Theater — レトロ劇場のプロローグ",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_03": {
+      "zh_CN": "【原声点唱机 03】Joe the Hero — 第 1 幕城市街头摇滚",
+      "en_US": "[Jukebox 03] Joe the Hero — Episode 1 City Streets Rock",
+      "ja_JP": "【BGM 03】Joe the Hero — 第1話シティストリート・ロック",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_04": {
+      "zh_CN": "【原声点唱机 04】Captain Blue's Lesson — 蓝队长教学轻快爵士",
+      "en_US": "[Jukebox 04] Captain Blue's Lesson — Upbeat VFX Training Jazz",
+      "ja_JP": "【BGM 04】Captain Blue's Lesson — ブルー師匠の特訓ジャズ",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_05": {
+      "zh_CN": "【原声点唱机 05】Blade of the Gunship — 武装直升机伏击战",
+      "en_US": "[Jukebox 05] Blade of the Gunship — Downtown Chopper Ambush",
+      "ja_JP": "【BGM 05】Blade of the Gunship — 武装ヘリ強襲戦",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_06": {
+      "zh_CN": "【原声点唱机 06】Some Like It Red Hot — 第 2 幕银色古堡探索",
+      "en_US": "[Jukebox 06] Some Like It Red Hot — Episode 2 Silver Castle",
+      "ja_JP": "【BGM 06】Some Like It Red Hot — 第2話シルバー城探索",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_07": {
+      "zh_CN": "【原声点唱机 07】Windmill Gears — 巨型风车塔机械变奏曲",
+      "en_US": "[Jukebox 07] Windmill Gears — Clockwork Windmill Tower Suite",
+      "ja_JP": "【BGM 07】Windmill Gears — 巨大風車塔の歯車変奏曲",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_08": {
+      "zh_CN": "【原声点唱机 08】Midnight Waltz — 查尔斯三世 Boss 战主题",
+      "en_US": "[Jukebox 08] Midnight Waltz — Charles III Boss Theme",
+      "ja_JP": "【BGM 08】Midnight Waltz — チャールズ3世戦テーマ",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_09": {
+      "zh_CN": "【原声点唱机 09】2,000,000 Leagues — 第 3 幕深海潜艇基地",
+      "en_US": "[Jukebox 09] 2,000,000 Leagues — Episode 3 Undersea Fortress",
+      "ja_JP": "【BGM 09】2,000,000 Leagues — 第3話海底潜水艦基地",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_10": {
+      "zh_CN": "【原声点唱机 10】Blazing Rhino — 浩克·戴维森 Boss 战主题",
+      "en_US": "[Jukebox 10] Blazing Rhino — Hulk Davidson Boss Theme",
+      "ja_JP": "【BGM 10】Blazing Rhino — ハルク・デビッドソン戦テーマ",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_11": {
+      "zh_CN": "【原声点唱机 11】Jaws of the Abyss — 格兰·布鲁斯深海决斗",
+      "en_US": "[Jukebox 11] Jaws of the Abyss — Gran Bruce Underwater Duel",
+      "ja_JP": "【BGM 11】Jaws of the Abyss — グラン・ブルース水中戦",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_12": {
+      "zh_CN": "【原声点唱机 12】Escape from Blue Harbor — 第 4 幕蓝港逃亡",
+      "en_US": "[Jukebox 12] Escape from Blue Harbor — Episode 4 Dockyard Run",
+      "ja_JP": "【BGM 12】Escape from Blue Harbor — 第4話ブルーハーバー脱獄",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_13": {
+      "zh_CN": "【原声点唱机 13】Standing Ovation — 另一位乔宿命对决",
+      "en_US": "[Jukebox 13] Standing Ovation — Another Joe Rivalry Theme",
+      "ja_JP": "【BGM 13】Standing Ovation — アナザージョー宿命の対決",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_14": {
+      "zh_CN": "【原声点唱机 14】Midnight Thunderboy — 第 5 幕雷霆之塔",
+      "en_US": "[Jukebox 14] Midnight Thunderboy — Episode 5 Thunder Tower",
+      "ja_JP": "【BGM 14】Midnight Thunderboy — 第5話ミッドナイトサンダー塔",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_15": {
+      "zh_CN": "【原声点唱机 15】Inferno Roar — 烈焰狮子王熔岩决战",
+      "en_US": "[Jukebox 15] Inferno Roar — Fire Leo Magma Battle Theme",
+      "ja_JP": "【BGM 15】Inferno Roar — ファイヤーレオ溶岩決戦",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_16": {
+      "zh_CN": "【原声点唱机 16】The Magnificent Five — 第 6 幕五魔人车轮战",
+      "en_US": "[Jukebox 16] The Magnificent Five — Episode 6 Boss Gauntlet",
+      "ja_JP": "【BGM 16】The Magnificent Five — 第6話五大ボス連戦",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_17": {
+      "zh_CN": "【原声点唱机 17】Azure Thunder Blade — 魔剑阿拉斯托尔决斗曲",
+      "en_US": "[Jukebox 17] Azure Thunder Blade — Alastor Secret Duel Theme",
+      "ja_JP": "【BGM 17】Azure Thunder Blade — 魔剣アラストル決闘テーマ",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_18": {
+      "zh_CN": "【原声点唱机 18】Six Machine Scramble — 六号机甲太空突击",
+      "en_US": "[Jukebox 18] Six Machine Scramble — Orbital Fighter Assault",
+      "ja_JP": "【BGM 18】Six Machine Scramble — シックスマジン宇宙出撃",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_19": {
+      "zh_CN": "【原声点唱机 19】Sovereign of Thunder — 蓝王最终决战",
+      "en_US": "[Jukebox 19] Sovereign of Thunder — King Blue Showdown",
+      "ja_JP": "【BGM 19】Sovereign of Thunder — キング・ブルー最終決戦",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_20": {
+      "zh_CN": "【原声点唱机 20】Red-Gold Miracle — 暗黑霸主终局高潮",
+      "en_US": "[Jukebox 20] Red-Gold Miracle — Final Climax Against Dark Reel",
+      "ja_JP": "【BGM 20】Red-Gold Miracle — 最終黒幕とのクライマックス",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_21": {
+      "zh_CN": "【原声点唱机 21】V-Watch Boutique — 商店整备轻松放克",
+      "en_US": "[Jukebox 21] V-Watch Boutique — Shop Upgrade Groove",
+      "ja_JP": "【BGM 21】V-Watch Boutique — Vウォッチショップの軽快ファンク",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_22": {
+      "zh_CN": "【原声点唱机 22】Clear Rank Fanfare — 结算铜管荣耀乐章",
+      "en_US": "[Jukebox 22] Clear Rank Fanfare — Victory Tally Brass",
+      "ja_JP": "【BGM 22】Clear Rank Fanfare — クリア評価ファンファーレ",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_23": {
+      "zh_CN": "【原声点唱机 23】Rainbow-V Celebration — 彩虹 V 专属庆典",
+      "en_US": "[Jukebox 23] Rainbow-V Celebration — Top Rank Encore",
+      "ja_JP": "【BGM 23】Rainbow-V Celebration — レインボーV達成祝賀曲",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_24": {
+      "zh_CN": "【原声点唱机 24】Viewtiful World — 结局演职员表温情终曲",
+      "en_US": "[Jukebox 24] Viewtiful World — Ending Credits Finale",
+      "ja_JP": "【BGM 24】Viewtiful World — エンディングスタッフロール",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_25": {
+      "zh_CN": "【点唱机控制】播放 / 暂停当前选中的原声曲目。",
+      "en_US": "[Jukebox Control] Play or pause the highlighted soundtrack piece.",
+      "ja_JP": "【ジュークボックス操作】選択中の楽曲を再生・一時停止します。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_26": {
+      "zh_CN": "【点唱机控制】单曲循环模式：持续回味你最爱的 Boss 战激燃旋律。",
+      "en_US": "[Jukebox Control] Repeat One: loop your favorite boss battle track nonstop.",
+      "ja_JP": "【ジュークボックス操作】1曲リピート：お気に入りのボス曲を無限ループ再生。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_27": {
+      "zh_CN": "【点唱机控制】顺序连播模式：从序幕一路重温至宇宙大结局。",
+      "en_US": "[Jukebox Control] Play All: listen straight through from theater intro to finale.",
+      "ja_JP": "【ジュークボックス操作】全曲連続再生：序幕から最終決戦まで一気に堪能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_28": {
+      "zh_CN": "【点唱机控制】切换 VFX 试听滤镜：模拟游戏内慢动作降调与极速升调效果！",
+      "en_US": "[Jukebox Control] VFX Audio Preview: sample Slow pitch-down and Mach pitch-up!",
+      "ja_JP": "【ジュークボックス操作】VFX試聴切替：スロー低音化やマッハ高速再生を体感！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_29": {
+      "zh_CN": "【点唱机控制】立体声与 Dolby Pro Logic II 环绕声场输出均已就绪。",
+      "en_US": "[Jukebox Control] Stereo and Dolby Pro Logic II surround output modes ready.",
+      "ja_JP": "【ジュークボックス操作】ステレオおよびドルビープロロジックII出力に対応。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_30": {
+      "zh_CN": "【点唱机状态】当前已收录 24 首经典原声曲目（随通关进度自动解锁）。",
+      "en_US": "[Jukebox Status] 24 classic tracks cataloged (unlocked automatically as you clear).",
+      "ja_JP": "【収録状況】全24曲の名曲サウンドトラックを収録（進行に応じて自動解放）。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EXTRA_BGM_31": {
+      "zh_CN": "【画廊状态】按左右键翻页，按确认键全屏静帧鉴赏原画细节。",
+      "en_US": "[Gallery Control] Left/Right to turn pages; Confirm for crisp full-frame art view.",
+      "ja_JP": "【ギャラリー操作】左右でページ送り、決定ボタンで高精細フル画面閲覧。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EXTRA_BGM_32": {
+      "zh_CN": "【特典结语】收集全幕原画、影片与原声，珍藏属于红侠乔的每一帧记忆！",
+      "en_US": "[Extras Outro] Collect every art sheet, movie, and track to treasure Movieland!",
+      "ja_JP": "【特典結び】全原画・映像・楽曲を集め、ムービーランドの記憶を永遠に残そう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

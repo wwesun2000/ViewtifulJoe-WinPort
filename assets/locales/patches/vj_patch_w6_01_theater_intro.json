@@ -1,0 +1,906 @@
+{
+  "schema_version": 1,
+  "game_id": "GVFJ08",
+  "patch_id": "vj_patch_w6_01_theater_intro",
+  "wave": "wave6",
+  "prefix": "W6_THTR_",
+  "description": "Movieland Cinema opening scenes, projection booth banter & Blue Castle prologue (112 trilingual entries).",
+  "entries": {
+    "W6_THTR_001_MARQUEE_BANNER": {
+      "zh_CN": "电影世界大戏院今晚加映《蓝队长传奇》经典修复版！",
+      "en_US": "Movieland Cinema presents the classic Captain Blue revival tonight!",
+      "ja_JP": "ムービーランド劇場にて『キャプテン・ブルー伝説』特別上映開催！",
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_002_LOBBY_POSTER": {
+      "zh_CN": "海报墙上贴满了蓝队长在银幕上惩恶扬善的英姿。",
+      "en_US": "The lobby wall is lined with vintage posters of Captain Blue in action.",
+      "ja_JP": "ロビーの壁にはキャプテン・ブルーの名場面ポスターが並んでいる。",
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_003_JOE_EXCITED": {
+      "zh_CN": "希尔维娅，快看！这可是大银幕重映的蓝队长绝版胶片！",
+      "en_US": "Look, Silvia! They are screening the rare Captain Blue reel on the big screen!",
+      "ja_JP": "見ろよシルヴィア！キャプテン・ブルーの幻のフィルムが上映されるんだぜ！",
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_004_SILVIA_SIGH": {
+      "zh_CN": "乔，你每次一进电影院就把约会这件事抛到脑后了。",
+      "en_US": "Joe, you forget we are on a date the second we step into a theater.",
+      "ja_JP": "ジョーったら、映画館に入るとデートのことをすぐ忘れちゃうんだから。",
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_005_TICKET_COUNTER": {
+      "zh_CN": "售票处窗口：双人经典夜场票已出票，请前往一号厅入座。",
+      "en_US": "Box Office: Two classic night-show tickets issued for Auditorium 1.",
+      "ja_JP": "チケット窓口：クラシック夜間上映ペア券を発券しました。第1劇場へどうぞ。",
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_006_POPCORN_BUCKET": {
+      "zh_CN": "刚出炉的焦糖爆米花香气弥漫了整个影院走廊。",
+      "en_US": "Fresh caramel popcorn aroma fills the entire cinema hallway.",
+      "ja_JP": "焼きたてのキャラメルポップコーンの香りが劇場の廊下に広がっている。",
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_007_JOE_SEAT_PICK": {
+      "zh_CN": "正中央第六排可是观影黄金位，每个特写镜头都不会错过！",
+      "en_US": "Row six dead center is the prime spot so we never miss a single close-up!",
+      "ja_JP": "中央6列目は最高の特等席だぜ！ド迫力のシーンを見逃すなよ！",
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_008_SILVIA_PROMISE": {
+      "zh_CN": "好吧好吧，不过散场后你得陪我去街角那家甜品店。",
+      "en_US": "Fine, fine, but after the credits roll you owe me dessert down the street.",
+      "ja_JP": "もう仕方ないわね。でも上映が終わったら角のカフェに付き合ってよ。",
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_009_DIM_LIGHTS": {
+      "zh_CN": "一号放映厅全场灯光缓缓暗下，银幕幕布正式拉开。",
+      "en_US": "Auditorium 1 house lights dim as the crimson velvet curtains part.",
+      "ja_JP": "第1劇場の場内照明がゆっくりと落ち、真紅の幕が開き始めた。",
+      "palette": "SystemCyan",
+      "scope": "SystemPrompt",
+      "page_tag": "04"
+    },
+    "W6_THTR_010_REEL_COUNTDOWN": {
+      "zh_CN": "胶片倒计时闪烁：三、二、一，英雄大片正式开演！",
+      "en_US": "Film leader countdown flashes: three, two, one, feature presentation begins!",
+      "ja_JP": "フィルムのカウントダウンが点滅する：3、2、1、本編上映開始！",
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_011_CURTAIN_FANFARE": {
+      "zh_CN": "激昂的铜管乐响彻影厅，银幕上浮现出蓝队长的标志徽章。",
+      "en_US": "Brass fanfare shakes the auditorium as Captain Blue's emblem fills the screen.",
+      "ja_JP": "高らかなファンファーレが響き渡り、スクリーンに青い紋章が浮かび上がる。",
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_012_JOE_CHEER": {
+      "zh_CN": "就是这个开场！蓝队长的正义宣言百听不厌！",
+      "en_US": "That opening never gets old! Captain Blue's hero speech is pure gold!",
+      "ja_JP": "これだよこれ！キャプテン・ブルーの決め台詞は何度聞いても最高だぜ！",
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_013_SILVIA_WHISPER": {
+      "zh_CN": "小声点啦乔，虽然今天影厅里好像只有我们两个人。",
+      "en_US": "Keep your voice down, Joe, even if we seem to have the whole hall to ourselves.",
+      "ja_JP": "声を落としてジョー。貸し切りみたいだけど一応映画館なのよ。",
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_014_EMPTY_HALL_NOTE": {
+      "zh_CN": "空旷的观众席在银幕蓝光映照下显得格外安静而神秘。",
+      "en_US": "The empty rows glow quietly beneath the flickering blue cinema beam.",
+      "ja_JP": "人気のない客席がスクリーンの青い光に照らされ、不思議な静けさに包まれる。",
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_015_PROJECTOR_HUM": {
+      "zh_CN": "头顶后方的放映室传来老式胶片齿轮稳健的转动声。",
+      "en_US": "Above the rear balcony, vintage projector reels clatter in steady rhythm.",
+      "ja_JP": "後方の映写室から古い映写機のギアが回る規則的な音が聞こえてくる。",
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_016_SILVER_SCREEN_GLOW": {
+      "zh_CN": "银幕里的世界仿佛正在呼吸，光影边缘泛起奇异的波纹。",
+      "en_US": "The silver screen almost breathes as strange ripples shimmer along its frame.",
+      "ja_JP": "スクリーンの中の世界が息づくように、光の縁が奇妙に揺らめいている。",
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_017_BOOTH_DOOR": {
+      "zh_CN": "放映室入口标牌：非工作人员禁止入内，内有高压碳弧灯。",
+      "en_US": "Projection Booth Sign: Staff Only, high-voltage carbon arc lamp inside.",
+      "ja_JP": "映写室入口プレート：関係者以外立入禁止・高圧アーク灯稼働中。",
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_018_BOOTH_BANTER_01": {
+      "zh_CN": "放映员打着哈欠嘀咕：这卷老电影胶片怎么自己加速转动了？",
+      "en_US": "The projectionist yawns: why is this old feature reel speeding up on its own?",
+      "ja_JP": "映写技師があくび混じりに呟く：この古いフィルム、勝手に早送りされてないか？",
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_019_BOOTH_BANTER_02": {
+      "zh_CN": "齿孔张力仪表突破警戒线，卷片盘发出清脆的金属颤音！",
+      "en_US": "Sprocket tension spikes past the redline as the take-up reel rings loudly!",
+      "ja_JP": "スプロケット張力が警戒線を超え、巻き取りリールが鋭い金属音を立てる！",
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_020_BOOTH_BANTER_03": {
+      "zh_CN": "奇怪，我明明把放映帧率锁死在标准档位了啊。",
+      "en_US": "Weird, I locked the projector frame rate right on the standard notch.",
+      "ja_JP": "おかしいな、映写スピードは間違いなく標準位置に固定したはずなんだが。",
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_021_BOOTH_SPARK": {
+      "zh_CN": "镜头筒迸出一串金色火花，一道苍蓝光束直刺银幕中央！",
+      "en_US": "Golden sparks burst from the lens barrel as a cobalt beam pierces the screen!",
+      "ja_JP": "レンズ筒から金色の火花が散り、蒼い光条がスクリーン中央を貫いた！",
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_022_SCREEN_TREMOR": {
+      "zh_CN": "整座一号放映厅随之震动，银幕画面竟然向观众席凸出！",
+      "en_US": "Auditorium 1 trembles as the projected scene bulges straight toward the seats!",
+      "ja_JP": "第1劇場全体が揺れ動き、スクリーンの映像が客席へ向かってせり出してくる！",
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_023_BLUE_DEFEAT_SCENE": {
+      "zh_CN": "银幕中，蓝队长在机械巨兽的炮火下节节败退，危在旦夕！",
+      "en_US": "On screen, Captain Blue reels back under the giant mecha's relentless barrage!",
+      "ja_JP": "スクリーンの中では、巨大な機械獣の猛攻にキャプテン・ブルーが追い詰められている！",
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_024_JOE_SHOUT": {
+      "zh_CN": "不对劲！原作电影里蓝队长可从来没有这样落败过！",
+      "en_US": "Hold on! Captain Blue never lost this scene in the original movie!",
+      "ja_JP": "おかしいぞ！原作の映画でキャプテン・ブルーが負ける展開なんてなかったはずだ！",
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_025_GIANT_HAND": {
+      "zh_CN": "一只漆黑的钢铁巨手破开银幕光幕，径直抓向希尔维娅！",
+      "en_US": "A colossal iron hand tears straight through the screen and lunges for Silvia!",
+      "ja_JP": "漆黒の巨大な鋼鉄の手がスクリーンを突き破り、シルヴィアめがけて伸びてくる！",
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_026_SILVIA_CRY": {
+      "zh_CN": "呀啊——乔，救命！它要把我拉进电影里去了！",
+      "en_US": "Aaaah! Joe, help! It is pulling me straight into the movie!",
+      "ja_JP": "きゃあっ——ジョー、助けて！映画の中に引きずり込まれちゃう！",
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_027_JOE_LEAP": {
+      "zh_CN": "放开希尔维娅！休想在我的约会夜抢走女主角！",
+      "en_US": "Let go of Silvia! Nobody steals the leading lady on my date night!",
+      "ja_JP": "シルヴィアを離せ！俺のデートからヒロインを奪うなんて許さねえ！",
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_028_SIX_MACHINE_ARRIVE": {
+      "zh_CN": "蓝队长的座驾六号机冲出银幕，接住了纵身跃入光门的乔！",
+      "en_US": "Captain Blue's Six Machine rockets out of the screen and catches Joe mid-leap!",
+      "ja_JP": "キャプテン・ブルーの愛機シックスマシーンが飛び出し、跳び込んだジョーを受け止めた！",
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_029_PORTAL_VORTEX": {
+      "zh_CN": "胶片齿孔化作旋转的光之隧道，将红侠乔卷入电影世界！",
+      "en_US": "Film sprockets spin into a blazing vortex, pulling Joe into Movieland!",
+      "ja_JP": "フィルムの穴が光の渦へと変わり、ジョーをムービーランドへと呑み込んでいく！",
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_030_BOOTH_AFTERMATH": {
+      "zh_CN": "放映员揉了揉眼睛：刚才前排那对情侣怎么一眨眼不见了？",
+      "en_US": "The projectionist rubs his eyes: where did that front-row couple just vanish?",
+      "ja_JP": "映写技師が目を擦る：あれ、さっきまで座っていたカップルはどこへ消えたんだ？",
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_031_REEL_STABILIZE": {
+      "zh_CN": "放映室光束恢复稳定，胶片片头字幕切换为《第一幕：英雄登场》。",
+      "en_US": "The projector beam steadies as the title card shifts to Episode 1: Joe the Hero.",
+      "ja_JP": "映写機の光が安定し、タイトルカードが『第1話：ヒーロー登場』へと切り替わった。",
+      "palette": "SystemCyan",
+      "scope": "SystemPrompt",
+      "page_tag": "04"
+    },
+    "W6_THTR_032_PROLOGUE_TRANSITION": {
+      "zh_CN": "现实与银幕的界限已经粉碎，真正的特摄冒险现在拉开帷幕！",
+      "en_US": "The barrier between reality and cinema shatters as the true action reel begins!",
+      "ja_JP": "現実と銀幕の境界は砕け散った。本物のヒーロー活劇がいま幕を開ける！",
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_033_MOVIELAND_LANDING": {
+      "zh_CN": "咚的一声落地！乔抬起头，发现整条街区都是漫画色块般的片场。",
+      "en_US": "Joe lands with a thud and sees the entire street painted like a comic movie set.",
+      "ja_JP": "ドスンと着地したジョーの目の前に、アメコミ調の映画セットの街並みが広がる。",
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_034_BLUE_VOICE": {
+      "zh_CN": "年轻人，你很有胆量，竟然敢为了心爱之人冲进电影世界。",
+      "en_US": "You have got real guts, kid, leaping into Movieland for the one you love.",
+      "ja_JP": "見事な度胸だ若者よ。愛する人のため映画の世界へ飛び込むとはな。",
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_035_JOE_MEETS_BLUE": {
+      "zh_CN": "您……您真的是蓝队长本人？！我从小就看您的电影长大！",
+      "en_US": "Wait, you are really Captain Blue?! I grew up watching every single film!",
+      "ja_JP": "あんた……本当にキャプテン・ブルー本人なのか！？子供の頃から大ファンなんだ！",
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_036_BLUE_EXPLAINS_JADOW": {
+      "zh_CN": "邪恶组织 Jadow 与 Six Majin 企图改写剧本，让银幕陷入永恒黑暗。",
+      "en_US": "The syndicate Jadow and the Six Majin plan to rewrite the script in darkness.",
+      "ja_JP": "悪の組織ジャドーとSix Majinが脚本を書き換え、銀幕を闇に沈めようとしている。",
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_037_SILVIA_CAPTURED_INFO": {
+      "zh_CN": "他们掳走希尔维娅作为终幕仪式的钥匙，并将她带往了蓝色城堡方向。",
+      "en_US": "They abducted Silvia as the key to their finale and fled toward Blue Castle.",
+      "ja_JP": "奴らはシルヴィアを最終幕の鍵として連れ去り、ブルーキャッスルへ向かった。",
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_038_BLUE_GIVES_VWATCH": {
+      "zh_CN": "收下这枚 V-Watch 吧！唯有怀抱热忱之心的英雄才能驾驭 VFX 之力。",
+      "en_US": "Take this V-Watch! Only a hero with true passion can command the power of VFX.",
+      "ja_JP": "このVウォッチを受け取れ！熱き心を持つヒーローだけがVFXの力を操れる。",
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_039_VWATCH_EQUIPPED": {
+      "zh_CN": "已获得关键装备：V-Watch！现在可以释放时间与镜头特效之力。",
+      "en_US": "Key Item Acquired: V-Watch! You can now harness cinematic VFX powers.",
+      "ja_JP": "重要アイテム獲得：Vウォッチ！シネマティックVFXの力が解放された。",
+      "palette": "SystemCyan",
+      "scope": "SystemPrompt",
+      "page_tag": "04"
+    },
+    "W6_THTR_040_HENSHIN_PROMPT": {
+      "zh_CN": "准备好了吗，乔？喊出属于你的变身口号，成为真正的红侠乔！",
+      "en_US": "Ready, Joe? Shout your signature catchphrase and become Viewtiful Joe!",
+      "ja_JP": "準備はいいかジョー？お前だけの決め台詞でビューティフル ジョーになれ！",
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_041_HENSHIN_SHOUT": {
+      "zh_CN": "Henshin-a-Go-Go, Baby！<04>炽热红衣披身，红侠乔华丽降临！",
+      "en_US": "Henshin-a-Go-Go, Baby!<04>Clad in crimson armor, Viewtiful Joe takes the stage!",
+      "ja_JP": "ヘンシン・ア・ゴー・ゴー、ベイビー！<04>真紅のスーツを纏い、ビューティフル ジョー見参！",
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_042_SUIT_ADMIRATION": {
+      "zh_CN": "哇哦！这身红白披风配护目镜，简直帅到镜头都快装不下了！",
+      "en_US": "Whoa! This crimson suit, flowing scarf, and visor are way too cool for one frame!",
+      "ja_JP": "すげえ！真っ赤なスーツにマフラーとバイザー、フレームに収まりきらないカッコよさだ！",
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_043_BLUE_COACH_01": {
+      "zh_CN": "别光顾着摆造型！先试试按下 L 键发动慢动作，看穿敌人的招式破绽。",
+      "en_US": "Quit posing and test your gear! Hold L for Slow to read every enemy opening.",
+      "ja_JP": "ポーズばかり決めるな！まずはLボタンのスローで敵の隙を見切る練習だ。",
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_044_VFX_GAUGE_INTRO": {
+      "zh_CN": "画面左上方的胶片槽即 VFX 能量，发动特效时会持续消耗。",
+      "en_US": "The filmstrip gauge at the top left tracks VFX energy while powers are active.",
+      "ja_JP": "画面左上のフィルムゲージがVFXエネルギーだ。発動中は徐々に消費される。",
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_045_BURNOUT_WARN": {
+      "zh_CN": "注意：VFX 能量归零将触发能量过载，短暂解除变身并恢复普通姿态。",
+      "en_US": "Warning: Draining VFX to zero causes Burnout and briefly drops your hero suit.",
+      "ja_JP": "注意：VFXが尽きるとバーンアウトが発生し、一時的に変身が解除される。",
+      "palette": "AlertYellow",
+      "scope": "SystemPrompt",
+      "page_tag": "04"
+    },
+    "W6_THTR_046_BLUE_ENCOURAGE": {
+      "zh_CN": "保持冷静与节奏，等胶片能量回满后再一口气打出华丽连击！",
+      "en_US": "Stay sharp, keep your rhythm, and unleash stylish combos as the gauge refills!",
+      "ja_JP": "焦らずリズムを掴め。ゲージが回復したら一気に華麗なコンボを叩き込むんだ！",
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_047_JOE_VOW": {
+      "zh_CN": "交给我吧蓝队长！我一定把希尔维娅从 Six Majin 手里救回来！",
+      "en_US": "Count on me, Captain Blue! I will rescue Silvia from the Six Majin myself!",
+      "ja_JP": "任せてくれキャプテン・ブルー！シルヴィアは必ずSix Majinから取り戻す！",
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_048_BLUE_DEPART": {
+      "zh_CN": "沿着片场大道直行就能看到蓝色城堡，祝你好运，红侠乔！",
+      "en_US": "Follow the studio boulevard straight toward Blue Castle. Good luck, Viewtiful Joe!",
+      "ja_JP": "スタジオ大通りを真っ直ぐ進めばブルーキャッスルだ。健闘を祈るぞ、ジョー！",
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_049_STREET_SIGN": {
+      "zh_CN": "片场路标：前方通往一号摄影棚、特技街区与蓝色城堡外墙。",
+      "en_US": "Studio Signpost: Ahead to Soundstage 1, Stunt District, and Blue Castle Gate.",
+      "ja_JP": "スタジオ案内板：第1ステージ・スタント街・ブルーキャッスル正門方面。",
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_050_BIANCO_AMBUSH": {
+      "zh_CN": "一群 Jadow 杂兵从道具箱后跃出，拦住了红侠乔的去路！",
+      "en_US": "A squad of Jadow henchmen leaps from behind prop crates to block Joe's path!",
+      "ja_JP": "ジャドーの手下たちが小道具箱の陰から飛び出し、ジョーの行く手を塞いだ！",
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_051_DODGE_TIP": {
+      "zh_CN": "战斗要领：看准敌人头顶的骷髅标志，向上或向下闪避即可令其眩晕。",
+      "en_US": "Combat Tip: Watch the skull icon above foes and dodge up or down to dizzy them.",
+      "ja_JP": "戦闘のコツ：敵の頭上のドクロ表示を見切り、上下回避で気絶させよう。",
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_052_SLOW_PUNCH_TIP": {
+      "zh_CN": "慢动作强化：在慢动作期间出拳威力大幅提升，还能反弹飞来的导弹。",
+      "en_US": "Slow Power: Punches hit much harder in Slow and can bat incoming missiles back.",
+      "ja_JP": "スロー強化：スロー中のパンチは威力が跳ね上がり、ミサイルも弾き返せる。",
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_053_ZOOM_IN_TIP": {
+      "zh_CN": "特写镜头：按下 Z 键拉近镜头，令红侠乔摆出华丽特写并施展强力连击。",
+      "en_US": "Zoom In: Press Z to pull the camera tight for flashy poses and heavy strikes.",
+      "ja_JP": "ズームイン：Zボタンでカメラを寄せ、ド派手な決めポーズと強力連撃を放て。",
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_054_MACH_SPEED_TIP": {
+      "zh_CN": "极速连击：按住 R 键发动 Mach Speed，连续命中敌人可点燃炽热残影！",
+      "en_US": "Mach Speed: Hold R to strike at blazing speed and ignite fiery afterimages!",
+      "ja_JP": "マッハスピード：Rボタンで超高速移動し、連続ヒットで灼熱の残像を纏え！",
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_055_VPOINT_TUTORIAL": {
+      "zh_CN": "华丽度系统：将多名敌人卷入同一套 VFX 连段，可赢取倍增 V 点数！",
+      "en_US": "Style System: Chain multiple foes in one VFX combo to multiply your V-Points!",
+      "ja_JP": "華麗度システム：複数の敵を同じVFXコンボに巻き込むとVポイントが倍増する！",
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_056_FILM_PICKUP": {
+      "zh_CN": "拾取银幕胶片：VFX 能量已补满至 100 percent，继续保持攻势！",
+      "en_US": "Film Reel Collected: VFX gauge restored to 100 percent, keep the momentum!",
+      "ja_JP": "フィルム獲得：VFXゲージが 100 percent まで全回復した。攻勢を維持せよ！",
+      "palette": "VfxGold",
+      "scope": "SystemPrompt",
+      "page_tag": "04"
+    },
+    "W6_THTR_057_HAMBURGER_HEAL": {
+      "zh_CN": "拾取特制芝士汉堡！生命值已恢复，精神百倍！",
+      "en_US": "Deluxe Cheeseburger grabbed! Vitality restored and ready for more action!",
+      "ja_JP": "特製チーズバーガー獲得！体力が回復して元気百倍だ！",
+      "palette": "HeroRed",
+      "scope": "SystemPrompt",
+      "page_tag": "04"
+    },
+    "W6_THTR_058_HELI_APPEARS": {
+      "zh_CN": "轰鸣声自头顶逼近，一架 Jadow 武装直升机封锁了街区高架！",
+      "en_US": "Rotors roar overhead as a Jadow gunship locks down the studio overpass!",
+      "ja_JP": "頭上に轟音が迫り、ジャドーの武装ヘリが高架橋を封鎖した！",
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_059_JOE_TAUNT_HELI": {
+      "zh_CN": "连直升机都搬出来了？刚好用来试试慢动作重击的威力！",
+      "en_US": "Bringing a chopper to a fistfight? Perfect target to test my Slow punches!",
+      "ja_JP": "ヘリまで持ち出すとはな！スロー強打の試し撃ちにちょうどいいぜ！",
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_060_ROCKET_DEFLECT": {
+      "zh_CN": "抓准导弹掠过瞬间的慢动作节奏，一记重拳将其原路轰回！",
+      "en_US": "Catch the missile in Slow motion and slug it straight back at the sender!",
+      "ja_JP": "飛来するミサイルをスローで捉え、渾身のパンチで撃ち返せ！",
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_061_HELI_DOWN": {
+      "zh_CN": "漂亮！武装直升机冒着浓烟坠落，片场大道再度畅通无阻！",
+      "en_US": "Bullseye! The gunship spirals down in smoke and the studio boulevard clears!",
+      "ja_JP": "決まった！武装ヘリが黒煙を上げて墜落し、大通りの封鎖が解けた！",
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_062_DIRECTOR_MEGAPHONE": {
+      "zh_CN": "远处传来导演喇叭的回音：全场注意，下一场戏移师蓝色城堡！",
+      "en_US": "A megaphone echoes down the set: places everyone, next scene at Blue Castle!",
+      "ja_JP": "遠くからメガホンの声が響く：全員配置へ、次のシーンはブルーキャッスルだ！",
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_063_VWATCH_SHOP_OPEN": {
+      "zh_CN": "幕间休息：V-Watch 商店现已开放，可用 V 点数解锁新招式与道具。",
+      "en_US": "Intermission: The V-Watch Shop is open to spend V-Points on moves and gear.",
+      "ja_JP": "幕間休憩：Vウォッチショップが開店した。Vポイントで新技や装備を揃えよう。",
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_064_SWEET_MODE_HINT": {
+      "zh_CN": "复活版提示：在 Sweet Mode 下可更轻松地体验全套 VFX 特效连击。",
+      "en_US": "Revival Note: Sweet Mode offers a forgiving pace to enjoy every VFX combo.",
+      "ja_JP": "リバイバル案内：Sweet Modeでは気軽に多彩なVFXコンボを満喫できる。",
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_065_CASTLE_SILHOUETTE": {
+      "zh_CN": "乌云密布的夜空下，哥特风格的蓝色城堡高塔矗立在山崖尽头。",
+      "en_US": "Beneath storm clouds, the gothic spires of Blue Castle tower over the cliff.",
+      "ja_JP": "暗雲立ち込める夜空の下、ゴシック様式のブルーキャッスルが崖の上にそびえ立つ。",
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_066_DRAWBRIDGE_LOCKED": {
+      "zh_CN": "城堡吊桥已被铁链锁死，需要触发两侧的齿轮开关才能放下。",
+      "en_US": "The castle drawbridge is chained shut; activate both gear switches to lower it.",
+      "ja_JP": "城の跳ね橋は鎖で封鎖されている。左右の歯車スイッチを作動させよう。",
+      "palette": "AlertYellow",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_067_JOE_CASTLE_QUIP": {
+      "zh_CN": "阴森古堡配雷电特效，反派的审美还真是百年不变啊。",
+      "en_US": "A gloomy castle with thunderbolts? Villains really never update their style.",
+      "ja_JP": "不気味な古城に雷鳴の演出かよ、悪役のセンスはいつの時代も変わらないな。",
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_068_SILVIA_DISTANT": {
+      "zh_CN": "城堡顶层的彩绘玻璃窗后，隐约闪过希尔维娅呼救的身影！",
+      "en_US": "Behind the stained glass of the upper tower, Silvia waves desperately for help!",
+      "ja_JP": "城の最上階のステンドグラス越しに、助けを求めるシルヴィアの姿が一瞬見えた！",
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_069_JOE_SPRINT": {
+      "zh_CN": "等着我希尔维娅！不管里面藏着什么机关，我都会一路打穿！",
+      "en_US": "Hang tight, Silvia! No trap in this castle is going to slow me down!",
+      "ja_JP": "待ってろシルヴィア！どんな罠があろうと真っ正面からブチ抜いてやる！",
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_070_GARGOYLE_SWITCH": {
+      "zh_CN": "石像鬼机关：在慢动作下拉动吊环，可以让水滴重力加倍并压下踏板。",
+      "en_US": "Gargoyle Mechanism: Use Slow near water drops to weigh down the heavy switch.",
+      "ja_JP": "ガーゴイル仕掛け：スローで水滴を重くし、重量スイッチを押し下げよう。",
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_071_MACH_TORCH_PUZZLE": {
+      "zh_CN": "火焰机关：利用 Mach Speed 摩擦起火，一口气点燃走廊尽头的火盆。",
+      "en_US": "Flame Puzzle: Ignite your Mach Speed aura to light the hallway braziers at once.",
+      "ja_JP": "炎の仕掛け：マッハスピードの熱気で廊下の燭台を一気に点火しよう。",
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_072_FOYER_ENTRANCE": {
+      "zh_CN": "厚重的城堡正门轰然开启，迎面而来的是挂满画框的红毯大厅。",
+      "en_US": "The massive castle doors groan open onto a red-carpeted gallery of portraits.",
+      "ja_JP": "重厚な城門が轟音とともに開き、肖像画が並ぶ赤絨毯の大広間が現れた。",
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_073_CHANDELIER_TRAP": {
+      "zh_CN": "头顶水晶吊灯铁链松动！立刻侧身闪避或用慢动作看清落点！",
+      "en_US": "The crystal chandelier chain snaps! Dodge aside or use Slow to read the drop!",
+      "ja_JP": "頭上のシャンデリアの鎖が切れた！回避かスローで落下地点を見極めろ！",
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_074_PORTRAIT_CLUE": {
+      "zh_CN": "大厅肖像画描绘着昔日蓝队长与老搭档并肩作战的辉煌岁月。",
+      "en_US": "The grand portrait depicts Captain Blue fighting beside his old allies.",
+      "ja_JP": "大広間の肖像画には、かつてのキャプテン・ブルーの栄光の軌跡が描かれている。",
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_075_CHARLES_LAUGH": {
+      "zh_CN": "一阵尖锐而优雅的笑声回荡在大厅穹顶：欢迎光临，不速之客！",
+      "en_US": "A shrill, theatrical laugh echoes from the rafters: welcome, uninvited guest!",
+      "ja_JP": "天井の梁から甲高く気取った笑い声が響く：ようこそ、招かれざる客よ！",
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_076_CHARLES_INTRO": {
+      "zh_CN": "我乃 Six Majin 麾下优雅的暗夜伯爵——查尔斯三世！",
+      "en_US": "I am the refined dark count of the Six Majin, Charles III!",
+      "ja_JP": "我こそはSix Majinが誇る気高き闇の伯爵——チャールズ3世なり！",
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_077_JOE_VS_CHARLES": {
+      "zh_CN": "蝙蝠绅士？正好让你见识一下什么才叫真正的主角气场！",
+      "en_US": "A bat in a tuxedo? Let me show you what real leading-man star power looks like!",
+      "ja_JP": "タキシード姿のコウモリ野郎か？本物の主役の貫禄ってやつを見せてやるぜ！",
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_078_CASTLE_KEY_FOUND": {
+      "zh_CN": "已拾取蓝色城堡纹章钥匙，可用于开启二层钟楼铁门。",
+      "en_US": "Obtained Blue Castle Crest Key to unlock the second-floor clocktower gate.",
+      "ja_JP": "ブルーキャッスル紋章の鍵を入手した。2階の時計塔の扉が開けられる。",
+      "palette": "VfxGold",
+      "scope": "SystemPrompt",
+      "page_tag": "04"
+    },
+    "W6_THTR_079_CLOCKTOWER_GEAR": {
+      "zh_CN": "钟楼齿轮室：在慢动作状态下跳上飞速旋转的巨轮即可抵达上层。",
+      "en_US": "Clocktower Gears: Activate Slow to ride the fast-spinning cogwheels upward.",
+      "ja_JP": "時計塔の歯車室：高速回転する歯車をスローで緩め、上層へ飛び移ろう。",
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_080_PROLOGUE_SAVE_POINT": {
+      "zh_CN": "导演椅存档点：随时可以保存当前蓝色城堡序幕的冒险进度。",
+      "en_US": "Director's Chair Save Point: Save your Blue Castle prologue progress anytime.",
+      "ja_JP": "ディレクターズチェア：ブルーキャッスル序幕の進行状況をセーブできる。",
+      "palette": "SystemCyan",
+      "scope": "SystemPrompt",
+      "page_tag": "04"
+    },
+    "W6_THTR_081_ARCHIVE_REEL_01": {
+      "zh_CN": "角落里散落着被剪掉的废片胶卷，上面标着“未公开幕后花絮”。",
+      "en_US": "Trimmed film strips lie in the corner labeled Unreleased Behind-the-Scenes.",
+      "ja_JP": "部屋の隅に『未公開メイキング』と記されたカット済みフィルムが転がっている。",
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_082_ARCHIVE_REEL_02": {
+      "zh_CN": "放映笔记写着：每一帧光线都承载着观众对正义英雄的憧憬。",
+      "en_US": "A projection note reads: every frame of light carries the audience's dream.",
+      "ja_JP": "映写メモにはこう記されている：一コマの光すべてに観客の夢が宿る。",
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_083_SCRIPT_PAGE_01": {
+      "zh_CN": "泛黄的剧本扉页上，原本属于蓝队长的台词被红笔划掉重写了。",
+      "en_US": "On a yellowed script page, Captain Blue's lines have been crossed out in red.",
+      "ja_JP": "黄ばんだ台本の表紙で、キャプテン・ブルーの台詞が赤ペンで書き直されている。",
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_084_SCRIPT_PAGE_02": {
+      "zh_CN": "剧本批注：若想改写结局，就必须先夺取影院里的原始母带！",
+      "en_US": "Script margin note: to rewrite the ending, seize the original master print!",
+      "ja_JP": "台本の余白メモ：結末を書き換えるには劇場のオリジナル原版を奪う必要がある！",
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_085_BOOTH_RADIO_01": {
+      "zh_CN": "蓝队长通讯切入：乔，城堡内部的时空波动正在增强，务必小心。",
+      "en_US": "Captain Blue on comms: Joe, the reel distortion inside the castle is rising.",
+      "ja_JP": "キャプテン・ブルー通信：ジョー、城内の時空の歪みが強まっている。気をつけろ。",
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_086_BOOTH_RADIO_02": {
+      "zh_CN": "收到蓝队长！就算镜头晃得再厉害，我的连击节奏也不会乱！",
+      "en_US": "Copy that, Captain Blue! No camera shake is going to throw off my combo timing!",
+      "ja_JP": "了解だキャプテン・ブルー！どれだけ画面が揺れても俺のコンボは止まらないぜ！",
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_087_SLIDING_UNLOCK_TIP": {
+      "zh_CN": "推荐招式：滑铲能快速钻过低矮门缝，并扫倒持盾的杂兵。",
+      "en_US": "Move Tip: Sliding zips under low gates and sweeps shielded henchmen off balance.",
+      "ja_JP": "おすすめ技：スライディングは低い隙間を潜り抜け、盾持ちの敵の足も掬える。",
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_088_AIR_JOE_TIP": {
+      "zh_CN": "推荐招式：空中连击（Air Joe）可在跃起后连续踢击悬浮目标。",
+      "en_US": "Move Tip: Air Joe chains rapid midair kicks against hovering targets.",
+      "ja_JP": "おすすめ技：エアジョーは空中で連続キックを繰り出し飛行型の敵を撃ち落とす。",
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_089_VOOMERANG_TIP": {
+      "zh_CN": "道具说明：回旋镖（Voomerang）可远程击中开关或打断敌方蓄力。",
+      "en_US": "Item Note: Voomerang strikes distant switches and interrupts enemy charge-ups.",
+      "ja_JP": "アイテム案内：ブーメランは遠くのスイッチ起動や敵の溜め攻撃妨害に有効だ。",
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_090_SHOCKING_PINK_TIP": {
+      "zh_CN": "道具说明：粉红冲击炸弹在慢动作下引爆可造成更大范围的连锁冲击。",
+      "en_US": "Item Note: Detonating Shocking Pink in Slow expands its blast radius dramatically.",
+      "ja_JP": "アイテム案内：ショッキングピンクはスロー中に起爆すると爆発範囲が広がる。",
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_091_UKEMI_TIP": {
+      "zh_CN": "防守技巧：受身能在被击飞落地瞬间迅速翻身反击，减少伤害损失。",
+      "en_US": "Defense Tip: Ukemi lets you recover instantly on impact to minimize damage.",
+      "ja_JP": "防御のコツ：ウケミを使えば吹き飛び着地の瞬間に体勢を立て直せる。",
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_092_TAKE2_TIP": {
+      "zh_CN": "幕间保障：购买 Take 2 后可在倒下时立刻重拍，无缝重返战场。",
+      "en_US": "Safety Net: Purchasing Take 2 lets you reshoot the scene immediately if KO'd.",
+      "ja_JP": "再挑戦保険：テイク2を購入しておけば倒れても即座に撮り直しが可能だ。",
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_093_LIFE_UP_TIP": {
+      "zh_CN": "能力强化：生命上限提升能为后续激战 Six Majin 备足容错空间。",
+      "en_US": "Stat Boost: Life Up expands your heart gauge for fierce Six Majin showdowns.",
+      "ja_JP": "能力強化：ライフアップで体力上限を伸ばし、Six Majin戦に備えよう。",
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_094_VFX_TURBO_TIP": {
+      "zh_CN": "能力强化：VFX 涡轮充能器可将能量恢复速率提升至 150 percent。",
+      "en_US": "Stat Boost: VFX Turbo Charger boosts gauge recharge speed up to 150 percent.",
+      "ja_JP": "能力強化：VFXターボチャージャーでゲージ回復速度が 150 percent に上昇する。",
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_095_RAINBOW_V_GOAL": {
+      "zh_CN": "终极评价：时间、华丽度与无伤三项全拿 V 即可荣膺 Rainbow-V！",
+      "en_US": "Top Rank: Earn V ratings in Time, V-Points, and Defense for Rainbow-V!",
+      "ja_JP": "最高評価：タイム・Vポイント・ディフェンス全てでVを取りレインボーVを目指せ！",
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_096_PROLOGUE_STAGE_CLEAR": {
+      "zh_CN": "蓝色城堡外廊突破成功！前方高塔正传来震耳欲聋的拍板声！",
+      "en_US": "Blue Castle outer hall cleared! A thunderous clapperboard echoes from the tower!",
+      "ja_JP": "ブルーキャッスル外廊を突破！前方の尖塔からカチンコの音が響き渡る！",
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_097_TOWER_STAIRS": {
+      "zh_CN": "螺旋石梯盘旋向上，墙壁上的放映窗不断闪过往日电影片段。",
+      "en_US": "Spiral stone stairs climb past projector slits flashing scenes from classic films.",
+      "ja_JP": "螺旋階段の壁に開いた映写窓から、往年の名作フィルムの映像が次々と映し出される。",
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_098_SILVIA_CALL": {
+      "zh_CN": "乔！我听见你的脚步声了！小心上面那个自称伯爵的家伙！",
+      "en_US": "Joe! I can hear your footsteps! Watch out for that self-proclaimed count up here!",
+      "ja_JP": "ジョー！足音が聞こえるわ！上にいる自称伯爵の男に気をつけて！",
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_099_JOE_REPLY": {
+      "zh_CN": "别怕希尔维娅！主角总是在最关键的镜头里准时登场的！",
+      "en_US": "Do not worry, Silvia! The hero always hits his cue right at the climax!",
+      "ja_JP": "心配するなシルヴィア！ヒーローはいつだって一番熱いカットで駆けつけるのさ！",
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_100_ROOFTOP_STAGE": {
+      "zh_CN": "推开天台铁门，皎洁的漫画满月正悬在蓝色城堡钟楼正上方。",
+      "en_US": "Beyond the rooftop gate, a comic-book full moon hangs over the castle belfry.",
+      "ja_JP": "屋上の鉄扉を開けると、ブルーキャッスル時計塔の真上に巨大な満月が輝いていた。",
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_101_CHARLES_CHALLENGE": {
+      "zh_CN": "查尔斯三世展开漆黑披风：能在我的追光灯下撑过三幕再说大话吧！",
+      "en_US": "Charles III flares his dark cape: survive three acts under my spotlight first!",
+      "ja_JP": "チャールズ3世が漆黒のマントを翻す：我がスポットライトの下で3幕耐えてみせよ！",
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_102_JOE_COUNTER_POSE": {
+      "zh_CN": "追光灯？太好了，我就喜欢站在全片最耀眼的 C 位！",
+      "en_US": "A spotlight? Perfect, I do my best work right in center frame!",
+      "ja_JP": "スポットライトだと？最高じゃないか、主役はいつだって中央で輝くもんだぜ！",
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_103_SPOTLIGHT_GIMMICK": {
+      "zh_CN": "首领提示：查尔斯三世俯冲瞬间发动慢动作，可将其直接震落地面。",
+      "en_US": "Boss Tip: Trigger Slow as Charles III dives to knock him straight to the floor.",
+      "ja_JP": "ボス攻略：チャールズ3世の急降下に合わせてスローを使えば地上へ叩き落とせる。",
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_104_STALACTITE_WARN": {
+      "zh_CN": "注意上方落石！在慢动作下踢飞落石还能对查尔斯三世造成额外伤害。",
+      "en_US": "Watch for falling debris! Kick stones back in Slow for bonus damage on Charles III.",
+      "ja_JP": "落石注意！スロー中に岩を蹴り返せばチャールズ3世に大ダメージを与えられる。",
+      "palette": "AlertYellow",
+      "scope": "SystemPrompt",
+      "page_tag": "04"
+    },
+    "W6_THTR_105_CHARLES_RETREAT": {
+      "zh_CN": "可恶的红衣小子！记住，Six Majin 的真正王牌还在城堡深处等着你！",
+      "en_US": "Curse you, red upstart! The Six Majin's true aces await deeper in the castle!",
+      "ja_JP": "おのれ赤い小僧め！覚えておけ、Six Majinの真の切り札は城の奥で待っているぞ！",
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_106_SHADOW_OF_MAJIN": {
+      "zh_CN": "远处雷云翻涌，浩克·戴维森与格兰·布鲁斯的剪影在电光中一闪而逝。",
+      "en_US": "In distant thunderclouds, silhouettes of Hulk Davidson and Gran Bruce flash by.",
+      "ja_JP": "遠雷の雲間にハルク・デビッドソンとグラン・ブルースの影が一瞬だけ浮かび上がった。",
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_107_BLUE_FINAL_NOTE": {
+      "zh_CN": "干得漂亮，红侠乔！这只是蓝色城堡序幕的第一卷胶片而已。",
+      "en_US": "Nicely done, Viewtiful Joe! And that was only the first reel of Blue Castle.",
+      "ja_JP": "見事だビューティフル ジョー！だがこれはブルーキャッスル序幕の1巻目に過ぎない。",
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_108_JOE_THUMBS_UP": {
+      "zh_CN": "不管后面还有几卷胶片，我都一口气演到全场起立鼓掌！",
+      "en_US": "No matter how many reels remain, I am playing this to a standing ovation!",
+      "ja_JP": "あと何巻フィルムが残っていようと、スタンディングオベーションまで突っ走るぜ！",
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_109_CREDITS_TEASER": {
+      "zh_CN": "下集预告：烈火战车轰鸣逼近，红侠乔即将迎战 Six Majin 猛将！",
+      "en_US": "Next Episode Preview: Engines roar as Viewtiful Joe faces the Six Majin vanguard!",
+      "ja_JP": "次回予告：轟音とともに迫る強敵！ビューティフル ジョー対Six Majinの激闘が始まる！",
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    },
+    "W6_THTR_110_PROLOGUE_RESULT_HDR": {
+      "zh_CN": "序幕结算：电影世界大戏院至蓝色城堡前厅评分统计",
+      "en_US": "Prologue Results: Movieland Cinema to Blue Castle Foyer Scoreboard",
+      "ja_JP": "序幕リザルト：ムービーランド劇場〜ブルーキャッスル前庭スコア集計",
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_111_CONTINUE_TO_ACT2": {
+      "zh_CN": "按确认键进入下一幕，或前往 V-Watch 商店整备你的特技装备。",
+      "en_US": "Press Confirm for the next act, or visit the V-Watch Shop to upgrade your kit.",
+      "ja_JP": "決定ボタンで次の幕へ進むか、Vウォッチショップで装備を整えよう。",
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04"
+    },
+    "W6_THTR_112_THEATER_CURTAIN_TAG": {
+      "zh_CN": "好戏才刚刚开场——红侠乔的银幕传奇，永不落幕！",
+      "en_US": "The show has only just begun: Viewtiful Joe's silver-screen legend rolls on!",
+      "ja_JP": "ショーはまだ始まったばかり——ビューティフル ジョーの銀幕伝説は終わらない！",
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04"
+    }
+  }
+}

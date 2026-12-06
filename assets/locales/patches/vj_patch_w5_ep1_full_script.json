@@ -1,0 +1,904 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w5_ep1_full_script_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 112,
+  "entries": {
+    "W5_EP1S_TITLE_CARD": {
+      "zh_CN": "第一集：乔，就是英雄！",
+      "en_US": "Episode 1: Joe, the Hero!",
+      "ja_JP": "エピソード1：ジョー・ザ・ヒーロー！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_THEATER_NARR_01": {
+      "zh_CN": "周五傍晚的老电影院里，银幕正重映蓝队长的经典特摄片。",
+      "en_US": "On a Friday evening, the old theater screens a classic Captain Blue film.",
+      "ja_JP": "金曜の夕方、古い映画館ではキャプテン・ブルーの名作が上映されていた。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_THEATER_JOE_01": {
+      "zh_CN": "看哪，希尔维娅！蓝队长这一记飞踢简直太帅了！",
+      "en_US": "Look at that, Silvia! Captain Blue's flying kick is pure magic!",
+      "ja_JP": "見ろよシルヴィア！キャプテン・ブルーの飛び蹴り、最高にクールだろ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_THEATER_SILVIA_01": {
+      "zh_CN": "乔，你已经把这部老电影背得滚瓜烂熟了，今天可是约会呀。",
+      "en_US": "Joe, you already memorized every line. This is supposed to be our date.",
+      "ja_JP": "ジョー、その映画もうセリフまで覚えてるでしょ？今日はデートなのよ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_THEATER_JOE_02": {
+      "zh_CN": "别急嘛，接下来就是蓝队长迎战神秘黑影的高潮戏份！",
+      "en_US": "Hold on, the climax where Captain Blue faces the shadow giant is next!",
+      "ja_JP": "待ってくれよ、これからキャプテン・ブルーが謎の巨人と戦う名場面なんだ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_THEATER_SCREEN_01": {
+      "zh_CN": "银幕上的蓝队长突然陷入苦战，被漆黑魔神一掌击退。",
+      "en_US": "On screen, Captain Blue staggers as a dark colossus strikes him down.",
+      "ja_JP": "スクリーンの中のキャプテン・ブルーが黒い巨人に弾き飛ばされた。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_THEATER_JOE_03": {
+      "zh_CN": "不对劲！原版胶片里蓝队长明明赢了，怎么剧情变了？",
+      "en_US": "Wait a second! Captain Blue won in the original cut! Why did it change?",
+      "ja_JP": "おかしいぞ！元の映画じゃブルーが勝ったはずなのに、展開が違う！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_THEATER_SILVIA_02": {
+      "zh_CN": "乔，快看银幕！那只巨大的手臂正在往观众席伸出来！",
+      "en_US": "Joe, look at the screen! That giant arm is reaching into the seats!",
+      "ja_JP": "ジョー、スクリーンを見て！巨大な腕が客席に伸びてくるわ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_THEATER_ABDUCT_01": {
+      "zh_CN": "刺眼的光束笼罩影院，黑影巨手一把抓走了希尔维娅！",
+      "en_US": "A blinding projector beam floods the hall as the giant hand grabs Silvia!",
+      "ja_JP": "眩い映写機の光が場内を包み、巨大な手がシルヴィアをさらっていく！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_THEATER_SILVIA_03": {
+      "zh_CN": "救命啊，乔！放开我！",
+      "en_US": "Help me, Joe! Let me go!",
+      "ja_JP": "助けて、ジョー！離して！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_THEATER_JOE_04": {
+      "zh_CN": "希尔维娅！休想把她带走，我也跟进去！",
+      "en_US": "Silvia! You are not taking her anywhere! I am coming right after you!",
+      "ja_JP": "シルヴィア！連れて行かせるか、俺も飛び込んでやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_THEATER_PROJ_01": {
+      "zh_CN": "放映机发出轰鸣，乔沿着光柱纵身跃入了电影胶片的世界。",
+      "en_US": "The projector roars as Joe leaps straight through the beam into Movieland.",
+      "ja_JP": "映写機が轟音を立て、ジョーは光の柱を駆け抜けて映画の世界へ飛び込んだ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_MLAND_ARRIVE_01": {
+      "zh_CN": "欢迎来到电影世界！这里的天空与街道都流淌着赛璐璐色彩。",
+      "en_US": "Welcome to Movieland, where every street glows with bold comic ink.",
+      "ja_JP": "ようこそムービーランドへ。空も街並みも鮮やかなフィルムの彩りに満ちている。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_MLAND_JOE_01": {
+      "zh_CN": "好痛……这里是刚才电影里的片场街道吗？希尔维娅在哪儿？",
+      "en_US": "Ouch... Is this the city set from the movie? Where is Silvia?",
+      "ja_JP": "いてて……ここがさっきの映画の街か？シルヴィアはどこだ？",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_MLAND_BLUE_01": {
+      "zh_CN": "年轻人，你很有胆量，竟然敢赤手空拳闯进 Jadow 的地盘。",
+      "en_US": "You have guts, kid, jumping bare-handed right into Jadow territory.",
+      "ja_JP": "大した度胸だ若者よ。素手でジャドーの縄張りに飛び込むとはな。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_MLAND_JOE_02": {
+      "zh_CN": "你是……真正的蓝队长！救救希尔维娅吧，她被巨手抓走了！",
+      "en_US": "You are the real Captain Blue! Please save Silvia, she was taken!",
+      "ja_JP": "あんたは……本物のキャプテン・ブルー！シルヴィアを助けてくれ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_MLAND_BLUE_02": {
+      "zh_CN": "我的力量已暂时耗尽，现在只能把这份英雄托付给你了。",
+      "en_US": "My own strength is spent for now. I must entrust this hero mantle to you.",
+      "ja_JP": "今の私には戦う力が残っていない。この使命を君に託そう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_MLAND_VWATCH_01": {
+      "zh_CN": "接住这枚 V-Watch！喊出那句帅气的变身口号吧！",
+      "en_US": "Take this V-Watch! Shout out the coolest transformation line you know!",
+      "ja_JP": "このVウォッチを受け取れ！とびきりイカした変身の掛け声を叫ぶんだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_MLAND_HENSHIN": {
+      "zh_CN": "Henshin-a-Go-Go, Baby！",
+      "en_US": "Henshin-a-Go-Go, Baby!",
+      "ja_JP": "ヘンシン・ア・ゴー・ゴー、ベイビー！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_MLAND_TRANSFORM_01": {
+      "zh_CN": "红白战衣在聚光灯下瞬间成形，红侠乔就此诞生！",
+      "en_US": "Crimson armor flashes beneath the spotlight as Viewtiful Joe takes the stage!",
+      "ja_JP": "スポットライトの下で紅白のスーツが輝き、ビューティフル ジョーが誕生した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_MLAND_JOE_03": {
+      "zh_CN": "哇哦！这身披风和头盔太炫了，浑身充满了力量！",
+      "en_US": "Whoa! This cape and helmet feel incredible! I am bursting with power!",
+      "ja_JP": "うおお！このマントとヘルメット、最高にキマってるぜ！力がみなぎる！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_MLAND_BLUE_03": {
+      "zh_CN": "记住，真正的英雄不仅要打倒敌人，更要赢得全场喝彩。",
+      "en_US": "Remember, a true hero does not just win fights—he steals the show.",
+      "ja_JP": "忘れるな。真のヒーローは敵を倒すだけでなく、観客を魅了するものだ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_MOVE_01": {
+      "zh_CN": "蓝队长：先活动一下筋骨，尝试奔跑与二段跳跨越屋檐。",
+      "en_US": "Captain Blue: Warm up first! Practice running and double-jumping across rooftops.",
+      "ja_JP": "キャプテン・ブルー：まずは準備運動だ。ダッシュと二段ジャンプを試せ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_ATTACK_01": {
+      "zh_CN": "按 A 键施展疾风直拳，按 B 键施展上勾踢，自由衔接连段。",
+      "en_US": "Press A for swift punches and B for rising kicks to chain stylish combos.",
+      "ja_JP": "Aボタンでパンチ、Bボタンでキックだ。自由にコンボを繋げろ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_DODGE_01": {
+      "zh_CN": "留神敌人出手前的骷髅预警！上方攻击向下闪避，下方攻击向上闪避。",
+      "en_US": "Watch the skull warning! Tilt down to duck high blows and up to leap low ones.",
+      "ja_JP": "ドクロの予告を見逃すな！上段は下入力、下段は上入力で回避だ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_DODGE_02": {
+      "zh_CN": "完美闪避会让敌人露出晕眩破绽，趁机反击可赚取大量 V 点数！",
+      "en_US": "A clean dodge leaves foes dizzy and wide open for bonus V-Points!",
+      "ja_JP": "回避が決まれば敵は気絶する。反撃を叩き込んでVポイントを稼げ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_SLOW_01": {
+      "zh_CN": "按住 L 键发动慢动作！世界会随之放缓，每一拳都威力倍增。",
+      "en_US": "Hold L to trigger Slow! Time crawls while every punch hits twice as hard.",
+      "ja_JP": "Lボタンを押し続けてスロー発動！時が遅くなり、一撃の威力が跳ね上がる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_SLOW_02": {
+      "zh_CN": "在慢动作下，你甚至可以一拳把飞来的子弹与导弹原路打回去！",
+      "en_US": "In Slow, you can even punch incoming bullets and missiles straight back!",
+      "ja_JP": "スロー中なら、飛んでくる弾丸やミサイルすら殴り返すことができるぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_SLOW_03": {
+      "zh_CN": "试着在慢动作状态下击打头顶的螺旋桨开关，开启街区铁门。",
+      "en_US": "Use Slow while striking the propeller switch to open the street gate.",
+      "ja_JP": "スロー状態でプロペラスイッチを叩き、ゲートのロックを解除しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_MACH_01": {
+      "zh_CN": "按住 R 键发动 Mach Speed！化作炽热残影以超高速连击敌人。",
+      "en_US": "Hold R for Mach Speed! Blaze forward with flaming afterimages and rapid blows.",
+      "ja_JP": "Rボタンでマッハスピード！炎の残像を纏い、超高速連打を叩き込め！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_MACH_02": {
+      "zh_CN": "高速连击积累足够热度后，红侠乔全身将燃起火焰，直接引燃机关！",
+      "en_US": "Build enough speed to ignite in flames and light torches or fuse boxes!",
+      "ja_JP": "高速連打で炎を纏えば、松明や導火線にそのまま着火できるぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_MACH_03": {
+      "zh_CN": "在 Mach Speed 下击中敌人，残影会自动追击周围其他目标。",
+      "en_US": "Strikes during Mach Speed send fiery afterimages after nearby enemies.",
+      "ja_JP": "マッハスピード中の攻撃は、残像が周囲の敵へ自動で追撃してくれる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_ZOOM_01": {
+      "zh_CN": "按住 Z 键发动特写镜头！镜头拉近瞬间可震晕身边的杂兵。",
+      "en_US": "Hold Z for Zoom In! The dramatic close-up stuns nearby foes instantly.",
+      "ja_JP": "Zボタンでズームイン！迫力のクローズアップで周囲の敵を怯ませろ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_ZOOM_02": {
+      "zh_CN": "特写镜头下的攻击会变成华丽的回旋踢与重击，大幅提升评分。",
+      "en_US": "Attacks during Zoom In become flashy power moves that boost your grade.",
+      "ja_JP": "ズームイン中は技が派手な大技に変化し、評価も一気に高まるぞ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_COMBO_01": {
+      "zh_CN": "同时组合慢动作与特写镜头，可打出毁天灭地的电影终结技！",
+      "en_US": "Combine Slow and Zoom In together to unleash devastating cinema finishers!",
+      "ja_JP": "スローとズームインを重ねれば、圧倒的な威力の必殺フィニッシュが炸裂する！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_GAUGE_01": {
+      "zh_CN": "注意左上方的电影胶片能量槽，使用任何 VFX 能力都会持续消耗。",
+      "en_US": "Keep an eye on the film strip gauge. Every VFX power drains it over time.",
+      "ja_JP": "左上のフィルムゲージに注意しろ。VFX能力を使うと少しずつ消費される。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_GAUGE_02": {
+      "zh_CN": "松开 VFX 按键后胶片会自动回充，切忌贪刀导致能量过载。",
+      "en_US": "Release VFX buttons to recharge quickly and avoid dangerous Burnout.",
+      "ja_JP": "ボタンを離せばゲージは回復する。使い切ってバーンアウトするなよ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_BURNOUT_01": {
+      "zh_CN": "糟了！能量过载会强行解除变身，此时受到的伤害也会增加！",
+      "en_US": "Careful! Burnout strips your hero suit and makes hits hurt much more!",
+      "ja_JP": "まずい！バーンアウトすると変身が解け、受けるダメージも増えてしまう！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_HEART_01": {
+      "zh_CN": "拾取汉堡可恢复生命红心，收集紫色 V 胶片可扩充能量上限。",
+      "en_US": "Grab cheeseburgers to restore hearts and collect V-Films to grow your gauge.",
+      "ja_JP": "チーズバーガーで体力回復、Vフィルムを集めるとゲージ上限が伸びるぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_SCORE_01": {
+      "zh_CN": "每场战斗结束后会按时间、防御与 V 点数评定等级，目标直指 Rainbow-V！",
+      "en_US": "Each scene grades Time, Defense, and V-Points. Aim for Rainbow-V!",
+      "ja_JP": "シーン終了時にタイム・ディフェンス・Vポイントで評価される。目指せレインボーV！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_JOE_READY": {
+      "zh_CN": "明白了，蓝队长！慢动作、极速与特写，我全掌握了！",
+      "en_US": "Got it, Captain Blue! Slow, Mach Speed, and Zoom In—I am ready to roll!",
+      "ja_JP": "わかったぜキャプテン・ブルー！スローもマッハもズームも完璧だ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_BLUE_PRAISE": {
+      "zh_CN": "干得漂亮，乔！接下来去追查绑架希尔维娅的幕后黑手吧。",
+      "en_US": "Splendid work, Joe! Now track down whoever kidnapped Silvia.",
+      "ja_JP": "見事だジョー！さあ、シルヴィアをさらった黒幕を追いかけろ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_VFX_CLEAR": {
+      "zh_CN": "基础特摄训练全部完成，前方街道已解除封锁。",
+      "en_US": "Basic VFX training complete. The avenue ahead is now open.",
+      "ja_JP": "基本VFXトレーニング完了。前方の大通りが開放された。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_EP1S_TUT_KEY_HINT": {
+      "zh_CN": "击倒携带金钥匙的头目即可解锁通往屋顶的升降平台。",
+      "en_US": "Defeat the key-bearing guard to unlock the rooftop lift.",
+      "ja_JP": "鍵を持つ敵を倒せば、屋上へ続くリフトが起動するぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_SLOT_MACHINE": {
+      "zh_CN": "用慢动作看清老虎机滚轮图案，命中红心可掉落补给！",
+      "en_US": "Use Slow to read the slot reels and line up hearts for supplies!",
+      "ja_JP": "スローでスロットの絵柄を見極め、ハートを揃えて回復アイテムを出せ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_WALL_SWITCH": {
+      "zh_CN": "在 Mach Speed 下冲刺撞击红色按钮，可瞬间触发机关门。",
+      "en_US": "Sprint into the red switch with Mach Speed to trigger the shutter.",
+      "ja_JP": "マッハスピードで赤いスイッチに体当たりすればシャッターが開く。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_FAN_LIFT": {
+      "zh_CN": "使用慢动作降低巨型排风扇转速，即可顺着上升气流飞跃高台。",
+      "en_US": "Use Slow on the giant exhaust fan to ride the updraft to the ledge.",
+      "ja_JP": "スローで巨大ファンの回転を落とせば、上昇気流で高台へ飛び乗れる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_CAMERA_LOCK": {
+      "zh_CN": "当多名敌人包围时，先用特写震晕再接慢动作连击最安全。",
+      "en_US": "When surrounded, stun the crowd with Zoom In before chaining Slow hits.",
+      "ja_JP": "囲まれたらズームインで怯ませてからスロー連撃へ繋ぐのが安全だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_SHOP_PREVIEW": {
+      "zh_CN": "通关后别忘了逛逛 V-Watch 商店，用 V 点数解锁滑铲与回旋镖。",
+      "en_US": "After the episode, visit the V-Watch Shop for Sliding and Voomerang.",
+      "ja_JP": "クリア後はVウォッチショップでスライディングやブーメランを購入しよう。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_TUT_BIANKY_INFO": {
+      "zh_CN": "前方出现 Jadow 巡逻小队 Bianky，先观察他们的攻击高度。",
+      "en_US": "Jadow's Bianky patrol ahead! Watch their attack height before dodging.",
+      "ja_JP": "前方にジャドーの戦闘員ビアンキーが出現！攻撃の高さを見極めろ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_SIX_CALL_01": {
+      "zh_CN": "天际传来喷气轰鸣，蓝队长的专属战机 Six Machine 呼啸而至！",
+      "en_US": "Jet engines roar overhead as Captain Blue's Six Machine dives in!",
+      "ja_JP": "空からジェット音が響き、キャプテン・ブルーの愛機シックスマシーンが飛来した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_SIX_BLUE_01": {
+      "zh_CN": "乔，跳上 Six Machine！我来帮你突破街区防线！",
+      "en_US": "Hop aboard the Six Machine, Joe! We will punch straight through their line!",
+      "ja_JP": "ジョー、シックスマシーンに飛び乗れ！一気に敵の防衛線を突破するぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_SIX_JOE_01": {
+      "zh_CN": "哇，这就是梦寐以求的 Six Machine！全速前进吧！",
+      "en_US": "Whoa, the legendary Six Machine! Full throttle, baby!",
+      "ja_JP": "うわっ、憧れのシックスマシーンだぜ！全速前進で行こう！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_SIX_TURRET_01": {
+      "zh_CN": "前方出现敌方拦截炮台，用机载加农炮扫清障碍！",
+      "en_US": "Enemy flak turrets ahead! Clear the skyway with the nose cannons!",
+      "ja_JP": "前方に迎撃砲台が出現！機首キャノンで障害を一掃しろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_SIX_MISSILE_01": {
+      "zh_CN": "慢动作可精准拦截敌方导弹，顺势将其轰向重甲堡垒！",
+      "en_US": "Slow down incoming missiles and blast them straight into the bunker!",
+      "ja_JP": "スローでミサイルを捉え、装甲要塞へ叩き返せ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_SIX_BOOST_01": {
+      "zh_CN": "发动 Mach Speed 涡轮推进，冲破封锁线直达剧院高塔！",
+      "en_US": "Engage Mach Speed afterburners to smash through to the theater tower!",
+      "ja_JP": "マッハスピードのターボ推進で封鎖線を突き破れ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_SIX_LAND_01": {
+      "zh_CN": "Six Machine 帅气着陆，乔一个空翻稳稳落回片场大道。",
+      "en_US": "The Six Machine touches down as Joe flips cleanly onto the boulevard.",
+      "ja_JP": "シックスマシーンが華麗に着地し、ジョーは宙返りで大通りへ降り立った。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_ST_BIANKY_01": {
+      "zh_CN": "Bianky：站住！红衣服的家伙，这里禁止闲人闯入！",
+      "en_US": "Bianky: Freeze, red suit! No trespassers allowed on this set!",
+      "ja_JP": "ビアンキー：止まれ赤いヤツ！ここは関係者以外立ち入り禁止だ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_ST_JOE_01": {
+      "zh_CN": "闲人？听好了，我可是本片领衔主演——红侠乔！",
+      "en_US": "Trespasser? Listen up, I am the star of this flick—Viewtiful Joe!",
+      "ja_JP": "関係者以外だと？よく聞け、俺はこの映画の主役、ビューティフル ジョーだ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_ST_BIANKY_02": {
+      "zh_CN": "哼，大言不惭！兄弟们，一起上，给他点颜色瞧瞧！",
+      "en_US": "Big talk! Boys, surround him and teach him a lesson!",
+      "ja_JP": "生意気な！野郎ども、取り囲んで痛い目を見せてやれ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_ST_WAVE_01": {
+      "zh_CN": "第一波街道伏击开始！击倒所有 Bianky 解除红色电影胶片屏障。",
+      "en_US": "Street ambush wave one! Defeat all Bianky to lift the film barrier.",
+      "ja_JP": "大通りでの第1波襲撃！ビアンキーを全滅させてフィルム結界を解け。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_ST_CROMARTY_01": {
+      "zh_CN": "巨汉 Cromarty 登场！他的重拳无法轻易打断，先闪避再反击。",
+      "en_US": "Heavy brute Cromarty enters! Dodge his heavy swing before countering.",
+      "ja_JP": "巨漢クロマティが登場！剛腕は正面から受けず、回避して反撃しろ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_ST_JOKER_01": {
+      "zh_CN": "杂技兵 Joker 正在投掷炸弹，在慢动作下踢回炸弹可造成范围爆炸！",
+      "en_US": "Acrobat Joker is tossing bombs! Kick them back in Slow for a blast!",
+      "ja_JP": "ジョーカーが爆弾を投げてくるぞ！スローで蹴り返せば周囲ごと吹っ飛ぶ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_ST_HELI_01": {
+      "zh_CN": "武装直升机正在高空盘旋，用慢动作反弹机炮火力迫使其坠落！",
+      "en_US": "A gunship circles overhead! Deflect its shells in Slow to bring it down!",
+      "ja_JP": "武装ヘリが上空を旋回中！スローで弾を弾き返して撃墜しろ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_ST_HELI_02": {
+      "zh_CN": "直升机摇摇欲坠，趁它低空失衡时发动空中连击彻底击毁！",
+      "en_US": "The chopper is losing altitude! Finish it with aerial combos now!",
+      "ja_JP": "ヘリの高度が落ちた！今だ、空中コンボで一気にトドメを刺せ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_ST_HELI_CLEAR": {
+      "zh_CN": "轰隆！武装直升机化作一团漫画火焰，封锁大门应声开启。",
+      "en_US": "Boom! The gunship erupts in comic flames and the plaza gate opens.",
+      "ja_JP": "ドカーン！武装ヘリがコミック調の炎に包まれ、広場の門が開いた。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_ST_SILVIA_ECHO": {
+      "zh_CN": "远处塔楼顶上传来希尔维娅的呼喊，乔加快脚步冲向剧场入口。",
+      "en_US": "Silvia's voice echoes from the distant tower as Joe dashes toward the hall.",
+      "ja_JP": "遠くの塔からシルヴィアの声が響き、ジョーは劇場入口へ駆け出した。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_ST_JOE_02": {
+      "zh_CN": "坚持住，希尔维娅！不管是什么 Six Majin，我统统打飞！",
+      "en_US": "Hang in there, Silvia! Six Majin or whoever—I will knock them all out!",
+      "ja_JP": "待ってろシルヴィア！Six Majinでも何でも、俺がまとめて吹っ飛ばしてやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_ST_PROJ_BOOTH": {
+      "zh_CN": "片场放映室的铁门紧锁，需要高速旋转水阀才能恢复电力。",
+      "en_US": "The projection booth door is locked. Spin the valve fast to restore power.",
+      "ja_JP": "映写室の扉が閉まっている。バルブを高速で回して電力を復旧させろ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_ST_VALVE_OK": {
+      "zh_CN": "电力恢复！巨型银幕亮起，通往屋顶剧场的升降梯已启动。",
+      "en_US": "Power restored! The grand screen lights up and the rooftop lift activates.",
+      "ja_JP": "電力復旧！巨大スクリーンが点灯し、屋上劇場へのリフトが動き出した。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_ST_CHECKPOINT": {
+      "zh_CN": "已抵达中场检查点，生命与胶片状态已记录。",
+      "en_US": "Mid-episode checkpoint reached. Vitals and reel state recorded.",
+      "ja_JP": "中間チェックポイントに到達しました。状態を記録しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_EP1S_ST_TANK_01": {
+      "zh_CN": "重型电影道具坦克挡住去路，用特写重击轰碎它的装甲炮管！",
+      "en_US": "A prop battle tank blocks the alley! Shatter its cannon with Zoom blows!",
+      "ja_JP": "撮影用戦車が道を塞いでいる！ズームインの強打で装甲を砕け！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_ST_TANK_02": {
+      "zh_CN": "坦克装甲出现裂纹，继续追击炮塔核心！",
+      "en_US": "The tank armor is cracking! Keep hammering the turret core!",
+      "ja_JP": "戦車の装甲にヒビが入った！砲塔コアへ追撃を叩き込め！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_ST_TANK_CLEAR": {
+      "zh_CN": "道具坦克彻底报废，掉落了闪亮的 V 点数金币雨！",
+      "en_US": "The prop tank falls apart in a glittering shower of V-Points!",
+      "ja_JP": "戦車が派手に大破し、Vポイントのコインが降り注いだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_ST_SHADOW_HINT": {
+      "zh_CN": "屋顶剧场上方乌云密布，一群蝙蝠正盘旋在钟楼周围。",
+      "en_US": "Dark clouds gather over the rooftop theater as bats circle the belfry.",
+      "ja_JP": "屋上劇場の上空に暗雲が立ち込め、コウモリの群れが時計塔を舞う。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_ST_BLUE_WARN": {
+      "zh_CN": "蓝队长：小心，乔！前面镇守剧场的是 Six Majin 成员查尔斯三世！",
+      "en_US": "Captain Blue: Careful, Joe! Charles III of the Six Majin guards this roof!",
+      "ja_JP": "キャプテン・ブルー：気をつけろジョー！この先はSix Majinのチャールズ3世だ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_ST_JOE_03": {
+      "zh_CN": "查尔斯三世？管他几世，挡我救希尔维娅的都得吃我一拳！",
+      "en_US": "Charles the Third? First or third, nobody stands between me and Silvia!",
+      "ja_JP": "チャールズ3世？何世だろうと、シルヴィア救出の邪魔はさせないぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_ST_STAGE_CURTAIN": {
+      "zh_CN": "红丝绒幕布缓缓拉开，第一集高潮首领战即将开演！",
+      "en_US": "The crimson velvet curtain rises—the Episode 1 boss showdown begins!",
+      "ja_JP": "深紅の幕がゆっくりと上がり、エピソード1のボス戦がいよいよ開幕する！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_ST_SPOTLIGHT": {
+      "zh_CN": "聚光灯锁定屋顶中央，一道披着礼服的蝙蝠身影优雅降临。",
+      "en_US": "Spotlights converge center stage as a tuxedoed bat gentleman descends.",
+      "ja_JP": "スポットライトが中央を照らし、燕尾服のコウモリ紳士が優雅に舞い降りた。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_ST_CHARLES_ENTRY": {
+      "zh_CN": "查尔斯三世：喔呵呵，真是个不请自来的红衣小丑啊。",
+      "en_US": "Charles III: Oh-ho-ho, what an uninvited little clown in crimson.",
+      "ja_JP": "チャールズ3世：オホホ、招かれざる真っ赤な道化師の登場ですな。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_ST_JOE_REPLY": {
+      "zh_CN": "小丑？看清楚，这叫红侠乔的潮流战衣！把希尔维娅交出来！",
+      "en_US": "Clown? This is peak superhero style! Hand over Silvia right now!",
+      "ja_JP": "道化師だと？これはヒーローの正装だ！シルヴィアを返してもらうぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_ST_CHARLES_TAUNT": {
+      "zh_CN": "查尔斯三世：想见那位小姐？先接下我华丽的空中蝙蝠圆舞曲吧！",
+      "en_US": "Charles III: Want the lady back? First survive my grand aerial bat waltz!",
+      "ja_JP": "チャールズ3世：彼女に会いたければ、私の華麗な空中ワルツを生き延びてみせよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_BOSS_NAME": {
+      "zh_CN": "Six Majin 先锋：蝙蝠绅士 查尔斯三世",
+      "en_US": "Six Majin Vanguard: Charles III",
+      "ja_JP": "Six Majin先鋒：コウモリ紳士 チャールズ3世",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_BOSS_TIP_01": {
+      "zh_CN": "战术提示：查尔斯三世倒挂在天花板时，用跳踢配合慢动作将其击落。",
+      "en_US": "Tactic: While Charles III hangs upside down, strike him down with Slow.",
+      "ja_JP": "戦術ヒント：天井にぶら下がるチャールズ3世はスロー攻撃で叩き落とせ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_BOSS_TIP_02": {
+      "zh_CN": "战术提示：当他化作蝙蝠群高速俯冲时，提前看准骷髅标记闪避。",
+      "en_US": "Tactic: Watch the skull cue closely before his high-speed bat dive.",
+      "ja_JP": "戦術ヒント：コウモリの群れで急降下する際はドクロ予告に合わせて回避せよ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_BOSS_TIP_03": {
+      "zh_CN": "战术提示：用慢动作击碎落下的石笋，可反震正在蓄力的查尔斯三世。",
+      "en_US": "Tactic: Shatter falling stalactites in Slow to stagger Charles III.",
+      "ja_JP": "戦術ヒント：落下する鍾乳石をスローで砕けばチャールズ3世を怯ませられる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_BOSS_PHASE1_01": {
+      "zh_CN": "查尔斯三世：感受暗夜之翼的优雅吧！蝙蝠风暴！",
+      "en_US": "Charles III: Behold the grace of nocturnal wings! Bat Tempest!",
+      "ja_JP": "チャールズ3世：闇夜の翼の優雅さを味わえ！バットテンペスト！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_BOSS_PHASE1_02": {
+      "zh_CN": "红侠乔：花里胡哨的蝙蝠群，在我的慢动作里全成了慢镜头靶子！",
+      "en_US": "Viewtiful Joe: Fancy bats—too bad they are sitting ducks in my Slow!",
+      "ja_JP": "ビューティフル ジョー：派手なコウモリも、俺のスローじゃ止まって見えるぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_BOSS_STUN_01": {
+      "zh_CN": "查尔斯三世失衡坠地！现在是施展特写连击的最佳良机！",
+      "en_US": "Charles III crashes to the floor! Unleash Zoom In combos right now!",
+      "ja_JP": "チャールズ3世が地面に墜落！今こそズームイン連撃の絶好機だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_BOSS_PHASE2_01": {
+      "zh_CN": "查尔斯三世：可恶……你竟然弄皱了我的礼服！我要动真格了！",
+      "en_US": "Charles III: Preposterous! You wrinkled my tuxedo! Now I get serious!",
+      "ja_JP": "チャールズ3世：おのれ……私の燕尾服にしわを付けるとは！本気で行くぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_BOSS_PHASE2_02": {
+      "zh_CN": "剧场穹顶剧烈震动，查尔斯三世召唤出密集的尖锐钟乳石！",
+      "en_US": "The theater dome shakes as Charles III summons razor-sharp stalactites!",
+      "ja_JP": "劇場の天井が激しく揺れ、チャールズ3世が鋭い鍾乳石を降り注がせた！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_BOSS_PHASE2_03": {
+      "zh_CN": "红侠乔：小心头顶！看我用 Mach Speed 穿梭石阵！",
+      "en_US": "Viewtiful Joe: Watch out above! Time to weave through with Mach Speed!",
+      "ja_JP": "ビューティフル ジョー：頭上注意だ！マッハスピードで岩の雨をすり抜けるぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_BOSS_PHASE3_01": {
+      "zh_CN": "查尔斯三世血槽进入最后阶段，攻势变得愈发狂暴！",
+      "en_US": "Charles III enters his final health bar with furious dive attacks!",
+      "ja_JP": "チャールズ3世の体力は残りわずか！猛烈な急降下攻撃が襲い掛かる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_BOSS_CLASH_01": {
+      "zh_CN": "红侠乔：这一记特写慢动作重拳，就是你的谢幕演出！",
+      "en_US": "Viewtiful Joe: This Slow-Zoom haymaker is your final curtain call!",
+      "ja_JP": "ビューティフル ジョー：このスローズームの一撃が、お前のカーテンコールだ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_BOSS_DEFEAT_01": {
+      "zh_CN": "查尔斯三世：不可能……我堂堂 Six Majin 竟然败给了一个影迷！",
+      "en_US": "Charles III: Impossible! A member of the Six Majin bested by a movie fan!",
+      "ja_JP": "チャールズ3世：馬鹿な……Six Majinたる私がただの映画ファンに敗れるとは！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_BOSS_DEFEAT_02": {
+      "zh_CN": "蝙蝠绅士在漫天彩带与烟火中飞出屋顶，消失在夜空尽头。",
+      "en_US": "The bat gentleman blasts off into the night sky amid comic fireworks.",
+      "ja_JP": "コウモリ紳士は花火と共に夜空の彼方へ吹き飛んでいった。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_CLEAR_BANNER": {
+      "zh_CN": "第一集通关！精彩绝伦的银幕首秀！",
+      "en_US": "Episode 1 Clear! What a Viewtiful silver-screen debut!",
+      "ja_JP": "エピソード1クリア！最高にビューティフルな銀幕デビューだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_CLEAR_JOE_01": {
+      "zh_CN": "耶！VIEWTIFUL! 这才叫真正的动作大片主角！",
+      "en_US": "Yeah! VIEWTIFUL! Now that is how an action star steals the show!",
+      "ja_JP": "イェーイ！VIEWTIFUL! これぞ本物のアクションスターってやつだぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_CLEAR_BLUE_01": {
+      "zh_CN": "蓝队长：出色的首战，乔！但 Six Majin 还有五位强敌在前方等着你。",
+      "en_US": "Captain Blue: Fine opening bout, Joe! Five more Six Majin still await ahead.",
+      "ja_JP": "キャプテン・ブルー：見事な初戦だジョー！だがSix Majinはあと五人残っている。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_CLEAR_BLUE_02": {
+      "zh_CN": "希尔维娅被押送往市中心深处了，先整备招式再继续追击吧。",
+      "en_US": "Silvia was moved deeper downtown. Upgrade your moves before pursuing.",
+      "ja_JP": "シルヴィアは街の奥へ連れ去られた。技を強化してから追撃しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_CLEAR_SHOP_01": {
+      "zh_CN": "V-Watch 商店现已开张，可用本集赚取的 V 点数强化红侠乔。",
+      "en_US": "The V-Watch Shop is now open! Spend your V-Points to power up Joe.",
+      "ja_JP": "Vウォッチショップが開店！集めたVポイントでジョーを強化しよう。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP1S_CLEAR_RANK_TIME": {
+      "zh_CN": "本集通关时间评级",
+      "en_US": "Episode Clear Time Rank",
+      "ja_JP": "エピソードクリア タイム評価",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP1S_CLEAR_RANK_DEF": {
+      "zh_CN": "本集无伤防御评级",
+      "en_US": "Episode Defense Rank",
+      "ja_JP": "エピソードクリア ディフェンス評価",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP1S_CLEAR_RANK_VPTS": {
+      "zh_CN": "本集 V 点数总评",
+      "en_US": "Episode V-Points Rank",
+      "ja_JP": "エピソードクリア Vポイント評価",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP1S_CLEAR_RAINBOW": {
+      "zh_CN": "恭喜达成全项 V 级——获得最高荣誉 Rainbow-V！",
+      "en_US": "Triple-V achieved! You earned the supreme Rainbow-V Award!",
+      "ja_JP": "全項目Vランク達成！最高栄誉レインボーVを獲得しました！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_CLEAR_NEXT_EP": {
+      "zh_CN": "下集预告：烈火轰鸣的市中心，浩克·戴维森正虎视眈眈！",
+      "en_US": "Next Episode: Downtown burns as Hulk Davidson waits in ambush!",
+      "ja_JP": "次回予告：炎渦巻くダウンタウンでハルク・デビッドソンが待ち受ける！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_CLEAR_SAVE_PROMPT": {
+      "zh_CN": "是否立即将第一集通关成绩写入记忆卡？",
+      "en_US": "Save your Episode 1 clear record to the Memory Card now?",
+      "ja_JP": "エピソード1のクリア記録を今すぐメモリーカードへ保存しますか？",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_EP1S_RECAP_01": {
+      "zh_CN": "剧情回顾：乔为救希尔维娅跃入银幕，获蓝队长授予 V-Watch。",
+      "en_US": "Recap: Joe leaped into Movieland for Silvia and earned the V-Watch.",
+      "ja_JP": "あらすじ：シルヴィアを追い銀幕へ飛び込んだジョーはVウォッチを託された。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_RECAP_02": {
+      "zh_CN": "剧情回顾：掌握慢动作与 Mach Speed 后，红侠乔击退查尔斯三世。",
+      "en_US": "Recap: Mastering Slow and Mach Speed, Viewtiful Joe defeated Charles III.",
+      "ja_JP": "あらすじ：スローとマッハスピードを習得し、チャールズ3世を撃破した。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_EXTRA_QUOTE_01": {
+      "zh_CN": "影院海报标语：当英雄戴上护目镜，整座城市都将为之慢放。",
+      "en_US": "Theater Poster: When the hero lowers his visor, the whole city slows down.",
+      "ja_JP": "劇場ポスター：ヒーローがバイザーを下ろす時、街すべての時が遅くなる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_EXTRA_QUOTE_02": {
+      "zh_CN": "红侠乔名言：绝境算什么？按下慢动作，每一秒都是翻盘镜头！",
+      "en_US": "Joe's Quote: Cornered? Hit Slow and turn every second into a comeback!",
+      "ja_JP": "ジョーの名言：ピンチが何だ！スローを決めれば毎秒が逆転シーンさ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP1S_EXTRA_END_CARD": {
+      "zh_CN": "第一集完——精彩好戏，下集继续！",
+      "en_US": "End of Episode 1 — Stay tuned for the next feature!",
+      "ja_JP": "エピソード1完——次回の熱演をお楽しみに！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

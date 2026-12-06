@@ -1,0 +1,903 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_patch_w6_21_region_iso_msgs",
+  "game_id": "GVFJ08",
+  "entries": {
+    "W6_REGN_HEADER": {
+      "zh_CN": "光盘镜像探测与区域兼容性",
+      "en_US": "Disc Image Probe and Region Compatibility",
+      "ja_JP": "ディスクイメージ検査・リージョン互換",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_PROBE_START": {
+      "zh_CN": "正在只读探测光盘镜像头部与文件表结构……",
+      "en_US": "Probing disc image header and FST structure (read-only)...",
+      "ja_JP": "ディスクヘッダーとFST構造を読み取り専用で検査しています……",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_PROBE_OK_GVFJ08": {
+      "zh_CN": "探测成功：已识别红侠乔复活版（GVFJ08，日版 NTSC-J 60Hz）。",
+      "en_US": "Probe OK: Viewtiful Joe Revival (GVFJ08, JP NTSC-J 60Hz) verified.",
+      "ja_JP": "検査完了：ビューティフル ジョー リバイバル（GVFJ08・日本版60Hz）を確認。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_PROBE_OK_GVJE08": {
+      "zh_CN": "探测成功：已识别红侠乔美版（GVJE08，NTSC-U 60Hz）。",
+      "en_US": "Probe OK: Viewtiful Joe (GVJE08, US NTSC-U 60Hz) detected.",
+      "ja_JP": "検査完了：ビューティフル ジョー北米版（GVJE08・60Hz）を検出。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_PROBE_OK_GVJP08": {
+      "zh_CN": "探测成功：已识别红侠乔欧版（GVJP08，PAL 50Hz / 60Hz）。",
+      "en_US": "Probe OK: Viewtiful Joe (GVJP08, EU PAL 50Hz/60Hz) detected.",
+      "ja_JP": "検査完了：ビューティフル ジョー欧州版（GVJP08・PAL 50Hz/60Hz）を検出。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_FILE_MISSING": {
+      "zh_CN": "错误：指定的光盘镜像文件不存在，请重新选择路径。",
+      "en_US": "Error: specified disc image file does not exist; reselect the path.",
+      "ja_JP": "エラー：指定されたディスクイメージが見つかりません。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_OPEN_DENIED": {
+      "zh_CN": "错误：无法打开光盘镜像，请检查文件读取权限或占用状态。",
+      "en_US": "Error: cannot open disc image; check read permissions or file locks.",
+      "ja_JP": "エラー：イメージを開けません。権限または他アプリの使用状況を確認してください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_BAD_MAGIC": {
+      "zh_CN": "错误：未检测到标准 GameCube 光盘魔数（0xC2339F3D），文件格式无效。",
+      "en_US": "Error: missing GameCube disc magic (0xC2339F3D); invalid image format.",
+      "ja_JP": "エラー：ゲームキューブ固有マジック（0xC2339F3D）が見つかりません。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_TRUNCATED": {
+      "zh_CN": "错误：光盘镜像体积不完整，疑似被截断或备份损坏。",
+      "en_US": "Error: disc image is truncated or incomplete; re-dump from your disc.",
+      "ja_JP": "エラー：イメージサイズが不足しています。再ダンプを確認してください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_FST_CORRUPT": {
+      "zh_CN": "错误：光盘文件系统表（FST）偏移越界，无法索引游戏资源。",
+      "en_US": "Error: FST table offset out of bounds; cannot index stage assets.",
+      "ja_JP": "エラー：FSTオフセットが範囲外のためリソースを索引できません。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_FST_COUNT": {
+      "zh_CN": "警告：文件表条目数与标准 GVFJ08（319 项）不符，请确认镜像未遭修改。",
+      "en_US": "Warning: FST entry count differs from standard GVFJ08 (319 entries).",
+      "ja_JP": "警告：FST項目数が標準GVFJ08（319件）と一致しません。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_DOL_OFFSET": {
+      "zh_CN": "错误：主程序 DOL 偏移无效，无法校验可执行代码段。",
+      "en_US": "Error: main DOL offset is invalid; cannot verify executable sections.",
+      "ja_JP": "エラー：メインDOLオフセットが無効です。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_UNKNOWN_GAME": {
+      "zh_CN": "错误：该光盘并非红侠乔系列作品，已中止加载。",
+      "en_US": "Error: disc header does not match Viewtiful Joe; load aborted.",
+      "ja_JP": "エラー：ビューティフル ジョー以外のディスクのため読み込みを中止しました。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_RVZ_UNSUP": {
+      "zh_CN": "提示：检测到 RVZ 压缩镜像，请先转换为标准非压缩 ISO 或 GCM。",
+      "en_US": "Notice: RVZ compressed image detected; convert to uncompressed ISO or GCM.",
+      "ja_JP": "案内：RVZ圧縮形式は非対応です。非圧縮ISOまたはGCMへ変換してください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_NKIT_WARN": {
+      "zh_CN": "警告：检测到 NKit 裁剪镜像，数据偏移已重排，可能导致读盘异常。",
+      "en_US": "Warning: NKit scrubbed image detected; shifted offsets may break streaming.",
+      "ja_JP": "警告：NKit形式はオフセットが変化しており読み込み不具合の原因になります。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_CISO_UNSUP": {
+      "zh_CN": "提示：检测到 CISO 稀疏镜像，当前仅支持完整 1:1 非压缩 ISO/GCM。",
+      "en_US": "Notice: CISO sparse image detected; only full 1:1 uncompressed ISO/GCM is supported.",
+      "ja_JP": "案内：CISO形式は非対応です。完全な1:1非圧縮ISO/GCMをご用意ください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_ZIP_ARCHIVE": {
+      "zh_CN": "提示：您选择了 ZIP/7Z 压缩包，请先解压出内部 ISO/GCM 文件。",
+      "en_US": "Notice: archive selected; extract the ISO or GCM file before loading.",
+      "ja_JP": "案内：圧縮アーカイブが選択されました。内部のISO/GCMを展開してください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_WII_DISC": {
+      "zh_CN": "错误：检测到 Wii 光盘魔数，本移植版仅支持 GameCube 红侠乔光盘。",
+      "en_US": "Error: Wii disc magic detected; this port requires the GameCube Viewtiful Joe disc.",
+      "ja_JP": "エラー：Wiiディスクを検出しました。本移植版はGC版専用です。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_MULTI_DISC": {
+      "zh_CN": "错误：不支持多合一合集镜像，请提供独立红侠乔原版镜像。",
+      "en_US": "Error: multi-game compilation discs are unsupported; use a standalone disc image.",
+      "ja_JP": "エラー：複数タイトル収録イメージには対応していません。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_HASH_MISMATCH": {
+      "zh_CN": "警告：镜像 SHA-256 与已知零售版校验表不一致，可能包含第三方补丁。",
+      "en_US": "Warning: disc SHA-256 differs from retail reference; third-party mods may exist.",
+      "ja_JP": "警告：SHA-256が既知の製品版と一致しません。改変パッチの可能性があります。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_PROBE_HASH_OK": {
+      "zh_CN": "SHA-256 零售版完整度校验通过，所有资源包完好。",
+      "en_US": "Retail SHA-256 integrity check passed; all asset archives intact.",
+      "ja_JP": "製品版SHA-256検証に合格しました。全アセットが正常です。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_BGM_MISSING": {
+      "zh_CN": "错误：镜像内缺少 /bgm/stage00.bkr 音轨索引，音频流无法启动。",
+      "en_US": "Error: /bgm/stage00.bkr missing from FST; BGM streaming unavailable.",
+      "ja_JP": "エラー：/bgm/stage00.bkrが見つからないためBGM再生を開始できません。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_EFF_MISSING": {
+      "zh_CN": "错误：镜像内缺少核心消息文件 /core/st000mes.eff。",
+      "en_US": "Error: core message archive /core/st000mes.eff is missing from FST.",
+      "ja_JP": "エラー：必須ファイル /core/st000mes.eff が見つかりません。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_CARD_DAT": {
+      "zh_CN": "错误：镜像内缺少 /data/card.dat 记忆卡界面数据。",
+      "en_US": "Error: /data/card.dat memory card UI asset is missing.",
+      "ja_JP": "エラー：/data/card.dat が見つかりません。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_MOVIE_H4M": {
+      "zh_CN": "警告：部分 /movie/*.h4m 过场影片缺失，播放时将安全跳过。",
+      "en_US": "Warning: some /movie/*.h4m cutscenes are missing and will be skipped safely.",
+      "ja_JP": "警告：一部の /movie/*.h4m が不足しているため再生時に安全スキップします。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_IO_SECTOR": {
+      "zh_CN": "错误：读取光盘扇区时发生磁盘 I/O 异常，请检查存储介质。",
+      "en_US": "Error: disk I/O failure while reading disc sector; check your storage drive.",
+      "ja_JP": "エラー：セクター読み込み中にI/O障害が発生しました。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_PATH_EMPTY": {
+      "zh_CN": "尚未配置光盘镜像路径，请先在启动器中指定合法镜像。",
+      "en_US": "No disc image path configured; select your legal disc image in the launcher.",
+      "ja_JP": "ディスクイメージが未設定です。ランチャーから指定してください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_PATH_LONG": {
+      "zh_CN": "提示：镜像路径过长，建议将其移至较短的本地文件夹路径。",
+      "en_US": "Notice: disc image path is very long; move it to a shorter local folder.",
+      "ja_JP": "案内：パスが長すぎます。短いローカルフォルダへの移動を推奨します。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_NET_SHARE": {
+      "zh_CN": "警告：检测到从网络共享读取镜像，可能导致关卡流式加载卡顿。",
+      "en_US": "Warning: loading disc from a network share may cause streaming stutter.",
+      "ja_JP": "警告：ネットワーク共有からの読み込みはストリーム遅延の原因になります。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_PROBE_DISC_ID": {
+      "zh_CN": "光盘编号（Game ID）",
+      "en_US": "Disc Game ID",
+      "ja_JP": "ディスクゲームID",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_PROBE_MAKER_ID": {
+      "zh_CN": "发行商代码（Maker ID）",
+      "en_US": "Publisher Maker ID",
+      "ja_JP": "メーカーID",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_PROBE_REVISION": {
+      "zh_CN": "光盘修订版本（Revision）",
+      "en_US": "Disc Revision",
+      "ja_JP": "ディスクリビジョン",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_PROBE_TITLE_STR": {
+      "zh_CN": "光盘内部标题",
+      "en_US": "Internal Disc Title",
+      "ja_JP": "内部ディスクタイトル",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_PROBE_FST_COUNT": {
+      "zh_CN": "FST 文件索引总数",
+      "en_US": "FST Indexed File Count",
+      "ja_JP": "FST登録ファイル数",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_PROBE_DOL_SIZE": {
+      "zh_CN": "主程序 DOL 大小",
+      "en_US": "Main DOL Binary Size",
+      "ja_JP": "メインDOLサイズ",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_PROBE_AUDIO_BANKS": {
+      "zh_CN": "已索引 BKR/SBB 音轨数",
+      "en_US": "Indexed BKR/SBB Audio Banks",
+      "ja_JP": "索引済みBKR/SBBバンク数",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_PROBE_EFF_BANKS": {
+      "zh_CN": "已索引 EFF 文本/特效包数",
+      "en_US": "Indexed EFF Message/FX Banks",
+      "ja_JP": "索引済みEFFバンク数",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_PROBE_H4M_MOVIES": {
+      "zh_CN": "已索引 H4M 影片数",
+      "en_US": "Indexed H4M Movies",
+      "ja_JP": "索引済みH4Mムービー数",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_PROBE_READONLY_TAG": {
+      "zh_CN": "只读保护：本程序永不修改您的原始光盘镜像。",
+      "en_US": "Read-Only Guarantee: your original disc image is never modified.",
+      "ja_JP": "読み取り専用保証：元のディスクイメージは一切改変しません。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_PROBE_REVERIFY_BTN": {
+      "zh_CN": "重新执行光盘探测",
+      "en_US": "Re-Run Disc Probe",
+      "ja_JP": "ディスク検査を再実行",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_PROBE_COPY_HASH": {
+      "zh_CN": "复制镜像 SHA-256 指纹",
+      "en_US": "Copy Disc SHA-256 Fingerprint",
+      "ja_JP": "SHA-256ハッシュをコピー",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_PROBE_HASH_COPIED": {
+      "zh_CN": "SHA-256 指纹已复制至剪贴板。",
+      "en_US": "SHA-256 fingerprint copied to clipboard.",
+      "ja_JP": "SHA-256ハッシュをクリップボードへコピーしました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_PROBE_ZERO_ASSETS": {
+      "zh_CN": "合规声明：本移植版不含任何游戏版权数据，全部资产实时取自用户镜像。",
+      "en_US": "Compliance: zero copyrighted media bundled; all assets stream from your disc.",
+      "ja_JP": "規約準拠：著作権素材は一切同梱せず、すべてユーザーの正規イメージから読み込みます。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_REGN_PROBE_CACHE_WARM": {
+      "zh_CN": "FST 虚拟文件系统索引已常驻内存，读盘延迟降至最低。",
+      "en_US": "FST virtual index cached in RAM for near-instant disc seeks.",
+      "ja_JP": "FST仮想索引をメモリへ常駐させ、読み込み遅延を最小化しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_ERR_REV_MISMATCH": {
+      "zh_CN": "提示：检测到非 Rev 0 修订版，将启用动态符号偏移校验。",
+      "en_US": "Notice: non-Rev 0 disc revision detected; enabling dynamic symbol checks.",
+      "ja_JP": "案内：Rev 0以外の版を検出したため動的シンボル検証を有効化します。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_DISC_REMOVED": {
+      "zh_CN": "错误：运行期间光盘镜像所在驱动器已断开连接。",
+      "en_US": "Error: storage drive hosting the disc image was disconnected during play.",
+      "ja_JP": "エラー：プレイ中にディスクイメージの保存先ドライブが切断されました。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_ERR_RECONNECT_HINT": {
+      "zh_CN": "请重新连接驱动器后点击重试，或安全返回启动器。",
+      "en_US": "Reconnect the drive and click Retry, or return safely to the launcher.",
+      "ja_JP": "ドライブを再接続して再試行するか、ランチャーへ戻ってください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_PROBE_RETRY_BTN": {
+      "zh_CN": "重试读取镜像",
+      "en_US": "Retry Disc Read",
+      "ja_JP": "再読み込みを試行",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_PROBE_RETURN_BTN": {
+      "zh_CN": "返回静态启动器",
+      "en_US": "Return to Static Launcher",
+      "ja_JP": "静的ランチャーへ戻る",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_PROBE_DVD_STREAM_OK": {
+      "zh_CN": "DVD 异步流式调度与 ARAM 预取通道校验通过。",
+      "en_US": "DVD async stream scheduler and ARAM prefetch channel verified.",
+      "ja_JP": "DVD非同期ストリームとARAM先読みチャネルを確認しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_PROBE_SIZE_1459MB": {
+      "zh_CN": "镜像体积匹配标准 GameCube 1.35 GiB 光盘规格。",
+      "en_US": "Image size matches the standard 1.35 GiB GameCube optical disc layout.",
+      "ja_JP": "標準的なゲームキューブ用1.35 GiBディスク容量と一致しています。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_PROBE_FST_DAT_OK": {
+      "zh_CN": "基础数据文件（.dat）完整性校验通过。",
+      "en_US": "Core data archives (.dat) passed integrity verification.",
+      "ja_JP": "基本データファイル（.dat）の整合性検証に合格しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_PROBE_FST_BKR_OK": {
+      "zh_CN": "音轨银行（.bkr / .sbb）配对校验通过。",
+      "en_US": "Audio bank pairs (.bkr / .sbb) matched cleanly.",
+      "ja_JP": "オーディオバンク（.bkr / .sbb）のペア検証に合格しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_PROBE_FST_EFF_OK": {
+      "zh_CN": "关卡特效与对话包（.eff）校验通过。",
+      "en_US": "Stage FX and dialogue banks (.eff) verified cleanly.",
+      "ja_JP": "ステージ演出・メッセージ（.eff）の検証に合格しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_PROBE_FST_H4M_OK": {
+      "zh_CN": "过场影片（.h4m）流头校验通过。",
+      "en_US": "FMV cutscene headers (.h4m) verified cleanly.",
+      "ja_JP": "ムービーファイル（.h4m）のヘッダー検証に合格しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_PROBE_READY_LAUNCH": {
+      "zh_CN": "光盘探测全部通过，可以启动红侠乔！",
+      "en_US": "All disc probes passed—ready to launch Viewtiful Joe!",
+      "ja_JP": "すべてのディスク検査に合格しました。起動準備完了です！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_REGION_SECTION": {
+      "zh_CN": "区域版本与 50Hz / 60Hz 刷新率说明",
+      "en_US": "Region Editions and 50Hz/60Hz Refresh Guide",
+      "ja_JP": "リージョン版と50Hz・60Hz動作ガイド",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_JP_REVIVAL_BADGE": {
+      "zh_CN": "推荐版本：日版复活版 GVFJ08（支持 Sweet Mode）",
+      "en_US": "Recommended: JP Revival GVFJ08 (Includes Sweet Mode)",
+      "ja_JP": "推奨版：日本版リバイバル GVFJ08（Sweet Mode収録）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_JP_REVIVAL_DESC": {
+      "zh_CN": "GVFJ08 为本移植版原生锚定版本，完整支持逐行扫描、Sweet Mode 与三语覆盖层。",
+      "en_US": "GVFJ08 is the primary anchored release with full Progressive Scan, Sweet Mode, and trilingual overlays.",
+      "ja_JP": "GVFJ08は本移植版の基準版で、プログレッシブ・Sweet Mode・三言語字幕に完全対応します。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_REGN_US_NTSC_BADGE": {
+      "zh_CN": "美版 NTSC-U：GVJE08（60Hz）",
+      "en_US": "US NTSC-U Edition: GVJE08 (60Hz)",
+      "ja_JP": "北米版 NTSC-U：GVJE08（60Hz）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_US_NTSC_WARN": {
+      "zh_CN": "区域提示：美版 GVJE08 不含日版复活版专属 Sweet Mode，且部分符号偏移不同。",
+      "en_US": "Region Notice: US GVJE08 lacks JP Revival Sweet Mode and uses distinct symbol offsets.",
+      "ja_JP": "リージョン注意：北米版GVJE08はSweet Mode非搭載で、一部シンボル配置が異なります。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_US_NTSC_AUDIO": {
+      "zh_CN": "美版语音为英文配音，三语字幕覆盖层仍可按需切换简体中文或日语。",
+      "en_US": "US disc uses English voices; trilingual subtitle overlays remain selectable.",
+      "ja_JP": "北米版は英語音声ですが、字幕オーバーレイは三言語から選択できます。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_REGN_EU_PAL_BADGE": {
+      "zh_CN": "欧版 PAL：GVJP08（50Hz / 60Hz）",
+      "en_US": "EU PAL Edition: GVJP08 (50Hz / 60Hz)",
+      "ja_JP": "欧州版 PAL：GVJP08（50Hz・60Hz）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_EU_PAL_WARN": {
+      "zh_CN": "区域警告：检测到欧版 PAL 镜像（GVJP08），请优先启用 PAL60（60Hz）模式。",
+      "en_US": "Region Warning: EU PAL disc (GVJP08) detected; enable PAL60 (60Hz) mode for best timing.",
+      "ja_JP": "リージョン警告：欧州PAL版（GVJP08）を検出。快適な動作のためPAL60（60Hz）を推奨します。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_EU_PAL50_NOTICE": {
+      "zh_CN": "PAL 50Hz 模式帧率为 50 FPS，动作节奏与音频时长较 NTSC 60Hz 偏慢约 17 percent。",
+      "en_US": "PAL 50Hz runs at 50 FPS, roughly 17 percent slower than NTSC 60Hz gameplay timing.",
+      "ja_JP": "PAL 50Hzは50 FPS動作となり、NTSC 60Hzより約17パーセント遅くなります。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_REGN_EU_PAL60_OK": {
+      "zh_CN": "已激活 PAL60（60Hz）输出，战斗帧率与连击窗口已对齐原生 60 FPS。",
+      "en_US": "PAL60 (60Hz) active; combat pacing and combo windows now match native 60 FPS.",
+      "ja_JP": "PAL60（60Hz）を有効化し、戦闘テンポとコンボ受付を60 FPS基準へ揃えました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_EU_PAL_NO_PROG": {
+      "zh_CN": "提示：欧版 PAL 光盘原版不含 480p 逐行扫描开关，本移植版已由原生高清管线接管。",
+      "en_US": "Notice: retail EU PAL lacks 480p Progressive Scan; the native HD pipeline handles scaling cleanly.",
+      "ja_JP": "案内：欧州版は原版480p非対応ですが、本移植版のHD描画管線が自動で高解像度化します。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_REGN_HZ_LOCK_60": {
+      "zh_CN": "刷新率节拍：锁定 60Hz（NTSC 标准）",
+      "en_US": "Refresh Cadence: Locked 60Hz (NTSC Standard)",
+      "ja_JP": "リフレッシュ周期：60Hz固定（NTSC基準）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_HZ_LOCK_50": {
+      "zh_CN": "刷新率节拍：原生 50Hz（PAL50 兼容）",
+      "en_US": "Refresh Cadence: Native 50Hz (PAL50 Compat)",
+      "ja_JP": "リフレッシュ周期：50Hz（PAL50互換）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_HZ_FORCE_60_OPT": {
+      "zh_CN": "强制欧版以 60Hz PAL60 启动",
+      "en_US": "Force EU PAL Disc to 60Hz PAL60",
+      "ja_JP": "欧州版を60Hz PAL60で強制起動",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_HZ_FORCE_60_TIP": {
+      "zh_CN": "跳过开场 50Hz/60Hz 选择提示，直接以流畅 60 FPS 运行。",
+      "en_US": "Skips the boot 50Hz/60Hz prompt and boots straight into smooth 60 FPS.",
+      "ja_JP": "起動時の50Hz/60Hz選択を省略し、滑らかな60 FPSで直接起動します。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_HZ_DISPLAY_120": {
+      "zh_CN": "检测到 120Hz/144Hz 显示器，已启用精准 60Hz 整数步进防抖动。",
+      "en_US": "120Hz/144Hz monitor detected; exact 60Hz frame-pacing lock active.",
+      "ja_JP": "高リフレッシュモニターを検出し、正確な60Hzフレーム制御を有効化しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_HZ_DISPLAY_WARN": {
+      "zh_CN": "警告：当前显示器刷新率低于 59Hz，建议切换至 60Hz 以上以获得最佳手感。",
+      "en_US": "Warning: display refresh is below 59Hz; switch to 60Hz or higher for smooth combat.",
+      "ja_JP": "警告：ディスプレイが59Hz未満です。60Hz以上への変更を推奨します。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_PROG_SCAN_AUTO": {
+      "zh_CN": "自动确认 480p 逐行扫描开场提示",
+      "en_US": "Auto-Confirm 480p Progressive Scan Prompt",
+      "ja_JP": "起動時のプログレッシブ選択を自動確定",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_PROG_SCAN_TIP": {
+      "zh_CN": "自动响应日版 GVFJ08 开机逐行扫描弹窗，快速直达标题界面。",
+      "en_US": "Automatically confirms the JP GVFJ08 boot Progressive Scan prompt to reach the title faster.",
+      "ja_JP": "日本版GVFJ08起動時のプログレッシブ確認を自動応答し、タイトルへ素早く進みます。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_SAVE_REGION_JP": {
+      "zh_CN": "存档区域隔离：日版（GVFJ08）独立记忆卡槽",
+      "en_US": "Save Region Isolation: JP (GVFJ08) Card",
+      "ja_JP": "セーブ領域分離：日本版（GVFJ08）専用カード",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_SAVE_REGION_US": {
+      "zh_CN": "存档区域隔离：美版（GVJE08）独立记忆卡槽",
+      "en_US": "Save Region Isolation: US (GVJE08) Card",
+      "ja_JP": "セーブ領域分離：北米版（GVJE08）専用カード",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_SAVE_REGION_EU": {
+      "zh_CN": "存档区域隔离：欧版（GVJP08）独立记忆卡槽",
+      "en_US": "Save Region Isolation: EU (GVJP08) Card",
+      "ja_JP": "セーブ領域分離：欧州版（GVJP08）専用カード",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_SAVE_REGION_WARN": {
+      "zh_CN": "不同区域光盘的记忆卡编码互不通用，系统已自动按区域分卡存储。",
+      "en_US": "Memory card encodings differ across regions; cards are isolated automatically per region.",
+      "ja_JP": "リージョン間でメモリーカード形式が異なるため、自動で別カードへ分離保存します。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_TEXT_ENC_SJIS": {
+      "zh_CN": "文本引擎编码：日版 Shift-JIS 扫描线钩子已激活。",
+      "en_US": "Text Engine Encoding: JP Shift-JIS scanline hook active.",
+      "ja_JP": "テキスト文字コード：日本版Shift-JISフック有効。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_TEXT_ENC_LATIN": {
+      "zh_CN": "文本引擎编码：美版/欧版 Latin-1 扫描线钩子已激活。",
+      "en_US": "Text Engine Encoding: US/EU Latin-1 scanline hook active.",
+      "ja_JP": "テキスト文字コード：北米・欧州版Latin-1フック有効。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_SWEET_AVAIL_YES": {
+      "zh_CN": "Sweet Mode 状态：可用（GVFJ08 复活版专属）。",
+      "en_US": "Sweet Mode Status: Available (GVFJ08 Revival exclusive).",
+      "ja_JP": "Sweet Mode状態：利用可能（GVFJ08リバイバル専用）。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_SWEET_AVAIL_NO": {
+      "zh_CN": "Sweet Mode 状态：当前区域光盘不含此模式。",
+      "en_US": "Sweet Mode Status: Not present on this regional disc.",
+      "ja_JP": "Sweet Mode状態：このリージョン版には収録されていません。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_SPEEDRUN_REGION_NOTE": {
+      "zh_CN": "速通规则提示：日版复活版 GVFJ08 因文本页数较短常作为主流速通基准。",
+      "en_US": "Speedrun Note: JP Revival GVFJ08 is commonly used as the standard speedrun reference.",
+      "ja_JP": "スピードラン備考：日本版GVFJ08はテキスト送りが短く基準版として広く使われます。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_REGN_AUDIO_RATE_32K": {
+      "zh_CN": "原生音频采样率：32000 Hz（GameCube AX DSP 标准）。",
+      "en_US": "Native Audio Rate: 32000 Hz (GameCube AX DSP standard).",
+      "ja_JP": "原版音声レート：32000 Hz（GC AX DSP標準）。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_AUDIO_PITCH_PAL": {
+      "zh_CN": "PAL50 模式下已自动补偿 BGM 音高，避免音乐降调失真。",
+      "en_US": "Automatic BGM pitch compensation active in PAL50 mode.",
+      "ja_JP": "PAL50モード時のBGMピッチ低下を自動補正しています。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_VIDEO_ASPECT_PAL": {
+      "zh_CN": "已校正 PAL 576i 垂直有效扫描线比例，人物无纵向压扁。",
+      "en_US": "PAL 576i vertical active-line ratio corrected to prevent vertical squashing.",
+      "ja_JP": "PAL 576iの縦比率を補正し、キャラクターの縦潰れを防止しています。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_VIDEO_ASPECT_NTSC": {
+      "zh_CN": "NTSC 480p 原生垂直比例校验通过。",
+      "en_US": "NTSC 480p native vertical aspect ratio verified.",
+      "ja_JP": "NTSC 480pのネイティブ縦横比を確認しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_LANG_BANK_ZH": {
+      "zh_CN": "覆盖层语言包：简体中文（zh_CN）已就绪。",
+      "en_US": "Overlay Language Pack: Simplified Chinese (zh_CN) ready.",
+      "ja_JP": "字幕言語パック：簡体字中国語（zh_CN）準備完了。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_LANG_BANK_EN": {
+      "zh_CN": "覆盖层语言包：英语（en_US）已就绪。",
+      "en_US": "Overlay Language Pack: English (en_US) ready.",
+      "ja_JP": "字幕言語パック：英語（en_US）準備完了。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_LANG_BANK_JA": {
+      "zh_CN": "覆盖层语言包：日语（ja_JP）已就绪。",
+      "en_US": "Overlay Language Pack: Japanese (ja_JP) ready.",
+      "ja_JP": "字幕言語パック：日本語（ja_JP）準備完了。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_FONT_FALLBACK_OK": {
+      "zh_CN": "三语高清漫画字库加载完成，无缺字方块。",
+      "en_US": "Trilingual HD comic font atlas loaded with zero missing glyphs.",
+      "ja_JP": "三言語HDコミックフォントを読み込みました（文字化けなし）。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_REGION_OVERRIDE_WARN": {
+      "zh_CN": "高级选项：手动覆盖区域标志仅限调试，误设可能导致文本乱码。",
+      "en_US": "Advanced: manual region override is for debugging only and may scramble text.",
+      "ja_JP": "上級者向け：リージョン手動上書きはデバッグ専用です。文字化けの原因になります。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_REGION_AUTO_DETECT": {
+      "zh_CN": "区域识别模式：自动根据光盘头判断（推荐）",
+      "en_US": "Region Detection: Auto from Disc Header (Recommended)",
+      "ja_JP": "リージョン判定：ディスクヘッダー自動判定（推奨）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_BOOT_STAGE_0": {
+      "zh_CN": "启动阶段 0：逐行扫描与区域自检中……",
+      "en_US": "Boot Stage 0: Progressive Scan and region self-check...",
+      "ja_JP": "起動段階0：プログレッシブ・リージョン自己診断中……",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_BOOT_STAGE_1": {
+      "zh_CN": "启动阶段 1：正在挂载记忆卡插槽 A 与读取存档头……",
+      "en_US": "Boot Stage 1: Mounting Memory Card Slot A and reading header...",
+      "ja_JP": "起動段階1：スロットAマウントとセーブヘッダー読込中……",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_BOOT_STAGE_2": {
+      "zh_CN": "启动阶段 2：正在预载片头音轨与着色器管线……",
+      "en_US": "Boot Stage 2: Preloading title BGM and shader pipelines...",
+      "ja_JP": "起動段階2：タイトルBGMとシェーダー管線を先読み中……",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_BOOT_STAGE_3": {
+      "zh_CN": "启动阶段 3：就绪！即将进入红侠乔标题画面！",
+      "en_US": "Boot Stage 3: Ready! Entering Viewtiful Joe Title Screen!",
+      "ja_JP": "起動段階3：準備完了！タイトル画面へ移行します！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_SOFT_RESET_HINT": {
+      "zh_CN": "组合键软重启已就绪，将安全返回标题画面并保留当前区域设置。",
+      "en_US": "Soft-reset combo armed; returns cleanly to Title Screen keeping region state.",
+      "ja_JP": "ソフトリセット有効。リージョン設定を保持したままタイトルへ戻ります。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_DISC_SWAP_NONE": {
+      "zh_CN": "红侠乔为单光盘作品，全程无需换盘。",
+      "en_US": "Viewtiful Joe is a single-disc title; no mid-game disc swap required.",
+      "ja_JP": "ビューティフル ジョーは1枚組のため途中のディスク交換は不要です。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_REGN_JP_ORIG_GVJJ08": {
+      "zh_CN": "提示：检测到初代日版（非复活版），若需 Sweet Mode 请使用 GVFJ08。",
+      "en_US": "Notice: original JP release detected; use GVFJ08 Revival for Sweet Mode.",
+      "ja_JP": "案内：初期日本版を検出しました。Sweet ModeにはGVFJ08が必要です。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_SUB_OFFSET_SYNC": {
+      "zh_CN": "过场字幕时间轴已按 60Hz NTSC 帧率精准对齐。",
+      "en_US": "Cutscene subtitle timeline synced precisely to 60Hz NTSC frame pacing.",
+      "ja_JP": "ムービー字幕タイムラインを60Hz NTSC基準へ精密同期しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_SUB_OFFSET_PAL": {
+      "zh_CN": "过场字幕时间轴已按 PAL 50Hz/60Hz 帧率动态校准。",
+      "en_US": "Cutscene subtitle timeline dynamically calibrated for PAL 50Hz/60Hz.",
+      "ja_JP": "ムービー字幕タイムラインをPAL 50Hz/60Hzへ動的補正しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_VOICE_JP_NOTE": {
+      "zh_CN": "原版语音音轨保持原汁原味英语配音（全区域通用设定）。",
+      "en_US": "Original voice track preserves iconic English cast across all regions.",
+      "ja_JP": "原版ボイスは全リージョン共通のオリジナル英語音声を保持します。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_REGN_ART_LOGO_PRESERVE": {
+      "zh_CN": "标题与难度艺术字已按 DEC-022 规则保留原版 3D 美术渲染。",
+      "en_US": "Title and difficulty art logos stay intact per DEC-022 StylizedArtSkip.",
+      "ja_JP": "タイトルおよび難易度の装飾ロゴはDEC-022に従い原版描画を維持します。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_REGION_SUMMARY_OK": {
+      "zh_CN": "区域与光盘兼容性检查全部通过，祝您享受 Viewtiful 之旅！",
+      "en_US": "Region and disc compatibility checks passed—enjoy your Viewtiful journey!",
+      "ja_JP": "リージョン・ディスク互換確認完了！ビューティフルな冒険をお楽しみください！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_REGN_WARN_UNVERIFIED_MOD": {
+      "zh_CN": "警告：检测到非标准修改镜像，部分重编译钩子可能自动降级。",
+      "en_US": "Warning: modified disc detected; some lifted hooks may fall back safely.",
+      "ja_JP": "警告：改造イメージを検出しました。一部フックが安全フォールバックする場合があります。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_REGN_INFO_GVFJ08_ID": {
+      "zh_CN": "目标基准编号：GVFJ08（Viewtiful Joe Revival，CAPCOM）。",
+      "en_US": "Reference Target ID: GVFJ08 (Viewtiful Joe Revival, CAPCOM).",
+      "ja_JP": "基準ターゲットID：GVFJ08（ビューティフル ジョー リバイバル）。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_INFO_GVJE08_ID": {
+      "zh_CN": "兼容识别编号：GVJE08（Viewtiful Joe US NTSC-U）。",
+      "en_US": "Compatible ID: GVJE08 (Viewtiful Joe US NTSC-U).",
+      "ja_JP": "互換認識ID：GVJE08（北米版 NTSC-U）。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_INFO_GVJP08_ID": {
+      "zh_CN": "兼容识别编号：GVJP08（Viewtiful Joe EU PAL）。",
+      "en_US": "Compatible ID: GVJP08 (Viewtiful Joe EU PAL).",
+      "ja_JP": "互換認識ID：GVJP08（欧州版 PAL）。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_INFO_FRAME_BUDGET": {
+      "zh_CN": "目标帧时间预算：16.67 毫秒（60Hz）或 20.00 毫秒（PAL50）。",
+      "en_US": "Target frame budget: 16.67 ms (60Hz) or 20.00 ms (PAL50).",
+      "ja_JP": "目標フレーム時間：16.67ミリ秒（60Hz）または20.00ミリ秒（PAL50）。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_REGN_INFO_PROBE_COMPLETE": {
+      "zh_CN": "光盘探测报告已更新，可在启动器诊断页查看完整明细。",
+      "en_US": "Disc probe report updated; review full details on the Launcher diagnostics tab.",
+      "ja_JP": "ディスク検査レポートを更新しました。ランチャー診断画面で詳細を確認できます。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    }
+  }
+}

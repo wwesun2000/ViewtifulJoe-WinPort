@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w3_menus_options_card_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 96,
+  "entries": {
+    "W3_MENU_PAUSE_TITLE": {
+      "zh_CN": "暂停菜单",
+      "en_US": "PAUSE MENU",
+      "ja_JP": "ポーズメニュー",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_MENU_RESUME_FILM": {
+      "zh_CN": "继续放映",
+      "en_US": "Resume Film",
+      "ja_JP": "上映を再開",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_MENU_RESTART_SCENE": {
+      "zh_CN": "重播当前场景",
+      "en_US": "Restart Scene",
+      "ja_JP": "シーンをやり直す",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_MENU_RESTART_EPISODE": {
+      "zh_CN": "从本集开头重播",
+      "en_US": "Restart Episode",
+      "ja_JP": "エピソードの最初から",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_MENU_RETURN_TITLE": {
+      "zh_CN": "返回标题画面",
+      "en_US": "Return to Title Screen",
+      "ja_JP": "タイトル画面へ戻る",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_MENU_EXIT_CONFIRM": {
+      "zh_CN": "未保存的进度将会丢失，确定返回标题画面吗？",
+      "en_US": "Unsaved progress will be lost. Return to the Title Screen?",
+      "ja_JP": "未保存の進行状況は失われます。タイトル画面に戻りますか？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_MENU_RESTART_CONFIRM": {
+      "zh_CN": "确定重新开始当前场景吗？本场得分将被重置。",
+      "en_US": "Restart the current scene? Current scene score will reset.",
+      "ja_JP": "現在のシーンをやり直しますか？スコアはリセットされます。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_MENU_OPTIONS": {
+      "zh_CN": "系统选项",
+      "en_US": "Options",
+      "ja_JP": "オプション",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_MENU_CONTROLS_VIEW": {
+      "zh_CN": "按键说明与招式表",
+      "en_US": "Controls & Move List",
+      "ja_JP": "操作方法と技リスト",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_MENU_VFX_GUIDE": {
+      "zh_CN": "VFX 能力说明",
+      "en_US": "VFX Power Guide",
+      "ja_JP": "VFXパワーガイド",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_MENU_EQUIP_ITEMS": {
+      "zh_CN": "已购招式与道具",
+      "en_US": "Moves & Items",
+      "ja_JP": "習得技とアイテム",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_MENU_STAGE_SELECT": {
+      "zh_CN": "选择剧集",
+      "en_US": "Episode Select",
+      "ja_JP": "エピソード選択",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_MENU_SHOP_ENTER": {
+      "zh_CN": "进入电影院商店",
+      "en_US": "Enter Movie Shop",
+      "ja_JP": "ショップへ入る",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_MENU_SHOP_BUY": {
+      "zh_CN": "购买",
+      "en_US": "Purchase",
+      "ja_JP": "購入する",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_MENU_SHOP_SOLD_OUT": {
+      "zh_CN": "已售罄",
+      "en_US": "Sold Out",
+      "ja_JP": "売り切れ",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_MENU_SHOP_NOT_ENOUGH_V": {
+      "zh_CN": "V 点数不足，无法购买此项目。",
+      "en_US": "Not enough V-Points to purchase this item.",
+      "ja_JP": "Vポイントが不足しているため購入できません。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_MENU_CONFIRM_YES": {
+      "zh_CN": "确认",
+      "en_US": "Yes",
+      "ja_JP": "はい",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_MENU_CONFIRM_NO": {
+      "zh_CN": "取消",
+      "en_US": "No",
+      "ja_JP": "いいえ",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_MENU_APPLY_CHANGES": {
+      "zh_CN": "应用更改",
+      "en_US": "Apply Changes",
+      "ja_JP": "変更を適用",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_MENU_RESET_DEFAULTS": {
+      "zh_CN": "恢复默认设置",
+      "en_US": "Reset to Defaults",
+      "ja_JP": "初期設定に戻す",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_MENU_RESET_DONE": {
+      "zh_CN": "已恢复为默认设置。",
+      "en_US": "Default settings have been restored.",
+      "ja_JP": "初期設定に戻しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_MENU_PHOTO_FREEZE": {
+      "zh_CN": "定格镜头查看",
+      "en_US": "Freeze Frame Inspect",
+      "ja_JP": "フリーズフレーム確認",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_MENU_DIFFICULTY_CUR": {
+      "zh_CN": "当前难度",
+      "en_US": "Current Difficulty",
+      "ja_JP": "現在の難易度",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_MENU_PRESS_START": {
+      "zh_CN": "按 START 键继续",
+      "en_US": "Press START to Continue",
+      "ja_JP": "STARTボタンを押してください",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_CTRL_HEADER": {
+      "zh_CN": "控制器设置",
+      "en_US": "Controller Settings",
+      "ja_JP": "コントローラ設定",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_CTRL_TYPE_A": {
+      "zh_CN": "操作方案 A（标准）",
+      "en_US": "Controller Type A (Standard)",
+      "ja_JP": "操作タイプA（標準）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_CTRL_TYPE_B": {
+      "zh_CN": "操作方案 B（经典街机）",
+      "en_US": "Controller Type B (Arcade)",
+      "ja_JP": "操作タイプB（アーケード）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_CTRL_DESC_A": {
+      "zh_CN": "L 键发动慢放，R 键发动 Mach Speed，Z 键发动镜头拉近。",
+      "en_US": "L for Slow, R for Mach Speed, Z for Zoom In.",
+      "ja_JP": "Lでスロー、Rでマッハスピード、Zでズームインを発動します。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_CTRL_DESC_B": {
+      "zh_CN": "将拳击与踢击映射至主肩键，适合连打操作。",
+      "en_US": "Maps Punch and Kick to primary triggers for rapid combos.",
+      "ja_JP": "パンチとキックを主要トリガーに割り当てた連打向け配置です。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_RUMBLE_ON": {
+      "zh_CN": "手柄震动：开启",
+      "en_US": "Rumble: On",
+      "ja_JP": "振動機能：オン",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_RUMBLE_OFF": {
+      "zh_CN": "手柄震动：关闭",
+      "en_US": "Rumble: Off",
+      "ja_JP": "振動機能：オフ",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_ANALOG_DEADZONE": {
+      "zh_CN": "摇杆死区校准",
+      "en_US": "Analog Stick Deadzone",
+      "ja_JP": "スティックデッドゾーン",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_TRIGGER_THRESH": {
+      "zh_CN": "模拟扳机触发阈值",
+      "en_US": "Analog Trigger Threshold",
+      "ja_JP": "トリガー反応しきい値",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_VFX_HOLD_MODE": {
+      "zh_CN": "VFX 触发方式：按住保持",
+      "en_US": "VFX Trigger Mode: Hold",
+      "ja_JP": "VFX発動方式：長押し",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_VFX_TOGGLE_MODE": {
+      "zh_CN": "VFX 触发方式：点按切换",
+      "en_US": "VFX Trigger Mode: Toggle",
+      "ja_JP": "VFX発動方式：切替",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_CAMERA_INVERT_X": {
+      "zh_CN": "镜头水平反转",
+      "en_US": "Invert Camera X-Axis",
+      "ja_JP": "カメラ左右反転",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_CAMERA_INVERT_Y": {
+      "zh_CN": "镜头垂直反转",
+      "en_US": "Invert Camera Y-Axis",
+      "ja_JP": "カメラ上下反転",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_BUTTON_PROMPTS": {
+      "zh_CN": "按键图标风格",
+      "en_US": "Button Prompt Icons",
+      "ja_JP": "ボタンアイコン表示",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_PROMPTS_NGC": {
+      "zh_CN": "经典主机按键图标",
+      "en_US": "Classic Console Icons",
+      "ja_JP": "クラシックコンソール表記",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_PROMPTS_XINPUT": {
+      "zh_CN": "现代手柄按键图标",
+      "en_US": "Modern Gamepad Icons",
+      "ja_JP": "モダンゲームパッド表記",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_PROMPTS_KB": {
+      "zh_CN": "键盘按键图标",
+      "en_US": "Keyboard Key Icons",
+      "ja_JP": "キーボード表記",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_CTRL_DISCONNECTED": {
+      "zh_CN": "未检测到控制器，请重新连接后继续。",
+      "en_US": "Controller disconnected. Please reconnect to resume.",
+      "ja_JP": "コントローラが切断されました。再接続して再開してください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_OPT_CTRL_REMAP": {
+      "zh_CN": "自定义按键映射",
+      "en_US": "Custom Key Binding",
+      "ja_JP": "キーコンフィグ",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_CTRL_CONFLICT": {
+      "zh_CN": "检测到按键冲突，请重新分配。",
+      "en_US": "Binding conflict detected. Please assign another input.",
+      "ja_JP": "入力が重複しています。別のボタンを割り当ててください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_OPT_AUDIO_HEADER": {
+      "zh_CN": "音频与混音设置",
+      "en_US": "Audio & Mix Settings",
+      "ja_JP": "オーディオ設定",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_SOUND_STEREO": {
+      "zh_CN": "声道模式：立体声",
+      "en_US": "Sound Mode: Stereo",
+      "ja_JP": "サウンド出力：ステレオ",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_SOUND_MONO": {
+      "zh_CN": "声道模式：单声道",
+      "en_US": "Sound Mode: Mono",
+      "ja_JP": "サウンド出力：モノラル",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_SOUND_SURROUND": {
+      "zh_CN": "声道模式：环绕声",
+      "en_US": "Sound Mode: Surround",
+      "ja_JP": "サウンド出力：サラウンド",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_SOUND_PL2": {
+      "zh_CN": "声道模式：Dolby Pro Logic II",
+      "en_US": "Sound Mode: Dolby Pro Logic II",
+      "ja_JP": "サウンド出力：ドルビープロロジックII",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_VOL_MASTER": {
+      "zh_CN": "主音量",
+      "en_US": "Master Volume",
+      "ja_JP": "マスター音量",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_VOL_BGM": {
+      "zh_CN": "背景音乐音量",
+      "en_US": "BGM Volume",
+      "ja_JP": "BGM音量",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_VOL_SFX": {
+      "zh_CN": "音效音量",
+      "en_US": "SFX Volume",
+      "ja_JP": "効果音音量",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_VOL_VOICE": {
+      "zh_CN": "语音音量",
+      "en_US": "Voice Volume",
+      "ja_JP": "ボイス音量",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_AUDIO_TEST": {
+      "zh_CN": "播放测试音效",
+      "en_US": "Play Test Sound",
+      "ja_JP": "テスト音声を再生",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_VOICE_LANG": {
+      "zh_CN": "角色语音语言",
+      "en_US": "Voice Language",
+      "ja_JP": "音声言語",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_VOICE_EN": {
+      "zh_CN": "英语配音（原版电影风格）",
+      "en_US": "English Voice (Cinema Style)",
+      "ja_JP": "英語音声（シネマ風）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_VOICE_JA": {
+      "zh_CN": "日语配音",
+      "en_US": "Japanese Voice",
+      "ja_JP": "日本語音声",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_SUBTITLES_ON": {
+      "zh_CN": "剧情字幕：开启",
+      "en_US": "Subtitles: On",
+      "ja_JP": "字幕表示：オン",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_SUBTITLES_OFF": {
+      "zh_CN": "剧情字幕：关闭",
+      "en_US": "Subtitles: Off",
+      "ja_JP": "字幕表示：オフ",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_AUDIO_MUTE_BG": {
+      "zh_CN": "窗口失焦时静音",
+      "en_US": "Mute Audio When Unfocused",
+      "ja_JP": "非アクティブ時にミュート",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_SCREEN_HEADER": {
+      "zh_CN": "画面与显示校准",
+      "en_US": "Screen & Display Adjust",
+      "ja_JP": "画面表示設定",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_SCREEN_POS": {
+      "zh_CN": "画面居中微调",
+      "en_US": "Screen Position Adjust",
+      "ja_JP": "画面位置の調整",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_SCREEN_ASPECT": {
+      "zh_CN": "画面比例",
+      "en_US": "Aspect Ratio",
+      "ja_JP": "アスペクト比",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_ASPECT_4_3": {
+      "zh_CN": "4:3 经典比例",
+      "en_US": "4:3 Classic",
+      "ja_JP": "4:3 クラシック",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_ASPECT_16_9": {
+      "zh_CN": "16:9 高清宽屏",
+      "en_US": "16:9 HD Widescreen",
+      "ja_JP": "16:9 HDワイド",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_ASPECT_21_9": {
+      "zh_CN": "21:9 电影超宽屏",
+      "en_US": "21:9 Cinema Ultrawide",
+      "ja_JP": "21:9 シネマウルトラワイド",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_GAMMA_ADJUST": {
+      "zh_CN": "亮度与伽马校准",
+      "en_US": "Brightness & Gamma",
+      "ja_JP": "明るさ・ガンマ調整",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_CEL_OUTLINE": {
+      "zh_CN": "卡通描边锐度",
+      "en_US": "Cel-Shading Outline Sharpness",
+      "ja_JP": "トゥーン輪郭線の鮮明度",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_FILM_GRAIN": {
+      "zh_CN": "胶片颗粒质感",
+      "en_US": "Film Grain Overlay",
+      "ja_JP": "フィルムグレイン表現",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_VSYNC_TOGGLE": {
+      "zh_CN": "垂直同步（V-Sync）",
+      "en_US": "Vertical Sync (V-Sync)",
+      "ja_JP": "垂直同期（V-Sync）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_HUD_SAFE_ZONE": {
+      "zh_CN": "HUD 安全边距",
+      "en_US": "HUD Safe Zone",
+      "ja_JP": "HUDセーフエリア",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_OPT_SCREEN_TEST_DESC": {
+      "zh_CN": "调整边框直至四角标记紧贴屏幕边缘。",
+      "en_US": "Adjust margins until all four corner markers align with the display.",
+      "ja_JP": "四隅のマーカーが画面端に合うよう表示領域を調整してください。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_CARD_SLOT_A": {
+      "zh_CN": "记忆卡插槽 A",
+      "en_US": "Memory Card Slot A",
+      "ja_JP": "メモリーカード スロットA",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_CARD_SLOT_B": {
+      "zh_CN": "记忆卡插槽 B",
+      "en_US": "Memory Card Slot B",
+      "ja_JP": "メモリーカード スロットB",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_CARD_SAVE_TITLE": {
+      "zh_CN": "保存游戏进度",
+      "en_US": "Save Game Data",
+      "ja_JP": "セーブデータの保存",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_CARD_LOAD_TITLE": {
+      "zh_CN": "读取游戏进度",
+      "en_US": "Load Game Data",
+      "ja_JP": "セーブデータのロード",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_CARD_SAVING_WAIT": {
+      "zh_CN": "正在写入记忆卡，请勿关闭程序或拔出设备。",
+      "en_US": "Saving to Memory Card. Do not close the game or remove the card.",
+      "ja_JP": "メモリーカードに保存中です。電源を切らないでください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_CARD_SAVE_SUCCESS": {
+      "zh_CN": "进度保存成功。",
+      "en_US": "Game data saved successfully.",
+      "ja_JP": "セーブが完了しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_CARD_LOAD_SUCCESS": {
+      "zh_CN": "进度读取完成，准备开拍！",
+      "en_US": "Save data loaded. Ready for action!",
+      "ja_JP": "ロードが完了しました。撮影開始です！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_CARD_OVERWRITE_ASK": {
+      "zh_CN": "此存档位已有记录，是否覆盖原有进度？",
+      "en_US": "Existing save data found in this slot. Overwrite it?",
+      "ja_JP": "このスロットには既にデータがあります。上書きしますか？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_CARD_FORMAT_ASK": {
+      "zh_CN": "记忆卡尚未格式化，是否立即格式化？原有数据将被清除。",
+      "en_US": "Memory Card is unformatted. Format now? All existing data will be erased.",
+      "ja_JP": "メモリーカードが未フォーマットです。初期化しますか？既存データは消去されます。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_CARD_FORMAT_DONE": {
+      "zh_CN": "记忆卡格式化完成。",
+      "en_US": "Memory Card formatting complete.",
+      "ja_JP": "メモリーカードのフォーマットが完了しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_CARD_CORRUPT_ERR": {
+      "zh_CN": "检测到存档文件损坏，无法读取该记录。",
+      "en_US": "Save file is corrupted and cannot be loaded.",
+      "ja_JP": "セーブデータが破損しているため読み込めません。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_CARD_NO_SPACE": {
+      "zh_CN": "记忆卡剩余容量不足，至少需要 2 个空闲区块。",
+      "en_US": "Insufficient Memory Card space. At least 2 free blocks are required.",
+      "ja_JP": "空きブロックが不足しています。2ブロック以上の空きが必要です。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_CARD_NO_DATA": {
+      "zh_CN": "当前插槽未找到 Viewtiful Joe 存档文件。",
+      "en_US": "No Viewtiful Joe save data found in this slot.",
+      "ja_JP": "このスロットにセーブデータが見つかりません。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_CARD_DELETE_ASK": {
+      "zh_CN": "确定永久删除选中的存档吗？此操作无法撤销。",
+      "en_US": "Permanently delete the selected save file? This cannot be undone.",
+      "ja_JP": "選択したセーブデータを削除しますか？この操作は取り消せません。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_SYS_GAME_OVER": {
+      "zh_CN": "放映中止！胶片断了！",
+      "en_US": "GAME OVER! Film Snapped!",
+      "ja_JP": "ゲームオーバー！フィルム切れ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_SYS_CONTINUE_ASK": {
+      "zh_CN": "是否从最近的检查点继续拍摄？",
+      "en_US": "Continue filming from the last checkpoint?",
+      "ja_JP": "直前のチェックポイントから再開しますか？",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_SYS_CONTINUE_YES": {
+      "zh_CN": "立刻续拍！",
+      "en_US": "Action! Continue",
+      "ja_JP": "撮影を再開する！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SYS_CONTINUE_NO": {
+      "zh_CN": "结束本场放映",
+      "en_US": "End Screening",
+      "ja_JP": "上映を終了する",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SYS_RETRY_BOSS": {
+      "zh_CN": "重新挑战当前首领",
+      "en_US": "Retry Boss Battle",
+      "ja_JP": "ボス戦をリトライ",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SYS_AUTOSAVE_NOTE": {
+      "zh_CN": "每集结算后将自动更新本地存档备份。",
+      "en_US": "Local save backup updates automatically after each episode.",
+      "ja_JP": "エピソード終了時にローカルバックアップが自動更新されます。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_SYS_LOADING_REEL": {
+      "zh_CN": "正在装填电影胶片，请稍候……",
+      "en_US": "Loading film reel, please wait...",
+      "ja_JP": "フィルムリールを読み込み中です……",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_SYS_CHECKPOINT_SAVED": {
+      "zh_CN": "已到达检查点。",
+      "en_US": "Checkpoint reached.",
+      "ja_JP": "チェックポイントを通過しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_SYS_PAUSE_HINT": {
+      "zh_CN": "按 B 键返回游戏，按方向键切换菜单项。",
+      "en_US": "Press B to resume, or use directional input to navigate.",
+      "ja_JP": "Bボタンで再開、方向入力で項目を切り替えます。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SYS_EXIT_DESKTOP": {
+      "zh_CN": "退出程序并返回桌面",
+      "en_US": "Quit to Desktop",
+      "ja_JP": "ゲームを終了する",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    }
+  }
+}

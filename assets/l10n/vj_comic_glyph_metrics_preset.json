@@ -1,0 +1,406 @@
+{
+  "schema_version": 1,
+  "preset_id": "vj_comic_glyph_metrics_v1",
+  "game_id": "GVFJ08",
+  "palette_tokens": {
+    "DialogueWhite": "#FFFDF8FF",
+    "HeroRed": "#E62117FF",
+    "VfxGold": "#FFD21EFF",
+    "AlertYellow": "#FFE94AFF",
+    "SystemCyan": "#4CE8FFFF",
+    "OutlineBlack": "#101014FF",
+    "ShadowDark": "#000000D9"
+  },
+  "scale_tiers": {
+    "1x": {
+      "internal_scale": 1,
+      "efb_width": 640,
+      "efb_height": 528,
+      "atlas_page_size_px": 1024,
+      "locales": {
+        "zh_CN": {
+          "font_family": "Microsoft YaHei",
+          "fallback_families": [
+            "Noto Sans CJK SC",
+            "SimHei"
+          ],
+          "font_weight": 800,
+          "pixel_height": 28,
+          "half_col_advance_px": 12.65,
+          "full_col_advance_px": 25.3,
+          "ink_outline_px": 2,
+          "shadow_offset_x_px": 2,
+          "shadow_offset_y_px": 2,
+          "cell_padding_px": 6,
+          "line_height_multiplier": 1.28,
+          "kinsoku_enabled": true,
+          "outline_token": "OutlineBlack",
+          "shadow_token": "ShadowDark"
+        },
+        "en_US": {
+          "font_family": "Segoe UI Black",
+          "fallback_families": [
+            "Arial Black",
+            "Noto Sans"
+          ],
+          "font_weight": 800,
+          "pixel_height": 25,
+          "half_col_advance_px": 12.07,
+          "full_col_advance_px": 24.15,
+          "ink_outline_px": 2,
+          "shadow_offset_x_px": 2,
+          "shadow_offset_y_px": 2,
+          "cell_padding_px": 6,
+          "line_height_multiplier": 1.2,
+          "kinsoku_enabled": false,
+          "outline_token": "OutlineBlack",
+          "shadow_token": "ShadowDark"
+        },
+        "ja_JP": {
+          "font_family": "Meiryo",
+          "fallback_families": [
+            "Yu Gothic",
+            "Noto Sans CJK JP"
+          ],
+          "font_weight": 800,
+          "pixel_height": 28,
+          "half_col_advance_px": 12.65,
+          "full_col_advance_px": 25.3,
+          "ink_outline_px": 2,
+          "shadow_offset_x_px": 2,
+          "shadow_offset_y_px": 2,
+          "cell_padding_px": 6,
+          "line_height_multiplier": 1.28,
+          "kinsoku_enabled": true,
+          "outline_token": "OutlineBlack",
+          "shadow_token": "ShadowDark"
+        }
+      }
+    },
+    "2x": {
+      "internal_scale": 2,
+      "efb_width": 1280,
+      "efb_height": 1056,
+      "atlas_page_size_px": 1024,
+      "locales": {
+        "zh_CN": {
+          "font_family": "Microsoft YaHei",
+          "fallback_families": [
+            "Noto Sans CJK SC",
+            "SimHei"
+          ],
+          "font_weight": 800,
+          "pixel_height": 35,
+          "half_col_advance_px": 15.95,
+          "full_col_advance_px": 31.9,
+          "ink_outline_px": 2,
+          "shadow_offset_x_px": 2,
+          "shadow_offset_y_px": 3,
+          "cell_padding_px": 7,
+          "line_height_multiplier": 1.28,
+          "kinsoku_enabled": true,
+          "outline_token": "OutlineBlack",
+          "shadow_token": "ShadowDark"
+        },
+        "en_US": {
+          "font_family": "Segoe UI Black",
+          "fallback_families": [
+            "Arial Black",
+            "Noto Sans"
+          ],
+          "font_weight": 800,
+          "pixel_height": 32,
+          "half_col_advance_px": 15.22,
+          "full_col_advance_px": 30.45,
+          "ink_outline_px": 2,
+          "shadow_offset_x_px": 2,
+          "shadow_offset_y_px": 3,
+          "cell_padding_px": 7,
+          "line_height_multiplier": 1.2,
+          "kinsoku_enabled": false,
+          "outline_token": "OutlineBlack",
+          "shadow_token": "ShadowDark"
+        },
+        "ja_JP": {
+          "font_family": "Meiryo",
+          "fallback_families": [
+            "Yu Gothic",
+            "Noto Sans CJK JP"
+          ],
+          "font_weight": 800,
+          "pixel_height": 35,
+          "half_col_advance_px": 15.95,
+          "full_col_advance_px": 31.9,
+          "ink_outline_px": 2,
+          "shadow_offset_x_px": 2,
+          "shadow_offset_y_px": 3,
+          "cell_padding_px": 7,
+          "line_height_multiplier": 1.28,
+          "kinsoku_enabled": true,
+          "outline_token": "OutlineBlack",
+          "shadow_token": "ShadowDark"
+        }
+      }
+    },
+    "3x": {
+      "internal_scale": 3,
+      "efb_width": 1920,
+      "efb_height": 1584,
+      "atlas_page_size_px": 2048,
+      "locales": {
+        "zh_CN": {
+          "font_family": "Microsoft YaHei",
+          "fallback_families": [
+            "Noto Sans CJK SC",
+            "SimHei"
+          ],
+          "font_weight": 800,
+          "pixel_height": 42,
+          "half_col_advance_px": 19.25,
+          "full_col_advance_px": 38.5,
+          "ink_outline_px": 3,
+          "shadow_offset_x_px": 4,
+          "shadow_offset_y_px": 4,
+          "cell_padding_px": 9,
+          "line_height_multiplier": 1.28,
+          "kinsoku_enabled": true,
+          "outline_token": "OutlineBlack",
+          "shadow_token": "ShadowDark"
+        },
+        "en_US": {
+          "font_family": "Segoe UI Black",
+          "fallback_families": [
+            "Arial Black",
+            "Noto Sans"
+          ],
+          "font_weight": 800,
+          "pixel_height": 38,
+          "half_col_advance_px": 18.38,
+          "full_col_advance_px": 36.75,
+          "ink_outline_px": 3,
+          "shadow_offset_x_px": 4,
+          "shadow_offset_y_px": 4,
+          "cell_padding_px": 9,
+          "line_height_multiplier": 1.2,
+          "kinsoku_enabled": false,
+          "outline_token": "OutlineBlack",
+          "shadow_token": "ShadowDark"
+        },
+        "ja_JP": {
+          "font_family": "Meiryo",
+          "fallback_families": [
+            "Yu Gothic",
+            "Noto Sans CJK JP"
+          ],
+          "font_weight": 800,
+          "pixel_height": 42,
+          "half_col_advance_px": 19.25,
+          "full_col_advance_px": 38.5,
+          "ink_outline_px": 3,
+          "shadow_offset_x_px": 4,
+          "shadow_offset_y_px": 4,
+          "cell_padding_px": 9,
+          "line_height_multiplier": 1.28,
+          "kinsoku_enabled": true,
+          "outline_token": "OutlineBlack",
+          "shadow_token": "ShadowDark"
+        }
+      }
+    },
+    "4x": {
+      "internal_scale": 4,
+      "efb_width": 2560,
+      "efb_height": 2112,
+      "atlas_page_size_px": 2048,
+      "locales": {
+        "zh_CN": {
+          "font_family": "Microsoft YaHei",
+          "fallback_families": [
+            "Noto Sans CJK SC",
+            "SimHei"
+          ],
+          "font_weight": 800,
+          "pixel_height": 49,
+          "half_col_advance_px": 22.55,
+          "full_col_advance_px": 45.1,
+          "ink_outline_px": 4,
+          "shadow_offset_x_px": 5,
+          "shadow_offset_y_px": 5,
+          "cell_padding_px": 11,
+          "line_height_multiplier": 1.28,
+          "kinsoku_enabled": true,
+          "outline_token": "OutlineBlack",
+          "shadow_token": "ShadowDark"
+        },
+        "en_US": {
+          "font_family": "Segoe UI Black",
+          "fallback_families": [
+            "Arial Black",
+            "Noto Sans"
+          ],
+          "font_weight": 800,
+          "pixel_height": 45,
+          "half_col_advance_px": 21.52,
+          "full_col_advance_px": 43.05,
+          "ink_outline_px": 4,
+          "shadow_offset_x_px": 5,
+          "shadow_offset_y_px": 5,
+          "cell_padding_px": 11,
+          "line_height_multiplier": 1.2,
+          "kinsoku_enabled": false,
+          "outline_token": "OutlineBlack",
+          "shadow_token": "ShadowDark"
+        },
+        "ja_JP": {
+          "font_family": "Meiryo",
+          "fallback_families": [
+            "Yu Gothic",
+            "Noto Sans CJK JP"
+          ],
+          "font_weight": 800,
+          "pixel_height": 49,
+          "half_col_advance_px": 22.55,
+          "full_col_advance_px": 45.1,
+          "ink_outline_px": 4,
+          "shadow_offset_x_px": 5,
+          "shadow_offset_y_px": 5,
+          "cell_padding_px": 11,
+          "line_height_multiplier": 1.28,
+          "kinsoku_enabled": true,
+          "outline_token": "OutlineBlack",
+          "shadow_token": "ShadowDark"
+        }
+      }
+    },
+    "5x": {
+      "internal_scale": 5,
+      "efb_width": 3200,
+      "efb_height": 2640,
+      "atlas_page_size_px": 4096,
+      "locales": {
+        "zh_CN": {
+          "font_family": "Microsoft YaHei",
+          "fallback_families": [
+            "Noto Sans CJK SC",
+            "SimHei"
+          ],
+          "font_weight": 800,
+          "pixel_height": 56,
+          "half_col_advance_px": 25.85,
+          "full_col_advance_px": 51.7,
+          "ink_outline_px": 5,
+          "shadow_offset_x_px": 6,
+          "shadow_offset_y_px": 6,
+          "cell_padding_px": 13,
+          "line_height_multiplier": 1.28,
+          "kinsoku_enabled": true,
+          "outline_token": "OutlineBlack",
+          "shadow_token": "ShadowDark"
+        },
+        "en_US": {
+          "font_family": "Segoe UI Black",
+          "fallback_families": [
+            "Arial Black",
+            "Noto Sans"
+          ],
+          "font_weight": 800,
+          "pixel_height": 52,
+          "half_col_advance_px": 24.68,
+          "full_col_advance_px": 49.35,
+          "ink_outline_px": 5,
+          "shadow_offset_x_px": 6,
+          "shadow_offset_y_px": 6,
+          "cell_padding_px": 13,
+          "line_height_multiplier": 1.2,
+          "kinsoku_enabled": false,
+          "outline_token": "OutlineBlack",
+          "shadow_token": "ShadowDark"
+        },
+        "ja_JP": {
+          "font_family": "Meiryo",
+          "fallback_families": [
+            "Yu Gothic",
+            "Noto Sans CJK JP"
+          ],
+          "font_weight": 800,
+          "pixel_height": 56,
+          "half_col_advance_px": 25.85,
+          "full_col_advance_px": 51.7,
+          "ink_outline_px": 5,
+          "shadow_offset_x_px": 6,
+          "shadow_offset_y_px": 6,
+          "cell_padding_px": 13,
+          "line_height_multiplier": 1.28,
+          "kinsoku_enabled": true,
+          "outline_token": "OutlineBlack",
+          "shadow_token": "ShadowDark"
+        }
+      }
+    },
+    "6x": {
+      "internal_scale": 6,
+      "efb_width": 3840,
+      "efb_height": 3168,
+      "atlas_page_size_px": 4096,
+      "locales": {
+        "zh_CN": {
+          "font_family": "Microsoft YaHei",
+          "fallback_families": [
+            "Noto Sans CJK SC",
+            "SimHei"
+          ],
+          "font_weight": 800,
+          "pixel_height": 64,
+          "half_col_advance_px": 29.15,
+          "full_col_advance_px": 58.3,
+          "ink_outline_px": 6,
+          "shadow_offset_x_px": 7,
+          "shadow_offset_y_px": 7,
+          "cell_padding_px": 15,
+          "line_height_multiplier": 1.28,
+          "kinsoku_enabled": true,
+          "outline_token": "OutlineBlack",
+          "shadow_token": "ShadowDark"
+        },
+        "en_US": {
+          "font_family": "Segoe UI Black",
+          "fallback_families": [
+            "Arial Black",
+            "Noto Sans"
+          ],
+          "font_weight": 800,
+          "pixel_height": 58,
+          "half_col_advance_px": 27.82,
+          "full_col_advance_px": 55.65,
+          "ink_outline_px": 6,
+          "shadow_offset_x_px": 7,
+          "shadow_offset_y_px": 7,
+          "cell_padding_px": 15,
+          "line_height_multiplier": 1.2,
+          "kinsoku_enabled": false,
+          "outline_token": "OutlineBlack",
+          "shadow_token": "ShadowDark"
+        },
+        "ja_JP": {
+          "font_family": "Meiryo",
+          "fallback_families": [
+            "Yu Gothic",
+            "Noto Sans CJK JP"
+          ],
+          "font_weight": 800,
+          "pixel_height": 64,
+          "half_col_advance_px": 29.15,
+          "full_col_advance_px": 58.3,
+          "ink_outline_px": 6,
+          "shadow_offset_x_px": 7,
+          "shadow_offset_y_px": 7,
+          "cell_padding_px": 15,
+          "line_height_multiplier": 1.28,
+          "kinsoku_enabled": true,
+          "outline_token": "OutlineBlack",
+          "shadow_token": "ShadowDark"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,904 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w5_sys_core_prompts_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 112,
+  "entries": {
+    "W5_SYS_BOOT_INIT": {
+      "zh_CN": "正在初始化系统核心，请稍候。",
+      "en_US": "Initializing core system. Please wait.",
+      "ja_JP": "システムコアを初期化しています。しばらくお待ちください。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_BOOT_GVFJ08_ID": {
+      "zh_CN": "已识别光盘版本：红侠乔 复活版（GVFJ08）。",
+      "en_US": "Disc edition verified: Viewtiful Joe Revival (GVFJ08).",
+      "ja_JP": "ディスクを認識しました：ビューティフル ジョー 復活版（GVFJ08）。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_BOOT_LOADING_FST": {
+      "zh_CN": "正在读取光盘文件目录表，请勿取出光盘。",
+      "en_US": "Reading disc file table. Do not remove the disc.",
+      "ja_JP": "ディスクのファイル一覧を読み込んでいます。取り出さないでください。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_BOOT_CHECK_SRAM": {
+      "zh_CN": "正在校验主机内部时钟与配置记忆。",
+      "en_US": "Verifying system clock and configuration memory.",
+      "ja_JP": "本体時計と設定メモリーを確認しています。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_BOOT_SRAM_RESET": {
+      "zh_CN": "检测到系统配置异常，已恢复默认出厂设定。",
+      "en_US": "System settings mismatch detected. Restored factory defaults.",
+      "ja_JP": "本体設定に異常を検出したため、初期設定へ戻しました。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_BOOT_AUDIO_READY": {
+      "zh_CN": "音频引擎已就绪，正在同步双声道与环绕混音。",
+      "en_US": "Audio engine ready. Synchronizing stereo and surround mix.",
+      "ja_JP": "オーディオエンジン準備完了。ステレオおよびサラウンドを同期中です。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_BOOT_DOLBY_PL2": {
+      "zh_CN": "已启用 Dolby Pro Logic II 环绕声输出。",
+      "en_US": "Dolby Pro Logic II surround output enabled.",
+      "ja_JP": "ドルビープロロジックIIサラウンド出力を有効にしました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_BOOT_STEREO_MODE": {
+      "zh_CN": "当前音频模式为立体声输出。",
+      "en_US": "Audio output is set to Stereo mode.",
+      "ja_JP": "現在の音声出力はステレオモードです。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_SYS_BOOT_MONO_MODE": {
+      "zh_CN": "当前音频模式为单声道输出。",
+      "en_US": "Audio output is set to Mono mode.",
+      "ja_JP": "現在の音声出力はモノラルモードです。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_SYS_BOOT_FONT_READY": {
+      "zh_CN": "三语高清晰度漫画字库已加载完成。",
+      "en_US": "Trilingual HD comic font atlas loaded.",
+      "ja_JP": "三言語HDコミックフォントの読み込みが完了しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_BOOT_VFX_SHADERS": {
+      "zh_CN": "正在预热 VFX 特效管线与影院胶片滤镜。",
+      "en_US": "Warming up VFX rendering pipeline and cinema film filters.",
+      "ja_JP": "VFX描画パイプラインとシネマフィルターを準備しています。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_BOOT_PRESS_ANY": {
+      "zh_CN": "请按任意键进入电影世界。",
+      "en_US": "Press any button to enter Movieland.",
+      "ja_JP": "いずれかのボタンを押してムービーランドへ進んでください。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_BOOT_AUTOSAVE_ON": {
+      "zh_CN": "自动存档功能已开启，章节通关后将自动写入进度。",
+      "en_US": "Auto-Save is ON. Progress saves automatically after each episode.",
+      "ja_JP": "オートセーブがオンです。エピソードクリア後に自動保存されます。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_BOOT_AUTOSAVE_OFF": {
+      "zh_CN": "自动存档功能已关闭，请记得手动保存进度。",
+      "en_US": "Auto-Save is OFF. Remember to save your progress manually.",
+      "ja_JP": "オートセーブがオフです。進行状況は手動で保存してください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_BOOT_WARNING_POWER": {
+      "zh_CN": "读写存档图标闪烁期间，切勿关闭电源或拔出记忆卡。",
+      "en_US": "Do not turn off power or remove the Memory Card while saving.",
+      "ja_JP": "セーブアイコン点滅中は電源を切ったりメモリーカードを抜かないでください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_BOOT_SWEET_UNLOCKED": {
+      "zh_CN": "复活版专属 Sweet Mode 已在标题菜单开放选择。",
+      "en_US": "Revival-exclusive Sweet Mode is available on the Title Menu.",
+      "ja_JP": "復活版限定の Sweet Mode がタイトルメニューで選択可能です。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_BOOT_CACHE_CLEAN": {
+      "zh_CN": "缓存校验通过，系统运行状态稳定。",
+      "en_US": "Cache verification passed. System status nominal.",
+      "ja_JP": "キャッシュ検証に成功しました。システムは正常です。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_BOOT_READY_ACTION": {
+      "zh_CN": "灯光就位，摄影机开机，准备开拍！",
+      "en_US": "Lights ready, camera rolling, stand by for Action！",
+      "ja_JP": "照明よし、カメラよし、撮影準備完了！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_DISP_PROG_ASK": {
+      "zh_CN": "是否以逐行扫描模式（480p）显示画面？",
+      "en_US": "Would you like to display in Progressive Scan mode (480p)?",
+      "ja_JP": "プログレッシブモード（480p）で表示しますか？",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_DISP_PROG_YES": {
+      "zh_CN": "已切换至逐行扫描模式（480p 60Hz）。",
+      "en_US": "Display set to Progressive Scan mode (480p 60Hz).",
+      "ja_JP": "プログレッシブモード（480p 60Hz）に設定しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_DISP_PROG_NO": {
+      "zh_CN": "已保持隔行扫描模式（480i 60Hz）。",
+      "en_US": "Display kept in Interlaced mode (480i 60Hz).",
+      "ja_JP": "インターレースモード（480i 60Hz）を維持します。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_DISP_PROG_TIMEOUT": {
+      "zh_CN": "未收到确认输入，已自动沿用当前显示模式。",
+      "en_US": "No confirmation received. Keeping the current display mode.",
+      "ja_JP": "入力が確認できなかったため、現在の表示モードを維持します。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_DISP_PROG_CABLE_HINT": {
+      "zh_CN": "提示：原生主机需连接色差端子方可输出逐行扫描。",
+      "en_US": "Tip: Original hardware requires Component cables for Progressive Scan.",
+      "ja_JP": "ヒント：実機ではD端子またはコンポーネントケーブルが必要です。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_DISP_PAL60_ASK": {
+      "zh_CN": "是否启用 PAL60（60Hz）高流畅度显示模式？",
+      "en_US": "Enable PAL60 (60Hz) smooth display mode?",
+      "ja_JP": "PAL60（60Hz）の滑らかな表示モードを有効にしますか？",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_DISP_PAL60_ON": {
+      "zh_CN": "已启用 PAL60（60Hz）刷新率模式。",
+      "en_US": "PAL60 (60Hz) refresh mode enabled.",
+      "ja_JP": "PAL60（60Hz）リフレッシュモードを有効にしました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_DISP_PAL50_ON": {
+      "zh_CN": "已切换至 PAL50（50Hz）标准刷新率模式。",
+      "en_US": "Switched to PAL50 (50Hz) standard refresh mode.",
+      "ja_JP": "PAL50（50Hz）標準リフレッシュモードに切り替えました。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_DISP_ASPECT_43": {
+      "zh_CN": "画幅比例已设为经典 4:3 模式。",
+      "en_US": "Aspect Ratio set to classic 4:3 mode.",
+      "ja_JP": "アスペクト比をクラシック 4:3 モードに設定しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_SYS_DISP_ASPECT_169": {
+      "zh_CN": "画幅比例已设为宽屏 16:9 模式，过场影片保留 4:3 黑边。",
+      "en_US": "Aspect Ratio set to 16:9 widescreen. FMVs keep 4:3 framing.",
+      "ja_JP": "アスペクト比を 16:9 ワイドに設定しました。ムービーは 4:3 を維持します。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_SYS_DISP_ASPECT_219": {
+      "zh_CN": "画幅比例已设为影院 21:9 超宽屏模式。",
+      "en_US": "Aspect Ratio set to cinema 21:9 ultrawide mode.",
+      "ja_JP": "アスペクト比をシネマ 21:9 ウルトラワイドに設定しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_SYS_DISP_VSYNC_ON": {
+      "zh_CN": "垂直同步已开启，避免高速战斗画面撕裂。",
+      "en_US": "Vertical Sync enabled to prevent tearing in fast combat.",
+      "ja_JP": "垂直同期をオンにし、高速戦闘時のティアリングを防ぎます。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_SYS_DISP_VSYNC_OFF": {
+      "zh_CN": "垂直同步已关闭，优先降低操作输入延迟。",
+      "en_US": "Vertical Sync disabled for lower input latency.",
+      "ja_JP": "垂直同期をオフにし、入力遅延の低減を優先します。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_SYS_DISP_MSAA_4X": {
+      "zh_CN": "多重采样抗锯齿已设为 4x，漫画描边更锐利。",
+      "en_US": "4x MSAA enabled for sharper comic ink outlines.",
+      "ja_JP": "4x MSAAを有効にし、コミック調の輪郭をより鮮明にしました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_SYS_DISP_SCREEN_POS": {
+      "zh_CN": "使用方向键微调画面中心偏移，按 A 键确认。",
+      "en_US": "Use the Control Pad to adjust screen position. Press A to confirm.",
+      "ja_JP": "十字ボタンで画面位置を微調整し、Aボタンで決定してください。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_DISP_GAMMA_ADJUST": {
+      "zh_CN": "请调整亮度滑块，直至左侧红侠乔剪影清晰可见。",
+      "en_US": "Adjust brightness until the Viewtiful Joe silhouette is clearly visible.",
+      "ja_JP": "左側のジョーのシルエットがはっきり見えるまで明るさを調整してください。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_DISP_FMV_MASK": {
+      "zh_CN": "过场影片已自动应用 4:3 胶片遮幅保护。",
+      "en_US": "4:3 film pillarbox framing applied automatically to FMV playback.",
+      "ja_JP": "ムービー再生時は自動的に 4:3 フィルム額縁保護を適用します。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_DISP_REVERT_ASK": {
+      "zh_CN": "是否保留当前显示设置？若无操作将在数秒后自动还原。",
+      "en_US": "Keep these display settings? Unconfirmed changes will revert shortly.",
+      "ja_JP": "この表示設定を維持しますか？操作がない場合は自動的に元に戻ります。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_CHECKING": {
+      "zh_CN": "正在检测记忆卡插槽 A，请稍候。",
+      "en_US": "Checking Memory Card Slot A. Please wait.",
+      "ja_JP": "メモリーカード スロットAを確認しています。お待ちください。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_CHECKING_B": {
+      "zh_CN": "正在检测记忆卡插槽 B，请稍候。",
+      "en_US": "Checking Memory Card Slot B. Please wait.",
+      "ja_JP": "メモリーカード スロットBを確認しています。お待ちください。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_NOT_INSERTED": {
+      "zh_CN": "记忆卡插槽 A 未插入记忆卡，请插入后再试。",
+      "en_US": "No Memory Card found in Slot A. Insert one and try again.",
+      "ja_JP": "スロットAにメモリーカードが差し込まれていません。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_NOT_INSERTED_B": {
+      "zh_CN": "记忆卡插槽 B 未插入记忆卡。",
+      "en_US": "No Memory Card found in Slot B.",
+      "ja_JP": "スロットBにメモリーカードが差し込まれていません。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_WRONG_DEVICE": {
+      "zh_CN": "插槽 A 中连接的不是标准记忆卡设备。",
+      "en_US": "The device in Slot A is not a standard Memory Card.",
+      "ja_JP": "スロットAに差し込まれている機器は対応メモリーカードではありません。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_CORRUPTED": {
+      "zh_CN": "记忆卡数据已损坏，无法读取现有存档。",
+      "en_US": "The Memory Card data is corrupted and cannot be read.",
+      "ja_JP": "メモリーカードのデータが破損しているため読み込めません。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_FORMAT_ASK": {
+      "zh_CN": "该记忆卡尚未格式化，是否立即格式化？原有数据将被清空。",
+      "en_US": "This Memory Card is unformatted. Format now? All existing data will be erased.",
+      "ja_JP": "このメモリーカードは初期化されていません。フォーマットしますか？",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_FORMATTING": {
+      "zh_CN": "正在格式化记忆卡，切勿拔卡或关闭电源。",
+      "en_US": "Formatting Memory Card. Do not remove the card or power off.",
+      "ja_JP": "メモリーカードをフォーマットしています。電源を切らないでください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_FORMAT_DONE": {
+      "zh_CN": "记忆卡格式化已完成。",
+      "en_US": "Memory Card format complete.",
+      "ja_JP": "メモリーカードのフォーマットが完了しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_FORMAT_FAIL": {
+      "zh_CN": "记忆卡格式化失败，请检查存储权限或磁盘空间。",
+      "en_US": "Memory Card format failed. Check storage permissions or free space.",
+      "ja_JP": "メモリーカードのフォーマットに失敗しました。空き容量を確認してください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_NO_SPACE": {
+      "zh_CN": "记忆卡可用空间不足，至少需要 2 个空闲块与 1 个文件位。",
+      "en_US": "Insufficient Memory Card space. At least 2 free blocks and 1 file entry are required.",
+      "ja_JP": "メモリーカードの空き容量が不足しています。2ブロック以上必要です。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_NO_FILES": {
+      "zh_CN": "记忆卡文件数量已达上限，请先清理不需要的存档。",
+      "en_US": "Memory Card file limit reached. Please delete unused save files first.",
+      "ja_JP": "メモリーカードのファイル数が上限に達しています。不要なデータを削除してください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_ENCODING_ERR": {
+      "zh_CN": "记忆卡区域编码不匹配，无法直接读取，是否格式化？",
+      "en_US": "Memory Card region encoding mismatch. Format the card to use it?",
+      "ja_JP": "メモリーカードの地域コードが一致しません。フォーマットしますか？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_CONTINUE_NOSAVE": {
+      "zh_CN": "是否在不保存进度的情况下继续游玩？",
+      "en_US": "Continue playing without saving your progress?",
+      "ja_JP": "セーブせずにこのままゲームを続けますか？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_RETRY_CHECK": {
+      "zh_CN": "重新检测记忆卡插槽",
+      "en_US": "Retry Memory Card Check",
+      "ja_JP": "メモリーカードを再確認",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_SYS_CARD_CREATING_FILE": {
+      "zh_CN": "正在创建红侠乔专用存档文件，请勿操作。",
+      "en_US": "Creating Viewtiful Joe save file. Please wait.",
+      "ja_JP": "ビューティフル ジョーのセーブファイルを作成しています。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_CREATE_DONE": {
+      "zh_CN": "存档文件已成功创建。",
+      "en_US": "Save file created successfully.",
+      "ja_JP": "セーブファイルの作成が完了しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_CREATE_FAIL": {
+      "zh_CN": "无法创建存档文件，请确认记忆卡状态正常。",
+      "en_US": "Failed to create save file. Verify Memory Card status.",
+      "ja_JP": "セーブファイルの作成に失敗しました。カード状態を確認してください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_IO_ERROR": {
+      "zh_CN": "读写记忆卡时发生 I/O 错误，请重试。",
+      "en_US": "An I/O error occurred while accessing the Memory Card. Please retry.",
+      "ja_JP": "メモリーカードの読み書き中にI/Oエラーが発生しました。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_REMOVED_DURING": {
+      "zh_CN": "检测到记忆卡在读写过程中被拔出，保存已中止。",
+      "en_US": "Memory Card was removed during access. Save operation aborted.",
+      "ja_JP": "アクセス中にメモリーカードが抜かれました。保存を中止しました。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_SLOT_A_LABEL": {
+      "zh_CN": "记忆卡插槽 A（主存档）",
+      "en_US": "Memory Card Slot A (Primary)",
+      "ja_JP": "メモリーカード スロットA（メイン）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_SYS_CARD_SLOT_B_LABEL": {
+      "zh_CN": "记忆卡插槽 B（备用存档）",
+      "en_US": "Memory Card Slot B (Backup)",
+      "ja_JP": "メモリーカード スロットB（予備）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_SYS_CARD_FREE_BLOCKS": {
+      "zh_CN": "剩余可用区块充足，可安心保存进度。",
+      "en_US": "Sufficient free blocks available for saving.",
+      "ja_JP": "空きブロックは十分にあります。安心してセーブできます。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_CRC_OK": {
+      "zh_CN": "存档校验和验证通过，数据完整无损。",
+      "en_US": "Save checksum verified. Data integrity confirmed.",
+      "ja_JP": "セーブデータのチェックサム検証に成功しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_CRC_FAIL": {
+      "zh_CN": "检测到该存档槽校验和不匹配，可能已受损。",
+      "en_US": "Checksum mismatch detected in this save slot. File may be damaged.",
+      "ja_JP": "このセーブスロットのチェックサムが一致しません。破損の可能性があります。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_BACKUP_OK": {
+      "zh_CN": "已将当前记忆卡镜像备份至本地安全目录。",
+      "en_US": "Current Memory Card image backed up to local safe storage.",
+      "ja_JP": "現在のメモリーカードイメージをローカルにバックアップしました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_MOUNTED_59": {
+      "zh_CN": "已挂载 59 区块标准虚拟记忆卡。",
+      "en_US": "Mounted standard 59-block virtual Memory Card.",
+      "ja_JP": "標準59ブロック仮想メモリーカードをマウントしました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_MOUNTED_251": {
+      "zh_CN": "已挂载 251 区块大容量虚拟记忆卡。",
+      "en_US": "Mounted high-capacity 251-block virtual Memory Card.",
+      "ja_JP": "大容量251ブロック仮想メモリーカードをマウントしました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_UNLOCK_SYNC": {
+      "zh_CN": "已同步全角色与难度解锁标记至记忆卡。",
+      "en_US": "Synchronized hero and difficulty unlock flags to Memory Card.",
+      "ja_JP": "キャラクターと難易度の解放フラグをメモリーカードへ同期しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_READ_ONLY": {
+      "zh_CN": "记忆卡处于只读保护状态，无法写入新数据。",
+      "en_US": "Memory Card is write-protected. Cannot save new data.",
+      "ja_JP": "メモリーカードが書き込み禁止のため保存できません。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_REPAIR_ASK": {
+      "zh_CN": "是否尝试自动修复损坏的记忆卡目录表？",
+      "en_US": "Attempt automatic repair of the damaged Memory Card directory?",
+      "ja_JP": "破損したメモリーカードのディレクトリ自動修復を試みますか？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_CARD_REPAIR_DONE": {
+      "zh_CN": "目录表修复完成，请检查各存档槽内容。",
+      "en_US": "Directory repair complete. Please verify your save slots.",
+      "ja_JP": "ディレクトリの修復が完了しました。各スロットをご確認ください。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_SAVE_SELECT_SLOT": {
+      "zh_CN": "请选择要写入进度的存档槽位。",
+      "en_US": "Select a save slot to record your progress.",
+      "ja_JP": "進行状況を保存するセーブスロットを選んでください。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_SYS_SAVE_OVERWRITE_ASK": {
+      "zh_CN": "该槽位已有冒险记录，确定覆盖现有存档吗？",
+      "en_US": "This slot already contains save data. Overwrite existing file?",
+      "ja_JP": "このスロットには既にデータがあります。上書きしてもよろしいですか？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_SAVE_IN_PROGRESS": {
+      "zh_CN": "正在保存您的电影胶片记录，请稍候。",
+      "en_US": "Saving your film progress. Please wait.",
+      "ja_JP": "フィルムの記録をセーブしています。しばらくお待ちください。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_SAVE_COMPLETE": {
+      "zh_CN": "进度保存成功！随时可以继续这场英雄冒险。",
+      "en_US": "Save complete! You can resume your heroic adventure anytime.",
+      "ja_JP": "セーブが完了しました！いつでも冒険を再開できます。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_SAVE_FAILED": {
+      "zh_CN": "保存失败，请检查记忆卡连接后重试。",
+      "en_US": "Save failed. Check Memory Card connection and try again.",
+      "ja_JP": "セーブに失敗しました。メモリーカードを確認して再試行してください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_SAVE_CANCELLED": {
+      "zh_CN": "已取消本次保存操作。",
+      "en_US": "Save operation cancelled.",
+      "ja_JP": "セーブをキャンセルしました。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_LOAD_SELECT_SLOT": {
+      "zh_CN": "请选择要读取的电影档案。",
+      "en_US": "Select a film archive to load.",
+      "ja_JP": "ロードするセーブデータを選んでください。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_SYS_LOAD_EMPTY_SLOT": {
+      "zh_CN": "空胶片槽位（尚无记录）",
+      "en_US": "Empty Reel Slot (No Data)",
+      "ja_JP": "空きスロット（データなし）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_SYS_LOAD_IN_PROGRESS": {
+      "zh_CN": "正在读取存档并恢复角色状态，请稍候。",
+      "en_US": "Loading save data and restoring hero state. Please wait.",
+      "ja_JP": "セーブデータをロードしています。しばらくお待ちください。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_LOAD_COMPLETE": {
+      "zh_CN": "读取成功！欢迎回到红侠乔的电影世界。",
+      "en_US": "Load complete! Welcome back to Viewtiful Joe's Movieland.",
+      "ja_JP": "ロード完了！ビューティフル ジョーの世界へようこそ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_LOAD_FAILED": {
+      "zh_CN": "读取存档失败，请确认文件未损坏。",
+      "en_US": "Failed to load save data. Verify the file is intact.",
+      "ja_JP": "セーブデータの読み込みに失敗しました。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_DELETE_CONFIRM": {
+      "zh_CN": "确定要永久删除该槽位的存档吗？此操作无法撤销。",
+      "en_US": "Permanently delete the save data in this slot? This cannot be undone.",
+      "ja_JP": "このスロットのセーブデータを完全に削除しますか？元には戻せません。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_DELETE_DONE": {
+      "zh_CN": "所选存档槽位已清空。",
+      "en_US": "Selected save slot has been cleared.",
+      "ja_JP": "選択したセーブスロットを削除しました。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_COPY_SELECT_SRC": {
+      "zh_CN": "请选择要复制的源存档槽位。",
+      "en_US": "Select the source save slot to copy.",
+      "ja_JP": "コピー元のセーブスロットを選んでください。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_SYS_COPY_SELECT_DST": {
+      "zh_CN": "请选择要粘贴的目标存档槽位。",
+      "en_US": "Select the destination save slot.",
+      "ja_JP": "コピー先のセーブスロットを選んでください。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_SYS_COPY_COMPLETE": {
+      "zh_CN": "存档复制完成。",
+      "en_US": "Save slot copied successfully.",
+      "ja_JP": "セーブデータのコピーが完了しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_SAVE_EPISODE_CLEAR": {
+      "zh_CN": "章节通关记录已就绪，是否立即保存至记忆卡？",
+      "en_US": "Episode clear record ready. Save to Memory Card now?",
+      "ja_JP": "エピソードクリア記録の準備ができました。今すぐセーブしますか？",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_SAVE_NGPLUS_HINT": {
+      "zh_CN": "提示：通关后保存可将 V-Watch 招式与点数继承至新周目。",
+      "en_US": "Tip: Saving after clear carries V-Watch moves and V-Points into a new cycle.",
+      "ja_JP": "ヒント：クリア後にセーブすると技とVポイントを次周へ引き継げます。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_SAVE_CONFIRM_YES": {
+      "zh_CN": "确认执行",
+      "en_US": "Confirm",
+      "ja_JP": "はい",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_SYS_SAVE_CONFIRM_NO": {
+      "zh_CN": "取消返回",
+      "en_US": "Cancel",
+      "ja_JP": "いいえ",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_SYS_PAD_DISCONNECTED": {
+      "zh_CN": "1 号控制器连接已断开，请重新连接后按 START 键继续。",
+      "en_US": "Controller Port 1 disconnected. Reconnect and press START to resume.",
+      "ja_JP": "コントローラ1の接続が切れました。再接続してSTARTを押してください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_PAD_RECONNECTED": {
+      "zh_CN": "1 号控制器已重新连接。",
+      "en_US": "Controller Port 1 reconnected.",
+      "ja_JP": "コントローラ1が再接続されました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_PAD_RECALIBRATE": {
+      "zh_CN": "请松开所有摇杆与扳机键，正在校准控制器中立点。",
+      "en_US": "Release all sticks and triggers. Recalibrating controller neutral position.",
+      "ja_JP": "スティックとトリガーから手を離してください。中立位置を調整中です。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_PAD_RECAL_DONE": {
+      "zh_CN": "控制器摇杆中立点校准完成。",
+      "en_US": "Controller neutral calibration complete.",
+      "ja_JP": "コントローラのニュートラル調整が完了しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_PAD_RUMBLE_ON": {
+      "zh_CN": "控制器震动反馈已开启。",
+      "en_US": "Controller rumble feedback enabled.",
+      "ja_JP": "コントローラの振動機能をオンにしました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_SYS_PAD_RUMBLE_OFF": {
+      "zh_CN": "控制器震动反馈已关闭。",
+      "en_US": "Controller rumble feedback disabled.",
+      "ja_JP": "コントローラの振動機能をオフにしました。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_SYS_PAD_RUMBLE_TEST": {
+      "zh_CN": "正在发送测试震动脉冲，请确认手柄反馈。",
+      "en_US": "Sending test rumble pulse. Verify controller feedback.",
+      "ja_JP": "テスト振動を送信しています。コントローラの反応をご確認ください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_PAD_XINPUT_READY": {
+      "zh_CN": "已检测到 XInput 手柄，按键已自动映射至红侠乔战斗布局。",
+      "en_US": "XInput gamepad detected. Buttons mapped to Viewtiful Joe combat layout.",
+      "ja_JP": "XInputゲームパッドを検出しました。操作を自動割り当て済みです。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_PAD_KB_ACTIVE": {
+      "zh_CN": "当前使用键盘操控模式，可在选项菜单自定义键位。",
+      "en_US": "Keyboard control active. Customize bindings in the Options menu.",
+      "ja_JP": "キーボード操作が有効です。オプションメニューでキー変更できます。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_PAD_DEADZONE_SET": {
+      "zh_CN": "摇杆死区与八边形钳位参数已更新。",
+      "en_US": "Analog stick deadzone and octagonal clamp parameters updated.",
+      "ja_JP": "スティックのデッドゾーンと八角形クランプ設定を更新しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_SYS_DISC_COVER_OPEN": {
+      "zh_CN": "检测到光盘盖已打开，请合上光盘盖以继续放映。",
+      "en_US": "The disc cover is open. Close the disc cover to resume.",
+      "ja_JP": "ディスクカバーが開いています。カバーを閉めてください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_DISC_WRONG_DISC": {
+      "zh_CN": "当前光盘不是红侠乔游戏光盘，请插入正确光盘。",
+      "en_US": "Wrong disc inserted. Please insert the Viewtiful Joe game disc.",
+      "ja_JP": "正しいディスクではありません。ビューティフル ジョーのディスクを入れてください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_DISC_READ_RETRY": {
+      "zh_CN": "正在重新读取光盘场景数据，请稍候。",
+      "en_US": "Retrying disc scene data read. Please wait.",
+      "ja_JP": "ディスクのシーンデータを再読み込みしています。お待ちください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_DISC_FATAL_ERROR": {
+      "zh_CN": "发生无法恢复的光盘读取错误，请检查光盘或镜像完整性。",
+      "en_US": "Unrecoverable disc read error. Verify your disc or image integrity.",
+      "ja_JP": "回復不能なディスク読み込みエラーが発生しました。ディスクを確認してください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_DISC_SPINUP": {
+      "zh_CN": "正在启动光驱马达并验证游戏标识。",
+      "en_US": "Spinning up drive motor and verifying game ID.",
+      "ja_JP": "ドライブモーターを起動し、ゲームIDを確認しています。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_RESET_SOFT_TRIGGER": {
+      "zh_CN": "检测到软复位指令，即将返回标题画面。",
+      "en_US": "Soft reset requested. Returning to the Title Screen.",
+      "ja_JP": "ソフトリセットを受け付けました。タイトル画面へ戻ります。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_RESET_BTN_HELD": {
+      "zh_CN": "检测到主机复位键按下，正在安全保存状态后重启。",
+      "en_US": "Reset button pressed. Safely flushing state before reboot.",
+      "ja_JP": "リセットボタンが押されました。状態を保存して再起動します。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_LANG_SWITCH_ZH": {
+      "zh_CN": "界面与字幕语言已切换为简体中文。",
+      "en_US": "Interface and subtitle language switched to Simplified Chinese.",
+      "ja_JP": "表示言語と字幕を簡体字中国語に切り替えました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_SYS_LANG_SWITCH_EN": {
+      "zh_CN": "界面与字幕语言已切换为英文。",
+      "en_US": "Interface and subtitle language switched to English.",
+      "ja_JP": "表示言語と字幕を英語に切り替えました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_SYS_LANG_SWITCH_JA": {
+      "zh_CN": "界面与字幕语言已切换为日文。",
+      "en_US": "Interface and subtitle language switched to Japanese.",
+      "ja_JP": "表示言語と字幕を日本語に切り替えました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_SYS_PAUSE_HINT_CONTROLS": {
+      "zh_CN": "按 L 键发动慢动作，按 R 键发动 Mach Speed，按 Z 键发动特写。",
+      "en_US": "Hold L for Slow, R for Mach Speed, and Z for Zoom In.",
+      "ja_JP": "Lボタンでスロー、Rボタンでマッハスピード、Zボタンでズームイン！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_PAUSE_HINT_DODGE": {
+      "zh_CN": "敌人攻击闪烁骷髅标记时，上下拨动摇杆可触发闪避反击。",
+      "en_US": "Tilt the stick up or down on skull warnings to dodge and counter.",
+      "ja_JP": "ドクロマークに合わせてスティックを上下に倒し、回避反撃を決めよう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_PAUSE_HINT_BURNOUT": {
+      "zh_CN": "VFX 能量耗尽会陷入能量过载，解除变身并暂时无法使用特效。",
+      "en_US": "Depleting VFX triggers Burnout, reverting form until the gauge recovers.",
+      "ja_JP": "VFXゲージが尽きるとバーンアウトし、回復まで変身が解除されます。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_SYS_EXIT_TO_DESKTOP": {
+      "zh_CN": "确定要退出红侠乔并关闭程序吗？未保存的进度将丢失。",
+      "en_US": "Exit Viewtiful Joe to desktop? Any unsaved progress will be lost.",
+      "ja_JP": "ビューティフル ジョーを終了しますか？未保存の進行状況は失われます。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    }
+  }
+}

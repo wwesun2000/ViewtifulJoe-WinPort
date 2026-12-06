@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w2_stage_recaps_hydrogen_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 96,
+  "entries": {
+    "W2_POSTER_EP1_TITLE": {
+      "zh_CN": "银幕初阵·影院与都市",
+      "en_US": "Episode 1: Theater & City",
+      "ja_JP": "第1話・劇場と都市",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_POSTER_EP1_SYNOPSIS": {
+      "zh_CN": "电影院约会突发异变！希尔维娅被卷入大银幕，乔伊追随蓝队长踏入影都世界。",
+      "en_US": "A movie date goes wild! Silvia is pulled into the screen, and Joe follows Captain Blue into Movieland.",
+      "ja_JP": "映画館デートで異変発生！シルヴィアが銀幕へさらわれ、ジョーはキャプテン・ブルーを追い映画の世界へ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_RECAP_EP1_FOCUS": {
+      "zh_CN": "获得 V-Watch 变身器，初次掌握 Slow 慢镜与基础闪避反击。",
+      "en_US": "Acquire the V-Watch and master Slow motion plus fundamental dodge-counters.",
+      "ja_JP": "Vウォッチを手に入れ、スローと基本の回避カウンターを習得する開幕編。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_RECAP_EP1_CLIMAX": {
+      "zh_CN": "镜头聚焦霓虹剧院与都市高楼，查尔斯三世在终幕静候挑战。",
+      "en_US": "Spotlights sweep neon theaters and rooftops before Charles III awaits at the climax.",
+      "ja_JP": "ネオン輝く劇場と高層ビル群を駆け抜け、終盤ではチャールズ三世が待ち受ける。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_POSTER_EP2_TITLE": {
+      "zh_CN": "赤热惊魂·狂飙工业区",
+      "en_US": "Episode 2: Some Like It Red Hot",
+      "ja_JP": "第2話・レッドホット工業区",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_POSTER_EP2_SYNOPSIS": {
+      "zh_CN": "深入杰多军团重工业片场，解锁 Mach Speed 极速特效，迎战暴斧犀魔浩克·戴维森！",
+      "en_US": "Storm Jadow's industrial set, unlock Mach Speed, and clash with Hulk Davidson!",
+      "ja_JP": "ジャドーの重工業スタジオへ突入。マッハスピードを解放し、ハルク・デビッドソンと激突！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_RECAP_EP2_FOCUS": {
+      "zh_CN": "熟练运用 Mach Speed 点燃拳风、扑灭火焰机关并高速穿越滚烫流水线。",
+      "en_US": "Ignite Mach Speed fists, trigger speed switches, and blaze past molten assembly lines.",
+      "ja_JP": "マッハスピードで炎の拳を纏い、高速ギミックと灼熱ラインを突破せよ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_RECAP_EP2_CLIMAX": {
+      "zh_CN": "炙热钢花与巨型战斧交织出硬派动作名场面。",
+      "en_US": "Flying sparks and colossal axe swings stage an explosive action spectacle.",
+      "ja_JP": "飛び散る火花と巨大戦斧が織りなす硬派アクションの名場面。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_POSTER_EP3_TITLE": {
+      "zh_CN": "海底两百万里·深渊潜艇",
+      "en_US": "Episode 3: 2000000 Leagues Under the Sea",
+      "ja_JP": "第3話・海底二百万マイル",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_POSTER_EP3_SYNOPSIS": {
+      "zh_CN": "潜入危机四伏的海底潜艇基地，在失重水压中对抗深海霸主巨鲨布鲁斯！",
+      "en_US": "Dive into a perilous undersea base and battle cyber-shark Gran Bruce under deep-sea gravity!",
+      "ja_JP": "危機迫る海底基地へ潜入。水中重力の中で深海王者グラン・ブルースに挑む！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_RECAP_EP3_FOCUS": {
+      "zh_CN": "利用低重力滞空与 Slow 击飞水雷，破解水下闸门与声呐陷阱。",
+      "en_US": "Use low-gravity air combos and Slow mine launches to crack underwater locks.",
+      "ja_JP": "低重力の空中戦とスロー機雷飛ばしで水中ゲートと罠を突破しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_RECAP_EP3_CLIMAX": {
+      "zh_CN": "幽蓝探照灯与震荡水波营造出惊心动魄的深海片场氛围。",
+      "en_US": "Cobalt searchlights and rippling currents set a thrilling deep-sea stage.",
+      "ja_JP": "蒼いサーチライトと水波が緊迫の深海スタジオを演出する。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_POSTER_EP4_TITLE": {
+      "zh_CN": "地下要塞大逃亡",
+      "en_US": "Episode 4: Escape from the Underground",
+      "ja_JP": "第4話・地下要塞からの脱出",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_POSTER_EP4_SYNOPSIS": {
+      "zh_CN": "穿过危机四伏的地下密道与升降平台，直面神秘镜像宿敌另一个乔伊！",
+      "en_US": "Race through subterranean vaults and ambush lifts to confront Another Joe!",
+      "ja_JP": "地下密道と昇降リフトを突破し、謎の鏡像ライバル・アナザー・ジョーと対峙！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_RECAP_EP4_FOCUS": {
+      "zh_CN": "解锁 Zoom 特写特效，以华丽聚焦震慑群敌并强化终结技威力。",
+      "en_US": "Unlock Zoom-In to stun crowds with dramatic close-ups and supercharge finishers.",
+      "ja_JP": "ズームインを習得し、迫力のクローズアップ衝撃波と必殺技で敵を圧倒せよ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_RECAP_EP4_CLIMAX": {
+      "zh_CN": "在胶片镜头拉近的瞬间，真假红侠展开火星四溅的镜像对决。",
+      "en_US": "As the lens snaps tight, two red heroes collide in a dazzling mirror showdown.",
+      "ja_JP": "レンズが迫る瞬間、二人の赤いヒーローによる火花散る鏡像決戦が幕を開ける。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_POSTER_EP5_TITLE": {
+      "zh_CN": "午夜雷霆号·天空战舰",
+      "en_US": "Episode 5: Midnight Thunderboy",
+      "ja_JP": "第5話・ミッドナイトサンダーボーイ",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_POSTER_EP5_SYNOPSIS": {
+      "zh_CN": "登上穿梭雷云的空中巨舰，突破烈焰防线并迎战 Six Majin 猛兽烈焰雄狮！",
+      "en_US": "Board the storm-piercing airship and brave Fire Leo's blazing gauntlet!",
+      "ja_JP": "雷雲を裂く巨大飛行戦艦へ乗り込み、シックス魔神の猛獣ファイヤー・レオと激突！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_RECAP_EP5_FOCUS": {
+      "zh_CN": "综合运用 Slow、Mach Speed 与 Zoom 破解高空炮台与炽热炎铠。",
+      "en_US": "Combine Slow, Mach Speed, and Zoom to dismantle sky turrets and flame armor.",
+      "ja_JP": "スロー・マッハ・ズームを総動員し、空中砲台と炎鎧を攻略せよ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_RECAP_EP5_CLIMAX": {
+      "zh_CN": "雷电交加的甲板之上，速度与火力的巅峰碰撞震撼银幕。",
+      "en_US": "On storm-lit decks, supreme speed and wildfire collide in cinematic glory.",
+      "ja_JP": "雷鳴轟く甲板の上、スピードと猛火の頂上決戦が銀幕を揺らす。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_POSTER_EP6_TITLE": {
+      "zh_CN": "华丽五人组·强敌车轮战",
+      "en_US": "Episode 6: The Magnificent Five",
+      "ja_JP": "第6話・マグニフィセント・ファイブ",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_POSTER_EP6_SYNOPSIS": {
+      "zh_CN": "通往终幕王座的终极试炼！连战五大经典强敌，证明红侠乔伊的真正实力！",
+      "en_US": "The ultimate trial before the throne—conquer five iconic bosses in succession!",
+      "ja_JP": "最終決戦へ続く極限の試練！五大ボスとの連戦を制し、真のヒーローを証明せよ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_RECAP_EP6_FOCUS": {
+      "zh_CN": "合理分配生命补给与 VFX 能量，针对每位头目弱点切换最优特效组合。",
+      "en_US": "Pace healing and VFX energy while tailoring combos to each boss's weakness.",
+      "ja_JP": "回復とVFXゲージを計画的に配分し、各ボスの弱点に最適なコンボを叩き込め。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_RECAP_EP6_CLIMAX": {
+      "zh_CN": "五段连续胶片章节门串联起全作最密集的动作高潮。",
+      "en_US": "Five consecutive film gates link the game's most intense action climax.",
+      "ja_JP": "5連続のフィルムゲートが本作屈指の濃密なアクション高潮を繋ぐ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_POSTER_EP7_TITLE": {
+      "zh_CN": "终极决战·影都的黎明",
+      "en_US": "Episode 7: Final Battle",
+      "ja_JP": "第7話・最終決戦",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_POSTER_EP7_SYNOPSIS": {
+      "zh_CN": "直面幕后黑手蓝王与终极星际战舰！为了救回希尔维娅与两个世界，全力变身！",
+      "en_US": "Face King Blue aboard the orbital flagship—henshin with everything to save Silvia and both worlds!",
+      "ja_JP": "黒幕キング・ブルーと最終戦艦に挑め！シルヴィアと二つの世界を救うため全力変身！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_RECAP_EP7_FOCUS": {
+      "zh_CN": "灵活结合所有 VFX 特效、蓝队长传承技巧与精准反弹，赢下银幕终章。",
+      "en_US": "Fuse every VFX power, Captain Blue's legacy techniques, and crisp deflections to win.",
+      "ja_JP": "全VFXとキャプテン・ブルー譲りの技、的確な跳ね返しを結集して終章を飾れ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_RECAP_EP7_CLIMAX": {
+      "zh_CN": "当终幕灯光亮起，属于红侠乔伊的传奇特摄大片迎来最盛大的欢呼。",
+      "en_US": "As the final credits roll, Viewtiful Joe's tokusatsu legend earns a standing ovation.",
+      "ja_JP": "終幕のライトが灯る時、ビューティフル ジョーの特撮伝説は最大の喝采に包まれる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_01": {
+      "zh_CN": "高骷髅提示请向下闪避，低骷髅提示请向上闪避，反方向即可触发华丽反击！",
+      "en_US": "Dodge low against high skull cues and high against low cues to open a counter window!",
+      "ja_JP": "高いドクロは下回避、低いドクロは上回避で華麗な反撃窓を開こう！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_02": {
+      "zh_CN": "连续两次成功闪避（Dodge-Dodge）后出招，伤害与 V 点数奖励都会大幅攀升！",
+      "en_US": "Chain consecutive dodges (Dodge-Dodge) before striking to amplify damage and V-Points!",
+      "ja_JP": "連続回避（ドッジ・ドッジ）からの反撃は威力とVポイントが大幅に跳ね上がる！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_03": {
+      "zh_CN": "开启 Slow 慢镜不仅能让敌人破绽百出，还能将普通拳脚转化为高冲击力重击。",
+      "en_US": "Activating Slow exposes enemy openings and turns standard hits into heavy shockwaves.",
+      "ja_JP": "スロー発動中は敵の隙を見切りやすく、通常攻撃も高威力の重撃へと変化する。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_04": {
+      "zh_CN": "按住 Mach Speed 连续命中敌人可点燃红侠烈焰，瞬间引爆成群杂兵！",
+      "en_US": "Chain hits in Mach Speed to ignite red-hot flames and incinerate enemy groups!",
+      "ja_JP": "マッハスピードで連撃を繋げると炎を纏い、周囲の敵を一気に焼き払える！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_05": {
+      "zh_CN": "在敌人被击晕发呆时切换 Slow+Zoom，可打出全作最具电影张力的爆发连段！",
+      "en_US": "Combine Slow+Zoom on stunned foes for the highest cinematic burst damage!",
+      "ja_JP": "気絶した敵にスロー＋ズームを重ねれば、最高峰の映画的バースト火力を叩き出せる！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_06": {
+      "zh_CN": "切勿让 VFX 能量彻底耗尽，否则会触发过载（Burnout）退回普通人形态并承受额外伤害。",
+      "en_US": "Never drain your VFX gauge completely—Burnout reverts Joe to civilian form with extra damage taken.",
+      "ja_JP": "VFXゲージを使い切るとバーンアウト状態となり、変身が解けて被ダメージが増加する。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_07": {
+      "zh_CN": "在普通形态下保持移动或精准闪避，可加速 VFX 能量槽的自动回充。",
+      "en_US": "Stay agile in Normal mode and land crisp dodges to refill the VFX gauge faster.",
+      "ja_JP": "通常状態で回避を決めるとVFXゲージの回復が一気に加速する。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_08": {
+      "zh_CN": "飞弹与炮弹在 Slow 状态下飞行极慢，抓住时机出拳即可将其原路轰回！",
+      "en_US": "Missiles crawl in Slow motion—punch them right back into enemy formations!",
+      "ja_JP": "スロー中はミサイルや砲弾が極端に遅くなり、殴り返して敵陣へ逆襲できる！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_09": {
+      "zh_CN": "面对持盾重兵克罗马蒂，先用 Zoom 震慑或炸弹破盾再切入连击更高效。",
+      "en_US": "Against shielded Kromarty units, break guard with Zoom or Shocking Pink first.",
+      "ja_JP": "盾持ちのクロマティにはズーム衝撃波や爆弾でガードを崩してから連撃を決めよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_10": {
+      "zh_CN": "使用 V-Watch 商店购买 Air Joe 后，可将浮空敌人一路连打至半空终结。",
+      "en_US": "Unlock Air Joe in the V-Watch Shop to extend aerial juggles into mid-air finishers.",
+      "ja_JP": "Vウォッチショップでエアジョーを購入すれば、浮かせた敵を空中で徹底追撃できる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_11": {
+      "zh_CN": "购买 Red Hot One Hundred 后，在 Zoom 状态下连打拳键可触发疾风百裂拳！",
+      "en_US": "With Red Hot One Hundred unlocked, tap Punch during Zoom for a blistering hundred-fist flurry!",
+      "ja_JP": "レッドホットワンハンドレッド習得後は、ズーム中のパンチ連打で百裂拳が炸裂する！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_12": {
+      "zh_CN": "Ukemi（受身）技能可在被击飞瞬间按跳键稳健落地，大幅减少无谓失血。",
+      "en_US": "Ukemi lets you recover mid-air when launched, preventing unnecessary follow-up damage.",
+      "ja_JP": "ウケミを習得すれば吹き飛ばされた瞬間に立て直せ、無駄なダメージを防げる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_13": {
+      "zh_CN": "Take 2 场记板可在生命归零时立即重拍当前场景，攻略高难度时务必常备！",
+      "en_US": "Keep a Take 2 clapperboard handy on higher difficulties to retry scenes seamlessly!",
+      "ja_JP": "テイク2を常備しておけば体力が尽きても即座に再撮影でき、高難度攻略の要となる！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_14": {
+      "zh_CN": "冲击粉红炸弹（Shocking Pink）在 Slow 状态下引爆时威力与范围都会倍增！",
+      "en_US": "Detonating Shocking Pink bombs during Slow doubles their blast power and radius!",
+      "ja_JP": "ショッキングピンク爆弾はスロー中に起爆すると威力と範囲が劇的に跳ね上がる！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_15": {
+      "zh_CN": "回旋镖（Voomerang）可远程击落空中罗斯基并激活高处机关开关。",
+      "en_US": "Voomerang snipes hovering Roskies and flips out-of-reach stage switches.",
+      "ja_JP": "ブーメランは空中のロスキー撃墜や高所のスイッチ起動に大活躍する。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_16": {
+      "zh_CN": "将一名眩晕敌人击飞撞向同伴，可触发“连锁击飞”赢得成倍 V 点数！",
+      "en_US": "Launch a dizzy foe into nearby enemies for a Chain Bonus multiplying your V-Points!",
+      "ja_JP": "気絶した敵を仲間にぶつける連鎖吹き飛ばしで、Vポイントが倍増する！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_17": {
+      "zh_CN": "每话结算依据通关时间、防御表现与 V 点数三项综合评定，全 V 且无伤可得 Rainbow-V！",
+      "en_US": "Episode Rank grades Time, Defense, and V-Points—triple V with zero damage earns Rainbow-V!",
+      "ja_JP": "クリア評価は時間・防御・Vポイントの3項目。全VかつノーダメージでレインボーV獲得！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_18": {
+      "zh_CN": "通关成人模式（Adult）后可解锁极具挑战的 V-Rated 难度与性感希尔维娅！",
+      "en_US": "Clear Adult mode to unlock the fierce V-Rated difficulty and playable Sexy Silvia!",
+      "ja_JP": "アダルトモードをクリアすると高難度V-RATEDとセクシーシルヴィアが解放される！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_19": {
+      "zh_CN": "通关 V-Rated 难度后，终极挑战 Ultra V-Rated 与雷鸣剑魔阿拉斯托将正式解锁！",
+      "en_US": "Conquer V-Rated to unlock Ultra V-Rated and playable Alastor!",
+      "ja_JP": "V-RATED制覇でウルトラV-RATEDとプレイアブル・アラストルが解放される！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_20": {
+      "zh_CN": "在 Ultra V-Rated 难度中敌方将隐藏骷髅提示，请通过起手动作与音效预判闪避。",
+      "en_US": "Ultra V-Rated hides skull cues—read enemy wind-up poses and audio cues to dodge.",
+      "ja_JP": "ウルトラV-RATEDではドクロ予告が消えるため、敵の予備動作と効果音で回避を読もう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_21": {
+      "zh_CN": "蓝队长可在空中自由悬停并投掷闪电球，善用制空优势可轻松压制地面敌人。",
+      "en_US": "Captain Blue can hover mid-air and hurl lightning orbs to dominate grounded foes.",
+      "ja_JP": "キャプテン・ブルーは空中浮遊と雷球で地上戦力を一方的に制圧できる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_22": {
+      "zh_CN": "希尔维娅的专属特效 Replay 可将单次重击重放三次，瞬间融化头目血条！",
+      "en_US": "Silvia's Replay VFX repeats a single heavy hit three times to melt boss health bars!",
+      "ja_JP": "シルヴィア専用のリプレイVFXは一撃を3連続再生し、ボスの体力を一気に削り取る！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_23": {
+      "zh_CN": "VFX Turbo Charger 升级可显著加快能量槽恢复速度，是长线连战的首选投资。",
+      "en_US": "Upgrading VFX Turbo Charger accelerates gauge recovery—ideal for boss gauntlets.",
+      "ja_JP": "VFXターボチャージャー強化はゲージ回復を早め、連戦攻略の最優先投資となる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_24": {
+      "zh_CN": "在 16:9 或 21:9 宽屏模式下，动态摄像机自动锁定场地边缘安全框，防止穿帮。",
+      "en_US": "In 16:9 and 21:9 widescreen, the dynamic camera enforces arena edge safe-clamping.",
+      "ja_JP": "16:9および21:9ワイド画面では、カメラが自動でステージ端の安全枠をクランプする。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_25": {
+      "zh_CN": "善用滑铲（Sliding）可快速贴近远程敌人并钻过低矮激光障碍。",
+      "en_US": "Use Sliding to close distance on ranged foes and duck beneath low laser barriers.",
+      "ja_JP": "スライディングを使えば遠距離の敵へ素早く詰め寄り、低いレーザーも潜り抜けられる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_26": {
+      "zh_CN": "在 Slow 状态下观察水滴、风扇与齿轮转速，常能发现隐藏的电影胶片路线！",
+      "en_US": "Slow down fans, gears, and waterwheels to uncover hidden V-Film canister routes!",
+      "ja_JP": "スローでファンや歯車を減速させると、隠されたVフィルムのルートが見えてくる！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_27": {
+      "zh_CN": "使用 Mach Speed 高速摩擦发烫机关，可点燃火把或加速大型升降机运转。",
+      "en_US": "Spin mechanisms at Mach Speed to ignite torches or supercharge heavy elevators.",
+      "ja_JP": "マッハスピードで装置を高速回転させれば、燭台に点火したり大型リフトを動かせる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_28": {
+      "zh_CN": "每收集 50 枚 V 电影胶片即可自动扩充一格 VFX 能量上限，探索与战斗相辅相成。",
+      "en_US": "Every 50 V-Films collected expands your VFX gauge—exploration fuels your combat power.",
+      "ja_JP": "Vフィルムを50枚集めるごとにVFXゲージ上限が拡張され、探索がそのまま戦力になる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_29": {
+      "zh_CN": "遭遇大型火球或重型斩击时，切勿硬扛，立即起跳配合 Slow 寻找反击破绽。",
+      "en_US": "Never trade hits with heavy boss cleaves—jump and trigger Slow to spot the opening.",
+      "ja_JP": "ボスの大技と正面から撃ち合わず、ジャンプとスローで確かな反撃の隙を探ろう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_30": {
+      "zh_CN": "暂停菜单可随时查看当前章节招式表、字幕比例与宽屏视场参数。",
+      "en_US": "Open the Pause menu anytime to review move lists, subtitle scaling, and FOV settings.",
+      "ja_JP": "ポーズメニューからいつでも技表、字幕サイズ、ワイド視野角設定を確認できる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_31": {
+      "zh_CN": "开启高清无级漫画粒子后，HENSHIN 与 ZOOM 特效在 4K 分辨率下依旧锐利饱满。",
+      "en_US": "With HD comic particles enabled, HENSHIN and ZOOM bursts stay razor-sharp at 4K.",
+      "ja_JP": "HDコミックパーティクル有効時は、4K解像度でもHENSHINやZOOM演出が鮮明に描かれる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_32": {
+      "zh_CN": "当头目血条见底触发特写镜头时，顺势按下终结技即可收获最华丽的过场定格！",
+      "en_US": "When a boss drops to critical HP, trigger a Zoom finisher for a dramatic freeze-frame!",
+      "ja_JP": "ボスの体力が尽きる瞬間にズーム必殺を決めれば、最高の決めカットを飾れる！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_33": {
+      "zh_CN": "在章节间隙的 V-Watch 商店中，先买技能解锁连段，再补满芝士汉堡与炸弹最划算。",
+      "en_US": "In inter-episode shops, prioritize core skills first before stocking burgers and bombs.",
+      "ja_JP": "幕間のVウォッチショップでは、まず中核スキルを解放してから回復や爆弾を補充しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_34": {
+      "zh_CN": "存档管理器每次写入都会自动生成 .bak 原子校验备份，彻底守护通关进度。",
+      "en_US": "The save manager writes atomic .bak CRC backups on every save to protect your progress.",
+      "ja_JP": "セーブ管理は保存ごとに.bakバックアップを自動生成し、大切な進行データを確実に守る。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_35": {
+      "zh_CN": "尝试零接关（Zero Continues）通全 7 话，解锁导演剪辑版最高荣誉评价！",
+      "en_US": "Attempt a Zero-Continue run across all 7 episodes for the Director's Cut top honor!",
+      "ja_JP": "全7話ノーコンティニュー制覇に挑戦し、ディレクターズカット最高栄誉を掴み取ろう！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_TIP_DIRECTORS_CUT_36": {
+      "zh_CN": "牢记红侠信条：Henshin-a-go-go, baby！风格与节奏永远比盲目按键更重要！",
+      "en_US": "Remember the hero's motto: Henshin-a-go-go, baby! Style and rhythm beat button mashing!",
+      "ja_JP": "ヒーローの合言葉は「ヘンシン・ア・ゴーゴー、ベイビー！」。リズムと華麗さこそ正義！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_JUKEBOX_TRACK_01": {
+      "zh_CN": "红侠开镜主题曲（Viewtiful World）",
+      "en_US": "Viewtiful World (Main Theme)",
+      "ja_JP": "ビューティフル・ワールド（メインテーマ）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_JUKEBOX_TRACK_02": {
+      "zh_CN": "蓝队长传奇序曲（Captain Blue's Fanfare）",
+      "en_US": "Captain Blue's Fanfare",
+      "ja_JP": "キャプテン・ブルーのファンファーレ",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_JUKEBOX_TRACK_03": {
+      "zh_CN": "霓虹影院大逃亡（Brighter Side of Movieland）",
+      "en_US": "Brighter Side of Movieland",
+      "ja_JP": "ムービーランドの輝ける街",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_JUKEBOX_TRACK_04": {
+      "zh_CN": "赤热工业狂想曲（Red Hot Rumble）",
+      "en_US": "Red Hot Rumble",
+      "ja_JP": "レッドホット・ランブル",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_JUKEBOX_TRACK_05": {
+      "zh_CN": "深海潜艇潜行曲（Abyssal Sub-Zero）",
+      "en_US": "Abyssal Sub-Zero",
+      "ja_JP": "深海潜航サブゼロ",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_JUKEBOX_TRACK_06": {
+      "zh_CN": "地下密道突围战（Underground Escape Beat）",
+      "en_US": "Underground Escape Beat",
+      "ja_JP": "地下要塞エスケープビート",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_JUKEBOX_TRACK_07": {
+      "zh_CN": "午夜雷霆甲板决战（Midnight Thunderboy Deck）",
+      "en_US": "Midnight Thunderboy Deck",
+      "ja_JP": "ミッドナイトサンダーボーイ甲板戦",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_JUKEBOX_TRACK_08": {
+      "zh_CN": "华丽五人组车轮战（Magnificent Five Rush）",
+      "en_US": "Magnificent Five Rush",
+      "ja_JP": "マグニフィセント・ファイブ連戦",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_JUKEBOX_TRACK_09": {
+      "zh_CN": "星际王座终极交响（Final Battle: King Blue）",
+      "en_US": "Final Battle: King Blue",
+      "ja_JP": "最終決戦・キング・ブルー",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_JUKEBOX_TRACK_10": {
+      "zh_CN": "雷鸣剑魔狂舞（Alastor's Thunder Blade）",
+      "en_US": "Alastor's Thunder Blade",
+      "ja_JP": "アラストルの雷鳴剣舞",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_JUKEBOX_TRACK_11": {
+      "zh_CN": "赤焰雄狮咆哮（Roar of Fire Leo）",
+      "en_US": "Roar of Fire Leo",
+      "ja_JP": "ファイヤー・レオの咆哮",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_JUKEBOX_TRACK_12": {
+      "zh_CN": "暗影镜像对决（Shadow of Another Joe）",
+      "en_US": "Shadow of Another Joe",
+      "ja_JP": "アナザー・ジョーの影",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_JUKEBOX_TRACK_13": {
+      "zh_CN": "V-Watch 商店轻快爵士（V-Watch Shop Lounge）",
+      "en_US": "V-Watch Shop Lounge",
+      "ja_JP": "Vウォッチショップ・ラウンジ",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_JUKEBOX_TRACK_14": {
+      "zh_CN": "特写聚光灯摇摆（Zoom Spotlight Swing）",
+      "en_US": "Zoom Spotlight Swing",
+      "ja_JP": "ズームスポットライト・スウィング",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_JUKEBOX_TRACK_15": {
+      "zh_CN": "慢镜重击交响律动（Slow Motion Groove）",
+      "en_US": "Slow Motion Groove",
+      "ja_JP": "スローモーション・グルーヴ",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_JUKEBOX_TRACK_16": {
+      "zh_CN": "马赫极速烈焰疾走（Mach Speed Overdrive）",
+      "en_US": "Mach Speed Overdrive",
+      "ja_JP": "マッハスピード・オーバードライブ",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_JUKEBOX_TRACK_17": {
+      "zh_CN": "胶片结算欢呼曲（Rainbow-V Curtain Call）",
+      "en_US": "Rainbow-V Curtain Call",
+      "ja_JP": "レインボーV・カーテンコール",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_JUKEBOX_TRACK_18": {
+      "zh_CN": "影都谢幕星光曲（Silver Screen Credits）",
+      "en_US": "Silver Screen Credits",
+      "ja_JP": "銀幕のエンドロール",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_SECRET_RAINBOW_V_ALL": {
+      "zh_CN": "全章节 Rainbow-V 勋章：全部 7 话均取得 Rainbow-V 评价时点亮导演黄金奖杯！",
+      "en_US": "All Rainbow-V Medal: Earn Rainbow-V across all 7 episodes to ignite the Golden Director Trophy!",
+      "ja_JP": "全話レインボーV勲章：全7話でレインボーVを達成すると黄金の監督トロフィーが輝く！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_SECRET_SUPER_JOE_UNLOCK": {
+      "zh_CN": "无限 VFX 秘宝：通关终极 V 级模式即可解锁永不枯竭的超级乔伊形态！",
+      "en_US": "Infinite VFX Secret: Conquer Ultra V-Rated to unlock endless VFX as Super Joe!",
+      "ja_JP": "無限VFX秘宝：ウルトラV-RATED制覇でゲージ無限のスーパー・ジョーが解放される！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_SECRET_SILVIA_REPLAY": {
+      "zh_CN": "希尔维娅特别篇：通关成人模式后可使用性感希尔维娅体验三连回放特效！",
+      "en_US": "Silvia Encore: Clear Adult mode to play as Sexy Silvia with triple-hit Replay VFX!",
+      "ja_JP": "シルヴィア特別編：アダルトクリアで3連リプレイVFXを操るセクシーシルヴィア参戦！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_SECRET_ALASTOR_DUELIST": {
+      "zh_CN": "雷鸣剑魔参战：通关 V-Rated 难度解锁阿拉斯托，感受高速雷剑连舞！",
+      "en_US": "Thunder Duelist: Clear V-Rated to unlock Alastor and unleash rapid lightning swordplay!",
+      "ja_JP": "雷鳴の剣魔参戦：V-RATEDクリアでアラストルが解放され、高速雷剣アクションを体験可能！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_SECRET_CAPTAIN_BLUE_LEGEND": {
+      "zh_CN": "蓝队长传承：完成终极考验后操控影都初代英雄蓝队长翱翔战场！",
+      "en_US": "Captain Blue Legacy: Complete the ultimate trial to soar into battle as Captain Blue!",
+      "ja_JP": "キャプテン・ブルーの伝説：極限試練を制覇し、初代ヒーロー・ブルーで戦場を翔けろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_SECRET_SWEET_MODE_GIFT": {
+      "zh_CN": "甜蜜模式礼遇：在 GVFJ08 重燃版中可随时选用 Sweet 模式畅享轻松特摄之旅。",
+      "en_US": "Sweet Mode Gift: Enjoy a relaxed tokusatsu adventure anytime in GVFJ08 Revival's Sweet Mode.",
+      "ja_JP": "スウィートモード特典：GVFJ08リバイバル版では気軽に特撮アクションを楽しめる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_SECRET_GALLERY_POSTERS": {
+      "zh_CN": "电影海报画廊：每通关一话即可在鉴赏模式收藏对应高清章节海报。",
+      "en_US": "Poster Gallery: Clear each episode to unlock its high-definition movie poster in Gallery mode.",
+      "ja_JP": "映画ポスター画廊：各話をクリアするごとに高精細エピソードポスターがギャラリーに追加。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_SECRET_JUKEBOX_UNLOCK": {
+      "zh_CN": "影都点唱机解锁：首次通关任意难度即可自由试听全 18 首经典配乐。",
+      "en_US": "Jukebox Unlocked: Clear any difficulty once to freely play all 18 classic soundtrack tracks.",
+      "ja_JP": "ジュークボックス解放：いずれかの難度をクリアすると全18曲のサウンドトラックが視聴可能に。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_SECRET_ZERO_DAMAGE_CROWN": {
+      "zh_CN": "无伤特技王冠：单话零受伤通关可额外获赠 5000 V 点数导演嘉奖！",
+      "en_US": "No-Damage Crown: Clear any episode unscathed for a 5,000 V-Points Director's Bonus!",
+      "ja_JP": "ノーダメージ王冠：1話を無傷でクリアすると5000Vポイントの監督特別賞を獲得！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_SECRET_DODGE_MASTER": {
+      "zh_CN": "极限闪避大师：单场战斗达成 10 次连续闪避将点亮隐藏闪避徽章。",
+      "en_US": "Dodge Master: Land 10 consecutive dodges in a single encounter to light up the secret emblem.",
+      "ja_JP": "極限回避マスター：1戦闘中に10連続回避を決めると隠しエンブレムが点灯する。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_SECRET_MISSILE_ACE": {
+      "zh_CN": "飞弹反弹王牌：累计使用 Slow 反弹 25 枚敌方飞弹解锁特技成就。",
+      "en_US": "Missile Ace: Deflect 25 enemy missiles with Slow to unlock the Stunt Ace accolade.",
+      "ja_JP": "ミサイル迎撃エース：スローで敵ミサイルを累計25発跳ね返すとスタント称号を獲得。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_SECRET_SPEEDRUN_REEL": {
+      "zh_CN": "极速剪辑胶片：总时长 90 分钟内通关全 7 话解锁导演极速印章！",
+      "en_US": "Speedrun Reel: Beat all 7 episodes under 90 minutes to earn the Director's Speedrun Seal!",
+      "ja_JP": "最速編集フィルム：全7話を90分以内にクリアすると監督スピードラン印章を授与！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_SECRET_FULL_SHOP_BADGE": {
+      "zh_CN": "V-Watch 全收集：购齐商店全部 10 类技能与强化项目解锁满级英雄徽记。",
+      "en_US": "Full V-Watch Badge: Max out all 10 shop skills and upgrades for the Complete Hero Emblem.",
+      "ja_JP": "Vウォッチ完全制覇：ショップ全10種のスキルと強化をコンプリートすると完全英雄紋章を獲得。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W2_SECRET_DIRECTORS_COMMENTARY": {
+      "zh_CN": "导演剪辑彩蛋：本重燃版完整保留原汁原味特摄节奏，并支持现代高清宽屏体验。",
+      "en_US": "Director's Cut Note: Revival preserves classic tokusatsu pacing with modern HD widescreen.",
+      "ja_JP": "ディレクターズカット特典：原点の特撮テンポを守りつつ、現代のHDワイド体験を実現。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

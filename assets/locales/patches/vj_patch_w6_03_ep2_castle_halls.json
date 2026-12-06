@@ -1,0 +1,903 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_patch_w6_03_ep2_castle_halls",
+  "game_id": "GVFJ08",
+  "entries": {
+    "W6_EP2A_HALL_001": {
+      "zh_CN": "白银古堡的铁栅门轰然落下，幽深廊道里回荡着低沉的管风琴声。",
+      "en_US": "Silver Castle's portcullis crashes down as deep organ chords echo through the hall.",
+      "ja_JP": "白銀城の鉄格子が轟音とともに下り、暗い回廊に重厚なパイプオルガンが響き渡る。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_HALL_002": {
+      "zh_CN": "红侠乔：哇，这里阴森得像经典吸血鬼老片现场，连灰尘都很有戏剧感！",
+      "en_US": "Joe: Whoa, spooky as a classic vampire flick! Even the dust looks theatrical!",
+      "ja_JP": "ジョー：うわ、古典吸血鬼映画のセットみたいだ！埃までやけに劇的だな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_HALL_003": {
+      "zh_CN": "希尔维娅：墙上的盔甲眼睛好像动了一下……乔，它们不是摆设！",
+      "en_US": "Silvia: Those armor helmets just blinked... Joe, they are not statues!",
+      "ja_JP": "シルヴィア：壁の鎧の目が動いたわ……ジョー、ただの飾りじゃないみたい！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_HALL_004": {
+      "zh_CN": "古堡机关提示：踩下大厅地板上的红色压力板会同时触发两侧暗箭！",
+      "en_US": "Castle Trap Tip: Stepping on the crimson floor plate triggers wall darts on both sides!",
+      "ja_JP": "城内仕掛けヒント：床の赤い感圧板を踏むと両側の壁から暗箭が発射されるぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP2A_HALL_005": {
+      "zh_CN": "蓝队长：在暗箭射出瞬间开启慢动作，不仅能轻松躲开，还能顺手击碎靶心机关！",
+      "en_US": "Captain Blue: Trigger Slow as darts launch to dodge cleanly and smash the target switch!",
+      "ja_JP": "キャプテン・ブルー：矢が放たれた瞬間にスローを使えば、回避と標的破壊を同時に狙える！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_HALL_006": {
+      "zh_CN": "银甲卫兵甲：未经查尔斯三世大人允许，凡人休想踏入白银宴会厅半步！",
+      "en_US": "Silver Guard A: No mortal enters the Silver Banquet Hall without Lord Charles III's leave!",
+      "ja_JP": "白銀衛兵A：チャールズ3世様の許可なく、白銀の大広間へ一歩も踏み入れさせん！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_HALL_007": {
+      "zh_CN": "红侠乔：抱歉，红侠乔可不是普通凡人，我是专门拆台的特摄英雄！",
+      "en_US": "Joe: Sorry pal, Joe is no ordinary mortal. I am the tokusatsu hero who crashes parties!",
+      "ja_JP": "ジョー：悪いな、俺はただの人間じゃない。パーティーをぶち壊す特撮ヒーローだ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_HALL_008": {
+      "zh_CN": "长廊烛台在风中忽明忽暗，墙壁壁画描绘着 Six Majin 统治影城的野心。",
+      "en_US": "Hall sconces flicker as murals depict the Six Majin scheme to rule Movieland.",
+      "ja_JP": "回廊の燭台が揺らめき、Six Majinの映画界支配を描く壁画が浮かび上がる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_HALL_009": {
+      "zh_CN": "探索提示：用极速冲刺吹灭并重新点燃走廊火盆，可打开隐藏暗门！",
+      "en_US": "Exploration Tip: Dash in Mach Speed past the braziers to ignite them and open the secret door!",
+      "ja_JP": "探索ヒント：マッハスピードの摩擦炎で燭台を一気に灯せば隠し扉が開くぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP2A_HALL_010": {
+      "zh_CN": "红侠乔：跑得太快连空气都擦出火星了，当火柴用还挺方便！",
+      "en_US": "Joe: Running so fast the air sparks! Handy when you need a superhero matchstick!",
+      "ja_JP": "ジョー：速すぎて空気まで火花を散らすぜ！マッチ代わりにもなって便利だな！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_HALL_011": {
+      "zh_CN": "隐藏密室开启，古董宝箱内整齐摆放着成捆的 V 点数与回复汉堡。",
+      "en_US": "The secret vault opens, revealing neat stacks of V-Points and a recovery burger.",
+      "ja_JP": "隠し部屋が開き、古びた宝箱にVポイントの束と回復ハンバーガーが収められていた。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_HALL_012": {
+      "zh_CN": "希尔维娅：古堡地板有些砖块颜色偏暗，踩上去可能会陷落到地牢里！",
+      "en_US": "Silvia: Some stone tiles look darker. Stepping on them might drop you into the dungeon!",
+      "ja_JP": "シルヴィア：床の石畳に色が暗い箇所があるわ。踏むと地下牢へ落ちるかも！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_HALL_013": {
+      "zh_CN": "红侠乔：放心，只要有空中二段跳，连地心引力都得听我指挥！",
+      "en_US": "Joe: Relax! With a double jump, even gravity follows my stage directions!",
+      "ja_JP": "ジョー：安心しろ、二段ジャンプがあれば重力だって俺の演出通りだぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_HALL_014": {
+      "zh_CN": "走廊尽头的高窗洒下银色月光，倒映出悬在半空的巨型齿轮锁。",
+      "en_US": "Moonlight pours through tall gothic windows onto a massive suspended gear lock.",
+      "ja_JP": "高い窓から銀の月光が差し込み、宙吊りの巨大歯車錠を照らし出した。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_HALL_015": {
+      "zh_CN": "蓝队长：那是古堡钟楼的联动锁，先在侧厅找到黄铜钥匙再回来开启！",
+      "en_US": "Captain Blue: That is the bell-tower interlock. Find the brass key in the side wing first!",
+      "ja_JP": "キャプテン・ブルー：時計塔の連動錠だ。先に脇の翼廊で真鍮の鍵を見つけてこい！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_HALL_016": {
+      "zh_CN": "大厅深处传来拍打羽翼的回音，某种优雅而危险的存在正在俯视全场。",
+      "en_US": "Beating wings echo from the upper rafters as a graceful yet deadly gaze watches below.",
+      "ja_JP": "広間の奥から羽音が響き、優雅で危険な視線が階下を見下ろしている。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_TRAP_001": {
+      "zh_CN": "陷阱室铁门封锁！两侧尖刺墙正伴随齿轮轰鸣缓缓向中央合拢！",
+      "en_US": "Trap Room Sealed! Spiked walls grind inward with roaring gears!",
+      "ja_JP": "罠部屋封鎖！両側のトゲ壁が歯車の轟音とともに中央へ迫り来る！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_TRAP_002": {
+      "zh_CN": "红侠乔：经典的墙壁挤压桥段！看来得在变成三明治前敲碎动力核心！",
+      "en_US": "Joe: Classic crushing-walls scene! Better smash the power core before becoming a sandwich!",
+      "ja_JP": "ジョー：定番の壁プレス演出か！サンドイッチになる前に動力コアを砕かないとな！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_TRAP_003": {
+      "zh_CN": "机关提示：开启慢动作可显著拖慢尖刺墙移动速度，争取攻击齿轮开关的时间！",
+      "en_US": "Mechanism Tip: Slow drags down the spiked walls, buying time to smash the gear switch!",
+      "ja_JP": "ギミックヒント：スローでトゲ壁の接近を大幅に遅らせ、歯車スイッチ破壊の時間を稼げ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP2A_TRAP_004": {
+      "zh_CN": "动力齿轮被红侠乔一记特写重拳击碎，尖刺墙发出刺耳摩擦声后彻底停转！",
+      "en_US": "Joe shatters the drive gear with a Zoom In punch, halting the spiked walls with a screech!",
+      "ja_JP": "ズームイン強打で動力歯車を粉砕！トゲ壁は甲高い音を立てて完全停止した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_TRAP_005": {
+      "zh_CN": "希尔维娅：好险！差两秒钟你的披风就要被夹成流苏了！",
+      "en_US": "Silvia: Close call! Two more seconds and your scarf would have been shredded!",
+      "ja_JP": "シルヴィア：危なかった！あと二秒遅かったらマフラーがズタズタになるところだったわ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_TRAP_006": {
+      "zh_CN": "旋转刀刃房间警报：地面凹槽内潜伏着往返切割的银色圆锯！",
+      "en_US": "Blade Room Alert: Silver buzzsaws glide back and forth along the recessed floor tracks!",
+      "ja_JP": "回転刃部屋警報：床の溝から銀色の丸ノコが往復して迫ってくるぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP2A_TRAP_007": {
+      "zh_CN": "蓝队长：用慢动作跳上圆锯护罩上方，再顺势踩到高处的拉杆平台！",
+      "en_US": "Captain Blue: Use Slow to vault over the saw guard and reach the upper lever ledge!",
+      "ja_JP": "キャプテン・ブルー：スローで丸ノコのカバー上を跳び越え、高台のレバー足場へ乗れ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_TRAP_008": {
+      "zh_CN": "火焰喷口陷阱启动！走廊地板按一二三拍节奏喷吐炽热火柱。",
+      "en_US": "Flame Jet Trap Active! Floor vents blast scorching pillars on a steady three-beat rhythm.",
+      "ja_JP": "火炎噴射トラップ起動！床の噴出口が三拍子のリズムで炎柱を噴き上げる。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_TRAP_009": {
+      "zh_CN": "红侠乔：这喷火节奏比迪斯科舞池还带感，看我踩着节拍极速冲过去！",
+      "en_US": "Joe: Better beat than a disco floor! Watch me dash through in Mach Speed on rhythm!",
+      "ja_JP": "ジョー：ディスコよりノリのいい炎だな！リズムに合わせてマッハスピードで駆け抜けるぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_TRAP_010": {
+      "zh_CN": "翻板陷阱提示：踩上木质翻板后须立即起跳，切勿在板面停留超过一秒。",
+      "en_US": "Trapdoor Tip: Jump immediately after touching wooden trapdoors. Never linger over a second.",
+      "ja_JP": "落とし戸ヒント：木製の跳ね板に乗ったら即ジャンプ！一秒以上留まると落下するぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP2A_TRAP_011": {
+      "zh_CN": "陷阱室中段出现悬浮炸弹无人机，靠近即会进入红灯倒计时！",
+      "en_US": "Hovering bomb drones appear mid-room, flashing red countdown lights on approach!",
+      "ja_JP": "罠部屋の中央に浮遊爆弾ドローンが出現、接近すると赤点滅でカウントダウン開始！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_TRAP_012": {
+      "zh_CN": "红侠乔：把你们的定时炸弹踢向那面裂缝石墙，省得我自己找炸药了！",
+      "en_US": "Joe: Let me kick your time bombs into that cracked wall and save myself some dynamite!",
+      "ja_JP": "ジョー：その時限爆弾をヒビ割れた石壁へ蹴り込んでやる！爆薬いらずで助かるぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_TRAP_013": {
+      "zh_CN": "裂缝石墙在轰鸣中坍塌，露出了通往吊灯控制室的隐秘石阶！",
+      "en_US": "The cracked wall crumbles in a roar, uncovering hidden stone steps to the chandelier room!",
+      "ja_JP": "ヒビ割れた壁が轟音とともに崩れ、シャンデリア制御室への隠し階段が現れた！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_TRAP_014": {
+      "zh_CN": "希尔维娅：这些机关设计得既花哨又刁钻，查尔斯三世肯定花了不少预算。",
+      "en_US": "Silvia: Flashy and devious traps! Charles III must have blown the whole prop budget.",
+      "ja_JP": "シルヴィア：派手で意地悪な仕掛けばかりね。チャールズ3世は相当予算を注ぎ込んだわ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_TRAP_015": {
+      "zh_CN": "陷阱室全破奖励：未触发任何尖刺或火焰伤害，额外赢得珍贵 V 胶片！",
+      "en_US": "Trap Room Mastery: Zero spike or flame hits taken! Bonus V-Films awarded!",
+      "ja_JP": "罠部屋完全突破：トゲも炎も無傷で突破し、ボーナスVフィルムを獲得した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP2A_TRAP_016": {
+      "zh_CN": "蓝队长：干得漂亮！再穿过一道拱门，就能进入华丽的吊灯大厅了。",
+      "en_US": "Captain Blue: Well done! One more archway leads straight into the grand chandelier hall.",
+      "ja_JP": "キャプテン・ブルー：見事だ！次のアーチを抜ければ華麗なシャンデリアの大広間だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHAND_001": {
+      "zh_CN": "巨型水晶吊灯高悬在大厅穹顶，锁链连接着墙边的青铜配重滑轮。",
+      "en_US": "A colossal crystal chandelier hangs from the dome, linked to bronze counterweight pulleys.",
+      "ja_JP": "巨大な水晶シャンデリアが天井から吊られ、鎖が壁際の青銅滑車に繋がっている。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHAND_002": {
+      "zh_CN": "吊灯谜题提示：同时拉下左右两处配重链条，才能让吊灯降至可跳跃高度。",
+      "en_US": "Chandelier Puzzle Tip: Pull both left and right chains to lower the fixture within jump reach.",
+      "ja_JP": "シャンデリア謎解きヒント：左右の鎖を両方引くと跳び乗れる高さまで降りてくるぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP2A_CHAND_003": {
+      "zh_CN": "红侠乔：单靠普通速度根本来不及跑去另一边，开启慢动作把链条锁住吧！",
+      "en_US": "Joe: Normal speed is too slow to reach the other side. Use Slow to hold the chain!",
+      "ja_JP": "ジョー：普通の速さじゃ反対側まで間に合わないな。スローで鎖の戻りを遅らせよう！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHAND_004": {
+      "zh_CN": "水晶吊灯伴随清脆玻璃声缓缓垂落，化作通往二楼露台的闪耀踏板！",
+      "en_US": "The crystal chandelier lowers with chiming glass, forming a glittering bridge to the balcony!",
+      "ja_JP": "水晶シャンデリアが涼やかな音を立てて降り、二階バルコニーへの足場になった！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHAND_005": {
+      "zh_CN": "希尔维娅：小心！吊灯锁链承重有限，在上面开启慢动作会让它迅速下坠！",
+      "en_US": "Silvia: Careful! The chain is straining. Triggering Slow while standing on it makes it drop!",
+      "ja_JP": "シルヴィア：気をつけて！鎖の強度が限界よ、上でスローを使うと一気に重くなって落ちるわ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHAND_006": {
+      "zh_CN": "蓝队长：反过来说，利用慢动作加重吊灯，就能砸穿下方脆弱的玻璃地板！",
+      "en_US": "Captain Blue: Flip that around! Use Slow weight on the chandelier to smash the glass floor below!",
+      "ja_JP": "キャプテン・ブルー：逆転の発想だ！スローでシャンデリアを重くして下のガラス床を砕け！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHAND_007": {
+      "zh_CN": "红侠乔：哦！慢动作能让物体变重，这物理定律在动作片里简直太实用了！",
+      "en_US": "Joe: Oh! Slow makes heavy props smash harder! Movie physics are the best!",
+      "ja_JP": "ジョー：おお！スローで物が重くなるのか！映画の物理法則って最高に使えるな！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHAND_008": {
+      "zh_CN": "吊灯轰然砸碎大厅中央的彩色玻璃穹顶，露出了藏在地下室的黄金宝箱！",
+      "en_US": "The chandelier crashes through the stained-glass floor, revealing a golden chest below!",
+      "ja_JP": "シャンデリアが中央のステンドグラス床を粉砕し、地下室の黄金宝箱が姿を見せた！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHAND_009": {
+      "zh_CN": "二号吊灯谜题：三盏水晶灯按高低错落悬挂，需依次借力飞跃至钟楼入口。",
+      "en_US": "Chandelier Puzzle Two: Three fixtures hang in tiers. Chain leaps across them to the bell tower.",
+      "ja_JP": "第二シャンデリア謎解き：高低差のある三基の灯りを乗り継ぎ、時計塔入口へ到達せよ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP2A_CHAND_010": {
+      "zh_CN": "红侠乔：一跳、二跳、空中翻腾三周半！裁判请给我打十分！",
+      "en_US": "Joe: One leap, two leaps, triple mid-air flip! Judges, give me a perfect ten!",
+      "ja_JP": "ジョー：一跳、二跳、空中三回転半！審査員、満点の十分を頼むぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHAND_011": {
+      "zh_CN": "悬吊滑轮发出刺耳吱呀声，数只黑翼蝙蝠杂兵从水晶灯罩后俯冲而出！",
+      "en_US": "Pulleys shriek as dark-winged bat soldiers swoop out from behind the crystal shades!",
+      "ja_JP": "滑車が軋み、水晶の傘の陰から黒い翼のコウモリ雑兵が急降下してきた！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHAND_012": {
+      "zh_CN": "战术提示：半空遭遇蝙蝠杂兵时，可用回旋镖远程击落或借特写踢飞！",
+      "en_US": "Tactical Tip: Against airborne bats, throw a Voomerang or launch a Zoom In aerial kick!",
+      "ja_JP": "戦術ヒント：空中のコウモリ雑兵にはブーメランかズームイン空中蹴りが有効だ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP2A_CHAND_013": {
+      "zh_CN": "三号配重齿轮卡死，请用极速连击击打滑轮轴承清除锈迹！",
+      "en_US": "Pulley Three is jammed. Rapidly strike the axle in Mach Speed to blast off the rust!",
+      "ja_JP": "第三滑車が錆で固着している。マッハスピード連打で軸の錆を吹き飛ばせ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP2A_CHAND_014": {
+      "zh_CN": "锈迹飞散，吊灯链条恢复顺滑运转，二楼通往屋顶露台的大门随之开启！",
+      "en_US": "Rust shatters away, the chain glides freely, and the upper terrace gate unlocks!",
+      "ja_JP": "錆が弾け飛んで鎖が滑らかに動き出し、屋上テラスへ続く大扉が開かれた！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHAND_015": {
+      "zh_CN": "希尔维娅：吊灯水晶折射出的彩虹光芒照亮了整座大厅，真漂亮啊！",
+      "en_US": "Silvia: Rainbow light refracting off the chandelier crystals illuminates the whole hall!",
+      "ja_JP": "シルヴィア：シャンデリアの虹色の光が大広間いっぱいに広がって綺麗ね！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHAND_016": {
+      "zh_CN": "红侠乔：欣赏完风景就该正片上场了，查尔斯三世肯定就在钟楼顶层！",
+      "en_US": "Joe: Enough sightseeing, time for the main feature! Charles III must be atop the bell tower!",
+      "ja_JP": "ジョー：景色は堪能した、いよいよ本編だ！チャールズ3世はきっと時計塔の頂上だぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHARL_001": {
+      "zh_CN": "查尔斯三世：哎呀呀，一身廉价红紧身衣的俗气小子，竟敢弄脏我的白银地毯？",
+      "en_US": "Charles III: My word, a tacky boy in cheap red spandex daring to soil my silver carpet?",
+      "ja_JP": "チャールズ3世：おやおや、安っぽい赤いタイツの無粋な小僧が白銀の絨毯を汚すとはな？",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHARL_002": {
+      "zh_CN": "红侠乔：廉价？这可是蓝队长亲传的 V-Watch 变身战服，帅得你睁不开眼吧！",
+      "en_US": "Joe: Cheap? This is Captain Blue's V-Watch hero suit! Too dazzling for your bat eyes?",
+      "ja_JP": "ジョー：安っぽいだと？キャプテン・ブルー直伝のVウォッチ変身スーツだぜ、眩しすぎたか？",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHARL_003": {
+      "zh_CN": "查尔斯三世：哼，真正的贵族连战斗都像优雅华尔兹，看我从天而降的礼节！",
+      "en_US": "Charles III: Hmph! True nobility fights like a grand waltz. Behold my aerial courtesy!",
+      "ja_JP": "チャールズ3世：フン、真の貴族は戦いすら優雅なワルツよ。天空からの礼儀を味わえ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHARL_004": {
+      "zh_CN": "查尔斯三世：哈哈哈！来抓我啊，红衣服的小丑，你在地面蹦跶的样子真滑稽！",
+      "en_US": "Charles III: Ha ha ha! Catch me if you can, crimson clown! Hopping down there looks absurd!",
+      "ja_JP": "チャールズ3世：ハハハ！捕まえてみろ赤い道化師、地上で跳ねる姿が実に滑稽だぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHARL_005": {
+      "zh_CN": "头目提示：查尔斯三世悬停天花板时，用慢动作震落钟乳石可迫使其坠地！",
+      "en_US": "Boss Tip: While Charles III clings above, drop stalactites or dodge his dive to ground him!",
+      "ja_JP": "ボスヒント：チャールズ3世が天井に潜む時は急降下を見切るか鍾乳石を落として引きずり下ろせ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP2A_CHARL_006": {
+      "zh_CN": "查尔斯三世：可恶！谁允许你把我的蝙蝠斗篷打皱的？不可饶恕！",
+      "en_US": "Charles III: Blast! Who gave you leave to crease my bat cape? Unforgivable!",
+      "ja_JP": "チャールズ3世：おのれ！誰の許可を得て我がコウモリマントに皺をつけた？許さんぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHARL_007": {
+      "zh_CN": "红侠乔：别光顾着护斗篷啦，再不还手我就要给你来套特写百烈拳了！",
+      "en_US": "Joe: Quit fussing over your cape, or you are getting a Zoom In Red Hot One Hundred!",
+      "ja_JP": "ジョー：マントばかり気にしてると、ズームイン百烈拳をお見舞いするぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHARL_008": {
+      "zh_CN": "查尔斯三世：尝尝白银古堡的超声波风暴吧！耳朵震聋可别哭鼻子！",
+      "en_US": "Charles III: Taste Silver Castle's sonic wave storm! Do not cry when your ears ring!",
+      "ja_JP": "チャールズ3世：白銀城の超音波ストームを食らえ！鼓膜が震えても泣くでないぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHARL_009": {
+      "zh_CN": "希尔维娅：声波圈扩散过来了！跳起来躲开或者开启慢动作穿过空隙！",
+      "en_US": "Silvia: Sonic rings incoming! Leap over them or trigger Slow to slip through the gap!",
+      "ja_JP": "シルヴィア：超音波リングが来るわ！跳び越えるかスローで隙間をすり抜けて！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHARL_010": {
+      "zh_CN": "查尔斯三世：什么？区区新晋演员竟能跟上我的极速俯冲轨迹？",
+      "en_US": "Charles III: What? A rookie actor keeping pace with my supersonic swoop?",
+      "ja_JP": "チャールズ3世：なに？新人役者ごときが我が超音速の急降下に追いつくだと？",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHARL_011": {
+      "zh_CN": "红侠乔：跟上只是基本功，我还顺手给你加了段慢动作特写回放呢！",
+      "en_US": "Joe: Keeping up is just basics. I even threw in a Slow Zoom In replay for the fans!",
+      "ja_JP": "ジョー：追いつくのは基本さ。おまけにスローのズームイン再生までサービスしてやる！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHARL_012": {
+      "zh_CN": "查尔斯三世：这不可能！我可是 Six Majin 最具品味的蝙蝠绅士查尔斯三世！",
+      "en_US": "Charles III: Impossible! I am Charles III, the most refined bat gentleman of the Six Majin!",
+      "ja_JP": "チャールズ3世：馬鹿な！私はSix Majinで最も品格あるコウモリ紳士チャールズ3世だぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHARL_013": {
+      "zh_CN": "蓝队长：他的体力已经见底，趁他气喘吁吁落在地面时全力发动终结连击！",
+      "en_US": "Captain Blue: His stamina is spent! Unleash a full finisher combo while he pants on the floor!",
+      "ja_JP": "キャプテン・ブルー：体力が尽きかけている！地上で息を切らしている今、全力で決めろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHARL_014": {
+      "zh_CN": "查尔斯三世：唔呃！我的高礼帽……竟然飞到月亮上去了……记住今天！",
+      "en_US": "Charles III: Gah! My top hat... sailing straight to the moon... You will rue this day!",
+      "ja_JP": "チャールズ3世：ぐわっ！私のシルクハットが……月まで飛んでいく……覚えておれ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHARL_015": {
+      "zh_CN": "红侠乔：谢幕鞠躬很标准嘛，查尔斯三世！下次记得提前背好台词！",
+      "en_US": "Joe: Nice curtain call, Charles III! Next time memorize your lines before filming!",
+      "ja_JP": "ジョー：立派なカーテンコールだぜチャールズ3世！次は台詞を覚えてから出直しな！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CHARL_016": {
+      "zh_CN": "查尔斯三世化作一团蝙蝠黑烟溃逃，古堡钟楼顶端的暗红迷雾瞬间消散！",
+      "en_US": "Charles III vanishes in a swirl of bat smoke as the crimson haze clears from the tower!",
+      "ja_JP": "チャールズ3世はコウモリの煙となって退散し、時計塔を覆う紅い霧が晴れ渡った！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CLOCK_001": {
+      "zh_CN": "钟楼内部巨型黄铜齿轮相互咬合，伴随沉重钟摆声隆隆转动。",
+      "en_US": "Colossal brass gears interlock inside the clocktower, rumbling with each pendulum swing.",
+      "ja_JP": "時計塔内部の巨大な真鍮歯車が噛み合い、重い振り子の音とともに轟音を立てる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CLOCK_002": {
+      "zh_CN": "钟楼提示：在高速旋转的齿轮上开启慢动作，即可稳稳站立并向上攀登。",
+      "en_US": "Clocktower Tip: Trigger Slow on fast-spinning gears to stand steady and climb upward.",
+      "ja_JP": "時計塔ヒント：高速回転する歯車の上でスローを使えば安定して上へ登れるぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP2A_CLOCK_003": {
+      "zh_CN": "红侠乔：在巨型钟表肚子里蹦来蹦去，感觉自己像块精密瑞士表里的红宝石！",
+      "en_US": "Joe: Hopping inside a giant clock makes me feel like the ruby jewel in a Swiss watch!",
+      "ja_JP": "ジョー：巨大時計の中を跳ね回ると、高級時計のルビーになった気分だぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CLOCK_004": {
+      "zh_CN": "希尔维娅：整点钟声快敲响了！钟摆扫过平台的时候注意抓准闪避时机！",
+      "en_US": "Silvia: The hour chime is about to strike! Time your dodge as the pendulum sweeps!",
+      "ja_JP": "シルヴィア：もうすぐ時報が鳴るわ！振り子が足場を薙ぎ払うタイミングに注意して！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CLOCK_005": {
+      "zh_CN": "蓝队长：利用钟摆的摆动弧度，可以在最高点借助二段跳直达秘密阁楼。",
+      "en_US": "Captain Blue: Ride the pendulum arc and double jump at the apex to reach the secret loft.",
+      "ja_JP": "キャプテン・ブルー：振り子の弧を利用し、最高点で二段ジャンプすれば秘密の屋根裏へ届く。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CLOCK_006": {
+      "zh_CN": "钟楼机关启动：逆向齿轮开始倒转，原本封死的发条闸门缓缓打开！",
+      "en_US": "Clockwork Triggered: Reverse gears spin backward, cranking open the sealed mainspring gate!",
+      "ja_JP": "時計仕掛け起動：逆転歯車が回り出し、閉ざされていたゼンマイ門がゆっくり開いた！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CLOCK_007": {
+      "zh_CN": "红侠乔：把大钟拨慢几分钟，观众就能多欣赏几秒我的帅气特写啦！",
+      "en_US": "Joe: Turning the clock back a few minutes gives the audience extra seconds of my close-up!",
+      "ja_JP": "ジョー：時計を数分遅らせれば、観客も俺の格好いいズームを長く拝めるってもんだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CLOCK_008": {
+      "zh_CN": "钟楼守卫杂兵：别让他破坏主发条！一旦停摆整个古堡舞台就会断电！",
+      "en_US": "Tower Guard: Stop him from hitting the mainspring! If it stalls, the whole castle set loses power!",
+      "ja_JP": "時計塔衛兵：主ゼンマイを壊させるな！止まれば城のセット全体が停電するぞ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CLOCK_009": {
+      "zh_CN": "齿轮检修平台发现一枚黄金 V 胶片，闪烁着耀眼的金属光泽。",
+      "en_US": "A gleaming golden V-Film rests on the gear maintenance catwalk.",
+      "ja_JP": "歯車点検デッキの上で、黄金のVフィルムが眩い金属光を放っている。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CLOCK_010": {
+      "zh_CN": "钟楼警报：上层蒸汽管道泄漏，喷出的高温白雾会遮挡短暂视线！",
+      "en_US": "Tower Alert: Upper steam pipes burst, venting hot white mist that briefly clouds vision!",
+      "ja_JP": "時計塔警報：上層の蒸気管が破裂、高温の白煙が一時的に視界を遮るぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP2A_CLOCK_011": {
+      "zh_CN": "红侠乔：用极速冲刺带起的旋风把白雾吹散，英雄从不迷路！",
+      "en_US": "Joe: Blow the mist away with a Mach Speed gust! A true hero never loses his way!",
+      "ja_JP": "ジョー：マッハスピードの旋風で白煙を吹き飛ばせ！ヒーローは絶対に迷わないぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CLOCK_012": {
+      "zh_CN": "钟楼顶层钟面透出冷冽月光，指针正缓缓指向午夜十二点整。",
+      "en_US": "Crisp moonlight shines through the top clockface as the hands creep toward midnight.",
+      "ja_JP": "時計塔最上階の文字盤から冷たい月光が差し、針が午前零時を指し示そうとしている。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CLOCK_013": {
+      "zh_CN": "希尔维娅：推开这扇钟面玻璃门就是露台决战场地了，乔，加油！",
+      "en_US": "Silvia: Push open the clockface glass door to reach the terrace arena. Go get him, Joe!",
+      "ja_JP": "シルヴィア：この文字盤ガラス扉の向こうが決戦テラスよ。頑張ってジョー！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CLOCK_014": {
+      "zh_CN": "蓝队长：查尔斯三世擅长空中伏击，保持冷静并多观察地面影子位置！",
+      "en_US": "Captain Blue: Charles III favors aerial ambushes. Stay calm and track his shadow on the floor!",
+      "ja_JP": "キャプテン・ブルー：チャールズ3世は空中奇襲が得意だ。落ち着いて床の影を見極めろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_CLOCK_015": {
+      "zh_CN": "钟楼检查点已激活：若不慎落败可立即从钟面入口重新挑战头目。",
+      "en_US": "Clocktower Checkpoint Active: Retry the boss directly from the clockface entrance if defeated.",
+      "ja_JP": "時計塔チェックポイント起動：敗れても文字盤入口から即座にボスへ再挑戦可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP2A_CLOCK_016": {
+      "zh_CN": "洪亮的午夜钟声响彻云霄，第二话头目对决正式拉开帷幕！",
+      "en_US": "Resonant midnight chimes ring across the sky as Episode 2's boss duel begins!",
+      "ja_JP": "重厚な真夜中の鐘が夜空に鳴り響き、第二話のボス決戦がいよいよ幕を開ける！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_LORE_001": {
+      "zh_CN": "古堡书房陈列着厚重剧本手稿，泛黄书页记载着蓝队长昔日的银幕大战。",
+      "en_US": "Heavy script volumes line the castle study, chronicling Captain Blue's past screen battles.",
+      "ja_JP": "城の書斎には分厚い脚本が並び、キャプテン・ブルー往年の銀幕決戦が記されている。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_LORE_002": {
+      "zh_CN": "肖像画铭牌：查尔斯三世自封白银古堡伯爵，酷爱在吊灯下举办午夜舞会。",
+      "en_US": "Portrait Plaque: Self-styled Count Charles III adores hosting midnight balls under chandeliers.",
+      "ja_JP": "肖像画の銘板：白銀城伯爵を自称するチャールズ3世はシャンデリア下の舞踏会を好む。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_LORE_003": {
+      "zh_CN": "红侠乔：这画像把他的耳朵画得比雷达天线还大，本人看了不会生气吗？",
+      "en_US": "Joe: This painting drew his ears bigger than radar dishes! Does he not get mad?",
+      "ja_JP": "ジョー：この肖像画、耳がレーダーアンテナよりデカいぞ。本人は怒らないのか？",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_LORE_004": {
+      "zh_CN": "书架暗格机关：按红、蓝、黄顺序击打三本厚典籍，可触发旋转书壁！",
+      "en_US": "Bookshelf Puzzle: Strike the red, blue, and yellow tomes in order to spin the hidden wall!",
+      "ja_JP": "本棚の隠し仕掛け：赤、青、黄の順に厚い書物を叩けば回転壁が動くぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP2A_LORE_005": {
+      "zh_CN": "旋转书壁悄然开启，后面藏着一枚散发蓝光的神秘胶片徽章。",
+      "en_US": "The revolving bookcase swings open, revealing a glowing azure film emblem behind it.",
+      "ja_JP": "回転本棚が静かに開き、奥から蒼く輝く神秘的なフィルムエンブレムが現れた。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_LORE_006": {
+      "zh_CN": "希尔维娅：笔记里提到 Jadow 的下一处据点藏在深海潜艇基地里！",
+      "en_US": "Silvia: These notes mention Jadow's next stronghold lies inside a deep-sea submarine base!",
+      "ja_JP": "シルヴィア：このメモによると、ジャドーの次の拠点は深海の潜水艦基地にあるらしいわ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_LORE_007": {
+      "zh_CN": "蓝队长：看来他们企图用深海巨舰把整个影城拖入海底黑暗之中。",
+      "en_US": "Captain Blue: So they plan to drag all of Movieland down with a deep-sea dreadnought.",
+      "ja_JP": "キャプテン・ブルー：どうやら深海巨艦でムービーランドごと海底の闇へ沈める気らしい。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_LORE_008": {
+      "zh_CN": "古堡壁炉里跳动着蓝色火焰，靠近可听见奇怪的机械齿轮咬合声。",
+      "en_US": "Blue flames dance in the castle hearth while faint clockwork clicks echo behind the bricks.",
+      "ja_JP": "城の暖炉に蒼い炎が揺らめき、レンガの奥から微かな歯車の噛み合う音が聞こえる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_LORE_009": {
+      "zh_CN": "红侠乔：壁炉烟囱直通屋顶？那不就是免费的高速升降梯嘛！",
+      "en_US": "Joe: The chimney leads straight to the roof? Sounds like a free express elevator!",
+      "ja_JP": "ジョー：暖炉の煙突が屋上へ直通か？タダの高速エレベーターじゃないか！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_LORE_010": {
+      "zh_CN": "书房留言条：敬告所有杂兵，擦拭银器时严禁触碰挂在墙上的古老战斧。",
+      "en_US": "Study Memo: Notice to all Bianky, never touch the antique battleaxe while polishing silver.",
+      "ja_JP": "書斎のメモ：雑兵各位、銀器を磨く際に壁の古戦斧へ触れることを厳禁とする。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_LORE_011": {
+      "zh_CN": "希尔维娅：窗外那道紫红闪电把整座庭院照得通亮，暴风雨越来越大了。",
+      "en_US": "Silvia: Crimson lightning just lit the whole courtyard. The storm is picking up fast.",
+      "ja_JP": "シルヴィア：窓の外の紅い稲妻が中庭を照らしたわ。嵐がどんどん激しくなってる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_LORE_012": {
+      "zh_CN": "古堡酒窖提示：击碎橡木桶可随机获得回复点心或额外 V 点数。",
+      "en_US": "Cellar Tip: Smash oak barrels to uncover recovery snacks or extra V-Points.",
+      "ja_JP": "地下酒蔵ヒント：オーク樽を砕けば回復アイテムや追加Vポイントが見つかるぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP2A_LORE_013": {
+      "zh_CN": "红侠乔：木桶里居然藏着热腾腾的汉堡，古堡厨师的手艺还真不错！",
+      "en_US": "Joe: A piping hot burger inside an oak barrel! The castle chef knows his craft!",
+      "ja_JP": "ジョー：木樽の中から熱々のハンバーガーが出てきたぞ！城のシェフは腕がいいな！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_LORE_014": {
+      "zh_CN": "古堡中庭石像眼睛闪烁红光，提示附近潜伏着可触发奖励战的传送门。",
+      "en_US": "Courtyard statue eyes glow red, signaling a nearby bonus battle portal.",
+      "ja_JP": "中庭の石像の目が赤く光り、近くにボーナスバトルの扉が潜んでいることを告げた。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP2A_LORE_015": {
+      "zh_CN": "蓝队长：挑战奖励战虽有风险，但胜利后的 V 点数回报极其丰厚。",
+      "en_US": "Captain Blue: Bonus arenas carry risk, yet their V-Points reward is richly worth it.",
+      "ja_JP": "キャプテン・ブルー：ボーナス戦は危険も伴うが、勝利のVポイント報酬は破格だぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_LORE_016": {
+      "zh_CN": "书房探索完成，所有古堡密道已清晰标记在红侠乔的行动路线上。",
+      "en_US": "Study search complete. Every secret castle passage is now mapped on Joe's route.",
+      "ja_JP": "書斎の探索完了。城内の隠し通路はすべてジョーの進路に刻まれた。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_OUTRO_001": {
+      "zh_CN": "白银古堡的乌云彻底散去，黎明微光洒在凯旋归来的红侠乔肩头。",
+      "en_US": "Dark clouds clear over Silver Castle as dawn light warms victorious Joe's shoulders.",
+      "ja_JP": "白銀城の黒雲が晴れ渡り、勝利したジョーの肩に夜明けの光が差し込んだ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_OUTRO_002": {
+      "zh_CN": "红侠乔：查尔斯三世退场，白银古堡杀青！咱们离救出蓝队长又近了一步！",
+      "en_US": "Joe: Charles III is out and Silver Castle is a wrap! One step closer to Captain Blue!",
+      "ja_JP": "ジョー：チャールズ3世撃破、白銀城クランクアップ！キャプテン・ブルー救出まであと少しだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_OUTRO_003": {
+      "zh_CN": "希尔维娅：六号机声呐捕捉到了海底基地的信号，就在影城海湾深处！",
+      "en_US": "Silvia: Six Machine's sonar locked onto the underwater base deep in Movieland Bay!",
+      "ja_JP": "シルヴィア：シックスマシンのソナーが海底基地の反応を捉えたわ、湾の深海よ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_OUTRO_004": {
+      "zh_CN": "红侠乔：六号机还能当潜水艇用？蓝队长的黑科技真是无所不能！",
+      "en_US": "Joe: Six Machine doubles as a submarine? Captain Blue's tech can do anything!",
+      "ja_JP": "ジョー：シックスマシンは潜水艦にもなるのか？キャプテン・ブルーの科学力は万能だな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_OUTRO_005": {
+      "zh_CN": "蓝队长通讯：干得好，乔！海底战舰由巨鲨格兰·布鲁斯把守，千万当心鱼雷！",
+      "en_US": "Captain Blue Comms: Great work, Joe! Giant shark Gran Bruce guards the sub. Watch for torpedoes!",
+      "ja_JP": "キャプテン・ブルー通信：見事だジョー！海底戦艦は巨大ザメのグラン・ブルースが守る、魚雷に注意だ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_OUTRO_006": {
+      "zh_CN": "希尔维娅：我这就把潜水模式参数输入驾驶舱，准备下潜两百万里！",
+      "en_US": "Silvia: Uploading dive parameters to the cockpit now. Ready to plunge two million leagues!",
+      "ja_JP": "シルヴィア：潜水モードのパラメータを入力したわ。二百万マイルの深海へ潜航準備よ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_OUTRO_007": {
+      "zh_CN": "第二话结算完成：吊灯谜题与查尔斯三世头目战数据已写入战绩表。",
+      "en_US": "Episode 2 tally complete. Chandelier puzzle and Charles III duel stats recorded.",
+      "ja_JP": "第二話リザルト集計完了。シャンデリア謎解きとチャールズ3世戦の記録を保存。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP2A_OUTRO_008": {
+      "zh_CN": "商店提醒：进入深海关卡前，不妨到 V-Watch 商店补充水下机动技能与体力！",
+      "en_US": "Shop Reminder: Visit the V-Watch Shop before diving to stock up on moves and health!",
+      "ja_JP": "ショップ案内：深海ステージへ潜る前にVウォッチショップで技と体力を整えよう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP2A_OUTRO_009": {
+      "zh_CN": "红侠乔：深海大白鲨？等我下去给它来一记慢动作上勾拳，让它见识谁是霸主！",
+      "en_US": "Joe: A deep-sea shark? Wait till my Slow uppercut shows who really rules the ocean!",
+      "ja_JP": "ジョー：深海の巨大ザメか？俺のスローアッパーで誰が海の覇者か教えてやるぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_OUTRO_010": {
+      "zh_CN": "古堡钟楼顶部的电影胶片化作金色流光，指引六号机冲向蔚蓝海面！",
+      "en_US": "Golden film ribbons stream from the bell tower, guiding Six Machine toward the blue sea!",
+      "ja_JP": "時計塔から金のフィルム光が伸び、シックスマシンを蒼い海原へと導く！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_OUTRO_011": {
+      "zh_CN": "预告字幕：下一话《海底两百万里》——钢铁潜艇与巨鲨头目的惊涛激战！",
+      "en_US": "Next Episode Preview: 2,000,000 Leagues! Steel submarines and a ferocious shark clash!",
+      "ja_JP": "次回予告：第三話『海底二百万マイル』——鋼鉄の潜水艦と巨大ザメの激闘！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_OUTRO_012": {
+      "zh_CN": "解锁奖励：查尔斯三世角色档案与白银古堡概念画廊现已开放阅览！",
+      "en_US": "Unlock Reward: Charles III character file and Silver Castle gallery are now open!",
+      "ja_JP": "解放報酬：チャールズ3世の資料と白銀城コンセプトギャラリーが閲覧可能になりました！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP2A_OUTRO_013": {
+      "zh_CN": "希尔维娅：舱压密封检查完毕，水密阀百分之百锁紧，随时可以下潜！",
+      "en_US": "Silvia: Hull seal verified, watertight valves locked at one hundred percent. Ready to dive!",
+      "ja_JP": "シルヴィア：船体密閉チェック完了、水密弁百パーセント施錠。いつでも潜航できるわ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_OUTRO_014": {
+      "zh_CN": "红侠乔：戴好墨镜，调整呼吸！Henshin-a-Go-Go, Baby！咱们深海见！",
+      "en_US": "Joe: Shades on, deep breath! Henshin-a-Go-Go, Baby! See you under the sea!",
+      "ja_JP": "ジョー：サングラスよし、深呼吸！ヘンシン・ア・ゴー・ゴー、ベイビー！深海で会おうぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP2A_OUTRO_015": {
+      "zh_CN": "第二话进度已安全保存至记忆卡插槽 A，可随时读取续战。",
+      "en_US": "Episode 2 progress saved safely to Memory Card Slot A for instant resume.",
+      "ja_JP": "第二話の進行データをメモリーカード スロットAへ安全に保存しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP2A_OUTRO_016": {
+      "zh_CN": "第二话完结！按下确认键启动六号机深海潜航，进入第三话！",
+      "en_US": "Episode 2 Complete! Press Confirm to launch Six Machine's dive into Episode 3!",
+      "ja_JP": "第二話クリア！決定ボタンでシックスマシンの深海潜航を開始し、第三話へ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    }
+  }
+}

@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w4_ep2_silver_castle_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 96,
+  "entries": {
+    "W4_EP2_CASTLE_01": {
+      "zh_CN": "第 2 幕：热情似火！<04>银色古堡的吊桥在月色下缓缓放下。",
+      "en_US": "Episode 2: Some Like It Red Hot!<04>Silver Castle's drawbridge lowers beneath the moon.",
+      "ja_JP": "第2話：お熱いのがお好き！<04>月明かりの下、シルバー城の跳ね橋がゆっくりと下りる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_CASTLE_02": {
+      "zh_CN": "红侠乔：哇哦，这座哥特古堡简直像恐怖片片场一样阴森！",
+      "en_US": "Viewtiful Joe: Whoa, this gothic castle looks straight out of a midnight horror reel!",
+      "ja_JP": "ビューティフル ジョー：うわっ、このゴシック城はホラー映画のセットみたいだぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_CASTLE_03": {
+      "zh_CN": "希尔维娅的丝带系在古堡铁门上，看来她确实被带进了这里！",
+      "en_US": "Silvia's ribbon is tied to the iron gate—she was definitely brought inside!",
+      "ja_JP": "城の鉄門にシルヴィアのリボンが結ばれている。間違いなくここに連れ込まれたんだ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_CASTLE_04": {
+      "zh_CN": "古堡庭院里游荡着重装盾兵罗司基，正面硬拼只会震手。",
+      "en_US": "Armored Rosky bruisers patrol the courtyard—frontal punches bounce off their shields.",
+      "ja_JP": "城の中庭を重装盾兵ロスキーが巡回している。正面からの攻撃は弾かれるぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_CASTLE_05": {
+      "zh_CN": "提示：等盾兵举盾砸地时精准闪避，绕到背后用慢动作连击！",
+      "en_US": "Tip: Dodge cleanly when Rosky slams his shield, then punish from behind with Slow!",
+      "ja_JP": "ヒント：盾の叩きつけを回避し、背後に回ってスロー連撃を叩き込め！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_CASTLE_06": {
+      "zh_CN": "大厅吊灯的铁链已经松动，跳起用慢动作击断它可砸晕下方敌人！",
+      "en_US": "The hall chandelier chain is loose—snap it with Slow to stun enemies below!",
+      "ja_JP": "大広間のシャンデリアの鎖が緩んでいる。スローで断ち切って下の敵を気絶させろ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_CASTLE_07": {
+      "zh_CN": "石像鬼雕像突然亮起红眼，古堡正门的封印机关启动了！",
+      "en_US": "Gargoyle eyes flash crimson as the castle foyer lockdown engages!",
+      "ja_JP": "ガーゴイル像の瞳が赤く光り、城の正面ホールの封印装置が作動した！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_CASTLE_08": {
+      "zh_CN": "红侠乔：欢迎仪式还真隆重啊！让我来给你们加点电影特效吧！",
+      "en_US": "Viewtiful Joe: Quite the welcome party! Let me add some cinema flair to this scene!",
+      "ja_JP": "ビューティフル ジョー：ずいぶん盛大な歓迎だな！俺がド派手な演出を足してやるぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_CASTLE_09": {
+      "zh_CN": "击破古堡大厅的全部 Jadow 守卫即可解锁东翼走廊。",
+      "en_US": "Clear every Jadow guard in the Grand Hall to unseal the East Wing corridor.",
+      "ja_JP": "大広間のジャドー守衛をすべて倒せば、東翼廊下の扉が開くぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_CASTLE_10": {
+      "zh_CN": "东翼藏书室的书架后藏着隐藏通道，仔细观察发光的 V 胶片指引。",
+      "en_US": "A hidden passage lurks behind the East Library shelves—follow the glowing V-Films.",
+      "ja_JP": "東翼図書室の本棚の裏に隠し通路がある。光るVフィルムを目印に探せ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_CASTLE_11": {
+      "zh_CN": "小心天花板垂落的尖刺闸门！开启慢动作即可在落闸瞬间从容穿行。",
+      "en_US": "Watch the dropping spike portcullis! Trigger Slow to slip under safely.",
+      "ja_JP": "天井から落ちるトゲ付き鉄格子に注意しろ！スローを使えば余裕でくぐり抜けられる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_CASTLE_12": {
+      "zh_CN": "庭院水井旁的石碑刻着蓝队长留下的秘传战斗心得。",
+      "en_US": "A stone tablet beside the courtyard well bears Captain Blue's secret combat notes.",
+      "ja_JP": "中庭の井戸脇にある石碑には、キャプテン・ブルー直伝の戦闘メモが刻まれている。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_CASTLE_13": {
+      "zh_CN": "蓝队长留言：面对成群空中蝙蝠，特写加旋转飞踢是最优雅的解法！",
+      "en_US": "Captain Blue's note: Against bat swarms, Zoom In plus a spin kick clears the sky!",
+      "ja_JP": "キャプテン・ブルーのメモ：コウモリの群れにはズームイン回転キックが最適だ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_CASTLE_14": {
+      "zh_CN": "走廊尽头的落地镜映出了红侠乔的身影，顺便整理一下帅气的围巾吧。",
+      "en_US": "A tall corridor mirror reflects Viewtiful Joe—just enough time to straighten the scarf.",
+      "ja_JP": "廊下の突き当たりの姿見にジョーが映る。マフラーを整えて気合十分だ。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_CASTLE_15": {
+      "zh_CN": "古堡地下酒窖充满易燃桶，引爆它们可以炸开裂纹石墙！",
+      "en_US": "Explosive barrels line the castle cellar—detonate them to blast the cracked stone wall!",
+      "ja_JP": "城の地下ワイン蔵には爆発樽が並んでいる。起爆してひび割れた石壁を吹き飛ばせ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_CASTLE_16": {
+      "zh_CN": "用 Mach Speed 点燃木桶引信，轰隆一声露出隐藏的黄金 V 点数箱！",
+      "en_US": "Ignite the fuse with Mach Speed—boom! A hidden golden V-Points chest appears!",
+      "ja_JP": "マッハスピードで導火線に点火！轟音とともに黄金のVポイント箱が姿を現した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_CASTLE_17": {
+      "zh_CN": "旋转楼梯上的火把忽明忽暗，冷风裹挟着蝙蝠群掠过塔楼。",
+      "en_US": "Torches flicker along the spiral stairs as chilly gusts carry bats across the tower.",
+      "ja_JP": "螺旋階段の松明が揺らめき、冷たい風とともにコウモリの群れが塔を横切る。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_CASTLE_18": {
+      "zh_CN": "高塔中段设有自动检查点，当前生命与 V 点数已安全登记。",
+      "en_US": "Mid-tower checkpoint reached—current hearts and V-Points are safely logged.",
+      "ja_JP": "塔の中層チェックポイントに到達。現在の体力とVポイントが記録された。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP2_CASTLE_19": {
+      "zh_CN": "墙上的肖像画竟是查尔斯三世的自画像，画框下写着“银翼伯爵”。",
+      "en_US": "The wall portrait depicts Charles III himself, captioned 'Count of Silver Wings'.",
+      "ja_JP": "壁の肖像画はチャールズ3世の自画像で、「銀翼伯爵」と記されている。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_CASTLE_20": {
+      "zh_CN": "红侠乔：自恋的反派我见多了，可把城堡装修成蝙蝠洞还是头一回见！",
+      "en_US": "Viewtiful Joe: I have seen vain villains, but turning a castle into a bat cave is new!",
+      "ja_JP": "ビューティフル ジョー：ナルシストな悪役は多いが、城ごとコウモリ屋敷とは恐れ入るぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_CASTLE_21": {
+      "zh_CN": "踩下双人压板需要借助重物，把旁边的铁箱推过去并用慢动作镇压！",
+      "en_US": "The dual floor switch needs weight—push the iron crate over and boost it with Slow!",
+      "ja_JP": "連動スイッチには重しが必要だ。鉄箱を運んでスローで一気に押し込め！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_CASTLE_22": {
+      "zh_CN": "厚重的橡木大门缓缓敞开，前方就是古堡标志性的巨型风车大厅！",
+      "en_US": "Heavy oak doors swing open, revealing the castle's towering Windmill Chamber!",
+      "ja_JP": "重厚なオークの扉が開き、城の象徴である巨大風車の間が姿を現した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_CASTLE_23": {
+      "zh_CN": "狂风在风车塔内呼啸，叶片转动速度直接控制着升降平台的高度。",
+      "en_US": "Gales howl inside the Windmill Tower; blade speed drives the elevator platforms.",
+      "ja_JP": "風車塔に強風が吹き荒れる。羽根の回転速度が昇降足場の高さを操っているようだ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_CASTLE_24": {
+      "zh_CN": "希尔维娅的声音从钟楼顶层传来，必须立刻破解风车机关登顶！",
+      "en_US": "Silvia's voice echoes from the belfry peak—solve the windmill rig to climb up!",
+      "ja_JP": "鐘楼の最上階からシルヴィアの声が響く。今すぐ風車の仕掛けを解いて登ろう！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_WIND_01": {
+      "zh_CN": "机关提示：按住 Mach Speed 猛击风车叶片，让主轴高速旋转起来！",
+      "en_US": "Puzzle Tip: Strike the windmill blades with Mach Speed to spin the main shaft fast!",
+      "ja_JP": "仕掛けヒント：マッハスピードで風車の羽根を連打し、主軸を高速回転させろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_WIND_02": {
+      "zh_CN": "风车转速突破临界值！上方吊笼顺着铁链平稳升至二层平台！",
+      "en_US": "Windmill speed hits overdrive! The chain lift rises smoothly to the second tier!",
+      "ja_JP": "風車の回転が臨界点を突破！鎖に繋がれたリフトが2階足場へ上昇していく！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_WIND_03": {
+      "zh_CN": "小心逆风吹袭！在强风吹起时使用慢动作能让你稳稳立在窄桥上。",
+      "en_US": "Mind the headwind! Hold Slow during strong gusts to keep steady on narrow beams.",
+      "ja_JP": "向かい風に注意！突風が吹いたらスローを使って細い足場で踏ん張れ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_WIND_04": {
+      "zh_CN": "齿轮箱发出卡壳声——看来有一枚敌方炮弹卡在了传动轮之间。",
+      "en_US": "The gearbox grinds to a halt—an enemy shell is wedged between the drive cogs.",
+      "ja_JP": "ギアボックスが軋んで止まった。敵の砲弾が歯車の間に挟まっているようだ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_WIND_05": {
+      "zh_CN": "击碎卡住齿轮的障碍物，整座风车塔的灯光瞬间重新亮起！",
+      "en_US": "Smash the jammed debris and the entire Windmill Tower flares back to life!",
+      "ja_JP": "歯車に挟まった障害物を砕くと、風車塔の照明が一斉に蘇った！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_WIND_06": {
+      "zh_CN": "二层平台的风道口正喷出炽热蒸汽，利用慢动作抓住停歇间隙跃过！",
+      "en_US": "Scorching steam vents across tier two—use Slow to leap cleanly between bursts!",
+      "ja_JP": "2階のダクトから高熱の蒸気が噴き出している。スローで噴射の合間を飛び越えろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_WIND_07": {
+      "zh_CN": "注意：若风车转得太快错过跳台，可开启慢动作放慢叶片节奏。",
+      "en_US": "Note: If the blades spin too fast to board, activate Slow to ease their rhythm.",
+      "ja_JP": "注意：羽根の回転が速すぎて飛び乗れない時は、スローで動きを緩やかにしろ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_WIND_08": {
+      "zh_CN": "利用风车叶片作为跳板，连续二段跳即可抵达西侧隐藏阳台！",
+      "en_US": "Use the turning blades as springboards and Double Jump to the west secret balcony!",
+      "ja_JP": "回転する羽根を足場に二段ジャンプすれば、西側の隠しバルコニーへ到達できる！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_WIND_09": {
+      "zh_CN": "在隐藏阳台找到一颗生命上限提升水晶，最大生命值增加！",
+      "en_US": "Found a Life Up crystal on the secret balcony—maximum health increased!",
+      "ja_JP": "隠しバルコニーでライフアップ結晶を発見！最大体力がアップした！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP2_WIND_10": {
+      "zh_CN": "重炮兵克罗玛蒂守在三层齿轮桥中央，别被它的蓄力炮击中！",
+      "en_US": "Heavy Cromarty guards the third-floor gear bridge—do not eat its charged cannon!",
+      "ja_JP": "3階の歯車橋を重砲兵クロマティが守っている。チャージ砲を食らうな！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_WIND_11": {
+      "zh_CN": "等炮弹飞到眼前时开启慢动作反击，把炮弹原路轰回重炮兵身上！",
+      "en_US": "Trigger Slow as the cannonball closes in and punch it straight back at Cromarty!",
+      "ja_JP": "砲弾が迫った瞬間にスローで殴り返し、クロマティへそのままお返ししてやれ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_WIND_12": {
+      "zh_CN": "反弹炮弹轰碎了重炮兵的装甲，还顺带震开了通往顶层的闸门！",
+      "en_US": "The deflected shell shatters Cromarty's armor and blows open the top-floor gate!",
+      "ja_JP": "跳ね返した砲弾が装甲を砕き、最上階への水門まで吹き飛ばした！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_WIND_13": {
+      "zh_CN": "古堡钟摆正在剧烈晃动，把握慢动作时机贴着摆锤借力飞跃。",
+      "en_US": "The grand pendulum swings wide—time Slow carefully to vault past the counterweight.",
+      "ja_JP": "大振り子が激しく揺れている。スローでタイミングを測り、重りの脇を飛び越えろ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_WIND_14": {
+      "zh_CN": "三座小型风向标需要同时指向北方，快用 Mach Speed 依次拨动！",
+      "en_US": "All three weathervanes must point north at once—spin each one with Mach Speed!",
+      "ja_JP": "3基の風見鶏を同時に北へ揃える必要がある。マッハスピードで素早く回せ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_WIND_15": {
+      "zh_CN": "三座风向标同步就位！金色齿轮锁咔哒一声弹开了！",
+      "en_US": "All three vanes aligned! The golden gear lock snaps open with a crisp click!",
+      "ja_JP": "3基の風見鶏が揃った！黄金のギアロックが小気味よい音で解除された！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_WIND_16": {
+      "zh_CN": "顶部平台的风压高达 150 percent，跳跃轨迹会被明显抬升。",
+      "en_US": "Updraft pressure on the upper deck hits 150 percent, lifting every jump higher.",
+      "ja_JP": "最上階の上昇気流は通常の150％に達し、ジャンプの高度が大きく伸びるぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_WIND_17": {
+      "zh_CN": "借着上升气流滑翔过断桥，顺手收齐空中的一整排红色 V 胶片！",
+      "en_US": "Ride the updraft across the broken bridge and sweep up the line of red V-Films!",
+      "ja_JP": "上昇気流に乗って壊れた橋を渡り、空中に並ぶ赤いVフィルムを一気に回収しろ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_WIND_18": {
+      "zh_CN": "古堡塔尖的大钟敲响午夜十二点，成群黑影蝙蝠从穹顶盘旋而下！",
+      "en_US": "The belfry bell tolls midnight as a swirling cloud of bats descends from the dome!",
+      "ja_JP": "尖塔の大時計が真夜中を告げ、ドーム天井から無数のコウモリが舞い降りる！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_WIND_19": {
+      "zh_CN": "最后一道检查点已激活，前方就是查尔斯三世的暗夜礼堂！",
+      "en_US": "Final checkpoint active—Charles III's Midnight Ballroom lies right ahead!",
+      "ja_JP": "最終チェックポイント起動！この先がチャールズ3世の暗夜礼堂だ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP2_WIND_20": {
+      "zh_CN": "红侠乔：把我的希尔维娅藏到屋顶上？真是个没品位的吸血鬼！",
+      "en_US": "Viewtiful Joe: Hiding my Silvia up in the rafters? Talk about a tacky vampire!",
+      "ja_JP": "ビューティフル ジョー：シルヴィアを屋根裏に隠すとは、悪趣味な吸血鬼だな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_WIND_21": {
+      "zh_CN": "推开鎏金双扇门，大厅穹顶挂满锋利的钟乳石与紫色帷幕。",
+      "en_US": "Push open the gilded doors—razor stalactites and violet drapes fill the vault.",
+      "ja_JP": "金箔の両開き扉を押すと、鋭い鍾乳石と紫の幕に覆われた礼堂が広がった。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_WIND_22": {
+      "zh_CN": "礼堂中央的红毯尽头，一袭银白披风的绅士正优雅地倒挂在吊灯上。",
+      "en_US": "At the far end of the crimson carpet, a silver-caped gentleman hangs from the rafters.",
+      "ja_JP": "赤い絨毯の先、銀のマントを纏った紳士が天井から優雅に逆さ吊りになっていた。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_WIND_23": {
+      "zh_CN": "查尔斯三世：哦呵呵，欢迎莅临银色古堡，我亲爱的红色小演员！",
+      "en_US": "Charles III: Ohoho, welcome to Silver Castle, my dear little crimson actor!",
+      "ja_JP": "チャールズ3世：オホホ、シルバー城へようこそ、愛しき真紅の役者さん！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_WIND_24": {
+      "zh_CN": "Six Majin 之一——查尔斯三世，华丽参战！",
+      "en_US": "Member of the Six Majin—Charles III enters the spotlight!",
+      "ja_JP": "Six Majin（六魔人）の一角——チャールズ3世、華麗に降臨！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_BOSS_01": {
+      "zh_CN": "查尔斯三世：你那位可爱的希尔维娅正作为贵宾被请往下一座片场呢！",
+      "en_US": "Charles III: Your lovely Silvia is already escorted as a VIP to the next studio set!",
+      "ja_JP": "チャールズ3世：君の可愛らしいシルヴィア嬢は、VIPとして次のセットへご案内済みさ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_BOSS_02": {
+      "zh_CN": "红侠乔：少跟我装优雅！快说你们把希尔维娅带到哪儿去了！",
+      "en_US": "Viewtiful Joe: Drop the fancy act! Tell me where you took Silvia right now!",
+      "ja_JP": "ビューティフル ジョー：気取った芝居はやめろ！シルヴィアをどこへ連れて行った！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_BOSS_03": {
+      "zh_CN": "查尔斯三世：想知道答案？那就先在我的夜曲华尔兹里活下来吧！",
+      "en_US": "Charles III: Want the answer? Then survive my Midnight Waltz first, darling!",
+      "ja_JP": "チャールズ3世：答えが知りたいかね？まずは私の真夜中のワルツを生き延びてみせろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_BOSS_04": {
+      "zh_CN": "Boss 战术：查尔斯三世化作蝙蝠俯冲时，看准骷髅标记闪避再反击！",
+      "en_US": "Boss Tip: When Charles III dives in bat form, read the skull cue to dodge and counter!",
+      "ja_JP": "ボス戦術：チャールズ3世のコウモリ急降下は、ドクロを見極めて回避し反撃しろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_BOSS_05": {
+      "zh_CN": "查尔斯三世：银翼突袭！看你能不能跟上贵族的优雅舞步！",
+      "en_US": "Charles III: Silver Wing Dive! Let us see if you can match a nobleman's tempo!",
+      "ja_JP": "チャールズ3世：シルバーウィングダイブ！貴族の華麗なステップに付いてこれるかな！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_BOSS_06": {
+      "zh_CN": "漂亮闪避！查尔斯三世一头撞上石柱，露出绝佳的破防硬直！",
+      "en_US": "Clean dodge! Charles III slams into the pillar and staggers wide open!",
+      "ja_JP": "見事な回避！チャールズ3世が石柱に激突し、絶好の隙を晒したぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_BOSS_07": {
+      "zh_CN": "趁查尔斯三世倒挂在天花板准备召唤钟乳石时，迅速开启慢动作！",
+      "en_US": "When Charles III hangs from the ceiling to drop stalactites, activate Slow!",
+      "ja_JP": "チャールズ3世が天井にぶら下がり鍾乳石を落とす瞬間、すかさずスローを発動しろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_BOSS_08": {
+      "zh_CN": "慢动作让查尔斯三世抓不住吊梁，连同头顶钟乳石一起砸落地面！",
+      "en_US": "Slow breaks his grip on the rafter—he crashes down alongside the falling stalactites!",
+      "ja_JP": "スローで天井から手が滑り、チャールズ3世が鍾乳石ごと床へ叩き落とされた！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_BOSS_09": {
+      "zh_CN": "查尔斯三世：唔啊！我的完美发型和银色披风全被灰尘弄脏了！",
+      "en_US": "Charles III: Gah! My immaculate hair and silver cape are covered in dust!",
+      "ja_JP": "チャールズ3世：ぐわっ！私の完璧な髪型と銀のマントが埃まみれではないか！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_BOSS_10": {
+      "zh_CN": "红侠乔：这叫动作片写实妆容！接我一招慢动作特写连击！",
+      "en_US": "Viewtiful Joe: Call it authentic action makeup! Take this Slow plus Zoom combo!",
+      "ja_JP": "ビューティフル ジョー：アクション映画のリアルな汚れメイクだぜ！スロー＆ズーム連撃を食らえ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_BOSS_11": {
+      "zh_CN": "查尔斯三世展开音波扇击，紫色冲击波正贴着地面横扫而来！",
+      "en_US": "Charles III unleashes a sonic wing sweep—jump cleanly over the purple shockwave!",
+      "ja_JP": "チャールズ3世が音波の衝撃波を放った！地面を走る紫の波をジャンプで飛び越えろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_BOSS_12": {
+      "zh_CN": "小心蝙蝠分身术！开启特写或 Mach Speed 可瞬间清掉干扰小蝙蝠！",
+      "en_US": "Watch the bat swarm! Use Zoom In or Mach Speed to clear the pesky mini-bats fast!",
+      "ja_JP": "子コウモリの群れに気をつけろ！ズームインやマッハスピードで一気に蹴散らせ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_BOSS_13": {
+      "zh_CN": "查尔斯三世：可恶的红衣小子，居然敢打乱我的交响乐节拍！",
+      "en_US": "Charles III: Impudent red upstart, how dare you ruin my symphonic tempo!",
+      "ja_JP": "チャールズ3世：無礼な赤い小僧め、私の交響曲のテンポを乱すとは！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_BOSS_14": {
+      "zh_CN": "查尔斯三世第一条血槽清空！他愤怒地掀起漫天蝙蝠风暴！",
+      "en_US": "First health bar drained! Charles III whips up a furious tempest of bats!",
+      "ja_JP": "1本目の体力ゲージを削り切った！チャールズ3世が怒りのコウモリ嵐を巻き起こす！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_BOSS_15": {
+      "zh_CN": "第二阶段：天花板连续坠落三枚巨型冰棱钟乳石，注意走位并反击！",
+      "en_US": "Phase Two: Three giant stalactites plummet in sequence—weave through and counter!",
+      "ja_JP": "第2フェーズ：巨大な鍾乳石が3連続で落下してくる。見極めて反撃しろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_BOSS_16": {
+      "zh_CN": "用慢动作把落下的钟乳石一脚踢飞，直接将半空中的查尔斯三世击落！",
+      "en_US": "Kick a falling stalactite in Slow to knock Charles III right out of midair!",
+      "ja_JP": "落ちた鍾乳石をスローで蹴り飛ばし、空中のチャールズ3世を撃ち落とせ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_BOSS_17": {
+      "zh_CN": "红侠乔：好球！全垒打直击银翼伯爵的华丽下巴！",
+      "en_US": "Viewtiful Joe: Home run! Right into the silver count's fancy chin!",
+      "ja_JP": "ビューティフル ジョー：ホームランだ！銀翼伯爵の気取ったアゴに直撃だぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_BOSS_18": {
+      "zh_CN": "查尔斯三世：不可原谅！尝尝我珍藏的猩红回旋风暴吧！",
+      "en_US": "Charles III: Unforgivable! Taste my prized Crimson Cyclone Spiral!",
+      "ja_JP": "チャールズ3世：許せん！秘蔵のクリムゾンサイクロンを味わうがいい！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_BOSS_19": {
+      "zh_CN": "提示：猩红回旋结束时查尔斯三世会原地眩晕，切忌贪刀提前撞上！",
+      "en_US": "Tip: Charles III turns dizzy when the cyclone stops—hold back until it fades!",
+      "ja_JP": "ヒント：回転技の直後にチャールズ3世は目を回す。終わるまで突っ込むな！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_BOSS_20": {
+      "zh_CN": "眩晕破防！现在正是倾泻整管 VFX 能量打出终结连段的最佳时机！",
+      "en_US": "Guard broken! Pour your full VFX gauge into a show-stopping finisher combo!",
+      "ja_JP": "ガードブレイク！今こそVFXゲージ全開でフィニッシュコンボを叩き込む時だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_BOSS_21": {
+      "zh_CN": "查尔斯三世血槽进入最后三分之一，速度加快但破绽同样更大！",
+      "en_US": "Charles III enters his final third of health—faster dives, bigger openings!",
+      "ja_JP": "チャールズ3世の体力は残り3分の1！動きは速いが反撃の隙も大きいぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_BOSS_22": {
+      "zh_CN": "查尔斯三世：怎么可能……我堂堂 Six Majin 成员竟会被无名小卒压制？！",
+      "en_US": "Charles III: Impossible... how can a member of the Six Majin lose to a nobody?!",
+      "ja_JP": "チャールズ3世：あり得ん……Six Majin（六魔人）たる私が無名の小僧に押されるとは！？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_BOSS_23": {
+      "zh_CN": "红侠乔：记住我的名字吧——我叫红侠乔，专治各种装腔作势的反派！",
+      "en_US": "Viewtiful Joe: Remember the name—Viewtiful Joe, cure for every pompous villain!",
+      "ja_JP": "ビューティフル ジョー：名前を覚えておきな——ビューティフル ジョー、気取り屋悪党の天敵だ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_BOSS_24": {
+      "zh_CN": "终结特写！一记赤红升龙拳将查尔斯三世轰上穹顶！",
+      "en_US": "Finishing Zoom! A blazing uppercut rockets Charles III into the vaulted ceiling!",
+      "ja_JP": "フィニッシュズーム！真紅のアッパーカットがチャールズ3世を天井へ吹き飛ばす！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_BOSS_25": {
+      "zh_CN": "K.O.! 查尔斯三世化作一缕青烟仓皇撤退，礼堂重归宁静！",
+      "en_US": "K.O.! Charles III vanishes in a puff of smoke as calm returns to the ballroom!",
+      "ja_JP": "K.O.! チャールズ3世は煙となって退散し、礼堂に静寂が戻った！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_BOSS_26": {
+      "zh_CN": "查尔斯三世临走前的回声：哼，浩克·戴维森会在深海基地好好招待你的！",
+      "en_US": "Charles III's fading echo: Hmph, Hulk Davidson will give you a fiery welcome next!",
+      "ja_JP": "チャールズ3世の捨て台詞：ふん、次はハルク・デビッドソンが熱烈に歓迎してくれるぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_BOSS_27": {
+      "zh_CN": "红侠乔：浩克·戴维森？来多少个我打多少个！希尔维娅，等我！",
+      "en_US": "Viewtiful Joe: Hulk Davidson? Bring them all on! Hang tight, Silvia!",
+      "ja_JP": "ビューティフル ジョー：ハルク・デビッドソンだと？何人でもかかってこい！シルヴィア、待ってろよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_BOSS_28": {
+      "zh_CN": "古堡穹顶洒下金色晨光，银色古堡的诅咒随之消散。",
+      "en_US": "Golden dawn breaks through the cathedral roof, lifting Silver Castle's gloom.",
+      "ja_JP": "礼堂の天井から黄金の朝日が差し込み、シルバー城の暗雲が晴れ渡っていく。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_BOSS_29": {
+      "zh_CN": "蓝队长通讯：干得漂亮，乔！连 Six Majin 的查尔斯三世都栽在你手里了！",
+      "en_US": "Captain Blue on comms: Bravo, Joe! Even Charles III of the Six Majin fell to you!",
+      "ja_JP": "キャプテン・ブルー通信：見事だ、ジョー！Six Majin（六魔人）のチャールズ3世まで退けるとは！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_BOSS_30": {
+      "zh_CN": "你已解锁新的商店技能条目：现在可以在 V-Watch 商店选购“空中连击（Air Joe）”！",
+      "en_US": "New V-Watch Shop move unlocked: Air Joe is now available to purchase!",
+      "ja_JP": "Vウォッチショップに新技入荷：「エアジョー」が購入可能になったぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP2_BOSS_31": {
+      "zh_CN": "提醒：记得前往 V-Watch 商店升级 VFX 涡轮充能器，以应对下一幕激战。",
+      "en_US": "Reminder: Upgrade VFX Turbo Charger at the V-Watch Shop before the next battle.",
+      "ja_JP": "ヒント：次の激戦に備えて、VウォッチショップでVFXターボチャージャーを強化しておこう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_BOSS_32": {
+      "zh_CN": "第 2 幕“热情似火”圆满杀青！请前往结算界面查看通关评分。",
+      "en_US": "Episode 2 'Some Like It Red Hot' wrapped! Proceeding to Clear Rank tally.",
+      "ja_JP": "第2話「お熱いのがお好き」クランクアップ！クリア評価画面へ進みます。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP2_CLEAR_01": {
+      "zh_CN": "银色古堡全区域探索完成，正在统计本幕隐藏 V 胶片回收率。",
+      "en_US": "Silver Castle sectors cleared—calculating hidden V-Film recovery rate.",
+      "ja_JP": "シルバー城の全エリアを踏破！隠しVフィルム回収率を集計中。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP2_CLEAR_02": {
+      "zh_CN": "风车塔解谜用时创下新纪录，获得额外时间奖励分数！",
+      "en_US": "New record on the Windmill Tower puzzle—extra Time Bonus awarded!",
+      "ja_JP": "風車塔の謎解きで新記録達成！追加タイムボーナスを獲得した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_CLEAR_03": {
+      "zh_CN": "查尔斯三世无伤击破成就达成，防御评价直接锁定 V 级！",
+      "en_US": "No-damage victory over Charles III—Defense Rating locked at V-Rank!",
+      "ja_JP": "チャールズ3世をノーダメージ撃破！ディフェンス評価Vランク確定だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_CLEAR_04": {
+      "zh_CN": "当前累积 V 点数已足够购买多项强力招式，快去商店看看吧！",
+      "en_US": "Your V-Points stash can buy multiple upgrades—drop by the V-Watch Shop!",
+      "ja_JP": "貯まったVポイントで複数の強化技が買えるぞ。ショップを覗いてみよう！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_CLEAR_05": {
+      "zh_CN": "是否将第 2 幕进度覆盖保存至记忆卡插槽 A？",
+      "en_US": "Overwrite Memory Card Slot A with your Episode 2 clear progress?",
+      "ja_JP": "第2話のクリア進行状況をメモリーカード スロットAに上書き保存しますか？",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP2_CLEAR_06": {
+      "zh_CN": "存档已安全保存并生成 `.bak` 校验备份。",
+      "en_US": "Save written safely along with a verified .bak recovery backup.",
+      "ja_JP": "セーブデータを安全に書き込み、検証済み.bakバックアップを生成しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP2_CLEAR_07": {
+      "zh_CN": "下集预告：第 3 幕“两百万 leagues 深海激战”！",
+      "en_US": "Next Episode Preview: Episode 3 '2,000,000 Leagues Under the Sea'!",
+      "ja_JP": "次回予告：第3話「海底200万マイルの死闘」！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_CLEAR_08": {
+      "zh_CN": "烈焰犀牛浩克·戴维森与深海巨鲨格兰·布鲁斯正潜伏在海底基地！",
+      "en_US": "Hulk Davidson and Gran Bruce lurk inside the undersea fortress!",
+      "ja_JP": "炎のサイ・ハルク・デビッドソンと深海鮫グラン・ブルースが海底基地に潜む！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_CLEAR_09": {
+      "zh_CN": "潜艇舱门即将封闭，红侠乔的深海动作大片马上开拍！",
+      "en_US": "Submarine hatches are sealing—Viewtiful Joe's deep-sea thriller rolls next!",
+      "ja_JP": "潜水艦のハッチが閉じる！ジョーの深海アクション超大作がいよいよ開演だ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_CLEAR_10": {
+      "zh_CN": "提示：在深海关卡中，慢动作可以让水雷爆炸冲击波变得极具威力！",
+      "en_US": "Tip: Underwater, Slow turns sea-mine shockwaves into devastating weapons!",
+      "ja_JP": "ヒント：海底ステージではスローで機雷の衝撃波を強大な武器に変えられるぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_CLEAR_11": {
+      "zh_CN": "希尔维娅留下的求救信号正从海底潜艇机库持续发射。",
+      "en_US": "Silvia's distress beacon keeps pulsing from the submarine hangar below.",
+      "ja_JP": "シルヴィアの救難信号が、海底潜水艦ハンガーから途切れず発信されている。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_CLEAR_12": {
+      "zh_CN": "红侠乔：深海也好古堡也罢，都挡不住真正的红侠英雄！",
+      "en_US": "Viewtiful Joe: Castle or ocean floor, nothing stops a true red-hot hero!",
+      "ja_JP": "ビューティフル ジョー：古城だろうと深海だろうと、本物のヒーローは止められないぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP2_CLEAR_13": {
+      "zh_CN": "按确认键进入第 3 幕深海基地，或按取消键返回商店。",
+      "en_US": "Press Confirm to dive into Episode 3, or Cancel to revisit the shop.",
+      "ja_JP": "決定ボタンで第3話・海底基地へ、キャンセルでショップへ戻ります。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_CLEAR_14": {
+      "zh_CN": "小贴士：Sweet Mode（复活版专属）下生命回复道具掉率更高，适合轻松体验剧情。",
+      "en_US": "Tip: Sweet Mode offers extra heart drops for a relaxed story playthrough.",
+      "ja_JP": "豆知識：Sweet Modeでは回復アイテムの出現率が高く、気軽に物語を楽しめるぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_CLEAR_15": {
+      "zh_CN": "挑战提示：在 Adult（标准）与 V-Rated（高难）下善用闪避保龄球能快速攒满 V 点数。",
+      "en_US": "Challenge Tip: Chain dodge-bowling on Adult and V-Rated to farm V-Points fast.",
+      "ja_JP": "攻略ヒント：AdultやV-Ratedでは回避ボウリング連鎖でVポイントを素早く稼げるぞ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP2_CLEAR_16": {
+      "zh_CN": "第 2 幕全剧终！灯光切换，准备潜入 Movieland 深海片场！",
+      "en_US": "End of Episode 2! Cue the lights and dive into Movieland's undersea set!",
+      "ja_JP": "第2話完！照明チェンジ、ムービーランドの深海セットへ潜航開始だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

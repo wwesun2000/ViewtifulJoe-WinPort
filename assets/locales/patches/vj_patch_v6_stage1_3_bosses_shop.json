@@ -1,0 +1,646 @@
+{
+  "schema_version": "1.1.0",
+  "patch_id": "vj_patch_v6_stage1_3_bosses_shop",
+  "entries": {
+    "VJV6_S13_CB_TRIAL_01": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝队长：收下这枚变身表，让电影世界见识真正的英雄！",
+      "en_US": "Captain Blue: Take this V-Watch and show Movieland a real hero!",
+      "ja_JP": "キャプテンブルー：このＶウォッチを受け取れ、本物のヒーローを見せてやれ！"
+    },
+    "VJV6_S13_CB_TRIAL_02": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔：变身成功！这就是我的赤红英雄时刻！",
+      "en_US": "Joe: Henshin complete! This is my red-hot hero moment!",
+      "ja_JP": "ジョー：ヘンシン完了！これが俺の真っ赤なヒーロータイムだ！"
+    },
+    "VJV6_S13_CB_TRIAL_03": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝队长：记住，面对高段攻击往下闪避，低段攻击往上跃起。",
+      "en_US": "Captain Blue: Remember, dodge down for high strikes and up for low sweeps.",
+      "ja_JP": "キャプテンブルー：覚えろ、上段攻撃は下へ避け、下段攻撃は上へ跳ぶのだ。"
+    },
+    "VJV6_S13_CB_TRIAL_04": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "按住Ｌ键发动慢动作，看穿敌人出招并打出重击。",
+      "en_US": "Hold L to trigger Slow and land heavy counters through enemy attacks.",
+      "ja_JP": "Ｌボタン長押しでスロー発動、敵の攻撃を見切って強打を叩き込め。"
+    },
+    "VJV6_S13_CB_TRIAL_05": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "连续闪避触发骷髅眩晕标记，立刻追击可引发连锁爆发！",
+      "en_US": "Chain dodges to trigger skull stuns and follow up for burst chains!",
+      "ja_JP": "連続回避でドクロ気絶を誘い、追撃でチェイン爆発を狙え！"
+    },
+    "VJV6_S13_CB_TRIAL_06": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝队长：别只顾着出拳，用电影特效把银幕变成你的舞台！",
+      "en_US": "Captain Blue: Do not just punch, turn the silver screen into your stage with VFX!",
+      "ja_JP": "キャプテンブルー：殴るだけじゃない、ＶＦＸで銀幕をお前の舞台に変えろ！"
+    },
+    "VJV6_S13_HELI_01": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "六魔神武装直升机来袭！利用慢动作把导弹踢回机身！",
+      "en_US": "Six Machine Helicopter incoming! Use Slow to kick missiles back at the hull!",
+      "ja_JP": "シックスマジン武装ヘリ襲来！スローでミサイルを機体へ蹴り返せ！"
+    },
+    "VJV6_S13_HELI_02": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "慢动作状态下近身重击螺旋桨装甲，可加速击坠直升机。",
+      "en_US": "Strike the rotor armor during Slow to bring down the helicopter faster.",
+      "ja_JP": "スロー中にローター装甲を連打するとヘリを素早く撃墜できる。"
+    },
+    "VJV6_S13_HELI_03": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔：导弹太慢了，慢动作回旋踢给你们加点特效！",
+      "en_US": "Joe: Those missiles are too slow, let me add some Slow spin-kick flair!",
+      "ja_JP": "ジョー：ミサイルが遅すぎるぜ、スロー回し蹴りでド派手に返してやる！"
+    },
+    "VJV6_S13_HELI_04": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "躲开探照灯扫射后立刻起跳，把握直升机低空悬停的破绽。",
+      "en_US": "Avoid the searchlight sweep and jump when the helicopter hovers low.",
+      "ja_JP": "サーチライト掃射を避け、低空ホバリングの隙にジャンプ攻撃を叩き込め。"
+    },
+    "VJV6_S13_C3_01": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "查尔斯三世：愚蠢的凡人，在我的蝙蝠群与雷霆俯冲下颤抖吧！",
+      "en_US": "Charles the 3rd: Foolish mortal, tremble before my bats and thunder dive!",
+      "ja_JP": "チャールズ３世：愚かな人間め、コウモリの群れと雷撃ダイブに震えるがよい！"
+    },
+    "VJV6_S13_C3_02": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "查尔斯三世倒挂在天花板时，用慢动作重拳震落它。",
+      "en_US": "When Charles the 3rd hangs from the ceiling, use Slow strikes to knock him down.",
+      "ja_JP": "チャールズ３世が天井にぶら下がったら、スロー強打で叩き落とせ。"
+    },
+    "VJV6_S13_C3_03": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "当蝙蝠旋风逼近时，先向后闪避再以放大特写反击。",
+      "en_US": "When the bat cyclone closes in, dodge back then counter with Zoom-In.",
+      "ja_JP": "コウモリ旋風が迫ったら回避後にズームイン反撃を決めろ。"
+    },
+    "VJV6_S13_C3_04": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔：查尔斯三世，你的吸血鬼戏码今天就到此为止！",
+      "en_US": "Joe: Charles the 3rd, your vampire act ends right here today!",
+      "ja_JP": "ジョー：チャールズ３世、お前の吸血鬼ショーは今日で終演だ！"
+    },
+    "VJV6_S13_C3_05": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "击破查尔斯三世的暗影护盾后，可连续打出高倍率连段。",
+      "en_US": "Break the shadow guard of Charles the 3rd to open a high-multiplier combo.",
+      "ja_JP": "チャールズ３世の影ガードを崩せば高倍率コンボを叩き込める。"
+    },
+    "VJV6_S13_C3_06": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝队长：干得漂亮，乔！但真正的强敌还在后面等着你。",
+      "en_US": "Captain Blue: Nicely done, Joe! Stronger foes still wait ahead.",
+      "ja_JP": "キャプテンブルー：見事だジョー！だが本当の強敵はまだ先にいる。"
+    },
+    "VJV6_S13_HULK_01": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "浩克戴维森：哈哈哈哈！尝尝老子的烈焰战斧吧！",
+      "en_US": "Hulk Davidson: Hahaha! Get a taste of my blazing battle axe!",
+      "ja_JP": "ハルク・デビッドソン：ハハハ！俺様の灼熱バトルアックスを喰らいな！"
+    },
+    "VJV6_S13_HULK_02": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "浩克戴维森挥斧前有明显蓄力，看准骷髅方位闪避后反击。",
+      "en_US": "Hulk Davidson telegraphs his axe swing; read the skull cue and counter.",
+      "ja_JP": "ハルクの斧振りには予備動作がある。ドクロ表示を見て回避反撃せよ。"
+    },
+    "VJV6_S13_HULK_03": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "遇到追踪飞弹时开启慢动作，将飞弹打回引爆他的护甲！",
+      "en_US": "Trigger Slow on homing missiles and bat them back to crack his armor!",
+      "ja_JP": "追尾ミサイルはスローで打ち返し、装甲を吹き飛ばせ！"
+    },
+    "VJV6_S13_HULK_04": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "在音速加速状态下连续打击火焰外壳，可迅速熄灭护体烈焰。",
+      "en_US": "Use Mach Speed rapid strikes to extinguish his flaming aura quickly.",
+      "ja_JP": "マッハスピードの連打で炎オーラを素早く消し去れ。"
+    },
+    "VJV6_S13_HULK_05": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔：大块头犀牛，你的战斧在我眼里慢得像静止画面！",
+      "en_US": "Joe: Big rhino, your battle axe looks frozen still to my eyes!",
+      "ja_JP": "ジョー：デカブツのサイ野郎、お前の斧は俺の目には止まって見えるぜ！"
+    },
+    "VJV6_S13_HULK_06": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "注意地面震波冲击，及时二段跳避开火焰蔓延范围。",
+      "en_US": "Watch for floor shockwaves and double-jump clear of the spreading flames.",
+      "ja_JP": "地面の衝撃波に注意し、二段ジャンプで炎の範囲を避けろ。"
+    },
+    "VJV6_S13_HULK_07": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "浩克戴维森：不可能！我的无敌铁甲竟然裂开了！",
+      "en_US": "Hulk Davidson: Impossible! My invincible iron plate just cracked!",
+      "ja_JP": "ハルク・デビッドソン：馬鹿な！俺様の無敵装甲が割れただと！"
+    },
+    "VJV6_S13_HULK_08": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "趁浩克喘息硬直时开启慢动作加放大特写，打出巨额伤害。",
+      "en_US": "Combine Slow and Zoom-In while Hulk catches his breath for huge damage.",
+      "ja_JP": "ハルクが息切れした隙にスローとズームインを重ねて大ダメージを狙え。"
+    },
+    "VJV6_S13_BRUCE_01": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "格兰布鲁斯：欢迎来到深海舞台，准备好当我的点心了吗？",
+      "en_US": "Gran Bruce: Welcome to the deep sea stage, ready to be my snack?",
+      "ja_JP": "グラン・ブルース：深海ステージへようこそ、俺のおやつになる準備はいいか？"
+    },
+    "VJV6_S13_BRUCE_02": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "水下关卡浮力较大，善用滑铲与慢动作控制空中落点。",
+      "en_US": "Underwater buoyancy alters jump arcs; use Sliding and Slow to control landings.",
+      "ja_JP": "水中は浮力が強い。スライディングとスローで着地位置を調整せよ。"
+    },
+    "VJV6_S13_BRUCE_03": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "格兰布鲁斯张口撕咬前会出现闪光提示，向高处跃起即可躲开。",
+      "en_US": "Gran Bruce flashes before lunging; leap upward to clear his jaws.",
+      "ja_JP": "グラン・ブルースの噛みつき前は光る合図がある。上方へ跳んで回避せよ。"
+    },
+    "VJV6_S13_BRUCE_04": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "将漂浮的水雷用慢动作击飞至格兰布鲁斯口中，可造成晕眩。",
+      "en_US": "Knock floating sea mines into Gran Bruce with Slow to stun him.",
+      "ja_JP": "浮遊機雷をスローでグラン・ブルースの口へ叩き込み気絶させろ。"
+    },
+    "VJV6_S13_BRUCE_05": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔：大白鲨先生，水下特摄片的主角依然是我！",
+      "en_US": "Joe: Mister Great White, the star of this underwater feature is still me!",
+      "ja_JP": "ジョー：ホホジロザメさんよ、水中特撮の主役はやっぱり俺だぜ！"
+    },
+    "VJV6_S13_BRUCE_06": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "当深海漩涡将你吸近时，开启音速加速即可挣脱牵引力。",
+      "en_US": "Activate Mach Speed to break free when the whirlpool pulls you inward.",
+      "ja_JP": "深海渦潮に吸い寄せられたらマッハスピードで引き寄せを振り切れ。"
+    },
+    "VJV6_S13_BRUCE_07": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "破损船舱内会定时涌出气泡，站上气泡可抵达高处补给箱。",
+      "en_US": "Rising bubbles inside the wreck carry you up to high supply crates.",
+      "ja_JP": "沈没船内の気泡に乗れば高所の補給箱へ到達できる。"
+    },
+    "VJV6_S13_BRUCE_08": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝队长：第三幕圆满收官！继续向电影城深处前进吧。",
+      "en_US": "Captain Blue: Episode three wrapped cleanly! Push deeper into Movieland.",
+      "ja_JP": "キャプテンブルー：第３話も見事クリアだ！ムービーランドの奥へ進め。"
+    },
+    "VJV6_S13_SHOP_TITLE": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "红热商店：消费Ｖ点强化招式与特效槽",
+      "en_US": "Red Hot Shop: Spend V-Points to upgrade moves and VFX gauge",
+      "ja_JP": "レッドホットショップ：Ｖポイントで技とＶＦＸゲージを強化"
+    },
+    "VJV6_S13_SHOP_SLOW": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "慢动作特效：放缓时间流动，提升重击威力与闪避判定。",
+      "en_US": "Slow VFX: Dilates time flow, boosting heavy strike power and dodge windows.",
+      "ja_JP": "スローＶＦＸ：時間の流れを遅くし、強打威力と回避猶予を高める。"
+    },
+    "VJV6_S13_SHOP_MACH": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "音速加速：高速连击点燃拳脚，留下灼热残影并点燃机关。",
+      "en_US": "Mach Speed: Blazing rapid strikes leave fiery afterimages and ignite switches.",
+      "ja_JP": "マッハスピード：超高速連打で炎の残像を生み、仕掛けにも着火する。"
+    },
+    "VJV6_S13_SHOP_ZOOM": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "放大特写：镜头拉近强化终结技，周身冲击波震飞杂兵。",
+      "en_US": "Zoom-In: Tightens the camera for stronger finishers and radial shockwaves.",
+      "ja_JP": "ズームイン：カメラを寄せてフィニッシュ強化、衝撃波で雑魚を吹き飛ばす。"
+    },
+    "VJV6_S13_SHOP_RHK": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "赤红飞踢：空中高速俯冲踢击，衔接连段与破防利器。",
+      "en_US": "Red Hot Kick: High-speed aerial dive kick ideal for combos and guard breaks.",
+      "ja_JP": "レッドホットキック：空中からの高速急降下蹴り。連撃とガード崩しに最適。"
+    },
+    "VJV6_S13_SHOP_RHO": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "赤红百裂：地面与空中无缝衔接的高速组合技，收招干脆。",
+      "en_US": "Red Hot One Hundred: Seamless rapid-fire combo chain with crisp recovery.",
+      "ja_JP": "レッドホットワンハンドレッド：地上空中で繋がる超高速連続技。"
+    },
+    "VJV6_S13_SHOP_SLIDE": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "高速滑铲：贴地突进铲倒持盾敌人并快速穿越低矮通道。",
+      "en_US": "Sliding: Low dash sweep that trips shielded foes and clears tight gaps.",
+      "ja_JP": "スライディング：低姿勢突進で盾持ちを転ばせ狭い通路を抜ける。"
+    },
+    "VJV6_S13_SHOP_UKEMI": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "受身反击：被击飞瞬间按键稳住身形，消除倒地硬直并恢复体力。",
+      "en_US": "Ukemi: Press on knockback to recover cleanly without knockdown delay.",
+      "ja_JP": "ウケミ：吹き飛び瞬間に体勢を立て直し、ダウン硬直を防ぐ。"
+    },
+    "VJV6_S13_SHOP_TAKE2": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "重拍胶片：生命归零时自动原地复活，保留当前战斗进度。",
+      "en_US": "Take 2: Automatically revives you on the spot when life hits zero.",
+      "ja_JP": "テイク２：体力ゼロ時にその場で自動復活し、進行を保持する。"
+    },
+    "VJV6_S13_SHOP_LIFE": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "生命上限提升：永久增加一颗红心，提高容错空间。",
+      "en_US": "Life Up: Permanently adds one heart container for extra survivability.",
+      "ja_JP": "ライフアップ：ハート上限を永久に１つ増やし耐久力を高める。"
+    },
+    "VJV6_S13_SHOP_TURBO": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "ＶＦＸ涡轮：大幅加快特效能量槽自然回复速度。",
+      "en_US": "VFX Turbo: Greatly accelerates passive recovery of the VFX energy gauge.",
+      "ja_JP": "ＶＦＸターボ：ＶＦＸエネルギーゲージの自然回復速度を大幅強化。"
+    },
+    "VJV6_S13_SHOP_VBOOM": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "Ｖ字回旋镖：远距离投掷光刃牵制空中与高台敌人。",
+      "en_US": "Voomerang: Throws a ranged blade to pressure aerial and elevated foes.",
+      "ja_JP": "ブーメラン：遠距離光刃を投げて空中や高所の敵を牽制する。"
+    },
+    "VJV6_S13_SHOP_SBOMB": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "冲击炸弹：投出定时爆弹，配合慢动作扩大爆破威力。",
+      "en_US": "Shocking Pink: Tosses a timed bomb whose blast expands under Slow.",
+      "ja_JP": "ショッキングピンク：時限爆弾を投げ、スロー併用で爆風威力を倍増。"
+    },
+    "VJV6_S13_SHOP_VWATCH1": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "变身表强化一段：延长特效持续时间并提升初始回复效率。",
+      "en_US": "V-Watch Upgrade I: Extends VFX duration and improves baseline recharge.",
+      "ja_JP": "Ｖウォッチ強化１：ＶＦＸ持続時間を延長し基本回復効率を高める。"
+    },
+    "VJV6_S13_SHOP_VWATCH2": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "变身表强化二段：解锁更高连段倍率与复合特效节能效果。",
+      "en_US": "V-Watch Upgrade II: Boosts combo multipliers and combined VFX efficiency.",
+      "ja_JP": "Ｖウォッチ強化２：コンボ倍率向上と複合ＶＦＸの消費軽減を解放。"
+    },
+    "VJV6_S13_SHOP_BUY_OK": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "购买成功！新招式已立即写入当前战斗配置。",
+      "en_US": "Purchase complete! The new ability is active right away.",
+      "ja_JP": "購入完了！新しい技が現在のバトル構成に即座に反映された。"
+    },
+    "VJV6_S13_SHOP_NO_VP": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "Ｖ点不足，请多利用慢动作连击获取高倍胶片奖励。",
+      "en_US": "Not enough V-Points; chain Slow combos to earn higher film bonuses.",
+      "ja_JP": "Ｖポイント不足。スロー連撃で高倍率フィルムボーナスを稼ごう。"
+    },
+    "VJV6_S13_SHOP_SOLD": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "该强化项目已达最高等级，无法重复购买。",
+      "en_US": "This upgrade is already at maximum level.",
+      "ja_JP": "この強化項目は最大レベルに達しています。"
+    },
+    "VJV6_S13_SHOP_EQUIP": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "已装备此招式，可在自由练习场随时测试连段手感。",
+      "en_US": "Ability equipped; test combo timing anytime in Free Practice.",
+      "ja_JP": "装備完了。フリープラクティスでいつでも連撃の手触りを試せる。"
+    },
+    "VJV6_S13_SHOP_TIP01": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "商店提示：优先解锁滑铲与受身，能大幅提升头目战容错率。",
+      "en_US": "Shop Tip: Unlock Sliding and Ukemi early for safer boss fights.",
+      "ja_JP": "ショップ助言：スライディングとウケミ優先でボス戦の安定感が上がる。"
+    },
+    "VJV6_S13_SHOP_TIP02": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "商店提示：购买ＶＦＸ涡轮后，慢动作与加速切换会更流畅。",
+      "en_US": "Shop Tip: VFX Turbo makes switching between Slow and Mach smoother.",
+      "ja_JP": "ショップ助言：ＶＦＸターボ購入後はスローとマッハの切替が滑らかになる。"
+    },
+    "VJV6_S13_SHOP_TIP03": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "商店提示：冲击炸弹配合慢动作放大可瞬间清空铁盾小队。",
+      "en_US": "Shop Tip: Shocking Pink plus Slow Zoom clears shielded squads fast.",
+      "ja_JP": "ショップ助言：ショッキングピンクとスローズームで盾部隊を一掃できる。"
+    },
+    "VJV6_S13_SHOP_EXIT": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "离开红热商店，准备进入下一幕拍摄现场。",
+      "en_US": "Leaving Red Hot Shop; preparing for the next movie set.",
+      "ja_JP": "レッドホットショップを終了し、次の撮影ステージへ向かう。"
+    },
+    "VJV6_S13_SHOP_BAL": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "当前持有Ｖ点可用于强化招式、补给汉堡与重拍胶片。",
+      "en_US": "Current V-Points can buy moves, cheeseburgers, and Take 2 reels.",
+      "ja_JP": "所持Ｖポイントで技強化、ハンバーガー補給、テイク２を購入可能。"
+    },
+    "VJV6_S13_SHOP_BURGER": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "芝士汉堡补给：立刻恢复大量体力，为高难头目战做好准备。",
+      "en_US": "Cheeseburger Refill: Restores major health ahead of tough boss battles.",
+      "ja_JP": "チーズバーガー補給：体力を大きく回復し強敵戦に備える。"
+    },
+    "VJV6_S13_SHOP_MAXVFX": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "特效槽上限已强化，现在可维持更长时间的慢动作连击。",
+      "en_US": "VFX capacity expanded for longer Slow combo chains.",
+      "ja_JP": "ＶＦＸ上限が拡張され、より長いスロー連撃を維持できる。"
+    },
+    "VJV6_S13_COMBAT_01": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "漂亮反击！VIEWTIFUL! 连段倍率大幅攀升！",
+      "en_US": "Clean counter! VIEWTIFUL! Combo multiplier surging!",
+      "ja_JP": "見事なカウンター！VIEWTIFUL! コンボ倍率が急上昇！"
+    },
+    "VJV6_S13_COMBAT_02": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "完美闪避！AWESOME! 趁敌人晕眩立刻追击！",
+      "en_US": "Perfect dodge! AWESOME! Strike while the enemy is dizzy!",
+      "ja_JP": "完全回避！AWESOME! 敵の気絶中に一気に追撃せよ！"
+    },
+    "VJV6_S13_COMBAT_03": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "精彩连击！COOL! 保持节奏别让特效槽见底！",
+      "en_US": "Stylish chain! COOL! Keep rhythm and guard your VFX meter!",
+      "ja_JP": "華麗な連撃！COOL! リズムを保ちＶＦＸ残量に注意せよ！"
+    },
+    "VJV6_S13_COMBAT_04": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "震撼终结！AMAZING! 全场镜头为你聚焦！",
+      "en_US": "Stunning finish! AMAZING! Every camera locks onto you!",
+      "ja_JP": "圧巻フィニッシュ！AMAZING! 全てのカメラがお前に集中する！"
+    },
+    "VJV6_S13_COMBAT_05": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "稳健命中！GOOD! 继续衔接空中踢击！",
+      "en_US": "Solid hit! GOOD! Follow up with an aerial kick!",
+      "ja_JP": "ナイスヒット！GOOD! そのまま空中蹴りへ繋げろ！"
+    },
+    "VJV6_S13_COMBAT_06": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "头目击破！K.O.! 胶片定格记录英雄瞬间！",
+      "en_US": "Boss defeated! K.O.! Film freezes on the hero moment!",
+      "ja_JP": "ボス撃破！K.O.! フィルムが英雄の瞬間を切り取る！"
+    },
+    "VJV6_S13_PUZ_01": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "机关提示：使用音速加速连续击打齿轮开关，让升降台升起。",
+      "en_US": "Puzzle Hint: Hit the gear switch rapidly in Mach Speed to raise the lift.",
+      "ja_JP": "謎解き助言：歯車スイッチをマッハ連打してリフトを上昇させろ。"
+    },
+    "VJV6_S13_PUZ_02": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "机关提示：站在压力板上开启慢动作，减缓水滴下坠以压下杠杆。",
+      "en_US": "Puzzle Hint: Use Slow on the pressure plate to weigh down the drop lever.",
+      "ja_JP": "謎解き助言：スローで水滴を重くし、圧力レバーを押し下げろ。"
+    },
+    "VJV6_S13_PUZ_03": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "机关提示：在老虎机门前开启慢动作，对准三枚相同红心图案。",
+      "en_US": "Puzzle Hint: Trigger Slow at the slot gate to align three matching hearts.",
+      "ja_JP": "謎解き助言：スロット扉の前でスローを使い、絵柄を３つ揃えろ。"
+    },
+    "VJV6_S13_PUZ_04": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "机关提示：利用慢动作让高速风扇停滞，再稳步穿过通道。",
+      "en_US": "Puzzle Hint: Slow down the high-speed fan blades to cross safely.",
+      "ja_JP": "謎解き助言：高速ファンをスローで遅くして安全に通り抜けろ。"
+    },
+    "VJV6_S13_PUZ_05": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "机关提示：点燃熄灭火炬时，使用音速加速摩擦产生火焰即可。",
+      "en_US": "Puzzle Hint: Build Mach Speed friction heat to ignite unlit torches.",
+      "ja_JP": "謎解き助言：消えた松明はマッハスピードの摩擦熱で点火できる。"
+    },
+    "VJV6_S13_PUZ_06": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "机关提示：遇到上锁铁门时，先击倒本区域全部机械杂兵。",
+      "en_US": "Puzzle Hint: Defeat all enemy squads in the arena to unlock the barrier.",
+      "ja_JP": "謎解き助言：封鎖ゲートはエリア内の敵部隊を全滅させると開く。"
+    },
+    "VJV6_S13_RANK_V": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "评价Ｖ级：无懈可击的银幕演出，堪称完美！",
+      "en_US": "Rank V: Flawless silver-screen performance!",
+      "ja_JP": "ランクＶ：完璧無欠の銀幕パフォーマンス！"
+    },
+    "VJV6_S13_RANK_A": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "评价Ａ级：身手矫健，距离满星仅一步之遥。",
+      "en_US": "Rank A: Sharp action, just one step from perfection.",
+      "ja_JP": "ランクＡ：見事な立ち回り、完璧まであと一歩だ。"
+    },
+    "VJV6_S13_RANK_B": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "评价Ｂ级：表现稳健，多用慢动作连锁可冲击更高评价。",
+      "en_US": "Rank B: Solid run; chain more Slow combos for a higher rank.",
+      "ja_JP": "ランクＢ：安定した内容。スロー連鎖を増やせばさらに上を狙える。"
+    },
+    "VJV6_S13_RANK_C": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "评价Ｃ级：顺利过关，下次注意减少受击并收集胶片。",
+      "en_US": "Rank C: Stage cleared; take fewer hits and grab more film reels next time.",
+      "ja_JP": "ランクＣ：クリア達成。被弾を減らしフィルム回収を意識しよう。"
+    },
+    "VJV6_S13_RANK_D": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "评价Ｄ级：勉强脱险，建议前往红热商店强化招式后再战。",
+      "en_US": "Rank D: Narrow escape; visit the Red Hot Shop to power up.",
+      "ja_JP": "ランクＤ：辛勝だ。レッドホットショップで技を強化して再挑戦しよう。"
+    },
+    "VJV6_S13_FREE_01": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "自由练习室：可随时测试闪避、慢动作与连段，按Ｚ键返回正篇。",
+      "en_US": "Free Practice: Test dodges, Slow, and combos freely; press Z to exit.",
+      "ja_JP": "フリープラクティス：回避やスローを自由に練習可能。Ｚボタンで終了。"
+    },
+    "VJV6_S13_LOCKIN_01": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "街区封锁战开始！击败三名巡逻敌人解除激光屏障！",
+      "en_US": "Street lock-in started! Defeat all three patrol foes to drop the barrier!",
+      "ja_JP": "封鎖バトル開始！パトロール敵３体を倒してバリアを解除せよ！"
+    },
+    "VJV6_S13_LOW_HP": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "体力告急！及时闪避攻击并寻找场景中的补给汉堡！",
+      "en_US": "Low health warning! Dodge carefully and look for a cheeseburger!",
+      "ja_JP": "体力危険！敵の攻撃を避けてステージ内のハンバーガーを探せ！"
+    },
+    "VJV6_S13_VFX_EMPTY": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "特效槽耗尽！暂时退出变身状态，等待能量自动恢复。",
+      "en_US": "VFX gauge depleted! Reverting briefly while energy recharges.",
+      "ja_JP": "ＶＦＸゲージ枯渇！エネルギーが回復するまで一時変身解除。"
+    },
+    "VJV6_S13_WIDE_OK": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "宽屏视口已就绪，支持4:3、16:9与21:9三比例无黑缝显示。",
+      "en_US": "Widescreen viewport ready across 4:3, 16:9, and 21:9 with zero seams.",
+      "ja_JP": "ワイド表示準備完了。4:3、16:9、21:9の比率で継ぎ目なく描画。"
+    }
+  }
+}

@@ -1,0 +1,903 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_patch_w6_02_ep1_city_scenes",
+  "game_id": "GVFJ08",
+  "entries": {
+    "W6_EP1A_AMBUSH_001": {
+      "zh_CN": "街角探照灯突然锁定了红侠乔，黑衣杂兵从巷口蜂拥而出！",
+      "en_US": "Corner spotlights lock onto Joe as Bianky foot soldiers pour out of the alley!",
+      "ja_JP": "街角のスポットライトがジョーを捉え、黒衣の雑兵が路地から押し寄せた！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_AMBUSH_002": {
+      "zh_CN": "红侠乔：大白天在影城大道搞伏击？看来今天的动作戏提前开机了！",
+      "en_US": "Joe: An ambush on Movieland Boulevard? Guess today's action scene starts early!",
+      "ja_JP": "ジョー：昼間からムービーランド大通りで待ち伏せか？アクションシーンの前倒しだな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_AMBUSH_003": {
+      "zh_CN": "希尔维娅：小心屋顶！他们把照明架推下来封锁退路了！",
+      "en_US": "Silvia: Watch the rooftops! They dropped the lighting rig to block your exit!",
+      "ja_JP": "シルヴィア：屋根に気をつけて！照明機材を落として退路を塞いだわ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_AMBUSH_004": {
+      "zh_CN": "蓝队长：记住，红侠乔！在杂兵挥拳前看清骷髅预警，再开启慢动作反击！",
+      "en_US": "Captain Blue: Remember, Joe! Read the skull warning before swinging, then trigger Slow!",
+      "ja_JP": "キャプテン・ブルー：忘れるなジョー！敵のドクロ予兆を見極めてスローで反撃だ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_AMBUSH_005": {
+      "zh_CN": "巡逻杂兵甲：站住！这片街区现在由 Jadow 制片组接管了！",
+      "en_US": "Bianky Patrol A: Halt! This city block belongs to the Jadow studio crew now!",
+      "ja_JP": "巡回雑兵A：止まれ！この街区は今やジャドー撮影班の管轄だ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_AMBUSH_006": {
+      "zh_CN": "巡逻杂兵乙：别让他靠近那排红色消火栓，会引爆连锁冲击的！",
+      "en_US": "Bianky Patrol B: Keep him away from those red hydrants or the blast will chain!",
+      "ja_JP": "巡回雑兵B：赤い消火栓に近づけるな、連鎖爆発が起きるぞ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_AMBUSH_007": {
+      "zh_CN": "红侠乔：连消火栓都能当道具用？真不愧是电影世界的街头布景！",
+      "en_US": "Joe: Even fire hydrants double as stunt props? Movieland sets never disappoint!",
+      "ja_JP": "ジョー：消火栓までスタント小道具になるのか？さすが映画の世界の街並みだ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_AMBUSH_008": {
+      "zh_CN": "伏击警报：前方十字路口出现盾牌杂兵，请利用特写重拳破防！",
+      "en_US": "Ambush Alert: Shielded Bianky ahead at the intersection. Break guard with Zoom In!",
+      "ja_JP": "伏兵警報：前方の交差点に盾持ち雑兵が出現。ズームイン強打でガードを崩せ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP1A_AMBUSH_009": {
+      "zh_CN": "红侠乔：拿铁盾挡镜头可不礼貌，看我一记特写飞踢把戏份抢回来！",
+      "en_US": "Joe: Blocking the camera with a shield is rude! Let Zoom In kick steal the spotlight!",
+      "ja_JP": "ジョー：鉄の盾でカメラを遮るなんて無粋だぜ！ズームイン蹴りで主役を奪い返す！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_AMBUSH_010": {
+      "zh_CN": "蓝队长：连续闪避触发眩晕后，用慢动作挥拳能让冲击波波及整排敌人！",
+      "en_US": "Captain Blue: After a dodge stun, Slow punches send shockwaves across the whole line!",
+      "ja_JP": "キャプテン・ブルー：回避で気絶させた後、スロー攻撃で衝撃波を列全体に広げろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_AMBUSH_011": {
+      "zh_CN": "街道封锁线已解除，通往老旧电影院广场的铁门缓缓升起。",
+      "en_US": "The street barricade clears as the iron gate to the vintage theater plaza rises.",
+      "ja_JP": "通りの封鎖線が解除され、老舗映画館広場へ続く鉄門がゆっくりと上がった。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_AMBUSH_012": {
+      "zh_CN": "伏击增援：两辆黑色摄制卡车冲破护栏，车厢内跳出大批持枪杂兵！",
+      "en_US": "Reinforcements: Two black grip trucks smash the barrier, unloading armed Bianky!",
+      "ja_JP": "増援出現：黒い撮影トラック二台が柵を突破し、武装雑兵が飛び出してきた！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_AMBUSH_013": {
+      "zh_CN": "红侠乔：用子弹招呼观众？开启慢动作把铅弹全部弹回去才够红侠范儿！",
+      "en_US": "Joe: Greeting the crowd with bullets? Slow time and bat every round right back!",
+      "ja_JP": "ジョー：観客に銃弾のお出迎えか？スローで弾丸ごと打ち返すのが俺の流儀だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_AMBUSH_014": {
+      "zh_CN": "希尔维娅：干得漂亮！刚刚那一连串反弹连击把整条街的镜头都点亮了！",
+      "en_US": "Silvia: Awesome! That ricochet combo lit up every camera down the whole avenue!",
+      "ja_JP": "シルヴィア：お見事！今の跳弾コンボで大通りのカメラが全部輝いたわ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_AMBUSH_015": {
+      "zh_CN": "街头伏击清场奖励：收集散落的 V 胶片可迅速填满 VFX 能量槽！",
+      "en_US": "Ambush Clear Bonus: Grab the scattered V-Films to refill your VFX gauge quickly!",
+      "ja_JP": "伏撃突破ボーナス：散らばったVフィルムを集めてVFXゲージを素早く回復しよう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP1A_AMBUSH_016": {
+      "zh_CN": "蓝队长：别松懈，乔！更凶猛的巨型装甲兵正守在影院拐角处。",
+      "en_US": "Captain Blue: Stay sharp, Joe! A heavier armored brute guards the theater corner.",
+      "ja_JP": "キャプテン・ブルー：気を抜くなジョー！映画館の角には重装甲の敵が待ち構えている。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_POSTER_001": {
+      "zh_CN": "影院海报《蓝队长大冒险》：初代特摄英雄身披蔚蓝披风迎战机械巨龙。",
+      "en_US": "Poster 'Captain Blue Adventures': The classic hero faces a steel dragon in his blue cape.",
+      "ja_JP": "映画ポスター『キャプテン・ブルー大冒険』：蒼いマントの初代英雄が機械竜に挑む。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_POSTER_002": {
+      "zh_CN": "影院海报《午夜雷霆快车》：蒸汽列车冲破雷云，标语写着绝不停站。",
+      "en_US": "Poster 'Midnight Thunderboy': A steam locomotive tears through thunderclouds nonstop.",
+      "ja_JP": "映画ポスター『真夜中のサンダーボーイ』：蒸気機関車が雷雲を突き抜ける名作。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_POSTER_003": {
+      "zh_CN": "影院海报《深海两百万里》：潜艇探照灯下浮现巨鲨剪影，气势逼人。",
+      "en_US": "Poster '2,000,000 Leagues': A giant shark silhouette looms beneath submarine floodlights.",
+      "ja_JP": "映画ポスター『海底二百万マイル』：潜水艦のライトに巨大ザメの影が浮かび上がる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_POSTER_004": {
+      "zh_CN": "影院海报《白银古堡的蝙蝠绅士》：满月钟楼之上回荡着优雅而危险的笑声。",
+      "en_US": "Poster 'Bat Gentleman of Silver Castle': A refined yet deadly laugh echoes on the bell tower.",
+      "ja_JP": "映画ポスター『白銀城のコウモリ紳士』：満月の時計塔に優雅で危険な笑い声が響く。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_POSTER_005": {
+      "zh_CN": "影院海报《赤红彗星传奇》：火焰狮王踏碎熔岩舞台，炙热火光几乎烧穿画框。",
+      "en_US": "Poster 'Legend of the Red Comet': A magma lion shatters the fiery stage in blazing glory.",
+      "ja_JP": "映画ポスター『紅蓮の彗星伝説』：炎の獅子王が溶岩舞台を砕く熱気あふれる一枚。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_POSTER_006": {
+      "zh_CN": "影院海报《影城双雄》：镜面两侧站着红黑两位英雄，预示宿命对决。",
+      "en_US": "Poster 'Twin Heroes of Movieland': Red and dark heroes stand across a mirror in fated rivalry.",
+      "ja_JP": "映画ポスター『ムービーランドの双璧』：鏡越しに向き合う紅と闇の宿命の対決。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_POSTER_007": {
+      "zh_CN": "红侠乔：这张限量版蓝队长首映海报我找了整整三年，千万别被炸坏了！",
+      "en_US": "Joe: I hunted three years for this limited Captain Blue premiere poster. Keep it safe!",
+      "ja_JP": "ジョー：この限定キャプテン・ブルー初公開ポスター、三年探したんだぞ。壊すなよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_POSTER_008": {
+      "zh_CN": "希尔维娅：海报背面的复古胶片票根好像还标着隐藏拍摄棚的路线图。",
+      "en_US": "Silvia: The vintage film stub behind the poster seems to mark a hidden soundstage route.",
+      "ja_JP": "シルヴィア：ポスター裏の古い半券に、隠し撮影スタジオへの道筋が書いてあるわ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_POSTER_009": {
+      "zh_CN": "褪色灯箱告示：今晚八点加映《蓝队长特别篇》，凭 V 点数兑换爆米花。",
+      "en_US": "Faded Marquee: Special screening of Captain Blue tonight at eight. Trade V-Points for snacks.",
+      "ja_JP": "色褪せた電光掲示板：今夜八時より特別上映。Vポイントでポップコーン交換可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP1A_POSTER_010": {
+      "zh_CN": "海报橱窗玻璃映出红侠乔的红披风，路过的杂兵都被这股气场震住了。",
+      "en_US": "Joe's crimson scarf flashes in the poster glass, startling passing Bianky guards.",
+      "ja_JP": "ポスターのショーケースに赤いマフラーが映り、通りすがりの雑兵が思わず怯んだ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_POSTER_011": {
+      "zh_CN": "影院海报《钢铁六号起飞》：银色机身在跑道尾焰中直冲云霄的经典剧照。",
+      "en_US": "Poster 'Six Machine Liftoff': Iconic still of the silver craft soaring above runway flames.",
+      "ja_JP": "映画ポスター『シックスマシン発進』：滑走路の噴射炎を背に翔ぶ銀翼の名場面。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_POSTER_012": {
+      "zh_CN": "复古胶片陈列柜：三十五毫米宽银幕胶卷整齐排列，散发着淡淡松香气息。",
+      "en_US": "Vintage Reel Case: Crisp thirty-five millimeter film canisters lined up in neat rows.",
+      "ja_JP": "レトロフィルム陳列棚：三十五ミリ広角フィルム缶が整然と並んでいる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_POSTER_013": {
+      "zh_CN": "红侠乔：海报上的台词写着只要心怀正义，普通观众也能成为银幕主角！",
+      "en_US": "Joe: The tagline says anyone with justice in their heart can become the silver-screen star!",
+      "ja_JP": "ジョー：キャッチコピーは正義の心があれば誰でも銀幕の主役になれる、だってさ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_POSTER_014": {
+      "zh_CN": "希尔维娅：那张被撕掉一角的海报后面似乎藏着通往屋顶的应急梯开关。",
+      "en_US": "Silvia: Behind that torn poster corner looks like the switch for the rooftop ladder.",
+      "ja_JP": "シルヴィア：端が破れたポスターの裏に、屋上梯子のスイッチが隠れているみたい。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_POSTER_015": {
+      "zh_CN": "影院售票亭留言：场次临时变更为动作特辑，请各位英雄系好安全带。",
+      "en_US": "Ticket Booth Note: Schedule switched to Action Special. All heroes fasten your belts.",
+      "ja_JP": "チケット売場の貼り紙：上映予定をアクション特集へ変更。英雄諸君は準備せよ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP1A_POSTER_016": {
+      "zh_CN": "蓝队长：每张海报都记录着影城的历史，绝不能让 Six Majin 篡改结局！",
+      "en_US": "Captain Blue: Every poster holds Movieland history. Never let the Six Majin rewrite it!",
+      "ja_JP": "キャプテン・ブルー：ポスターは映画界の歴史だ。Six Majinに結末を改変させるな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_LAUNCH_001": {
+      "zh_CN": "六号机发射台自检启动：液压支撑臂展开，跑道引导灯依次点亮！",
+      "en_US": "Six Machine launchpad check active: hydraulic arms extend and runway lights ignite!",
+      "ja_JP": "シックスマシン発射台点検開始：油圧アーム展開、滑走路誘導灯が順次点灯！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP1A_LAUNCH_002": {
+      "zh_CN": "蓝队长：红侠乔，六号机已在顶楼停机坪待命，快去启动点火开关！",
+      "en_US": "Captain Blue: Joe, Six Machine is standing by on the rooftop pad. Hit the ignition!",
+      "ja_JP": "キャプテン・ブルー：ジョー、シックスマシンは屋上パッドで待機中だ。点火急げ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_LAUNCH_003": {
+      "zh_CN": "发射台语音播报：涡轮引擎预热达到一百 percent，等待驾驶员登机。",
+      "en_US": "Launchpad Audio: Turbine preheat at one hundred percent. Awaiting pilot boarding.",
+      "ja_JP": "発射台音声案内：タービン予熱百パーセント完了。パイロットの搭乗を待機中。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP1A_LAUNCH_004": {
+      "zh_CN": "红侠乔：哇哦！这流线型外壳简直帅呆了！今天终于轮到我驾驶六号机了！",
+      "en_US": "Joe: Whoa! That sleek fuselage is awesome! Today I finally fly Six Machine!",
+      "ja_JP": "ジョー：うおっ！この流線型ボディ最高だぜ！ついに俺がシックスマシンを操縦だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_LAUNCH_005": {
+      "zh_CN": "发射台警报：装甲锁尚未松开，请利用极速冲刺激活两侧的风力发电机！",
+      "en_US": "Launchpad Alert: Clamps still locked. Use Mach Speed to spin both wind turbines!",
+      "ja_JP": "発射台警報：固定クランプ未解除。マッハスピードで左右の風力発電機を回せ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP1A_LAUNCH_006": {
+      "zh_CN": "希尔维娅：右侧风车已经转起来了！趁热打铁去加速左侧涡轮吧！",
+      "en_US": "Silvia: The right turbine is spinning! Keep the momentum and spin the left one now!",
+      "ja_JP": "シルヴィア：右側の風車が回り出したわ！勢いのまま左側も加速させて！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_LAUNCH_007": {
+      "zh_CN": "发射台控制塔：双侧供电恢复正常，起飞导轨倾斜角已锁定四十五度。",
+      "en_US": "Control Tower: Dual power restored. Launch rail pitch locked at forty-five degrees.",
+      "ja_JP": "管制塔：両舷電力復旧。発射レールの仰角を四十五度に固定しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP1A_LAUNCH_008": {
+      "zh_CN": "红侠乔：安全带扣紧，VFX 增压就绪！六号机，准备冲向影城夜空！",
+      "en_US": "Joe: Harness buckled, VFX boost primed! Six Machine, ready for Movieland skies!",
+      "ja_JP": "ジョー：シートベルトよし、VFXブースト準備完了！シックスマシン、夜空へ発進だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_LAUNCH_009": {
+      "zh_CN": "发射台倒计时：三、二、一，主推进器点火，尾焰清空全跑道！",
+      "en_US": "Launchpad Countdown: Three, two, one, main thrusters ignite and clear the deck!",
+      "ja_JP": "発射カウントダウン：三、二、一、メインスラスター点火、滑走路クリア！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP1A_LAUNCH_010": {
+      "zh_CN": "蓝队长：空中拦截机来袭时，用慢动作拉近弹幕再一举击穿编队！",
+      "en_US": "Captain Blue: When interceptors strike, use Slow to thread the barrage and break formation!",
+      "ja_JP": "キャプテン・ブルー：迎撃機が来たらスローで弾幕を見切り、編隊を一気に撃ち抜け！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_LAUNCH_011": {
+      "zh_CN": "六号机雷达提示：前方三百米侦测到高能量信号，疑似直升机炮艇！",
+      "en_US": "Six Machine Radar: High-energy signature three hundred meters ahead, gunship inbound!",
+      "ja_JP": "シックスマシンレーダー：前方三百メートルに高エネルギー反応、武装ヘリ接近！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP1A_LAUNCH_012": {
+      "zh_CN": "红侠乔：区区武装直升机也敢抢镜？看我把导弹踢回它的螺旋桨里！",
+      "en_US": "Joe: A gunship trying to steal my scene? Let me kick its missiles back to the rotor!",
+      "ja_JP": "ジョー：武装ヘリごときが主役気取りか？ミサイルごとローターへ蹴り返してやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_LAUNCH_013": {
+      "zh_CN": "发射台维护日志：机翼涂装采用耐高温红漆，无惧极速摩擦烈焰。",
+      "en_US": "Maintenance Log: Wing finish uses heatproof crimson coat built for Mach Speed flames.",
+      "ja_JP": "整備日誌：主翼は耐熱レッド塗装。マッハスピードの摩擦炎にも耐える仕様。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_LAUNCH_014": {
+      "zh_CN": "希尔维娅：发射台下方还有一箱隐藏的 V 点数补给，起飞前记得顺手拿走！",
+      "en_US": "Silvia: There is a hidden V-Points crate under the pad. Grab it before liftoff!",
+      "ja_JP": "シルヴィア：発射台の下に隠しVポイント箱があるわ。離陸前に回収してね！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_LAUNCH_015": {
+      "zh_CN": "起飞确认：六号机成功脱离大气层边缘，航向直指第一话终幕高架桥！",
+      "en_US": "Liftoff Confirmed: Six Machine clears the skyline, heading straight for the Episode 1 overpass!",
+      "ja_JP": "離陸確認：シックスマシン上昇完了、第一話クライマックスの高架橋へ直行！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP1A_LAUNCH_016": {
+      "zh_CN": "红侠乔：Henshin-a-Go-Go, Baby！第一场大戏的高潮马上开演！",
+      "en_US": "Joe: Henshin-a-Go-Go, Baby! The climax of our opening feature is about to roll!",
+      "ja_JP": "ジョー：ヘンシン・ア・ゴー・ゴー、ベイビー！開幕アクションのクライマックスだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_NEON_001": {
+      "zh_CN": "霓虹招牌闪烁着红蓝电光，照亮了雨后反光的柏油街道。",
+      "en_US": "Neon signs flicker red and blue across the rain-slick asphalt boulevard.",
+      "ja_JP": "ネオン看板が赤と青に煌めき、雨上がりのアスファルトを照らし出す。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_NEON_002": {
+      "zh_CN": "屋顶配电箱提示：用极速连击敲打开关，可让整排霓虹桥通电展开。",
+      "en_US": "Rooftop Breaker: Strike rapidly in Mach Speed to power up the neon bridge.",
+      "ja_JP": "屋上配電盤ヒント：マッハスピード連打でスイッチを叩けばネオン橋が通電展開する。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP1A_NEON_003": {
+      "zh_CN": "红侠乔：这霓虹灯管亮得跟首映红毯似的，走起来脚下都带风！",
+      "en_US": "Joe: These neon tubes shine like a premiere red carpet. Makes every step feel electric!",
+      "ja_JP": "ジョー：プレミアのレッドカーペットみたいに眩しいネオンだな。歩幅まで軽くなるぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_NEON_004": {
+      "zh_CN": "杂兵狙击手：他跳上广告牌了！快把探照灯转过去封住他的视线！",
+      "en_US": "Bianky Sniper: He jumped onto the billboard! Swing the spotlight to blind him!",
+      "ja_JP": "狙撃雑兵：奴が看板に飛び乗ったぞ！スポットライトを向けて視界を奪え！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_NEON_005": {
+      "zh_CN": "蓝队长：广告牌下方的弹簧遮阳棚可以把你弹到隐藏阳台。",
+      "en_US": "Captain Blue: The spring awning under the billboard can bounce you to the hidden balcony.",
+      "ja_JP": "キャプテン・ブルー：看板下のバネ付き日よけを使えば隠しバルコニーへ跳べるぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_NEON_006": {
+      "zh_CN": "希尔维娅：那块霓虹箭头指向的巷子里传来了奇怪的胶片转动声。",
+      "en_US": "Silvia: Strange film-reel clicks are echoing from the alley under that neon arrow.",
+      "ja_JP": "シルヴィア：あのネオン矢印の先の路地から、不思議なフィルムの回転音が聞こえるわ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_NEON_007": {
+      "zh_CN": "高空广告牌警示：强风来袭时开启慢动作，可以稳稳穿过断裂的脚手架！",
+      "en_US": "Billboard Tip: Trigger Slow during high winds to cross the broken scaffolding safely!",
+      "ja_JP": "高所看板ヒント：強風が吹いたらスローを発動し、壊れた足場を確実に渡れ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP1A_NEON_008": {
+      "zh_CN": "红侠乔：广告牌后面居然藏着一整串金色 V 胶片，导演真懂赏赐主角！",
+      "en_US": "Joe: A whole chain of golden V-Films tucked behind the sign! The director spoils his star!",
+      "ja_JP": "ジョー：看板の裏に黄金のVフィルムがずらり！監督も主役へのご褒美をわかってるな！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_NEON_009": {
+      "zh_CN": "街区广播：请所有替身演员注意，三号天台即将进行爆破特技拍摄。",
+      "en_US": "District PA: Attention stunt crew, pyrotechnic filming begins shortly on Rooftop Three.",
+      "ja_JP": "街区放送：スタントマン各位、第三屋上にて爆破特撮の撮影をまもなく開始します。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP1A_NEON_010": {
+      "zh_CN": "红侠乔：爆破场面怎么能少了主角慢动作背影？镜头给我拉近点！",
+      "en_US": "Joe: What is an explosion without a hero walking away in Slow? Push the camera closer!",
+      "ja_JP": "ジョー：爆破シーンに主役のスロー背中は必須だろ？カメラもっと寄ってくれ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_NEON_011": {
+      "zh_CN": "霓虹桥能量稳定，前方大楼电梯井的红色安全闸门已经开启。",
+      "en_US": "Neon bridge power stabilized. The crimson safety shutter to the elevator shaft is open.",
+      "ja_JP": "ネオン橋の電力が安定し、前方ビルのエレベーター縦坑ゲートが開いた。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_NEON_012": {
+      "zh_CN": "希尔维娅：电梯钢索看起来随时会断，跳过去的时候千万抓准时机！",
+      "en_US": "Silvia: Those elevator cables look ready to snap. Time your jump carefully!",
+      "ja_JP": "シルヴィア：エレベーターのワイヤーが切れそうだわ。ジャンプのタイミングを逃さないで！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_NEON_013": {
+      "zh_CN": "蓝队长：善用二段跳配合空中连击，可以在高空霓虹架之间自由穿梭。",
+      "en_US": "Captain Blue: Pair double jumps with Air Joe to weave freely across high neon gantries.",
+      "ja_JP": "キャプテン・ブルー：二段ジャンプとエアジョーを組み合わせ、高所の足場を自在に渡れ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_NEON_014": {
+      "zh_CN": "街角放映机发出嗡鸣，将一束黑白倒计时光柱投射在砖墙上。",
+      "en_US": "A corner projector hums, casting a monochrome countdown beam across the brick wall.",
+      "ja_JP": "街角の映写機が唸りを上げ、レンガ壁にモノクロのカウントダウン光を映し出した。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_NEON_015": {
+      "zh_CN": "霓虹街区评级提示：保持无伤并维持高连击，可冲刺 Rainbow-V 最高评价！",
+      "en_US": "Neon District Tip: Stay unscathed with high combos to chase the Rainbow-V clear rank!",
+      "ja_JP": "ネオン街区ヒント：ノーダメージと高コンボを維持してレインボーV評価を狙え！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP1A_NEON_016": {
+      "zh_CN": "红侠乔：整条影城大道的灯光都为我闪耀，下一幕尽管放马过来！",
+      "en_US": "Joe: Every light on Movieland Boulevard shines for me. Bring on the next scene!",
+      "ja_JP": "ジョー：ムービーランド大通りの光が全部俺を照らしてる。次の幕もかかってこい！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_SKIRM_001": {
+      "zh_CN": "武装炮艇悬停在钟楼前，机腹导弹舱缓缓打开并锁定了桥面！",
+      "en_US": "The armored gunship hovers by the clock tower, opening missile pods toward the bridge!",
+      "ja_JP": "武装ヘリが時計塔前でホバリングし、機腹のミサイルポッドが橋面をロックした！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_SKIRM_002": {
+      "zh_CN": "红侠乔：大块头铁鸟想抢我的头条？先吃我一记空中回旋踢再说！",
+      "en_US": "Joe: Big metal bird wants my headline? Taste a mid-air spinning kick first!",
+      "ja_JP": "ジョー：デカい鉄の鳥が俺の見出しを奪う気か？まずは空中回し蹴りを食らいな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_SKIRM_003": {
+      "zh_CN": "战术提示：开启慢动作可减缓导弹飞行速度，用重拳将其击飞反炸炮艇！",
+      "en_US": "Tactical Tip: Use Slow to decelerate missiles, then punch them right back at the gunship!",
+      "ja_JP": "戦術ヒント：スローでミサイルを減速させ、強パンチでヘリ本体へ打ち返せ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP1A_SKIRM_004": {
+      "zh_CN": "炮艇驾驶员：警告！左翼引擎遭到反弹导弹命中，机身失去平衡！",
+      "en_US": "Gunship Pilot: Warning! Left turbine hit by deflected missile, losing altitude!",
+      "ja_JP": "ヘリ操縦士：警告！左翼エンジンに跳ね返されたミサイルが命中、姿勢制御不能！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_SKIRM_005": {
+      "zh_CN": "希尔维娅：它降到低空了！趁现在开启特写镜头猛攻驾驶舱装甲！",
+      "en_US": "Silvia: It dropped low! Trigger Zoom In now and pound the cockpit armor!",
+      "ja_JP": "シルヴィア：低空まで降りてきたわ！今こそズームインでコックピット装甲を叩け！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_SKIRM_006": {
+      "zh_CN": "蓝队长：注意机枪扫射的红色准星！贴地滑铲可以瞬间钻出火力网。",
+      "en_US": "Captain Blue: Watch the red vulcan sight! Use Sliding to duck out of the firing lane.",
+      "ja_JP": "キャプテン・ブルー：機関砲の赤い照準を見ろ！スライディングで射線から一気に抜けろ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_SKIRM_007": {
+      "zh_CN": "炮艇护盾过热，机身冒出滚滚浓烟并在桥面上空剧烈晃动！",
+      "en_US": "The gunship shield overheats, billowing thick smoke as it bucks above the bridge!",
+      "ja_JP": "ヘリのシールドが過熱し、黒煙を上げながら橋の上空で激しく揺れている！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_SKIRM_008": {
+      "zh_CN": "红侠乔：极速连打配上烈火残影，这一波输出直接拉满票房！",
+      "en_US": "Joe: Mach Speed flurry with fiery afterimages! This rush is pure box-office gold!",
+      "ja_JP": "ジョー：マッハスピード連打と炎の残像！このラッシュで興行収入も爆上がりだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_SKIRM_009": {
+      "zh_CN": "武装炮艇在绚烂的漫画爆破字效中坠落桥外，第一道防线彻底瓦解！",
+      "en_US": "The gunship spirals off the bridge in a comic blast, shattering the first defense line!",
+      "ja_JP": "武装ヘリがコミック調の爆風とともに橋外へ墜落し、第一防衛線が崩壊した！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_SKIRM_010": {
+      "zh_CN": "装甲重兵现身：身穿厚重铁甲的巨汉砸碎地面，激起漫天尘埃！",
+      "en_US": "Armored Brute Appears: A towering ironclad foe slams the pavement in a cloud of dust!",
+      "ja_JP": "重装甲兵出現：分厚い鉄甲の巨漢が地面を砕き、激しい砂煙を巻き上げた！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_SKIRM_011": {
+      "zh_CN": "战术提示：重甲兵正面免疫轻击，请引诱其挥斧扑空后再以特写重击背部。",
+      "en_US": "Tactical Tip: Heavy armor shrugs off light hits. Bait the axe swing, then Zoom In its back.",
+      "ja_JP": "戦術ヒント：正面からの軽攻撃は無効。斧の空振りを誘い、背後へズームイン強打だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP1A_SKIRM_012": {
+      "zh_CN": "红侠乔：挥大斧的动作慢得像放错倍速，看我优雅绕背收尾！",
+      "en_US": "Joe: That axe swing looks like half-speed playback. Watch me slip behind and finish it!",
+      "ja_JP": "ジョー：大斧の振りがスロー再生みたいに遅いぜ。華麗に背後に回って決めてやる！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_SKIRM_013": {
+      "zh_CN": "希尔维娅：重甲崩裂了！它掉落了一枚闪亮的银色 V 徽章！",
+      "en_US": "Silvia: The heavy armor cracked! It dropped a gleaming silver V-Emblem!",
+      "ja_JP": "シルヴィア：重装甲が砕けたわ！輝く銀のVエンブレムを落としたみたい！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_SKIRM_014": {
+      "zh_CN": "能量提示：若 VFX 槽见底将进入能量过载状态，请短暂后撤等待自动充能。",
+      "en_US": "Gauge Tip: Draining VFX triggers Burnout. Fall back briefly to let the gauge recharge.",
+      "ja_JP": "ゲージヒント：VFXが尽きるとバーンアウト状態になる。少し距離を取って回復を待て。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP1A_SKIRM_015": {
+      "zh_CN": "蓝队长：漂亮的一战！你已经掌握了慢动作与极速切换的节奏。",
+      "en_US": "Captain Blue: Splendid fight! You have mastered the rhythm between Slow and Mach Speed.",
+      "ja_JP": "キャプテン・ブルー：見事な戦いだった！スローとマッハスピードの緩急を掴んだな。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_SKIRM_016": {
+      "zh_CN": "通往影城大桥终点的绿色通行灯亮起，新一场硬仗近在眼前。",
+      "en_US": "The green signal at the bridge exit lights up, heralding the next fierce clash.",
+      "ja_JP": "ムービーランド大橋の終点青信号が点灯し、次の激戦が目前に迫る。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_SHOP_001": {
+      "zh_CN": "欢迎光临 V-Watch 商店！用战斗赢得的 V 点数强化红侠乔的华丽招式吧！",
+      "en_US": "Welcome to the V-Watch Shop! Spend battle V-Points to upgrade Joe's stylish moves!",
+      "ja_JP": "Vウォッチショップへようこそ！稼いだVポイントでジョーの華麗な技を強化しよう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP1A_SHOP_002": {
+      "zh_CN": "红侠乔：滑铲、空中连击、回旋镖，每一样我都想立刻塞进口袋！",
+      "en_US": "Joe: Sliding, Air Joe, Voomerang! I want every single one in my pocket right now!",
+      "ja_JP": "ジョー：スライディングにエアジョー、ブーメラン、全部今すぐポケットに詰め込みたいぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_SHOP_003": {
+      "zh_CN": "希尔维娅：优先买个生命上限提升和 VFX 涡轮充能器，打头目会轻松很多哦。",
+      "en_US": "Silvia: Grab Life Up and VFX Turbo Charger first. Boss fights will feel much smoother.",
+      "ja_JP": "シルヴィア：まずはライフアップとVFXターボチャージャーを優先するとボス戦が楽よ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_SHOP_004": {
+      "zh_CN": "商店提示：装备粉红冲击炸弹后，配合慢动作引爆可大幅提升爆炸威力！",
+      "en_US": "Shop Tip: Detonate Shocking Pink inside Slow to amplify the blast radius and power!",
+      "ja_JP": "ショップヒント：ショッキングピンクをスロー中に起爆すると爆発威力が大幅アップ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP1A_SHOP_005": {
+      "zh_CN": "商店提示：购买受身技能可在被击飞瞬间按键起身，避免额外摔落伤害。",
+      "en_US": "Shop Tip: Buy Ukemi to recover mid-air after knockback and avoid extra landing damage.",
+      "ja_JP": "ショップヒント：受身を購入すれば吹き飛び直後に体勢を立て直し追加ダメージを防げる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP1A_SHOP_006": {
+      "zh_CN": "商店提示：Take 2 能在体力归零时立刻让你满血复活，继续当前镜头！",
+      "en_US": "Shop Tip: Take 2 revives you on the spot when health hits zero so the take rolls on!",
+      "ja_JP": "ショップヒント：テイク2は体力ゼロ時にその場で復活し、現在のカットを続行できる！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP1A_SHOP_007": {
+      "zh_CN": "红侠乔：炽热百烈拳听名字就燃爆了，攒够 V 点数一定要拿下！",
+      "en_US": "Joe: Red Hot One Hundred sounds blazing! I am saving V-Points to snag it for sure!",
+      "ja_JP": "ジョー：レッドホットワンハンドレッドって名前からして熱いぜ！絶対手に入れてやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_SHOP_008": {
+      "zh_CN": "商店提示：永恒红侠需要在特写与慢动作并存时蓄力，一击清扫全场敌军！",
+      "en_US": "Shop Tip: Viewtiful Forever charges with Zoom In and Slow active to clear the whole screen!",
+      "ja_JP": "ショップヒント：ビューティフルフォーエバーはズームとスロー併用で全体を一掃する！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP1A_SHOP_009": {
+      "zh_CN": "蓝队长：不要只顾着买消耗品，基础动作扩展才是通向高评价的捷径。",
+      "en_US": "Captain Blue: Do not buy only consumables. Core move upgrades pave the road to top ranks.",
+      "ja_JP": "キャプテン・ブルー：消耗品ばかりでなく基本技の拡張こそ高評価への近道だぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_SHOP_010": {
+      "zh_CN": "V-Watch 余额不足提示：多利用慢动作特写连击，就能赚取双倍 V 点数！",
+      "en_US": "Low V-Points Tip: Chain Slow and Zoom In strikes to earn double V-Points quickly!",
+      "ja_JP": "Vポイント不足ヒント：スローとズームインのコンボを繋げてVポイントを倍増させよう！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP1A_SHOP_011": {
+      "zh_CN": "红侠乔：装备齐全，状态满分！咱们这就回片场继续大闹一场！",
+      "en_US": "Joe: Geared up and feeling unstoppable! Let us head back to the set and raise a storm!",
+      "ja_JP": "ジョー：装備万全、調子最高！さっそく撮影現場に戻って暴れ回ろうぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_SHOP_012": {
+      "zh_CN": "希尔维娅：记得在保存前确认记忆卡插槽 A 留有足够空间哦。",
+      "en_US": "Silvia: Make sure Memory Card Slot A has enough room before saving your progress.",
+      "ja_JP": "シルヴィア：セーブする前にメモリーカード スロットAの空き容量を確認してね。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_SHOP_013": {
+      "zh_CN": "商店特惠：本话无伤过关可获得额外 V 点数分红，快去挑战吧！",
+      "en_US": "Shop Bonus: Clear this episode without taking damage for an extra V-Points payout!",
+      "ja_JP": "ショップ特典：今話をノーダメージで突破すると追加Vポイント報酬がもらえるぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP1A_SHOP_014": {
+      "zh_CN": "红侠乔：每次从 V-Watch 商店走出来，都觉得自己离超级英雄又近了一步！",
+      "en_US": "Joe: Every trip out of the V-Watch Shop makes me feel one step closer to a true superhero!",
+      "ja_JP": "ジョー：Vウォッチショップを出るたび、本物のスーパーヒーローに近づく気がするぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_SHOP_015": {
+      "zh_CN": "商店关闭提示：确认离开商店并载入下一场景吗？<04>随时可在过关后再次光临。",
+      "en_US": "Leave Shop Prompt: Ready to exit and load the next scene?<04>Return after any stage.",
+      "ja_JP": "ショップ終了確認：ショップを出て次のシーンへ進みますか？<04>クリア後に再訪可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP1A_SHOP_016": {
+      "zh_CN": "蓝队长：去吧，红侠乔！用你的风格写下第一话最耀眼的银幕传奇！",
+      "en_US": "Captain Blue: Go, Joe! Write the brightest silver-screen legend for Episode 1!",
+      "ja_JP": "キャプテン・ブルー：行けジョー！君だけのスタイルで第一話の伝説を刻むのだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_OUTRO_001": {
+      "zh_CN": "第一话街区激战圆满落幕，片场场记板清脆拍下收工指令！",
+      "en_US": "Episode 1 street battle wraps cleanly as the studio clapperboard snaps shut!",
+      "ja_JP": "第一話の市街戦が見事完結し、スタジオのカチンコが軽快に鳴り響いた！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_OUTRO_002": {
+      "zh_CN": "红侠乔：呼！热身运动刚刚好，Jadow 的真正好戏还在后头吧？",
+      "en_US": "Joe: Whew! Just the right warm-up. Jadow's real main event is still ahead, right?",
+      "ja_JP": "ジョー：ふぅ！ウォーミングアップには丁度いいぜ。ジャドーの本番はこれからだろ？",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_OUTRO_003": {
+      "zh_CN": "希尔维娅：不好，远方的白银古堡上空聚集了诡异雷云，蓝队长可能有危险！",
+      "en_US": "Silvia: Look out! Eerie thunderclouds gather over Silver Castle. Captain Blue may be in danger!",
+      "ja_JP": "シルヴィア：大変！遠くの白銀城に不気味な雷雲が集まっているわ、ブルーが危ない！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_OUTRO_004": {
+      "zh_CN": "蓝队长通讯：信号微弱……乔，前往古堡途中千万提防查尔斯三世的空中偷袭！",
+      "en_US": "Captain Blue Comms: Signal fading... Joe, watch for Charles III's aerial ambush on the way!",
+      "ja_JP": "キャプテン・ブルー通信：通信が弱い……ジョー、城へ向かう道中チャールズ3世に気をつけろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_OUTRO_005": {
+      "zh_CN": "红侠乔：别怕，蓝队长！我这就开足马力赶往白银古堡救场！",
+      "en_US": "Joe: Hang tight, Captain Blue! I am racing full throttle to Silver Castle right now!",
+      "ja_JP": "ジョー：待ってろキャプテン・ブルー！今すぐフルスロットルで白銀城へ駆けつけるぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_OUTRO_006": {
+      "zh_CN": "结算面板：时间、防御与 V 点数三项皆为 V 即可荣膺 Rainbow-V 勋章！",
+      "en_US": "Results Board: Earn V across Time, Defense, and V-Points to claim the Rainbow-V emblem!",
+      "ja_JP": "リザルト案内：タイム、ディフェンス、Vポイント全てVでレインボーV勲章獲得！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP1A_OUTRO_007": {
+      "zh_CN": "第一话过关记录已写入本地存档，随时可重新挑战刷取更高分数。",
+      "en_US": "Episode 1 clear record saved locally. Replay anytime to chase a higher score.",
+      "ja_JP": "第一話クリア記録をセーブしました。いつでも再挑戦してハイスコアを狙えます。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP1A_OUTRO_008": {
+      "zh_CN": "影城观众欢呼声震耳欲聋，街头大银幕循环播放红侠乔的招牌定格姿势！",
+      "en_US": "Movieland crowds roar as jumbotrons replay Joe's signature freeze-frame pose!",
+      "ja_JP": "ムービーランドの観客が沸き立ち、街頭スクリーンがジョーの決めポーズを連呼する！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_OUTRO_009": {
+      "zh_CN": "希尔维娅：别光顾着摆造型啦，六号机的导航仪已经锁定下一座城堡山峰！",
+      "en_US": "Silvia: Stop striking poses! Six Machine's nav already locked onto the castle peak!",
+      "ja_JP": "シルヴィア：ポーズばかり取ってないで！シックスマシンの航法装置が城の山頂を捉えたわ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_OUTRO_010": {
+      "zh_CN": "红侠乔：英雄出场当然要留足三秒特写！好啦好啦，咱们立刻出发！",
+      "en_US": "Joe: A hero needs three seconds of Zoom In! Alright, alright, we are rolling out!",
+      "ja_JP": "ジョー：ヒーローの登場には三秒のズームが要るんだ！わかったよ、今すぐ出発だ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_OUTRO_011": {
+      "zh_CN": "预告字幕：下一话《有些事你应该知道》——白银古堡的华丽陷阱正等待着你！",
+      "en_US": "Next Episode Preview: Some Like It Red Hot! Silver Castle's lavish traps await!",
+      "ja_JP": "次回予告：第二話『白銀城の罠』——華麗なる仕掛けがジョーを待ち受ける！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_OUTRO_012": {
+      "zh_CN": "系统提示：在暂停菜单中可随时切换画幅比例（16:9 或 4:3）与字幕语言。",
+      "en_US": "System Tip: Switch Aspect Ratio (16:9 or 4:3) and subtitle language anytime in Pause Menu.",
+      "ja_JP": "システムヒント：ポーズメニューからアスペクト比（16:9や4:3）と言語をいつでも変更可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP1A_OUTRO_013": {
+      "zh_CN": "红侠乔：无论是街头杂兵还是 Six Majin 干部，统统变成我的垫脚石吧！",
+      "en_US": "Joe: Street grunts or Six Majin officers, they are all stepping stones to stardom!",
+      "ja_JP": "ジョー：路地の雑兵もSix Majinの幹部も、まとめて俺のスター街道の踏み台だ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_OUTRO_014": {
+      "zh_CN": "街道尽头的胶片卷轴缓缓合拢，屏幕切入经典的圆形虹膜淡出转场。",
+      "en_US": "The film reel closes at avenue's end as a classic circular iris transition rolls.",
+      "ja_JP": "大通りの果てでフィルムが巻き上がり、クラシックなアイリスアウトが幕を閉じる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP1A_OUTRO_015": {
+      "zh_CN": "过关奖励解锁：第一话影院海报图鉴已收录至附加画廊！",
+      "en_US": "Clear Reward Unlocked: Episode 1 cinema posters added to the bonus gallery!",
+      "ja_JP": "クリア報酬解放：第一話の映画ポスター図鑑がボーナスギャラリーに追加されました！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP1A_OUTRO_016": {
+      "zh_CN": "第一话完结！按下确认键继续前往第二话白银古堡大厅！",
+      "en_US": "Episode 1 Complete! Press Confirm to head into Episode 2 Silver Castle Halls!",
+      "ja_JP": "第一話クリア！決定ボタンで第二話・白銀城の大広間へ進もう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    }
+  }
+}

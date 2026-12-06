@@ -1,0 +1,524 @@
+name: Windows Build & Release
+
+on:
+  push:
+    branches: ['main']
+    tags: ['v*']
+  pull_request:
+    branches: ['main']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows-x64:
+    runs-on: windows-2022
+    timeout-minutes: 30
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run zero-copyright, DEC-004 launcher & HLE entry-point audit
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $auditArgs = @("tools/ngc_audit.py", ".", "--text-lo", "0x80003100", "--text-hi", "0x801F6760", "--check-todos")
+          if ((Get-Content "tools/ngc_audit.py" -Raw) -match "--check-launcher-static") {
+            $auditArgs += "--check-launcher-static"
+          }
+          python @auditArgs
+          if ($LASTEXITCODE -ne 0) {
+            throw "ngc_audit.py failed with exit code $LASTEXITCODE"
+          }
+          if ((Test-Path "tools/ci_local_verify.py") -and ((Get-Content "tools/ci_local_verify.py" -Raw) -match "--sync-only")) {
+            python tools/ci_local_verify.py --repo . --sync-only
+            if ($LASTEXITCODE -ne 0) {
+              throw "Build manifest cross-sync check failed with exit code $LASTEXITCODE"
+            }
+          }
+
+      - name: Configure CMake (Visual Studio 17 2022 x64)
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          cmake --version
+          cmake -S . -B build -G "Visual Studio 17 2022" -A x64
+
+      - name: Build Viewtiful Joe WinPort targets (Release)
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          cmake --build build --config Release --parallel
+
+      - name: Run C++ smoke and full unit test suite
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $smoke = "build\Release\ngc_template_smoke.exe"
+          if (-not (Test-Path $smoke)) {
+            throw "Missing $smoke"
+          }
+          & $smoke
+          if ($LASTEXITCODE -ne 0) {
+            throw "ngc_template_smoke.exe exited with code $LASTEXITCODE"
+          }
+
+          $unitTargets = @(
+            "vj_tests.exe",
+            "vj_test_gfx_parity.exe",
+            "vj_test_l10n_kinsoku.exe",
+            "vj_test_ppc_paired_singles.exe",
+            "test_gx_widescreen_integration.exe",
+            "test_hle_card_and_threads.exe",
+            "test_containers_and_media.exe",
+            "test_launcher_config.exe",
+            "test_l10n_overlay_and_locales.exe",
+            "test_camera_vs_fmv_mask.exe",
+            "test_dialogue_pagination.exe",
+            "test_h4m_player_and_mask.exe",
+            "test_input_mapper.exe",
+            "test_audio_ax_dsp.exe",
+            "test_region_compat.exe",
+            "test_d3d11_vfx_states.exe",
+            "test_hle_input_and_h4m_bridge.exe",
+            "test_runtime_phase3_integration.exe",
+            "test_gc_texture_decoders.exe",
+            "test_hle_heap_and_fiber_stress.exe",
+            "test_card_memcard_persistence.exe",
+            "test_ppc_disasm.exe",
+            "test_ppc_block_cache.exe",
+            "test_dolphin_gx_state.exe",
+            "test_dolphin_vi_exi_si.exe",
+            "test_rel_module_loader.exe",
+            "test_dvd_fst_vfs.exe",
+            "test_lzs_rle_codecs.exe",
+            "test_aram_dma_engine.exe",
+            "test_save_manager.exe",
+            "test_tas_replay.exe",
+            "test_gx_tev_hlsl_gen.exe",
+            "test_vfx_film_overlay.exe",
+            "test_cel_outline_pass.exe",
+            "test_hd_texture_pack.exe",
+            "test_swapchain_pacing.exe",
+            "test_comic_font_atlas.exe",
+            "test_audio_resampler.exe",
+            "test_wasapi_output.exe",
+            "test_dsp_voice_mixer.exe",
+            "test_ruby_furigana_stripper.exe",
+            "test_controller_remap_model.exe",
+            "test_cheat_and_unlock_panel.exe",
+            "test_mcp_memory_watch.exe",
+            "test_mcp_gx_inspector.exe",
+            "test_perf_telemetry.exe",
+            "test_crash_dump_handler.exe",
+            "test_audio_pipeline.exe",
+            "test_comic_callout_localizer.exe",
+            "test_decomp_abi_types.exe",
+            "test_decomp_camera_director.exe",
+            "test_decomp_dispatch_registry.exe",
+            "test_decomp_effect_particles.exe",
+            "test_decomp_gx_matrix_hooks.exe",
+            "test_decomp_math_mtx.exe",
+            "test_decomp_shop_progression.exe",
+            "test_decomp_stage_fsm.exe",
+            "test_decomp_title_fsm.exe",
+            "test_decomp_vfx_combat_sim.exe",
+            "test_gfx_postprocess_pipeline.exe",
+            "test_hd_assets_bridge.exe",
+            "test_hle_subsystem_bridge.exe",
+            "test_l10n_pipeline.exe",
+            "test_launcher_subpanels_bridge.exe",
+            "test_mcp_extended_dispatcher.exe",
+            "test_mod_loader.exe",
+            "test_ppc_exec_bridge.exe",
+            "test_save_and_card_bridge.exe",
+            "test_tas_and_capture_bridge.exe",
+            "test_wave2_full_pipeline_e2e.exe",
+            "test_audio_vfx_sync.exe",
+            "test_decomp_gameplay_coordinator.exe",
+            "test_gx_render_coordinator.exe",
+            "test_iso_fst_mod_vfs.exe",
+            "test_launcher_profile_manager.exe",
+            "test_live_overlay_coordinator.exe",
+            "test_live_runtime_coordinator.exe",
+            "test_mcp_unified_router.exe",
+            "test_savestate_verifier.exe",
+            "test_wave3_full_coordinators_e2e.exe",
+            "test_bkr_sbb_stream_sequencer.exe",
+            "test_card_multislot_broker.exe",
+            "test_cel_aa_compositor.exe",
+            "test_comic_bubble_fitter.exe",
+            "test_comic_typography_engine.exe",
+            "test_decomp_boss_ai_act1.exe",
+            "test_decomp_boss_ai_act2.exe",
+            "test_decomp_collision_solver.exe",
+            "test_decomp_enemy_dodge_ai.exe",
+            "test_decomp_hero_variants.exe",
+            "test_decomp_player_combat_moves.exe",
+            "test_decomp_sdk_math_bridge.exe",
+            "test_decomp_stage_gimmicks.exe",
+            "test_decomp_unlocks_and_extras.exe",
+            "test_decomp_vfx_economy.exe",
+            "test_dsp_adpcm_decoder.exe",
+            "test_eff_dat_resource_indexer.exe",
+            "test_exi_rtc_sram_bus.exe",
+            "test_gc_text_hook_sanitizer.exe",
+            "test_gx_efb_fog_state.exe",
+            "test_gx_indirect_tex_pass.exe",
+            "test_h4m_av_sync_clock.exe",
+            "test_hd_tex_hasher.exe",
+            "test_hle_abi_edge_matrix.exe",
+            "test_launcher_mod_preview_model.exe",
+            "test_launcher_region_validator.exe",
+            "test_locale_hot_reloader.exe",
+            "test_mcp_script_runner.exe",
+            "test_mcp_struct_inspector.exe",
+            "test_mem_arena_mmu_guard.exe",
+            "test_os_thread_scheduler.exe",
+            "test_ppc_ps_semantics.exe",
+            "test_present_latency_monitor.exe",
+            "test_runtime_host_coordinator_wiring.exe",
+            "test_si_pad_controller.exe",
+            "test_tev_shader_cache.exe",
+            "test_vfx_screentone_pass.exe",
+            "test_widescreen_scissor_guard.exe",
+            "test_audio_latency_tuner.exe",
+            "test_ax_aux_reverb_dsp.exe",
+            "test_ax_voice_envelope_lpf.exe",
+            "test_color_lut_grading.exe",
+            "test_crash_minidump_sanitizer.exe",
+            "test_credits_roll_localizer.exe",
+            "test_d3d11_state_block_pool.exe",
+            "test_decomp_anim_state_blender.exe",
+            "test_decomp_checkpoint_save_codec.exe",
+            "test_decomp_cutscene_director.exe",
+            "test_decomp_entity_pool.exe",
+            "test_decomp_hud_meter_model.exe",
+            "test_decomp_sound_trigger_router.exe",
+            "test_decomp_stage1_theater.exe",
+            "test_decomp_stage2_castle.exe",
+            "test_decomp_stage3_undersea.exe",
+            "test_decomp_stage4_escape.exe",
+            "test_decomp_stage5_thunder.exe",
+            "test_decomp_stage6_gauntlet.exe",
+            "test_decomp_stage7_finale.exe",
+            "test_dialogue_choice_menu_layout.exe",
+            "test_display_hdr_tonemap.exe",
+            "test_dvd_stream_scheduler.exe",
+            "test_gc_banner_bnr_parser.exe",
+            "test_gx_cp_vertex_loader.exe",
+            "test_gx_display_list_decoder.exe",
+            "test_gx_pe_zcomp_blender.exe",
+            "test_gx_vertex_fmt_cache.exe",
+            "test_gx_xf_lighting_mtx.exe",
+            "test_h4m_audio_adpcm_stream.exe",
+            "test_h4m_yuv_planar_decoder.exe",
+            "test_host_lifecycle_supervisor.exe",
+            "test_input_macro_combo_binder.exe",
+            "test_iso_gcm_disc_verifier.exe",
+            "test_l10n_atlas_batch_renderer.exe",
+            "test_launcher_accessibility_panel.exe",
+            "test_launcher_dpi_layout_solver.exe",
+            "test_launcher_first_run_wizard.exe",
+            "test_launcher_gfx_diag_panel.exe",
+            "test_launcher_keyboard_hints.exe",
+            "test_launcher_save_slot_panel.exe",
+            "test_mcp_batch_stdio_harness.exe",
+            "test_mcp_breakpoint_engine.exe",
+            "test_mcp_frame_profiler_trace.exe",
+            "test_mcp_gx_draw_capturer.exe",
+            "test_mcp_l10n_live_debugger.exe",
+            "test_mod_rel_hotpatch_engine.exe",
+            "test_motion_blur_afterimage.exe",
+            "test_os_cache_coherency.exe",
+            "test_os_exception_context.exe",
+            "test_os_stopwatch_rtc.exe",
+            "test_ppc_alu_branch_interp.exe",
+            "test_ppc_fp_fpu_ieee.exe",
+            "test_ppc_ir_ssa_builder.exe",
+            "test_ppc_x64_emit_planner.exe",
+            "test_savestate_delta_compress.exe",
+            "test_screenshot_png_bmp_writer.exe",
+            "test_shadow_projection_pass.exe",
+            "test_subtitle_timeline_sync.exe",
+            "test_synctrl_midi_synth.exe",
+            "test_tas_movie_dtm_codec.exe",
+            "test_tpl_mip_atlas_unpacker.exe",
+            "test_upscale_sharpness_filter.exe",
+            "test_vulkan_pipeline_cache_io.exe",
+            "test_wave4_step1_runtime_mcp_e2e.exe",
+            "test_wave4_step2_gameplay_gfx_e2e.exe",
+            "test_config_schema_migrator.exe",
+            "test_crash_telemetry_reporter.exe",
+            "test_decomp_ai_director_pacing.exe",
+            "test_decomp_boss_frame_data_table.exe",
+            "test_decomp_camera_cinematics_mgr.exe",
+            "test_decomp_campaign_runner.exe",
+            "test_decomp_combat_engine_full.exe",
+            "test_decomp_destructible_props_fsm.exe",
+            "test_decomp_fst_stage_loader.exe",
+            "test_decomp_hero_alastor_devil_fx.exe",
+            "test_decomp_hero_captain_blue_fx.exe",
+            "test_decomp_hero_silvia_replay_fx.exe",
+            "test_decomp_input_buffer_grace.exe",
+            "test_decomp_six_machine_shmup.exe",
+            "test_decomp_slot_bonus_gamble.exe",
+            "test_decomp_speedrun_split_tracker.exe",
+            "test_decomp_sweet_mode_rules.exe",
+            "test_decomp_vwatch_ability_tree.exe",
+            "test_gx_pixel_fmt_transcoder.exe",
+            "test_host_audio_master_adapter.exe",
+            "test_host_coordinator_adapter.exe",
+            "test_host_d3d11_pass_library.exe",
+            "test_host_gfx_frame_adapter.exe",
+            "test_host_h4m_fmv_adapter.exe",
+            "test_host_hle_dispatch_adapter.exe",
+            "test_host_input_ergonomics_adapter.exe",
+            "test_host_l10n_render_adapter.exe",
+            "test_host_launcher_master_model.exe",
+            "test_host_mcp_master_adapter.exe",
+            "test_host_tev_shader_compiler.exe",
+            "test_host_vulkan_pass_library.exe",
+            "test_l10n_memory_text_scanner.exe",
+            "test_l10n_plural_gender_fmt.exe",
+            "test_launcher_static_gdi_painters.exe",
+            "test_lift_game_boot_title_fsm.exe",
+            "test_lift_game_camera_widescreen.exe",
+            "test_lift_game_main_loop_fibers.exe",
+            "test_lift_game_pad_rumble_hooks.exe",
+            "test_lift_game_vfx_shader_hooks.exe",
+            "test_lift_master_catalog.exe",
+            "test_lift_sdk_ax_audio.exe",
+            "test_lift_sdk_card_subsystem.exe",
+            "test_lift_sdk_dsp_mix_reverb.exe",
+            "test_lift_sdk_dvd_vfs.exe",
+            "test_lift_sdk_exi_si_pad.exe",
+            "test_lift_sdk_gx_core.exe",
+            "test_lift_sdk_gx_pipeline.exe",
+            "test_lift_sdk_hvqm4_proview.exe",
+            "test_lift_sdk_ieee_math_libc.exe",
+            "test_lift_sdk_mtx_vec_quat.exe",
+            "test_lift_sdk_os_boot_font_rtc.exe",
+            "test_lift_sdk_os_memory_cache.exe",
+            "test_lift_sdk_os_threads.exe",
+            "test_lift_sdk_syn_seq_axart.exe",
+            "test_mcp_regression_runner_cli.exe",
+            "test_tas_savestate_rewind_mgr.exe",
+            "test_wave5_heavy_gfx_l10n_e2e.exe",
+            "test_wave5_heavy_sdk_lift_e2e.exe",
+            "test_lift_sdk_ax_prof_synth_deep.exe",
+            "test_lift_sdk_card_advanced.exe",
+            "test_lift_sdk_dvd_extended.exe",
+            "test_lift_sdk_gx_perf_pixel_stubs.exe",
+            "test_lift_sdk_ppc_arch_debugger.exe",
+            "test_lift_sdk_vi_video_out.exe",
+            "test_prod_audio_vfx_wasapi_bridge.exe",
+            "test_prod_dual_backend_orchestrator.exe",
+            "test_prod_gx_fifo_hardware_pipeline.exe",
+            "test_prod_h4m_cutscene_theater.exe",
+            "test_prod_input_macro_pad_bridge.exe",
+            "test_prod_l10n_live_hud_router.exe",
+            "test_prod_launcher_settings_bridge.exe",
+            "test_prod_master_integration_hub.exe",
+            "test_prod_mcp_live_session_supervisor.exe",
+            "test_prod_ppc_hle_dispatcher.exe",
+            "test_prod_ppc_jit_block_pipeline.exe",
+            "test_prod_runtime_boot_pipeline.exe",
+            "test_prod_save_card_recovery_host.exe",
+            "test_prod_telemetry_crash_guard.exe",
+            "test_prod_vfs_mod_hotpatch_host.exe",
+            "test_prod_widescreen_fx_compositor.exe",
+            "test_wave6_heavy_campaign_end_to_end.exe",
+            "test_wave6_heavy_gfx_vfx_parity_e2e.exe",
+            "test_wave6_heavy_runtime_host_e2e.exe",
+            "test_recomp_cam_gx_pad_sys.exe",
+            "test_recomp_combat_vfx_bosses.exe",
+            "test_recomp_core_sys_fibers.exe",
+            "test_w7_comic_gpu_text_compositor.exe",
+            "test_w7_live_gfx_parity_driver.exe",
+            "test_w7_runtime_live_wiring_hub.exe",
+            "test_w7_win32_launcher_shell.exe",
+            "test_v3_film_grain_widescreen.exe",
+            "test_v3_live_combat_l10n_bridge.exe",
+            "test_v3_playability_input_audio_guard.exe",
+            "test_v6_active_vfx_compositor.exe",
+            "test_v6_desktop_input_profiles.exe",
+            "test_v6_fiber_dvd_watchdog.exe",
+            "test_v6_live_host_bridge.exe",
+            "test_v6_toon_ramp_parity_verifier.exe",
+            "test_v6_widescreen_camera_guard.exe",
+            "test_recomp_v7_ax_dvd_stream.exe",
+            "test_recomp_v7_gx_mtx_lighting.exe",
+            "test_recomp_v7_stage_vfx_cam.exe",
+            "test_v7_dual_backend_render_pack.exe",
+            "test_v7_frame_pacer_sync.exe",
+            "test_v7_live_runtime_wiring_pack.exe",
+            "test_v7_live_subtitle_engine.exe",
+            "test_v7_quick_savestate_mgr.exe",
+            "test_recomp_v8_boss_enemy_ai.exe",
+            "test_recomp_v8_pad_card_exi.exe",
+            "test_recomp_v8_player_vwatch_fsm.exe",
+            "test_v8_audio_ring_resiliency.exe",
+            "test_v8_comic_bubble_atlas.exe",
+            "test_v8_launcher_settings_model.exe",
+            "test_v8_region_iso_adapter.exe",
+            "test_v8_shader_uniform_bridge.exe",
+            "test_recomp_v9_master_dispatch.exe",
+            "test_v9_desktop_playability_controller.exe",
+            "test_v9_final_render_facade.exe",
+            "test_v9_pause_quick_menu.exe",
+            "test_v9_soak_telemetry_recorder.exe",
+            "test_v10_host_cli_binder.exe",
+            "test_recomp_v11_hot_gx_vtx_batch.exe",
+            "test_recomp_v11_hot_hvqm4_yuv.exe",
+            "test_recomp_v11_hot_mem_lzs.exe",
+            "test_recomp_v11_hot_mtx_vec_quat.exe",
+            "test_v11_h4m_av_pacer.exe",
+            "test_v11_hotspot_profiler.exe",
+            "test_v11_inplace_mes_tex_replacer.exe",
+            "test_v11_vulkan_sync_guard.exe",
+            "test_v12_desktop_hud_hotkeys.exe",
+            "test_v12_vwatch_vfx_guard.exe",
+            "test_v13_cleanroom_template_modules.exe",
+            "test_v13_vulkan_host_wiring.exe",
+            "test_v14_vulkan_desktop_e2e_wiring.exe",
+            "test_v15_aot_dispatch_runtime.exe",
+            "test_v15_pc_hotspot_profiler.exe",
+            "test_v15_sdk_native_math_mem.exe"
+          )
+
+          $optionalUnitTargets = @()
+
+          foreach ($exeName in ($unitTargets + $optionalUnitTargets)) {
+            $found = Get-ChildItem -Path "build" -Filter $exeName -Recurse -File -ErrorAction SilentlyContinue |
+              Where-Object { $_.FullName -match '\\Release\\' } |
+              Select-Object -First 1
+            if ($found) {
+              Write-Host "Running $($found.FullName)..."
+              & $found.FullName
+              if ($LASTEXITCODE -ne 0) {
+                throw "$exeName exited with code $LASTEXITCODE"
+              }
+            }
+          }
+
+          if (Test-Path "build\CTestTestfile.cmake") {
+            ctest --test-dir build -C Release --output-on-failure
+            if ($LASTEXITCODE -ne 0) {
+              throw "ctest failed with exit code $LASTEXITCODE"
+            }
+          }
+
+          $vjGfxSmoke = "build\src\gfx\Release\vj_gfx_smoke.exe"
+          if (Test-Path $vjGfxSmoke) {
+            New-Item -ItemType Directory -Force -Path build\gfx | Out-Null
+            & $vjGfxSmoke
+            if ($LASTEXITCODE -ne 0) {
+              throw "vj_gfx_smoke.exe exited with code $LASTEXITCODE"
+            }
+          }
+
+          $vjPort = "build\src\runtime\Release\vj_port.exe"
+          if (Test-Path $vjPort) {
+            & $vjPort --smoke-test --headless
+            if ($LASTEXITCODE -ne 0) {
+              throw "vj_port.exe --smoke-test --headless exited with code $LASTEXITCODE"
+            }
+            if (Test-Path "tools\vj_mcp_regression.py") {
+              python tools/vj_mcp_regression.py --port-exe $vjPort --out-dir build/mcp_regression
+              if ($LASTEXITCODE -ne 0) {
+                throw "vj_mcp_regression.py exited with code $LASTEXITCODE"
+              }
+            }
+          }
+
+      - name: Run Python non-ISO verification suite
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          if (Test-Path tests\vj) {
+            python -m unittest discover -s tests/vj -p "test_*.py" -v
+            if ($LASTEXITCODE -ne 0) {
+              throw "Python verification suite exited with code $LASTEXITCODE"
+            }
+          }
+
+      - name: Package portable Windows x64 archive (zero-copyright gate)
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $tag = if ($env:GITHUB_REF_TYPE -eq 'tag') { $env:GITHUB_REF_NAME } else { "ci-" + $env:GITHUB_SHA.Substring(0, 7) }
+          $stage = Join-Path $PWD "dist_stage"
+          if (Test-Path $stage) {
+            Remove-Item $stage -Recurse -Force
+          }
+          New-Item -ItemType Directory -Force -Path $stage, "$stage\config", "dist" | Out-Null
+
+          foreach ($exe in @("build\Release\ngc_template_smoke.exe", "build\src\runtime\Release\vj_port.exe", "build\tests\vj\Release\vj_tests.exe")) {
+            if (Test-Path $exe) {
+              Copy-Item $exe $stage -Force
+            }
+          }
+          if (Test-Path "config\game_settings.template.json") {
+            Copy-Item "config\game_settings.template.json" "$stage\config\game_settings.template.json" -Force
+          }
+          if (Test-Path "assets\locales") {
+            New-Item -ItemType Directory -Force -Path "$stage\assets\locales" | Out-Null
+            Copy-Item "assets\locales\*" "$stage\assets\locales\" -Recurse -Force
+          }
+          if (Test-Path "assets\l10n") {
+            New-Item -ItemType Directory -Force -Path "$stage\assets\l10n" | Out-Null
+            Copy-Item "assets\l10n\*" "$stage\assets\l10n\" -Recurse -Force
+          }
+          foreach ($doc in @("README.md", "README.zh-CN.md", "docs\ARCHITECTURE.md")) {
+            if (Test-Path $doc) {
+              $dest = Join-Path $stage $doc
+              New-Item -ItemType Directory -Force -Path (Split-Path $dest -Parent) | Out-Null
+              Copy-Item $doc $dest -Force
+            }
+          }
+
+          # Strict zero-copyright & clean-config packaging verification before zipping
+          $forbiddenExts = @(".iso", ".gcm", ".ciso", ".gcz", ".rvz", ".dol", ".rel", ".elf", ".eff", ".bkr", ".sbb", ".tpl", ".blk", ".pcm", ".h4m", ".mt2", ".dat", ".bin", ".sav", ".gci")
+          $leaked = Get-ChildItem -Path $stage -Recurse -File | Where-Object { $forbiddenExts -contains $_.Extension.ToLowerInvariant() }
+          if ($leaked) {
+            $names = ($leaked | ForEach-Object { $_.FullName }) -join ", "
+            throw "Zero-copyright packaging gate failed: forbidden asset(s) staged: $names"
+          }
+          $stagedCfg = Join-Path $stage "config\game_settings.template.json"
+          if (Test-Path $stagedCfg) {
+            $cfgObj = Get-Content $stagedCfg -Raw | ConvertFrom-Json
+            if ($cfgObj.iso_path -ne "") {
+              throw "Zero-copyright packaging gate failed: staged game_settings.template.json has non-empty iso_path"
+            }
+          }
+
+          $zipName = "ViewtifulJoe_WinPort_${tag}_win64.zip"
+          $zipPath = Join-Path $PWD "dist\$zipName"
+          Compress-Archive -Path "$stage\*" -DestinationPath $zipPath -Force
+          "ZIP_PATH=dist/$zipName" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          "ZIP_NAME=$zipName" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.ZIP_NAME }}
+          path: ${{ env.ZIP_PATH }}
+          retention-days: 14
+
+      - name: Publish GitHub Release on tag push
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: ${{ env.ZIP_PATH }}
+          generate_release_notes: true
+          fail_on_unmatched_files: true

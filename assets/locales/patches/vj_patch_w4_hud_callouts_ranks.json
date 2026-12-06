@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w4_hud_callouts_ranks_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 96,
+  "entries": {
+    "W4_HUD_SCORE_01": {
+      "zh_CN": "当前连击数（COMBO）",
+      "en_US": "COMBO COUNT",
+      "ja_JP": "コンボ数",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_SCORE_02": {
+      "zh_CN": "V 点数倍率",
+      "en_US": "V-POINTS MULTIPLIER",
+      "ja_JP": "Vポイント倍率",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_SCORE_03": {
+      "zh_CN": "生命心槽（LIFE）",
+      "en_US": "LIFE HEARTS",
+      "ja_JP": "ライフハート",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_SCORE_04": {
+      "zh_CN": "VFX 能量槽（VFX GAUGE）",
+      "en_US": "VFX GAUGE",
+      "ja_JP": "VFXゲージ",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_SCORE_05": {
+      "zh_CN": "剩余生命数（TAKE 2 / LIVES）",
+      "en_US": "REMAINING LIVES",
+      "ja_JP": "残機数",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_SCORE_06": {
+      "zh_CN": "本场已收集 V 胶片",
+      "en_US": "V-FILMS COLLECTED",
+      "ja_JP": "獲得Vフィルム",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_SCORE_07": {
+      "zh_CN": "当前场景计时",
+      "en_US": "SCENE TIMER",
+      "ja_JP": "シーンタイム",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_SCORE_08": {
+      "zh_CN": "累计总 V 点数",
+      "en_US": "TOTAL V-POINTS",
+      "ja_JP": "累計Vポイント",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_SCORE_09": {
+      "zh_CN": "能量过载警告！VFX 槽恢复中！",
+      "en_US": "BURNOUT! RECHARGING VFX!",
+      "ja_JP": "バーンアウト！VFX回復中！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_SCORE_10": {
+      "zh_CN": "慢动作激活（SLOW）",
+      "en_US": "SLOW ACTIVE",
+      "ja_JP": "スロー発動中",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_SCORE_11": {
+      "zh_CN": "极速激活（MACH SPEED）",
+      "en_US": "MACH SPEED ACTIVE",
+      "ja_JP": "マッハスピード発動中",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_SCORE_12": {
+      "zh_CN": "特写镜头激活（ZOOM IN）",
+      "en_US": "ZOOM IN ACTIVE",
+      "ja_JP": "ズームイン発動中",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_SCORE_13": {
+      "zh_CN": "精彩！GOOD!",
+      "en_US": "GOOD!",
+      "ja_JP": "GOOD!",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_SCORE_14": {
+      "zh_CN": "帅气！COOL!",
+      "en_US": "COOL!",
+      "ja_JP": "COOL!",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_SCORE_15": {
+      "zh_CN": "惊艳！AMAZING!",
+      "en_US": "AMAZING!",
+      "ja_JP": "AMAZING!",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_SCORE_16": {
+      "zh_CN": "超凡！AWESOME!",
+      "en_US": "AWESOME!",
+      "ja_JP": "AWESOME!",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_SCORE_17": {
+      "zh_CN": "绝佳红侠！VIEWTIFUL!",
+      "en_US": "VIEWTIFUL!",
+      "ja_JP": "VIEWTIFUL!",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_SCORE_18": {
+      "zh_CN": "完美闪避反击！",
+      "en_US": "CLEAN DODGE COUNTER!",
+      "ja_JP": "ジャスト回避カウンター！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_SCORE_19": {
+      "zh_CN": "保龄球连环撞击加分！",
+      "en_US": "KNOCKBACK BOWLING CHAIN!",
+      "ja_JP": "吹き飛ばしボウリング連鎖！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_SCORE_20": {
+      "zh_CN": "无伤清场达成！",
+      "en_US": "NO-DAMAGE WAVE CLEAR!",
+      "ja_JP": "ノーダメージ撃破達成！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_SCORE_21": {
+      "zh_CN": "Boss 护甲击破！",
+      "en_US": "BOSS GUARD BROKEN!",
+      "ja_JP": "ボスガードブレイク！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_SCORE_22": {
+      "zh_CN": "自动检查点已保存",
+      "en_US": "CHECKPOINT SAVED",
+      "ja_JP": "チェックポイント記録完了",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_SCORE_23": {
+      "zh_CN": "Boss 残余血槽段数",
+      "en_US": "BOSS BARS REMAINING",
+      "ja_JP": "ボス残りゲージ数",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_SCORE_24": {
+      "zh_CN": "终结特写——K.O.!",
+      "en_US": "FINISHING ZOOM — K.O.!",
+      "ja_JP": "フィニッシュズーム——K.O.!",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HUD_RANK_01": {
+      "zh_CN": "本幕通关结算报表",
+      "en_US": "EPISODE CLEAR TALLY",
+      "ja_JP": "エピソードクリア集計",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_RANK_02": {
+      "zh_CN": "V 点数评级（V-POINTS RANK）",
+      "en_US": "V-POINTS RANK",
+      "ja_JP": "Vポイント評価",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_RANK_03": {
+      "zh_CN": "通关防御评级（DEFENSE RANK）",
+      "en_US": "DEFENSE RANK",
+      "ja_JP": "ディフェンス評価",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_RANK_04": {
+      "zh_CN": "通关时间评级（TIME RANK）",
+      "en_US": "TIME RANK",
+      "ja_JP": "タイム評価",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_RANK_05": {
+      "zh_CN": "本幕综合总评（OVERALL RANK）",
+      "en_US": "OVERALL EPISODE RANK",
+      "ja_JP": "総合エピソード評価",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_RANK_06": {
+      "zh_CN": "Rainbow-V（彩虹 V）— 三项全 V 终极大师！",
+      "en_US": "Rainbow-V — Triple-V Master Clear!",
+      "ja_JP": "レインボーV — 全項目V完全制覇！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_RANK_07": {
+      "zh_CN": "V 级评价 — 堪称影史经典的顶级演出！",
+      "en_US": "V-Rank — Box-office classic performance!",
+      "ja_JP": "Vランク — 映画史に残るトップクラスの演技！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_RANK_08": {
+      "zh_CN": "A 级评价 — 凌厉干练的主角风采！",
+      "en_US": "A-Rank — Sharp leading-hero performance!",
+      "ja_JP": "Aランク — キレのある見事な主役ぶり！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_RANK_09": {
+      "zh_CN": "B 级评价 — 稳扎稳打，再加点 VFX 会更耀眼！",
+      "en_US": "B-Rank — Solid work; add more VFX flair!",
+      "ja_JP": "Bランク — 堅実な立ち回り、VFXを足せば完璧だ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_RANK_10": {
+      "zh_CN": "C 级评价 — 惊险过关，记得多练习闪避反击！",
+      "en_US": "C-Rank — Narrow clear; practice dodge counters!",
+      "ja_JP": "Cランク — 辛くも突破、回避カウンターを磨こう！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_RANK_11": {
+      "zh_CN": "D 级评价 — 导演喊卡重拍也能越战越勇！",
+      "en_US": "D-Rank — Every star grows through extra takes!",
+      "ja_JP": "Dランク — リテイクを重ねて真のスターを目指せ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_RANK_12": {
+      "zh_CN": "受伤次数统计",
+      "en_US": "DAMAGE TAKEN COUNT",
+      "ja_JP": "被ダメージ回数",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_RANK_13": {
+      "zh_CN": "零受创无伤奖励",
+      "en_US": "NO-DAMAGE BONUS",
+      "ja_JP": "ノーダメージボーナス",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_RANK_14": {
+      "zh_CN": "最大连击数纪录",
+      "en_US": "MAX COMBO RECORD",
+      "ja_JP": "最大コンボ記録",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_RANK_15": {
+      "zh_CN": "V 胶片回收比例",
+      "en_US": "V-FILM RECOVERY RATE",
+      "ja_JP": "Vフィルム回収率",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_RANK_16": {
+      "zh_CN": "全收集 V 胶片额外奖励",
+      "en_US": "FULL V-FILM BONUS",
+      "ja_JP": "Vフィルム完全回収ボーナス",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_RANK_17": {
+      "zh_CN": "实际通关净用时",
+      "en_US": "CLEAR TIME",
+      "ja_JP": "クリアタイム",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_RANK_18": {
+      "zh_CN": "目标 V 级时间线",
+      "en_US": "V-RANK PAR TIME",
+      "ja_JP": "Vランク目標タイム",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_RANK_19": {
+      "zh_CN": "难度倍率加成（Kids / Adult / V-Rated / Ultra V-Rated）",
+      "en_US": "DIFFICULTY BONUS MULTIPLIER",
+      "ja_JP": "難易度倍率ボーナス",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_RANK_20": {
+      "zh_CN": "本幕总计结算 V 点数入账",
+      "en_US": "NET V-POINTS EARNED",
+      "ja_JP": "獲得合計Vポイント",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_RANK_21": {
+      "zh_CN": "刷新本幕历史最高得分纪录！",
+      "en_US": "NEW EPISODE HIGH SCORE!",
+      "ja_JP": "エピソード最高スコア更新！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_RANK_22": {
+      "zh_CN": "刷新本幕历史最快通关纪录！",
+      "en_US": "NEW EPISODE SPEEDRUN RECORD!",
+      "ja_JP": "エピソード最速タイム更新！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_RANK_23": {
+      "zh_CN": "进入 V-Watch 商店整备",
+      "en_US": "Proceed to V-Watch Shop",
+      "ja_JP": "Vウォッチショップへ進む",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_RANK_24": {
+      "zh_CN": "立即重玩本幕冲击 Rainbow-V（彩虹 V）",
+      "en_US": "Replay Episode for Rainbow-V",
+      "ja_JP": "レインボーVを狙って再挑戦",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_CARD_01": {
+      "zh_CN": "记忆卡插槽 A 存档管理",
+      "en_US": "Memory Card Slot A Save Manager",
+      "ja_JP": "メモリーカード スロットA管理",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_CARD_02": {
+      "zh_CN": "记忆卡插槽 B 存档管理",
+      "en_US": "Memory Card Slot B Save Manager",
+      "ja_JP": "メモリーカード スロットB管理",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_CARD_03": {
+      "zh_CN": "请选择要保存的存档槽位（槽位 1 / 槽位 2 / 槽位 3）。",
+      "en_US": "Select a save slot to write (Slot 1 / Slot 2 / Slot 3).",
+      "ja_JP": "保存先のセーブスロット（スロット1〜3）を選択してください。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_CARD_04": {
+      "zh_CN": "该槽位已有冒险记录，确定要覆盖保存吗？",
+      "en_US": "This slot already contains save data. Overwrite it?",
+      "ja_JP": "このスロットには既にデータがあります。上書きしますか？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_CARD_05": {
+      "zh_CN": "是 — 确认覆盖并自动保留 `.bak` 备份",
+      "en_US": "Yes — Overwrite & Keep .bak Backup",
+      "ja_JP": "はい — 上書き（.bak自動保全）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_CARD_06": {
+      "zh_CN": "否 — 返回重新选择槽位",
+      "en_US": "No — Cancel and Pick Another Slot",
+      "ja_JP": "いいえ — キャンセルして戻る",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_CARD_07": {
+      "zh_CN": "正在写入记忆卡插槽 A，请勿关闭程序或断开存储设备。",
+      "en_US": "Writing to Memory Card Slot A—do not close the game.",
+      "ja_JP": "メモリーカード スロットAへ書き込み中です。終了しないでください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_CARD_08": {
+      "zh_CN": "存档保存成功！CRC32 校验已通过。",
+      "en_US": "Save completed! CRC32 integrity verified.",
+      "ja_JP": "セーブ完了！CRC32整合性チェック正常。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_CARD_09": {
+      "zh_CN": "正在读取存档数据……",
+      "en_US": "Loading save data...",
+      "ja_JP": "セーブデータを読み込み中……",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_CARD_10": {
+      "zh_CN": "读取成功！欢迎回到 Movieland 片场！",
+      "en_US": "Load complete! Welcome back to Movieland!",
+      "ja_JP": "読み込み完了！ムービーランドへおかえり！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_CARD_11": {
+      "zh_CN": "检测到主存档损坏，已自动从 `.bak` 校验备份无损恢复！",
+      "en_US": "Primary save damaged—restored cleanly from verified .bak backup!",
+      "ja_JP": "主セーブ破損を検出しましたが、検証済み.bakから復元しました！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_CARD_12": {
+      "zh_CN": "警告：存档与备份均无法通过校验，请初始化新存档槽位。",
+      "en_US": "Warning: Save and backup failed verification—initialize a fresh slot.",
+      "ja_JP": "警告：セーブとバックアップの検証に失敗しました。新規作成してください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_CARD_13": {
+      "zh_CN": "确认删除该存档槽位吗？此操作不可撤销。",
+      "en_US": "Delete this save slot? This action cannot be undone.",
+      "ja_JP": "このセーブスロットを削除しますか？元に戻せません。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_CARD_14": {
+      "zh_CN": "存档槽位已清空，现为空白可用状态。",
+      "en_US": "Save slot erased and ready for a new campaign.",
+      "ja_JP": "セーブスロットを消去し、空きスロットにしました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_CARD_15": {
+      "zh_CN": "复制存档：请选择源槽位与目标空槽位。",
+      "en_US": "Copy Save: choose source slot and target slot.",
+      "ja_JP": "セーブコピー：コピー元とコピー先のスロットを選択してください。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_CARD_16": {
+      "zh_CN": "存档复制完成！两份槽位数据完全一致。",
+      "en_US": "Save copy complete! Both slots match cleanly.",
+      "ja_JP": "セーブコピー完了！データが正常に複製されました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_CARD_17": {
+      "zh_CN": "空槽位 — 尚未记录英雄冒险进度",
+      "en_US": "Empty Slot — No Campaign Recorded Yet",
+      "ja_JP": "空きスロット — 冒険データ未記録",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_CARD_18": {
+      "zh_CN": "存档摘要：当前幕次 / 难度 / 角色 / 累积 V 点数",
+      "en_US": "Slot Summary: Episode / Difficulty / Hero / V-Points",
+      "ja_JP": "スロット概要：エピソード / 難易度 / キャラ / Vポイント",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_CARD_19": {
+      "zh_CN": "记忆卡插槽 A 空间充足，可自由保存全部三份进度。",
+      "en_US": "Memory Card Slot A has ample space for all three save slots.",
+      "ja_JP": "メモリーカード スロットAには十分な空き容量があります。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_CARD_20": {
+      "zh_CN": "切换至记忆卡插槽 B 浏览备用存档",
+      "en_US": "Switch to Memory Card Slot B for Secondary Saves",
+      "ja_JP": "メモリーカード スロットBへ切り替え",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_CARD_21": {
+      "zh_CN": "已自动将游戏设置写入本地配置，无需手动退出重进。",
+      "en_US": "Game settings saved locally—changes take effect immediately.",
+      "ja_JP": "設定をローカル保存しました。再起動なしで即座に反映されます。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_CARD_22": {
+      "zh_CN": "是否将通关星标与画廊解锁同步至全局系统档案？",
+      "en_US": "Sync clear stars and gallery unlocks to global system profile?",
+      "ja_JP": "クリア星印とギャラリー解放をシステム記録へ同期しますか？",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_CARD_23": {
+      "zh_CN": "全局系统档案同步完成！",
+      "en_US": "Global system profile synced cleanly!",
+      "ja_JP": "システムプロファイルの同期が完了しました！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_CARD_24": {
+      "zh_CN": "磁盘写入失败：请检查 saves/ 目录写权限后重试。",
+      "en_US": "Disk write error: check write permissions on saves/ and retry.",
+      "ja_JP": "書き込み失敗：saves/フォルダの書き込み権限を確認してください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_PAUSE_01": {
+      "zh_CN": "暂停菜单（PAUSE）",
+      "en_US": "PAUSE MENU",
+      "ja_JP": "ポーズメニュー",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_PAUSE_02": {
+      "zh_CN": "继续游戏",
+      "en_US": "Resume Game",
+      "ja_JP": "ゲームを再開",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_PAUSE_03": {
+      "zh_CN": "查看招式表与 VFX 组合技",
+      "en_US": "View Move List & VFX Combos",
+      "ja_JP": "技表・VFXコンボを確認",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_PAUSE_04": {
+      "zh_CN": "查阅当前幕次敌人弱点图鉴",
+      "en_US": "Inspect Episode Enemy Codex",
+      "ja_JP": "現在の敵弱点図鑑を見る",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_PAUSE_05": {
+      "zh_CN": "从最近检查点重试",
+      "en_US": "Retry from Last Checkpoint",
+      "ja_JP": "直前のチェックポイントからやり直す",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_PAUSE_06": {
+      "zh_CN": "重新开始当前整幕",
+      "en_US": "Restart Current Episode",
+      "ja_JP": "現在のエピソードを最初から",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_PAUSE_07": {
+      "zh_CN": "音频与字幕快捷设置",
+      "en_US": "Quick Audio & Subtitle Options",
+      "ja_JP": "音量・字幕クイック設定",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_PAUSE_08": {
+      "zh_CN": "画面比例与滤镜快捷设置",
+      "en_US": "Quick Aspect & Filter Options",
+      "ja_JP": "画面比率・フィルター設定",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_PAUSE_09": {
+      "zh_CN": "无障碍快捷开关（频闪保护 / 字幕缩放）",
+      "en_US": "Quick Accessibility (FlashGuard / Scale)",
+      "ja_JP": "アクセシビリティ（点滅軽減・字幕倍率）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_PAUSE_10": {
+      "zh_CN": "拍摄无损高清截图（F12）",
+      "en_US": "Capture Lossless HD Screenshot (F12)",
+      "ja_JP": "無劣化HDスクリーンショット撮影（F12）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_PAUSE_11": {
+      "zh_CN": "截图已保存至 screenshots/ 目录！",
+      "en_US": "Screenshot saved to screenshots/ folder!",
+      "ja_JP": "スクリーンショットをscreenshots/へ保存しました！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_PAUSE_12": {
+      "zh_CN": "返回标题画面（将丢失未保存进度）",
+      "en_US": "Return to Title Screen (Unsaved Progress Lost)",
+      "ja_JP": "タイトル画面へ戻る（未保存進行は消失）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_PAUSE_13": {
+      "zh_CN": "确定要放弃本场进度并返回标题画面吗？",
+      "en_US": "Abandon current scene and return to the Title Screen?",
+      "ja_JP": "現在の進行を破棄してタイトル画面へ戻りますか？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_PAUSE_14": {
+      "zh_CN": "确定要从最近检查点重新开始吗？",
+      "en_US": "Retry from the most recent checkpoint?",
+      "ja_JP": "直前のチェックポイントからやり直しますか？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_PAUSE_15": {
+      "zh_CN": "快捷切换语言：简体中文 / English / 日本語",
+      "en_US": "Quick Language Switch: zh_CN / en_US / ja_JP",
+      "ja_JP": "言語クイック切替：中文 / English / 日本語",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_PAUSE_16": {
+      "zh_CN": "语言已即时切换，所有菜单与字幕同步更新。",
+      "en_US": "Language switched immediately—menus and subtitles updated.",
+      "ja_JP": "言語を即時切替しました。メニューと字幕が同期更新されます。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_PAUSE_17": {
+      "zh_CN": "BGM 音量滑块",
+      "en_US": "BGM Volume Slider",
+      "ja_JP": "BGM音量",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_PAUSE_18": {
+      "zh_CN": "音效音量滑块",
+      "en_US": "SFX Volume Slider",
+      "ja_JP": "効果音音量",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_PAUSE_19": {
+      "zh_CN": "语音音量滑块",
+      "en_US": "Voice Volume Slider",
+      "ja_JP": "ボイス音量",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_PAUSE_20": {
+      "zh_CN": "当前手柄连接状态：XInput 1P 已就绪",
+      "en_US": "Controller Status: XInput Player 1 Connected",
+      "ja_JP": "コントローラー状態：XInput 1P接続済み",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_PAUSE_21": {
+      "zh_CN": "手柄已断开连接！已暂停游戏，请重连手柄或改用键盘继续。",
+      "en_US": "Controller disconnected! Game paused—reconnect pad or press any key.",
+      "ja_JP": "コントローラー切断！ポーズしました。再接続するかキーボードで再開してください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HUD_PAUSE_22": {
+      "zh_CN": "显示性能简报（FPS / 帧时间 / 后端状态）",
+      "en_US": "Toggle Performance Overlay (FPS / Frame Time / Backend)",
+      "ja_JP": "パフォーマンス表示切替（FPS・フレーム時間・バックエンド）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_PAUSE_23": {
+      "zh_CN": "恢复本页默认快捷参数",
+      "en_US": "Reset Quick Options to Defaults",
+      "ja_JP": "クイック設定を初期値に戻す",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HUD_PAUSE_24": {
+      "zh_CN": "按 B 键或 Esc 键立刻回到激战现场！",
+      "en_US": "Press B or Esc to jump right back into the action!",
+      "ja_JP": "BボタンまたはEscキーですぐにアクションへ復帰！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    }
+  }
+}

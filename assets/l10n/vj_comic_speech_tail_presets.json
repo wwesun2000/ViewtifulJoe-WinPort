@@ -1,0 +1,367 @@
+{
+  "schema_version": 1,
+  "preset_id": "vj_comic_speech_tail_presets_v1",
+  "game_id": "GVFJ08",
+  "logical_canvas_height_px": 480.0,
+  "palette_tokens": {
+    "DialogueWhite": "#FFFDF8FF",
+    "HeroRed": "#E62117FF",
+    "VfxGold": "#FFD21EFF",
+    "AlertYellow": "#FFE94AFF",
+    "SystemCyan": "#4CE8FFFF",
+    "OutlineBlack": "#101014FF",
+    "ShadowDark": "#000000D9"
+  },
+  "aspect_canvases": {
+    "16:9": {
+      "canvas_w": 854.0,
+      "canvas_h": 480.0
+    },
+    "21:9": {
+      "canvas_w": 1120.0,
+      "canvas_h": 480.0
+    }
+  },
+  "speakers": {
+    "Joe": {
+      "display_name": {
+        "zh_CN": "红侠乔",
+        "en_US": "Viewtiful Joe",
+        "ja_JP": "ビューティフル ジョー"
+      },
+      "bubble_kind": "SpeechBubble",
+      "portrait_side": "Left",
+      "tail_direction": "BottomLeft",
+      "tail_width_px": 22.0,
+      "tail_height_px": 18.0,
+      "padding": {
+        "pad_x_px": 20.0,
+        "pad_y_px": 14.0,
+        "portrait_padding_px": 14.0
+      },
+      "palette_token": "HeroRed",
+      "text_palette_token": "DialogueWhite",
+      "outline_token": "OutlineBlack",
+      "shadow_token": "ShadowDark",
+      "max_lines": 4,
+      "aspect_anchors": {
+        "16:9": {
+          "anchor_x": 470.0,
+          "anchor_y": 356.0,
+          "preferred_width_px": 540.0,
+          "safe_margins": {
+            "left": 36.0,
+            "right": 36.0,
+            "top": 28.0,
+            "bottom": 42.0
+          },
+          "portrait_rect": {
+            "x": 40.0,
+            "y": 304.0,
+            "width": 124.0,
+            "height": 132.0
+          },
+          "bubble_rect": {
+            "x": 182.0,
+            "y": 306.0,
+            "width": 540.0,
+            "height": 126.0
+          }
+        },
+        "21:9": {
+          "anchor_x": 600.0,
+          "anchor_y": 356.0,
+          "preferred_width_px": 580.0,
+          "safe_margins": {
+            "left": 110.0,
+            "right": 110.0,
+            "top": 28.0,
+            "bottom": 42.0
+          },
+          "portrait_rect": {
+            "x": 116.0,
+            "y": 304.0,
+            "width": 128.0,
+            "height": 132.0
+          },
+          "bubble_rect": {
+            "x": 262.0,
+            "y": 306.0,
+            "width": 580.0,
+            "height": 126.0
+          }
+        }
+      }
+    },
+    "Silvia": {
+      "display_name": {
+        "zh_CN": "希尔维娅",
+        "en_US": "Silvia",
+        "ja_JP": "シルヴィア"
+      },
+      "bubble_kind": "SpeechBubble",
+      "portrait_side": "Right",
+      "tail_direction": "BottomRight",
+      "tail_width_px": 20.0,
+      "tail_height_px": 16.0,
+      "padding": {
+        "pad_x_px": 18.0,
+        "pad_y_px": 14.0,
+        "portrait_padding_px": 14.0
+      },
+      "palette_token": "VfxGold",
+      "text_palette_token": "DialogueWhite",
+      "outline_token": "OutlineBlack",
+      "shadow_token": "ShadowDark",
+      "max_lines": 4,
+      "aspect_anchors": {
+        "16:9": {
+          "anchor_x": 384.0,
+          "anchor_y": 356.0,
+          "preferred_width_px": 540.0,
+          "safe_margins": {
+            "left": 36.0,
+            "right": 36.0,
+            "top": 28.0,
+            "bottom": 42.0
+          },
+          "portrait_rect": {
+            "x": 690.0,
+            "y": 304.0,
+            "width": 124.0,
+            "height": 132.0
+          },
+          "bubble_rect": {
+            "x": 132.0,
+            "y": 306.0,
+            "width": 540.0,
+            "height": 126.0
+          }
+        },
+        "21:9": {
+          "anchor_x": 520.0,
+          "anchor_y": 356.0,
+          "preferred_width_px": 580.0,
+          "safe_margins": {
+            "left": 110.0,
+            "right": 110.0,
+            "top": 28.0,
+            "bottom": 42.0
+          },
+          "portrait_rect": {
+            "x": 876.0,
+            "y": 304.0,
+            "width": 128.0,
+            "height": 132.0
+          },
+          "bubble_rect": {
+            "x": 278.0,
+            "y": 306.0,
+            "width": 580.0,
+            "height": 126.0
+          }
+        }
+      }
+    },
+    "CaptainBlue": {
+      "display_name": {
+        "zh_CN": "蓝队长",
+        "en_US": "Captain Blue",
+        "ja_JP": "キャプテン・ブルー"
+      },
+      "bubble_kind": "SpeechBubble",
+      "portrait_side": "Left",
+      "tail_direction": "TopLeft",
+      "tail_width_px": 24.0,
+      "tail_height_px": 18.0,
+      "padding": {
+        "pad_x_px": 20.0,
+        "pad_y_px": 15.0,
+        "portrait_padding_px": 16.0
+      },
+      "palette_token": "SystemCyan",
+      "text_palette_token": "DialogueWhite",
+      "outline_token": "OutlineBlack",
+      "shadow_token": "ShadowDark",
+      "max_lines": 4,
+      "aspect_anchors": {
+        "16:9": {
+          "anchor_x": 474.0,
+          "anchor_y": 96.0,
+          "preferred_width_px": 530.0,
+          "safe_margins": {
+            "left": 36.0,
+            "right": 36.0,
+            "top": 28.0,
+            "bottom": 42.0
+          },
+          "portrait_rect": {
+            "x": 42.0,
+            "y": 34.0,
+            "width": 126.0,
+            "height": 130.0
+          },
+          "bubble_rect": {
+            "x": 186.0,
+            "y": 36.0,
+            "width": 530.0,
+            "height": 122.0
+          }
+        },
+        "21:9": {
+          "anchor_x": 604.0,
+          "anchor_y": 96.0,
+          "preferred_width_px": 570.0,
+          "safe_margins": {
+            "left": 110.0,
+            "right": 110.0,
+            "top": 28.0,
+            "bottom": 42.0
+          },
+          "portrait_rect": {
+            "x": 118.0,
+            "y": 34.0,
+            "width": 128.0,
+            "height": 130.0
+          },
+          "bubble_rect": {
+            "x": 266.0,
+            "y": 36.0,
+            "width": 570.0,
+            "height": 122.0
+          }
+        }
+      }
+    },
+    "Narrator": {
+      "display_name": {
+        "zh_CN": "旁白",
+        "en_US": "Narrator",
+        "ja_JP": "ナレーター"
+      },
+      "bubble_kind": "NarratorBox",
+      "portrait_side": "None",
+      "tail_direction": "None",
+      "tail_width_px": 0.0,
+      "tail_height_px": 0.0,
+      "padding": {
+        "pad_x_px": 24.0,
+        "pad_y_px": 14.0,
+        "portrait_padding_px": 12.0
+      },
+      "palette_token": "AlertYellow",
+      "text_palette_token": "DialogueWhite",
+      "outline_token": "OutlineBlack",
+      "shadow_token": "ShadowDark",
+      "max_lines": 3,
+      "aspect_anchors": {
+        "16:9": {
+          "anchor_x": 427.0,
+          "anchor_y": 364.0,
+          "preferred_width_px": 640.0,
+          "safe_margins": {
+            "left": 48.0,
+            "right": 48.0,
+            "top": 32.0,
+            "bottom": 44.0
+          },
+          "portrait_rect": null,
+          "bubble_rect": {
+            "x": 107.0,
+            "y": 318.0,
+            "width": 640.0,
+            "height": 110.0
+          }
+        },
+        "21:9": {
+          "anchor_x": 560.0,
+          "anchor_y": 364.0,
+          "preferred_width_px": 680.0,
+          "safe_margins": {
+            "left": 120.0,
+            "right": 120.0,
+            "top": 32.0,
+            "bottom": 44.0
+          },
+          "portrait_rect": null,
+          "bubble_rect": {
+            "x": 220.0,
+            "y": 318.0,
+            "width": 680.0,
+            "height": 110.0
+          }
+        }
+      }
+    },
+    "SixMajin": {
+      "display_name": {
+        "zh_CN": "Six Majin（六魔人）",
+        "en_US": "Six Majin",
+        "ja_JP": "Six Majin（六魔人）"
+      },
+      "bubble_kind": "BossIntroBanner",
+      "portrait_side": "Right",
+      "tail_direction": "TopRight",
+      "tail_width_px": 26.0,
+      "tail_height_px": 20.0,
+      "padding": {
+        "pad_x_px": 22.0,
+        "pad_y_px": 16.0,
+        "portrait_padding_px": 16.0
+      },
+      "palette_token": "HeroRed",
+      "text_palette_token": "AlertYellow",
+      "outline_token": "OutlineBlack",
+      "shadow_token": "ShadowDark",
+      "max_lines": 3,
+      "aspect_anchors": {
+        "16:9": {
+          "anchor_x": 380.0,
+          "anchor_y": 102.0,
+          "preferred_width_px": 520.0,
+          "safe_margins": {
+            "left": 36.0,
+            "right": 36.0,
+            "top": 28.0,
+            "bottom": 42.0
+          },
+          "portrait_rect": {
+            "x": 684.0,
+            "y": 34.0,
+            "width": 130.0,
+            "height": 134.0
+          },
+          "bubble_rect": {
+            "x": 144.0,
+            "y": 38.0,
+            "width": 520.0,
+            "height": 126.0
+          }
+        },
+        "21:9": {
+          "anchor_x": 516.0,
+          "anchor_y": 102.0,
+          "preferred_width_px": 560.0,
+          "safe_margins": {
+            "left": 110.0,
+            "right": 110.0,
+            "top": 28.0,
+            "bottom": 42.0
+          },
+          "portrait_rect": {
+            "x": 872.0,
+            "y": 34.0,
+            "width": 132.0,
+            "height": 134.0
+          },
+          "bubble_rect": {
+            "x": 292.0,
+            "y": 38.0,
+            "width": 560.0,
+            "height": 126.0
+          }
+        }
+      }
+    }
+  }
+}

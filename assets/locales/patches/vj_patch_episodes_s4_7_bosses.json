@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_episodes_s4_7_hydrogen_v1",
+  "game_id": "GVFJ08",
+  "description": "Episode 4-7 climax, boss gauntlet, unlock notices, and credits trilingual comic dictionary delta patch",
+  "entries": {
+    "DLG_EP4_TITLE": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "第4话：华丽大逃亡",
+      "en_US": "Episode 4: Viewtiful Escape",
+      "ja_JP": "エピソード4：ビューティフル・エスケープ"
+    },
+    "DLG_EP4_STUDIO_ENTER": {
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "乔伊闯入灯火通明的摩天摄影棚，却发现四处贴满了自己的通缉海报。",
+      "en_US": "Joe storms the dazzling skyscraper studio, only to find his own wanted posters everywhere.",
+      "ja_JP": "高層スタジオに突入したジョーの前に、自分そっくりの指名手配書が張り出されていた。"
+    },
+    "DLG_EP4_ANOTHER_JOE_MEET": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "另一个乔伊：哼，正牌货终于来了？让我看看谁才是更耀眼的主角！",
+      "en_US": "Another Joe: Heh, the original finally shows up? Let's see who the real star is!",
+      "ja_JP": "アナザー・ジョー：フン、本物がやっと現れたか？どっちが真の主役か勝負だ！"
+    },
+    "DLG_EP4_JOE_SHOCKED": {
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "乔伊：喂！抄袭我的红战衣和变身台词，你这家伙付版权费了吗？！",
+      "en_US": "Joe: Hey! Copying my red suit and catchphrase—did you even pay royalties?!",
+      "ja_JP": "ジョー：おい！俺の赤いスーツと決めゼリフをパクるとは、著作権料払えよ！"
+    },
+    "DLG_EP4_AJ_CLONE_TIP": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "头目战：另一个乔伊会召唤分身！盯紧手握 V-Watch 发光的本体！",
+      "en_US": "Boss: Another Joe spawns decoys! Track the real one with the glowing V-Watch!",
+      "ja_JP": "ボス戦：アナザー・ジョーが分身を展開！Vウォッチが光る本物を見極めろ！"
+    },
+    "DLG_EP4_AJ_SIX_MACHINE": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "小心！另一个乔伊呼叫了六魔机甲轰炸！立刻开启 Slow 躲避弹幕！",
+      "en_US": "Watch out! Another Joe called in the Six Machine airstrike—hit Slow to dodge!",
+      "ja_JP": "危険！アナザー・ジョーがシックス魔人の爆撃を呼んだ！スローで回避しろ！"
+    },
+    "DLG_EP4_AJ_DEFEAT": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "另一个乔伊：可恶……你的 VFX 节奏竟然比我更快一拍……",
+      "en_US": "Another Joe: Tch... Your VFX timing is one beat faster than mine...",
+      "ja_JP": "アナザー・ジョー：くそっ……お前のVFXのリズムが一拍速いだと……"
+    },
+    "DLG_EP4_ALASTOR_INTRO": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "阿拉斯托：雷鸣剑魔阿拉斯托在此！让我检验你配不配被称为英雄！",
+      "en_US": "Alastor: I am Alastor, the Midnight Thunderboy! Prove you deserve the name of hero!",
+      "ja_JP": "アラストル：雷鳴の剣魔アラストル推参！英雄を名乗る資格があるか試してやろう！"
+    },
+    "DLG_EP4_ALASTOR_SWORD": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：阿拉斯托发动雷电冲刺时，用 Slow 精准闪避可令他露出巨大破绽！",
+      "en_US": "Tip: Dodge Alastor's lightning dash in Slow to leave him wide open for a punish!",
+      "ja_JP": "ヒント：アラストルの雷撃ダッシュをスローでかわせば、大きな隙が生まれる！"
+    },
+    "DLG_EP4_ALASTOR_DT": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "阿拉斯托：尝尝魔人化雷霆连斩的滋味吧！",
+      "en_US": "Alastor: Witness the fury of my Thunder Devil Trigger!",
+      "ja_JP": "アラストル：魔人化・雷鳴連斬の威力を思い知れ！"
+    },
+    "DLG_EP4_ALASTOR_RESPECT": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "阿拉斯托：痛快！好久没遇到如此热血的对手了，我们还会再见的！",
+      "en_US": "Alastor: Exhilarating! Haven't fought a rival this fiery in ages—we'll meet again!",
+      "ja_JP": "アラストル：痛快だ！これほど熱い男は久しぶりだ、また必ず相まみえよう！"
+    },
+    "DLG_EP4_ROOFTOP_CHASE": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "摩天楼顶探照灯扫射！沿着霓虹看板高速飞跃突围！",
+      "en_US": "Rooftop searchlights sweeping! Leap across the neon billboards at full speed!",
+      "ja_JP": "屋上のサーチライトが迫る！ネオン看板を駆け抜けて突破しろ！"
+    },
+    "DLG_EP4_MIRROR_PUZZLE": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：击打旋转镜面调整激光折射角度，即可熔断密室锁扣。",
+      "en_US": "Tip: Strike the rotating mirrors to redirect the laser beam and melt the vault lock.",
+      "ja_JP": "ヒント：回転ミラーを叩いてレーザーを反射させ、密室のロックを焼き切れ。"
+    },
+    "DLG_EP4_STAGE_WRAP": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "第4话顺利杀青！冒牌货与雷鸣剑魔都已被你漂亮击退！",
+      "en_US": "Episode 4 wrapped! Both the doppelganger and the Thunderboy have been bested!",
+      "ja_JP": "エピソード4完了！偽物も雷鳴の剣魔も見事に撃破したぜ！"
+    },
+    "DLG_EP4_SYLVIA_WAVE": {
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "希尔维娅在玻璃窗后挥手大喊：乔伊，我就知道你一定会来救我！",
+      "en_US": "Sylvia waves behind the glass: Joe! I knew you'd come rescue me!",
+      "ja_JP": "ガラス越しに手を振るシルヴィア：ジョー、絶対助けに来てくれるって信じてた！"
+    },
+    "DLG_EP4_JOE_PROMISE": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "乔伊：等着我，希尔维娅！等这场大戏落幕，咱们再好好看场约会电影！",
+      "en_US": "Joe: Hold on, Sylvia! Once the credits roll, we're having a proper movie date!",
+      "ja_JP": "ジョー：待ってろシルヴィア！この大作が終わったら、今度こそ映画デートだ！"
+    },
+    "DLG_EP4_CAMERAMAN_TIP": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "摄影师提示：在镜头特写时连续击倒多名敌人，评分将直接跃升！",
+      "en_US": "Cameraman Tip: Defeating multiple foes during a Zoom close-up skyrockets your rank!",
+      "ja_JP": "カメラマン助言：ズーム中に複数の敵をまとめて倒すと評価が急上昇するぞ！"
+    },
+    "DLG_EP4_BOMB_CHAIN": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "连锁引爆！整个摄影棚的障碍瞬间化为漫天彩纸！",
+      "en_US": "Chain detonation! Every barricade on the set bursts into comic confetti!",
+      "ja_JP": "連鎖爆発！セットの障害物が一瞬で吹き飛んだ！"
+    },
+    "DLG_EP4_NIGHT_CITY": {
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "夜幕降临影都，高耸的邪恶城堡在闪电中若隐若现。",
+      "en_US": "Night falls over Movieland as the towering fortress flashes against the lightning.",
+      "ja_JP": "ムービーランドに夜が訪れ、稲妻の向こうに巨大な要塞が浮かび上がる。"
+    },
+    "DLG_EP4_VFX_SYNC": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：长按闪避后衔接 Zoom 踢击，可轻松打断精英敌人的蓄力霸体。",
+      "en_US": "Tip: Chain a clean dodge into a Zoom Kick to interrupt armored elite wind-ups.",
+      "ja_JP": "ヒント：回避からズームキックへ繋げば、強敵の溜め攻撃も確実に止められる。"
+    },
+    "DLG_EP4_HIDDEN_REEL": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "在放映室夹层发现了珍稀黄金胶片！",
+      "en_US": "Discovered a rare Golden Film Reel tucked inside the projection loft!",
+      "ja_JP": "映写室の隠し棚からレアなゴールドフィルムを発見した！"
+    },
+    "DLG_EP4_BOSS_WARNING": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "强敌逼近：雷云在摩天塔顶汇聚，空气中充斥着高压静电！",
+      "en_US": "Boss Approaching: Thunderclouds gather atop the tower, crackling with static!",
+      "ja_JP": "強敵接近：タワーの頂上に雷雲が渦巻き、強烈な静電気が走っている！"
+    },
+    "DLG_EP4_POST_CREDIT_HINT": {
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "蓝队长：干得好乔伊，但贾多真正的幕后黑手仍在暗处注视着我们。",
+      "en_US": "Captain Blue: Well done, Joe, yet the true mastermind behind Jadow still watches.",
+      "ja_JP": "キャプテン・ブルー：見事だジョー。だがジャドーの真の黒幕はまだ闇に潜んでいる。"
+    },
+    "DLG_EP4_NEXT_TEASER": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "下集预告：烈焰咆哮！午夜雷霆与炽热雄狮的终极试炼即将打响！",
+      "en_US": "Next Episode: Roaring flames! Midnight thunder and the blazing lion await!",
+      "ja_JP": "次回予告：灼熱の咆哮！真夜中の雷鳴と炎の獅子が待ち受ける！"
+    },
+    "DLG_EP5_TITLE": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "第5话：午夜雷霆小子",
+      "en_US": "Episode 5: The Midnight Thunderboy",
+      "ja_JP": "エピソード5：真夜中のサンダーボーイ"
+    },
+    "DLG_EP5_CASTLE_GATE": {
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "雷雨交加的午夜，乔伊踏入布满岩浆与机关的贾多古堡。",
+      "en_US": "Beneath a midnight thunderstorm, Joe enters Jadow's lava-lit fortress.",
+      "ja_JP": "雷鳴轟く真夜中、ジョーは溶岩と罠に満ちたジャドー城へ足を踏み入れた。"
+    },
+    "DLG_EP5_LAVA_WARNING": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "警告：滚烫岩浆正在上涨！善用二段跳与 Slow 踏稳移动石板！",
+      "en_US": "Warning: Molten lava is rising! Use Double Jump and Slow across the moving slabs!",
+      "ja_JP": "警告：灼熱の溶岩が上昇中！二段ジャンプとスローで足場を渡り切れ！"
+    },
+    "DLG_EP5_GHOST_SHIP_HALL": {
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "阴森的回廊里回荡着古怪的笑声，幽灵部队正从画框中涌出！",
+      "en_US": "Eerie laughter echoes through the hall as phantom troops pour from the paintings!",
+      "ja_JP": "不気味な笑い声が響き渡り、額縁からゴースト部隊が溢れ出した！"
+    },
+    "DLG_EP5_CANDLE_PUZZLE": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：用 Mach Speed 的烈焰依次点燃四座熄灭的火盆，即可解开石门封印。",
+      "en_US": "Tip: Ignite all four unlit braziers using Mach Speed flames to unseal the stone gate.",
+      "ja_JP": "ヒント：マッハスピードの炎で4つの燭台に火を灯せば、石扉の封印が解ける。"
+    },
+    "DLG_EP5_CLOCK_TOWER": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：在钟楼齿轮间发动 Slow，可让飞速运转的钟摆化作稳固踏板。",
+      "en_US": "Tip: Activate Slow inside the clock tower to turn racing pendulums into safe platforms.",
+      "ja_JP": "ヒント：時計塔ではスローを使って高速振り子を足場に変えて進もう。"
+    },
+    "DLG_EP5_FIRE_LEO_INTRO": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "烈焰狮王：吼——！弱者不配踏足吾王的殿堂！在业火中化为灰烬吧！",
+      "en_US": "Fire Leo: Roooaaar! The weak have no place in my lord's hall! Burn to ash!",
+      "ja_JP": "ファイヤー・レオ：グォォォッ！弱き者に王の殿堂は踏ませぬ！業火に焼かれろ！"
+    },
+    "DLG_EP5_JOE_VS_LEO": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "乔伊：浑身冒火的超级大猫？正好让我试试新练的烈焰飞踢谁更烫！",
+      "en_US": "Joe: A blazing mega-kitty? Let's see whose flames burn hotter—yours or my Red Hot Kick!",
+      "ja_JP": "ジョー：全身炎のデカいネコちゃんか？どっちの炎が熱いか勝負しようぜ！"
+    },
+    "DLG_EP5_LEO_SHIELD_TIP": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "头目战：烈焰狮王被火焰护盾包裹！用 Mach Speed 连打扑灭护盾或看准爪击反击！",
+      "en_US": "Boss: Fire Leo's flame shield is up! Douse it with Mach Speed or dodge his claw combo!",
+      "ja_JP": "ボス戦：ファイヤー・レオが炎のバリアを展開！爪撃をかわしてバリアを消し去れ！"
+    },
+    "DLG_EP5_LEO_METEOR": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "小心！烈焰狮王正在吐出熔岩陨石！快用 Slow 避开落点并击回火球！",
+      "en_US": "Watch out! Fire Leo is hurling magma meteors—use Slow to evade and strike back!",
+      "ja_JP": "危険！マグマ隕石が降り注ぐ！スローで着弾を見極めて反撃しろ！"
+    },
+    "DLG_EP5_LEO_SPIN_DASH": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：当烈焰狮王蜷缩成火球冲撞时，跳至高空滞留并等待其撞墙眩晕！",
+      "en_US": "Tip: When Fire Leo curls into a blazing wheel, stay airborne until he crashes and stuns!",
+      "ja_JP": "ヒント：火の玉突進は空中でやり過ごし、壁に激突して怯んだ隙を狙え！"
+    },
+    "DLG_EP5_LEO_DEFEAT": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "烈焰狮王：难以置信……我的不灭烈焰竟然被一颗更炽热的英雄之心熄灭了……",
+      "en_US": "Fire Leo: Impossible... My eternal flames snuffed out by an even fiercer hero's heart...",
+      "ja_JP": "ファイヤー・レオ：信じられぬ……我が不滅の炎が、より熱き英雄の心に消されるとは……"
+    },
+    "DLG_EP5_ALASTOR_REMATCH": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "阿拉斯托再度现身！午夜雷霆之下，真正的宿命决斗开始！",
+      "en_US": "Alastor returns! Beneath the midnight thunder, the fated rematch begins!",
+      "ja_JP": "アラストル再び！真夜中の雷鳴の下、宿命の再戦が幕を開ける！"
+    },
+    "DLG_EP5_ALASTOR_CLEAR": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "阿拉斯托：哈哈哈，果然没看错你！去吧乔伊，去揭开影都最后的真相！",
+      "en_US": "Alastor: Hahaha, I knew you had it in you! Go, Joe—uncover Movieland's final truth!",
+      "ja_JP": "アラストル：ハハハ、見込んだ通りだ！行けジョー、ムービーランドの真実を暴け！"
+    },
+    "DLG_EP5_SEAL_BROKEN": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "古堡顶层封印解除，通往五巨头决战回廊的大门轰然洞开！",
+      "en_US": "The fortress seal shatters, throwing open the corridor to the Magnificent Five!",
+      "ja_JP": "城の最上階封印が解け、五大ボス決戦回廊への扉が開かれた！"
+    },
+    "DLG_EP5_JOE_BREATHER": {
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "乔伊擦了擦头盔：呼，这一话的热度差点把胶片都烤化了！",
+      "en_US": "Joe wipes his helmet: Whew, that episode nearly melted the film reel!",
+      "ja_JP": "ジョーがヘルメットを拭う：ふぅ、今の回はフィルムが溶けそうなくらい熱かったぜ！"
+    },
+    "DLG_EP5_METEOR_DODGE": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "绝妙闪避！炽热火花在慢镜头下划出绚丽轨迹！",
+      "en_US": "Viewtiful dodge! Blazing sparks trail across the screen in slow motion!",
+      "ja_JP": "見事な回避！スローモーションの中で火花が鮮やかに舞う！"
+    },
+    "DLG_EP5_STAGE_WRAP": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "第5话热血杀青！午夜雷霆与烈焰雄狮双双臣服于你的 VFX 之下！",
+      "en_US": "Episode 5 complete! Both Midnight Thunder and Fire Leo bow to your VFX mastery!",
+      "ja_JP": "エピソード5クリア！雷鳴と業火の試練を乗り越えた！"
+    },
+    "DLG_EP5_SHOP_REMINDER": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：下一话将迎来连续头目车轮战，建议在商店补满生命与续关道具！",
+      "en_US": "Tip: A boss gauntlet awaits next episode—stock up on Cheeseburgers and Take 2!",
+      "ja_JP": "ヒント：次のエピソードはボス連戦だ！ショップで回復とテイク2を補充しておこう！"
+    },
+    "DLG_EP5_THUNDER_STRIKE": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "落雷警报！地面出现蓝光圆环时请立即横向冲刺避开！",
+      "en_US": "Lightning alert! Dash sideways the instant blue rings appear beneath your feet!",
+      "ja_JP": "落雷警報！足元に青いリングが光ったら即座に横へダッシュしろ！"
+    },
+    "DLG_EP5_TORCH_LIT": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "古老火炬重新燃起，隐藏在暗影中的宝箱现身了！",
+      "en_US": "The ancient torch blazes to life, revealing a treasure chest hidden in the shadows!",
+      "ja_JP": "古の松明に火が灯り、闇に隠されていた宝箱が姿を現した！"
+    },
+    "DLG_EP5_VFX_MASTERY": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "技巧提示：连续交替使用 Slow 与 Mach Speed，可令火盾敌人迅速过热崩溃！",
+      "en_US": "Pro Tip: Alternating Slow and Mach Speed rapidly overloads flame-armored foes!",
+      "ja_JP": "上級ヒント：スローとマッハスピードの切り替えで炎の装甲を一気に崩せる！"
+    },
+    "DLG_EP5_SYLVIA_VOICE": {
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "希尔维娅：乔伊，一定要小心——操控这一切的竟然是……",
+      "en_US": "Sylvia: Joe, be careful—the one pulling all the strings is actually...",
+      "ja_JP": "シルヴィア：ジョー、気をつけて——すべてを操っていた黒幕はなんと……"
+    },
+    "DLG_EP5_SIGNAL_LOST": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "通讯突然中断！必须尽快冲上终极放映塔营救希尔维娅！",
+      "en_US": "Signal lost! Storm the Final Projection Tower immediately to save Sylvia!",
+      "ja_JP": "通信が途絶えた！急いで最終映写タワーへ突入し、シルヴィアを救い出せ！"
+    },
+    "DLG_EP6_TITLE": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "第6话：壮烈五巨头",
+      "en_US": "Episode 6: The Magnificent Five",
+      "ja_JP": "エピソード6：荒野の五人"
+    },
+    "DLG_EP6_GAUNTLET_START": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "终极试炼开启！连续击败五位复活强敌，直通王座大厅！",
+      "en_US": "The ultimate gauntlet begins! Defeat all five returning bosses to reach the throne!",
+      "ja_JP": "究極の連戦が開幕！復活した5人の強敵を打ち破り、玉座の間へ突き進め！"
+    },
+    "DLG_EP6_ROUND_1": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "第一战：查尔斯三世卷土重来！",
+      "en_US": "Round 1: Charles the 3rd swoops back for revenge!",
+      "ja_JP": "第1戦：チャールズ3世、復讐の再来！"
+    },
+    "DLG_EP6_ROUND_2": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "第二战：浩克·戴维森怒吼登场！",
+      "en_US": "Round 2: Hulk Davidson charges back into the ring!",
+      "ja_JP": "第2戦：ハルク・デビッドソン、怒りの乱入！"
+    },
+    "DLG_EP6_ROUND_3": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "第三战：巨型武装机甲“六魔大将”迎击！",
+      "en_US": "Round 3: Giant armored Dreadnought blocks the runway!",
+      "ja_JP": "第3戦：巨大機動兵器が滑走路を塞ぐ！"
+    },
+    "DLG_EP6_ROUND_4": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "第四战：另一个乔伊与你展开终极镜像对决！",
+      "en_US": "Round 4: Another Joe challenges you to a final mirror duel!",
+      "ja_JP": "第4戦：アナザー・ジョーとの究極ミラー対決！"
+    },
+    "DLG_EP6_ROUND_5": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "最终战：烈焰狮王全力解放，燃尽一切阻挡！",
+      "en_US": "Final Round: Fire Leo unleashes his full blazing might!",
+      "ja_JP": "最終戦：ファイヤー・レオ全力解放！"
+    },
+    "DLG_EP6_HEAL_POD": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "每场头目战之间均可拾取芝士汉堡回复生命，稳住节奏！",
+      "en_US": "Grab the Cheeseburger between bouts to restore health and keep your rhythm!",
+      "ja_JP": "各戦の合間にチーズバーガーで体力を回復できる。リズムを崩すな！"
+    },
+    "DLG_EP6_GAUNTLET_HALF": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "乔伊：连战才过半呢，我的红侠之魂越打越滚烫！",
+      "en_US": "Joe: Halfway through the gauntlet and my hero spirit is only getting hotter!",
+      "ja_JP": "ジョー：まだ折り返しだぜ！戦うほど俺のヒーロー魂が燃え上がる！"
+    },
+    "DLG_EP6_GAUNTLET_CLEAR": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "壮烈五巨头全数击破！通往终局大幕的星光阶梯展开了！",
+      "en_US": "The Magnificent Five have fallen! The starlit stairs to the grand finale unfold!",
+      "ja_JP": "五人の強敵を完全制覇！最終決戦へ続く星光の階段が現れた！"
+    },
+    "DLG_EP6_BLUE_TRUTH_HINT": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "银幕投影闪过熟悉身影——幕后操纵贾多军团的人，竟然是蓝队长？！",
+      "en_US": "A familiar silhouette flashes across the screen—is Captain Blue behind Jadow?!",
+      "ja_JP": "スクリーンに映る見覚えのある影——ジャドーの黒幕はまさかキャプテン・ブルー！？"
+    },
+    "DLG_EP6_JOE_DISBELIEF": {
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "乔伊：怎么可能……蓝队长一直是我最崇拜的英雄啊！",
+      "en_US": "Joe: No way... Captain Blue has been my idol forever!",
+      "ja_JP": "ジョー：そんなバカな……キャプテン・ブルーはずっと俺の憧れのヒーローだったのに！"
+    },
+    "DLG_EP6_TRUTH_RESOLVE": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "乔伊：不管真相是什么，我都要亲口问个明白——然后救回希尔维娅！",
+      "en_US": "Joe: Whatever the truth is, I'll ask him face to face—and bring Sylvia home!",
+      "ja_JP": "ジョー：真実が何だろうと直接確かめてやる——そしてシルヴィアを連れ戻す！"
+    },
+    "DLG_EP6_BONUS_VPOINTS": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "车轮战无伤奖励！额外获得巨额 V点数嘉奖！",
+      "en_US": "Gauntlet No-Damage Bonus! Massive V-Point reward granted!",
+      "ja_JP": "連戦ノーダメージ達成！莫大なVポイントボーナス獲得！"
+    },
+    "DLG_EP6_STAGE_WRAP": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "第6话完美杀青！最终决战的聚光灯已经亮起！",
+      "en_US": "Episode 6 wrapped! The spotlight shines on the final showdown!",
+      "ja_JP": "エピソード6クリア！いよいよ最終決戦のスポットライトが灯る！"
+    },
+    "DLG_EP6_FINAL_PREP": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "最终整备：这是决战前最后一次访问 V-Watch 商店的机会！",
+      "en_US": "Final Prep: This is your last chance to visit the V-Watch Shop before the climax!",
+      "ja_JP": "最終準備：クライマックス前にVウォッチショップへ寄れる最後のチャンスだ！"
+    },
+    "DLG_EP7_TITLE": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "第7话：从未拍就的伟大电影",
+      "en_US": "Episode 7: The Greatest Movie Never Made",
+      "ja_JP": "エピソード7：永遠の未完の大作"
+    },
+    "DLG_EP7_CLIMAX_ENTER": {
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "星海笼罩的宇宙空间站，终局片场的巨型摄像机正缓缓转动。",
+      "en_US": "Aboard the starlit space station, the finale's giant cameras begin to roll.",
+      "ja_JP": "星空に浮かぶ宇宙ステーションで、最終決戦のカメラが静かに回り始める。"
+    },
+    "DLG_EP7_BLUE_REVEAL": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "蓝队长：你终于来到这里了，乔伊。是我创造了贾多，只为了拍出超越现实的终极电影！",
+      "en_US": "Captain Blue: You made it, Joe. I created Jadow to film a masterpiece beyond reality itself!",
+      "ja_JP": "キャプテン・ブルー：よく来たなジョー。現実を超える究極の映画を撮るため、私がジャドーを創ったのだ！"
+    },
+    "DLG_EP7_JOE_REPLY": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "乔伊：用希尔维娅的眼泪拍出来的电影，才称不上什么“华丽”！",
+      "en_US": "Joe: A movie built on Sylvia's tears is anything but Viewtiful!",
+      "ja_JP": "ジョー：シルヴィアを泣かせて作る映画なんて、ちっともビューティフルじゃねえ！"
+    },
+    "DLG_EP7_BLUE_FIGHT_START": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "蓝队长：那就用我赐予你的 VFX 力量，亲自改写这部电影的结局吧！",
+      "en_US": "Captain Blue: Then use the VFX powers I gave you and rewrite this film's ending yourself!",
+      "ja_JP": "キャプテン・ブルー：ならば私が授けたVFXの力で、この映画の結末を書き換えてみせろ！"
+    },
+    "DLG_EP7_BLUE_THUNDER_TIP": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "头目战：蓝队长能操控闪电与幻象！用 Slow 识破真身位置再连击！",
+      "en_US": "Boss: Captain Blue commands lightning and illusions! Use Slow to spot his true form!",
+      "ja_JP": "ボス戦：キャプテン・ブルーは雷と分身を操る！スローで本物を見抜いて反撃しろ！"
+    },
+    "DLG_EP7_BLUE_VFX_CLASH": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "英雄对决！两股 VFX 能量在银幕中央剧烈碰撞！",
+      "en_US": "Clash of Heroes! Twin VFX energies collide across the silver screen!",
+      "ja_JP": "ヒーロー激突！二つのVFXエネルギーがスクリーン中央で火花を散らす！"
+    },
+    "DLG_EP7_KING_BLUE_TRANSFORM": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "终极头目：帝王蓝机甲启动！六魔合体，宇宙规模的终局之战打响！",
+      "en_US": "Final Boss: King Blue awakens! Prepare for a cosmic-scale Six Majin showdown!",
+      "ja_JP": "最終ボス：キングブルー起動！宇宙規模のクライマックスバトルが始まる！"
+    },
+    "DLG_EP7_SIX_MAJIN_LAUNCH": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "乔伊驾驭六魔机甲直冲星海——“变身出发，宝贝！这一幕归我主演！”",
+      "en_US": "Joe launches the Six Majin into orbit—'Henshin-a-Go-Go, Baby! This scene is mine!'",
+      "ja_JP": "シックス魔人で宇宙へ駆けるジョー——「ヘンシン・ア・ゴーゴー、ベイビー！主役は俺だ！」"
+    },
+    "DLG_EP7_KING_BLUE_SHIELD": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：趁帝王蓝蓄力光束时发动 Slow 迎击，并用 Zoom 轰击核心弱点！",
+      "en_US": "Tip: Counter King Blue's beam charge with Slow and hammer his core with Zoom!",
+      "ja_JP": "ヒント：キングブルーのビーム溜めをスローで迎撃し、コアへズーム強撃を叩き込め！"
+    },
+    "DLG_EP7_FINAL_BLOW": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "终极一击！红侠永恒之拳贯穿星幕，彻底击碎帝王蓝的野心！",
+      "en_US": "Final Blow! Viewtiful Forever pierces the stars and shatters King Blue's ambition!",
+      "ja_JP": "決着の一撃！ビューティフル・フォーエバーが星幕を貫き、キングブルーを撃破！"
+    },
+    "DLG_EP7_BLUE_REDEMPTION": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "蓝队长微笑着摘下面罩：精彩的结局……真正的导演与英雄，如今属于你了，乔伊。",
+      "en_US": "Captain Blue smiles beneath his visor: A brilliant finale... The hero's mantle is yours now, Joe.",
+      "ja_JP": "キャプテン・ブルーが微笑む：見事な結末だ……真のヒーローの座は今、君のものだ、ジョー。"
+    },
+    "DLG_EP7_SYLVIA_REUNION": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "希尔维娅扑进乔伊怀里：我就知道，你永远是我心里最帅的红侠英雄！",
+      "en_US": "Sylvia leaps into Joe's arms: I always knew you were the coolest hero in my heart!",
+      "ja_JP": "シルヴィアがジョーに駆け寄る：やっぱりジョーは私にとって世界一のヒーローだよ！"
+    },
+    "DLG_EP7_THEATER_RETURN": {
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "银幕光影消散，两人回到熟悉的电影院座位，掌声仿佛仍在耳畔回响。",
+      "en_US": "The reel fades as both return to their theater seats, applause still echoing in their ears.",
+      "ja_JP": "スクリーンの光が静まり、二人は映画館の席へ戻った。拍手の余韻が今も響いている。"
+    },
+    "DLG_EP7_EPILOGUE_QUOTE": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "乔伊冲着镜头竖起大拇指：只要心怀热血，每个人都能成为自己的红侠！",
+      "en_US": "Joe flashes a thumbs-up at the camera: With passion in your heart, anyone can be Viewtiful!",
+      "ja_JP": "カメラへサムズアップするジョー：熱い心があれば、誰だってビューティフルになれるぜ！"
+    },
+    "DLG_EP7_FIN_CARD": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "全剧终——感谢观赏《红侠乔伊：重燃》！",
+      "en_US": "THE END — Thank you for watching Viewtiful Joe: Revival!",
+      "ja_JP": "THE END ——『ビューティフル ジョー リバイバル』をご覧いただきありがとう！"
+    },
+    "DLG_CREDITS_DIRECTOR": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "导演 / 原作构想：神谷英树 & Clover Studio 全体成员",
+      "en_US": "Director / Original Concept: Hideki Kamiya & Clover Studio Team",
+      "ja_JP": "ディレクター／原作：神谷英樹 ＆ クローバースタジオ一同"
+    },
+    "DLG_CREDITS_CAST_JOE": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "主演：红侠乔伊（VIEWTIFUL JOE）",
+      "en_US": "Starring: Viewtiful Joe",
+      "ja_JP": "主演：ビューティフル・ジョー"
+    },
+    "DLG_CREDITS_CAST_SYLVIA": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "女主角：希尔维娅（SYLVIA）",
+      "en_US": "Co-Starring: Sylvia",
+      "ja_JP": "ヒロイン：シルヴィア"
+    },
+    "DLG_CREDITS_CAST_BLUE": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "特别出演：蓝队长（CAPTAIN BLUE）",
+      "en_US": "Special Appearance: Captain Blue",
+      "ja_JP": "特別出演：キャプテン・ブルー"
+    },
+    "DLG_CREDITS_CAST_ALASTOR": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "宿敌出演：午夜雷霆 阿拉斯托（ALASTOR）",
+      "en_US": "Rival Cast: Alastor, The Midnight Thunderboy",
+      "ja_JP": "ライバル出演：アラストル"
+    },
+    "DLG_CREDITS_THANK_YOU": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "献给所有热爱动作游戏与电影梦想的玩家——下个镜头再会！",
+      "en_US": "Dedicated to every fan of action games and cinema dreams—see you next reel!",
+      "ja_JP": "アクションゲームと映画を愛するすべてのプレイヤーへ——また次のフィルムで会おう！"
+    },
+    "DLG_UNLOCK_SWEET_MSG": {
+      "palette": "AlertYellow",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "《红侠乔伊：重燃》专属“甜蜜模式”已就绪！<04>享受更宽松的难度与畅快 VFX 体验。",
+      "en_US": "Viewtiful Joe: Revival exclusive Sweet Mode is ready!<04>Enjoy a relaxed difficulty and pure VFX fun.",
+      "ja_JP": "リバイバル版限定『スイートモード』開放！<04>遊びやすい難易度で爽快VFXを満喫しよう。"
+    },
+    "DLG_UNLOCK_VRATED_MSG": {
+      "palette": "VfxGold",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "恭喜通关成人模式！<04>高难度“V级模式（V-Rated）”与可操作角色“希尔维娅”已解锁！",
+      "en_US": "Adults Mode cleared!<04>V-Rated difficulty and playable character Sylvia are now unlocked!",
+      "ja_JP": "アダルトモードクリア！<04>高難易度『V-RATED』と操作キャラ『シルヴィア』が開放された！"
+    },
+    "DLG_UNLOCK_ULTRA_VRATED_MSG": {
+      "palette": "HeroRed",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "恭喜征服 V级模式！<04>极限难度“终极V级模式（Ultra V-Rated）”与“阿拉斯托”已解锁！",
+      "en_US": "V-Rated Mode conquered!<04>Ultra V-Rated difficulty and playable Alastor are now unlocked!",
+      "ja_JP": "V-RATED制覇！<04>極限難易度『ULTRA V-RATED』と『アラストル』が開放された！"
+    },
+    "DLG_UNLOCK_CAPTAIN_BLUE_MSG": {
+      "palette": "SystemCyan",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "恭喜通关终极V级模式！<04>传奇英雄“蓝队长”与无限 VFX“超级乔伊”已全面解锁！",
+      "en_US": "Ultra V-Rated cleared!<04>Legendary Captain Blue and Super Joe (Infinite VFX) unlocked!",
+      "ja_JP": "ULTRA V-RATED完全制覇！<04>伝説の『キャプテン・ブルー』と無限VFX『スーパージョー』開放！"
+    },
+    "DLG_UNLOCK_RAINBOW_V": {
+      "palette": "VfxGold",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "全关卡达成彩虹 V 评价！你已是影都史上最耀眼的传奇动作巨星！",
+      "en_US": "Rainbow V achieved on every episode! You are Movieland's brightest action legend!",
+      "ja_JP": "全エピソードでレインボーV達成！君こそムービーランド史上最高のアクションスターだ！"
+    },
+    "DLG_NG_PLUS_PROMPT": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "是否保存通关存档？保留现有招式与 V点数开启下一周目挑战！",
+      "en_US": "Save clear data? Carry over your unlocked moves and V-Points into a new run!",
+      "ja_JP": "クリアデータをセーブしますか？技とVポイントを引き継いで次の周回へ挑めます！"
+    },
+    "DLG_EP7_NO_WARNING_HINT": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "终极V级提示：敌方攻击不再显示骷髅预警，请凭动作直觉与声效闪避！",
+      "en_US": "Ultra V-Rated Tip: Skull warnings are disabled—read animations and audio cues to dodge!",
+      "ja_JP": "ウルトラV案内：敵のドクロ予兆が消滅！モーションと効果音を見極めて回避しろ！"
+    },
+    "DLG_EP7_SYLVIA_PLAYABLE_LINE": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "希尔维娅：轮到女主角大显身手啦！回放特效，开拍！",
+      "en_US": "Sylvia: Time for the leading lady to shine! Replay VFX—action!",
+      "ja_JP": "シルヴィア：今度はヒロインの出番よ！リプレイVFX、アクション！"
+    },
+    "DLG_EP7_ALASTOR_PLAYABLE_LINE": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "阿拉斯托：雷霆万钧，影都的聚光灯今日只为剑魔而亮！",
+      "en_US": "Alastor: Thunder roars—tonight Movieland's spotlight belongs to the blade!",
+      "ja_JP": "アラストル：雷鳴よ轟け！今夜のスポットライトはこの剣魔のものだ！"
+    },
+    "DLG_EP7_BLUE_PLAYABLE_LINE": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "蓝队长：宝刀未老！让后辈们见识一下初代英雄的风采！",
+      "en_US": "Captain Blue: Still got it! Let's show the rookies how the original hero fights!",
+      "ja_JP": "キャプテン・ブルー：まだまだ現役だ！初代ヒーローの戦い方を見せてやろう！"
+    }
+  }
+}

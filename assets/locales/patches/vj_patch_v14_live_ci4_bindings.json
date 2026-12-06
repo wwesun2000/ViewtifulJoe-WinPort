@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.1.0",
+  "patch_id": "vj_patch_v14_live_ci4_bindings",
+  "entries": {
+    "sprite:0x0259D818DD7DF371": {
+      "palette": "DialogueWhite",
+      "page_tag": "01",
+      "scope": "StoryDialogue",
+      "zh_CN": "就这样，乔伊只顾埋头苦练。\n（练够了请按 Z 键继续）",
+      "en_US": "And so Joe threw himself into endless practice.\n(Press Z when you've had enough)",
+      "ja_JP": "そしてジョーは、ただひたすら練習に明け暮れる。\n（飽きたらZボタンを押してください）"
+    },
+    "sprite:0x0D2F37AC4FB99868": {
+      "palette": "DialogueWhite",
+      "page_tag": "00",
+      "scope": "SystemPrompt",
+      "zh_CN": "插槽 A",
+      "en_US": "Slot A",
+      "ja_JP": "スロットA"
+    },
+    "sprite:0x10AE5E538EAFE464": {
+      "palette": "VfxGold",
+      "page_tag": "01",
+      "scope": "StoryDialogue",
+      "zh_CN": "VJ02/06《华丽的乔伊之舞》",
+      "en_US": "VJ02/06 \"Joe's Dazzling Dance\"",
+      "ja_JP": "VJ02/06『華麗なるジョーの舞い』"
+    },
+    "sprite:0x304B7DD520FA94F4": {
+      "palette": "VfxGold",
+      "page_tag": "01",
+      "scope": "StoryDialogue",
+      "zh_CN": "VJ01/06《看穿了！那招攻击》",
+      "en_US": "VJ01/06 \"I See Right Through That!\"",
+      "ja_JP": "VJ01/06『見切った！その攻撃』"
+    },
+    "sprite:0x55933434D4234107": {
+      "palette": "DialogueWhite",
+      "page_tag": "01",
+      "scope": "StoryDialogue",
+      "zh_CN": "骷髅标记就是攻击信号！面对敌人的凌厉上段攻击，\n乔伊俯身轻松闪避。\n邪恶的攻击休想碰到英雄分毫！",
+      "en_US": "The skull mark signals an attack! Joe ducks under\nthe enemy's sharp high strike with ease.\nNo evil blow can touch a hero!",
+      "ja_JP": "ドクロマークは攻撃の合図！敵の鋭い上段攻撃を、\nジョーは身を伏せて難なく避ける。\n邪悪な攻撃など、当たりはしない！"
+    },
+    "sprite:0x70C5DF2FC5A3C5BC": {
+      "palette": "DialogueWhite",
+      "page_tag": "01",
+      "scope": "StoryDialogue",
+      "zh_CN": "敌人攻向下盘！但在华丽起舞的乔伊面前，\n敌人的攻击只能狼狈落空。\n英雄从不防御，而是优雅闪避！",
+      "en_US": "An attack aimed at his feet! Yet against Joe's\ngraceful dance, it slices only empty air.\nA hero never blocks—he dodges in style!",
+      "ja_JP": "足元を狙う敵！だが華麗に舞うジョーの前に、\n敵の攻撃は無様に空を切る。\nヒーローは防御などしない。美しく避けるのだ！"
+    },
+    "sprite:0x8F5A18C08D59BFA6": {
+      "palette": "DialogueWhite",
+      "page_tag": "00",
+      "scope": "SystemPrompt",
+      "zh_CN": "正在读写记忆卡。\n请勿触碰记忆卡或电源键。",
+      "en_US": "Accessing Memory Card.\nDo not touch the Memory Card\nor the POWER Button.",
+      "ja_JP": "にアクセス中です。\nメモリーカードやパワーボタンに\nさわらないで下さい。"
+    }
+  }
+}

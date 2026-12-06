@@ -1,0 +1,760 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_menus_cards_audio_hydrogen_v1",
+  "game_id": "GVFJ08",
+  "description": "Dolphin CARD prompts, progressive scan, audio/control settings, pause/stage menus, and hidden characters trilingual delta patch",
+  "entries": {
+    "CARD_SLOT_A_MISSING": {
+      "palette": "AlertYellow",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "记忆卡插槽 A 未检测到记忆卡，请确认存档目录已挂载。",
+      "en_US": "No Memory Card detected in Slot A. Please check your save slot.",
+      "ja_JP": "スロットAにメモリーカードが差し込まれていません。"
+    },
+    "CARD_SLOT_B_MISSING": {
+      "palette": "AlertYellow",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "记忆卡插槽 B 未检测到记忆卡。",
+      "en_US": "No Memory Card detected in Slot B.",
+      "ja_JP": "スロットBにメモリーカードが差し込まれていません。"
+    },
+    "CARD_WRONG_DEVICE": {
+      "palette": "HeroRed",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "插槽中插入的不是受支持的任天堂 GameCube 记忆卡设备。",
+      "en_US": "The device in the slot is not a supported GameCube Memory Card.",
+      "ja_JP": "差し込まれている機器はメモリーカードではありません。"
+    },
+    "CARD_BROKEN_HEADER": {
+      "palette": "HeroRed",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "记忆卡文件头损坏！是否立即重新格式化该记忆卡？",
+      "en_US": "Memory Card header is corrupted! Format this card now?",
+      "ja_JP": "メモリーカードが壊れています！フォーマットしますか？"
+    },
+    "CARD_FORMAT_CONFIRM": {
+      "palette": "AlertYellow",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "警告：格式化将清除该记忆卡上的全部现有存档！确定继续吗？",
+      "en_US": "Warning: Formatting erases all data on this card! Continue?",
+      "ja_JP": "警告：フォーマットすると全データが消去されます！実行しますか？"
+    },
+    "CARD_FORMATTING_WAIT": {
+      "palette": "SystemCyan",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "正在格式化记忆卡，请勿关闭程序或拔出设备……",
+      "en_US": "Formatting Memory Card. Do not close the game or remove the card...",
+      "ja_JP": "フォーマット中です。電源を切らないでください……"
+    },
+    "CARD_FORMAT_DONE": {
+      "palette": "VfxGold",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "记忆卡格式化完成！现在可以创建《红侠乔伊：重燃》存档。",
+      "en_US": "Memory Card formatted! Ready to create Viewtiful Joe: Revival save data.",
+      "ja_JP": "フォーマット完了！セーブデータを作成できます。"
+    },
+    "CARD_FORMAT_FAILED": {
+      "palette": "HeroRed",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "记忆卡格式化失败，请检查本地存档目录写入权限。",
+      "en_US": "Memory Card formatting failed. Check write permissions for your save folder.",
+      "ja_JP": "フォーマットに失敗しました。書き込み権限を確認してください。"
+    },
+    "CARD_INSUFFICIENT_BLOCKS": {
+      "palette": "HeroRed",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "剩余区块不足：本游戏需要至少 3 个可用区块及 1 个空闲文件槽。",
+      "en_US": "Not enough free blocks: 3 blocks and 1 free file entry are required.",
+      "ja_JP": "空きブロック不足：3ブロック以上の空き容量が必要です。"
+    },
+    "CARD_NO_SAVE_FOUND": {
+      "palette": "DialogueWhite",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "当前记忆卡中尚未找到《红侠乔伊：重燃》存档文件。",
+      "en_US": "No Viewtiful Joe: Revival save file found on this Memory Card.",
+      "ja_JP": "このメモリーカードにセーブデータが見つかりません。"
+    },
+    "CARD_CREATE_NEW_PROMPT": {
+      "palette": "VfxGold",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "是否立即在插槽 A 创建新的游戏存档文件？",
+      "en_US": "Create a new game save file in Slot A now?",
+      "ja_JP": "スロットAに新しいセーブデータを作成しますか？"
+    },
+    "CARD_SAVING_DO_NOT_CLOSE": {
+      "palette": "SystemCyan",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "正在写入存档并生成 .bak 原子备份，请稍候……",
+      "en_US": "Saving progress and rotating .bak backup—please wait...",
+      "ja_JP": "セーブデータを書き込み中です。しばらくお待ちください……"
+    },
+    "CARD_SAVE_FAILED": {
+      "palette": "HeroRed",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "存档写入失败！请检查磁盘空间后重试。",
+      "en_US": "Failed to write save data! Check disk space and try again.",
+      "ja_JP": "セーブに失敗しました！ディスク容量を確認して再試行してください。"
+    },
+    "CARD_LOAD_FAILED": {
+      "palette": "HeroRed",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "存档读取失败，文件可能已损坏。",
+      "en_US": "Failed to load save data; the file may be corrupted.",
+      "ja_JP": "ロードに失敗しました。データが破損している可能性があります。"
+    },
+    "CARD_BACKUP_RECOVERED": {
+      "palette": "VfxGold",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "主存档校验异常，已自动从 .bak 安全备份成功恢复您的进度！",
+      "en_US": "Primary save checksum mismatch—progress automatically restored from .bak!",
+      "ja_JP": "メインデータの破損を検知し、.bakバックアップから自動復旧しました！"
+    },
+    "CARD_OVERWRITE_SLOT_1": {
+      "palette": "AlertYellow",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "确定要覆盖存档槽位 1 的现有进度吗？",
+      "en_US": "Overwrite existing progress in Save Slot 1?",
+      "ja_JP": "セーブスロット1のデータを上書きしますか？"
+    },
+    "CARD_OVERWRITE_SLOT_2": {
+      "palette": "AlertYellow",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "确定要覆盖存档槽位 2 的现有进度吗？",
+      "en_US": "Overwrite existing progress in Save Slot 2?",
+      "ja_JP": "セーブスロット2のデータを上書きしますか？"
+    },
+    "CARD_OVERWRITE_SLOT_3": {
+      "palette": "AlertYellow",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "确定要覆盖存档槽位 3 的现有进度吗？",
+      "en_US": "Overwrite existing progress in Save Slot 3?",
+      "ja_JP": "セーブスロット3のデータを上書きしますか？"
+    },
+    "CARD_ERASE_SLOT_PROMPT": {
+      "palette": "HeroRed",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "确定要永久删除该槽位的存档记录吗？此操作无法撤销。",
+      "en_US": "Permanently delete this save slot? This action cannot be undone.",
+      "ja_JP": "このスロットのデータを完全に削除しますか？元に戻せません。"
+    },
+    "CARD_ERASE_SLOT_DONE": {
+      "palette": "SystemCyan",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "已清空所选存档槽位。",
+      "en_US": "Selected save slot has been erased.",
+      "ja_JP": "選択したセーブスロットを削除しました。"
+    },
+    "CARD_COPY_SLOT_SELECT": {
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "请选择要复制到的目标存档槽位。",
+      "en_US": "Select the destination slot to copy this save into.",
+      "ja_JP": "コピー先のセーブスロットを選択してください。"
+    },
+    "CARD_COPY_SLOT_DONE": {
+      "palette": "VfxGold",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "存档复制完成！",
+      "en_US": "Save slot copied successfully!",
+      "ja_JP": "セーブデータのコピーが完了しました！"
+    },
+    "CARD_CONTINUE_NO_SAVE": {
+      "palette": "AlertYellow",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "要以不保存进度的方式继续游玩吗？",
+      "en_US": "Continue playing without saving progress?",
+      "ja_JP": "セーブせずにこのままゲームを続けますか？"
+    },
+    "CARD_REGION_MISMATCH": {
+      "palette": "HeroRed",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "记忆卡编码区与当前游戏版本不匹配（NTSC-J / NTSC-U / PAL）。",
+      "en_US": "Memory Card encoding region does not match this game build.",
+      "ja_JP": "メモリーカードのリージョン設定が一致しません。"
+    },
+    "CARD_SLOT_EMPTY": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "空存档槽位",
+      "en_US": "Empty Slot",
+      "ja_JP": "空きスロット"
+    },
+    "CARD_SLOT_SUMMARY_FMT": {
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "进度摘要：章节 / 难度 / V点数 / 游戏时长",
+      "en_US": "Slot Summary: Episode / Difficulty / V-Points / Play Time",
+      "ja_JP": "データ情報：エピソード／難易度／Vポイント／プレイ時間"
+    },
+    "CARD_AUTOSAVE_NOTICE": {
+      "palette": "SystemCyan",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "提示：每话通关结算后可手动保存至任意 3 个存档槽位。",
+      "en_US": "Tip: You can save to any of the 3 slots after each episode result screen.",
+      "ja_JP": "ヒント：各エピソードクリア後に3つのスロットへ自由に保存できます。"
+    },
+    "CARD_IO_BUSY": {
+      "palette": "AlertYellow",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "记忆卡正在忙碌，请稍后再试。",
+      "en_US": "Memory Card is busy. Please try again in a moment.",
+      "ja_JP": "メモリーカードが処理中です。少し待ってから再試行してください。"
+    },
+    "PROG_SCAN_HOLD_B_HINT": {
+      "palette": "SystemCyan",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "逐行扫描检测：原生 PC 端默认启用高清无闪烁逐行渲染。",
+      "en_US": "Progressive Scan: Native PC port renders crisp progressive output by default.",
+      "ja_JP": "プログレッシブ検出：PCネイティブ版は標準で高精細プログレッシブ出力です。"
+    },
+    "PROG_SCAN_PAL60_PROMPT": {
+      "palette": "DialogueWhite",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "是否启用 60Hz（EURGB60）高流畅度显示模式？",
+      "en_US": "Display in 60Hz (EURGB60) smooth refresh mode?",
+      "ja_JP": "60Hz（EURGB60）モードで表示しますか？"
+    },
+    "PROG_SCAN_PAL50_FALLBACK": {
+      "palette": "SystemCyan",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "已切换至 50Hz（PAL50）标准时序模式。",
+      "en_US": "Switched to 50Hz (PAL50) standard timing mode.",
+      "ja_JP": "50Hz（PAL50）標準タイミングモードに切り替えました。"
+    },
+    "OPT_AUDIO_SURROUND": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "杜比环绕声（Surround）",
+      "en_US": "Dolby Surround",
+      "ja_JP": "サラウンド"
+    },
+    "OPT_AUDIO_STEREO_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "标准左右双声道立体声输出，适合耳机与桌面音箱。",
+      "en_US": "Standard two-channel stereo output for headphones and speakers.",
+      "ja_JP": "ヘッドホンやスピーカー向けの標準ステレオ出力。"
+    },
+    "OPT_AUDIO_MONO_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "将全部音频合并为单声道输出。",
+      "en_US": "Mixes all audio channels into a single mono output.",
+      "ja_JP": "すべての音声をモノラルに統合して出力します。"
+    },
+    "OPT_AUDIO_SURROUND_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "启用空间混响与环绕声场定位，增强影院沉浸感。",
+      "en_US": "Enables spatial surround imaging for cinema-like immersion.",
+      "ja_JP": "立体的なサラウンド音場で映画館のような臨場感を演出。"
+    },
+    "OPT_VOICE_VOLUME": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "角色语音音量（Voice）",
+      "en_US": "Voice Volume",
+      "ja_JP": "ボイス音量"
+    },
+    "OPT_MASTER_VOLUME": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "主音量（Master Volume）",
+      "en_US": "Master Volume",
+      "ja_JP": "マスター音量"
+    },
+    "OPT_AUDIO_BACKEND": {
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "音频输出后端（WASAPI）",
+      "en_US": "Audio Backend (WASAPI)",
+      "ja_JP": "オーディオ出力（WASAPI）"
+    },
+    "OPT_SOUND_TEST": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "音效试听（Sound Test）",
+      "en_US": "Sound Test",
+      "ja_JP": "サウンドテスト"
+    },
+    "OPT_CONTROL_TYPE_A": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "操作方案 A（标准红侠配置）",
+      "en_US": "Control Type A (Classic)",
+      "ja_JP": "操作タイプA（スタンダード）"
+    },
+    "OPT_CONTROL_TYPE_B": {
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "操作方案 B（拳脚对调配置）",
+      "en_US": "Control Type B (Swapped)",
+      "ja_JP": "操作タイプB（攻撃入替）"
+    },
+    "OPT_CONTROL_TYPE_C": {
+      "palette": "AlertYellow",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "操作方案 C（现代扳机优化）",
+      "en_US": "Control Type C (Modern)",
+      "ja_JP": "操作タイプC（モダン）"
+    },
+    "OPT_CONTROL_DESC_A": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "Y 拳击 / X 踢击 / L 慢动作 / R 马赫加速 / C 摇杆特写变焦。",
+      "en_US": "Y Punch / X Kick / L Slow / R Mach Speed / C-Stick Zoom.",
+      "ja_JP": "Yパンチ／Xキック／Lスロー／Rマッハ／Cスティックズーム。"
+    },
+    "OPT_CONTROL_DESC_B": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "X 拳击 / Y 踢击 / L 慢动作 / R 马赫加速 / Z 触发特写变焦。",
+      "en_US": "X Punch / Y Kick / L Slow / R Mach Speed / Z Zoom.",
+      "ja_JP": "Xパンチ／Yキック／Lスロー／Rマッハ／Zズーム。"
+    },
+    "OPT_CONTROL_DESC_C": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "适配现代手柄布局：LB/LT 慢动作，RB/RT 马赫加速，右摇杆特写。",
+      "en_US": "Modern gamepad layout: LB/LT Slow, RB/RT Mach Speed, Right Stick Zoom.",
+      "ja_JP": "現代コントローラー向け：LTスロー、RTマッハ、右スティックズーム。"
+    },
+    "OPT_VIBRATION_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "开启或关闭手柄打击反馈与 VFX 震动效果。",
+      "en_US": "Toggle controller rumble for combat impacts and VFX bursts.",
+      "ja_JP": "攻撃ヒット時やVFX発動時のコントローラー振動を切り替えます。"
+    },
+    "OPT_DISPLAY_ASPECT": {
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "画面比例（4:3 / 16:9 / 21:9）",
+      "en_US": "Aspect Ratio (4:3 / 16:9 / 21:9)",
+      "ja_JP": "アスペクト比（4:3／16:9／21:9）"
+    },
+    "OPT_DISPLAY_SCALE": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "内部分辨率倍率（1x~6x）",
+      "en_US": "Internal Resolution Scale (1x-6x)",
+      "ja_JP": "内部解像度倍率（1x～6x）"
+    },
+    "OPT_CEL_OUTLINE": {
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "卡通墨线粗细恒定增强",
+      "en_US": "Scale-Invariant Cel Ink Outlines",
+      "ja_JP": "トゥーン輪郭線太さ補正"
+    },
+    "OPT_SUBTITLE_LANG": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "字幕与界面语言（中/英/日）",
+      "en_US": "Subtitle & UI Language (ZH/EN/JA)",
+      "ja_JP": "字幕・UI言語（中／英／日）"
+    },
+    "OPT_DEFAULT_RESET": {
+      "palette": "AlertYellow",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "恢复默认设置",
+      "en_US": "Restore Default Settings",
+      "ja_JP": "初期設定に戻す"
+    },
+    "OPT_APPLY_RESTART_NOTE": {
+      "palette": "SystemCyan",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "部分图形后端设置将在重启游戏后生效。",
+      "en_US": "Some graphics backend settings will take effect after restarting.",
+      "ja_JP": "一部のグラフィック設定は再起動後に反映されます。"
+    },
+    "OPT_SCREEN_CENTER_HINT": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "使用方向键微调画面居中偏移，按 A 确认、B 取消。",
+      "en_US": "Use D-Pad to nudge screen offset; press A to confirm or B to cancel.",
+      "ja_JP": "十字キーで画面位置を微調整。Aで決定、Bでキャンセル。"
+    },
+    "OPT_SHOW_FPS_OVERLAY": {
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "显示帧率与帧耗时监控",
+      "en_US": "Show FPS & Frame-Time Telemetry",
+      "ja_JP": "FPS・フレーム時間表示"
+    },
+    "OPT_VSYNC_PACING": {
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "垂直同步与 59.94Hz 精准步调",
+      "en_US": "V-Sync & 59.94Hz Frame Pacing",
+      "ja_JP": "垂直同期＆59.94Hzペーシング"
+    },
+    "OPT_SAVE_CONFIG_OK": {
+      "palette": "VfxGold",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "设置已保存至本地配置文件。",
+      "en_US": "Settings saved to local configuration file.",
+      "ja_JP": "設定をローカル設定ファイルに保存しました。"
+    },
+    "MENU_PAUSE_RESUME_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "关闭暂停菜单并立即回到激烈战斗。",
+      "en_US": "Close the Pause menu and jump straight back into action.",
+      "ja_JP": "ポーズを解除してアクションに戻る。"
+    },
+    "MENU_PAUSE_MOVELIST": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "招式与连段列表",
+      "en_US": "Move & Combo List",
+      "ja_JP": "技・コマンドリスト"
+    },
+    "MENU_PAUSE_RESTART_SCENE": {
+      "palette": "AlertYellow",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "重玩当前场景",
+      "en_US": "Restart Current Scene",
+      "ja_JP": "このシーンをやり直す"
+    },
+    "MENU_PAUSE_RESTART_CONFIRM": {
+      "palette": "AlertYellow",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "确定要从本场景起点重新开始吗？未保存的分数将重置。",
+      "en_US": "Restart from the beginning of this scene? Unsaved score will reset.",
+      "ja_JP": "このシーンの最初からやり直しますか？未保存のスコアは戻ります。"
+    },
+    "MENU_PAUSE_QUIT_CONFIRM": {
+      "palette": "HeroRed",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "确定要返回标题画面吗？未保存的当前章节进度将会丢失。",
+      "en_US": "Return to the Title Screen? Unsaved episode progress will be lost.",
+      "ja_JP": "タイトル画面に戻りますか？未保存の進行状況は失われます。"
+    },
+    "MENU_STAGE_SELECT": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "章节选择（Stage Select）",
+      "en_US": "Stage Select",
+      "ja_JP": "ステージセレクト"
+    },
+    "MENU_STAGE_LOCKED": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "尚未解锁——请先通关前置章节。",
+      "en_US": "Locked — Clear previous episodes to unlock.",
+      "ja_JP": "未開放——前のエピソードをクリアすると遊べます。"
+    },
+    "MENU_MOVIE_GALLERY": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "影片放映厅（View Movie）",
+      "en_US": "Movie Theater Gallery",
+      "ja_JP": "ムービーシアター"
+    },
+    "MENU_MOVIE_LOCKED": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "尚未收录该剧情过场影片。",
+      "en_US": "This cutscene movie has not been unlocked yet.",
+      "ja_JP": "このムービーはまだ開放されていません。"
+    },
+    "MENU_DIFFICULTY_SELECT": {
+      "palette": "HeroRed",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "选择挑战难度",
+      "en_US": "Select Difficulty",
+      "ja_JP": "難易度を選択"
+    },
+    "MENU_DIFF_SWEET_DESC": {
+      "palette": "AlertYellow",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "《重燃》专属甜蜜模式：敌伤更温和、提示更醒目，轻松体验爽快 VFX！",
+      "en_US": "Revival exclusive Sweet Mode: gentler foes and clear cues for pure VFX fun!",
+      "ja_JP": "リバイバル限定スイート：敵の攻撃が優しく、爽快VFXを気軽に満喫！"
+    },
+    "MENU_DIFF_KIDS_DESC": {
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "儿童模式：初始生命充裕、回复丰富，适合首次入坑的新手英雄。",
+      "en_US": "Kids Mode: generous health and pickups—ideal for first-time heroes.",
+      "ja_JP": "キッズ：体力や回復が豊富で、初めて遊ぶヒーローにおすすめ。"
+    },
+    "MENU_DIFF_ADULT_DESC": {
+      "palette": "HeroRed",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "成人模式：原汁原味的红侠标准动作挑战，通关可解锁 V级与希尔维娅！",
+      "en_US": "Adults Mode: the authentic action challenge! Clear to unlock V-Rated & Sylvia.",
+      "ja_JP": "アダルト：手応え抜群の標準難易度。クリアでV-RATED＆シルヴィア開放！"
+    },
+    "MENU_DIFF_VRATED_DESC": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "V级模式：敌人攻势更迅猛且配置升级，考验你的极限 VFX 掌控力！",
+      "en_US": "V-Rated Mode: fiercer enemies and tougher waves—test your true VFX mastery!",
+      "ja_JP": "V-RATED：敵の猛攻が激化！真のVFXテクニックが試される上級モード。"
+    },
+    "MENU_DIFF_ULTRA_DESC": {
+      "palette": "HeroRed",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "终极V级模式：无骷髅攻击预警、超高伤害，专为传奇硬核玩家准备！",
+      "en_US": "Ultra V-Rated: no skull warnings and lethal damage—for legendary masters only!",
+      "ja_JP": "ULTRA V-RATED：ドクロ予兆なし＆超高火力の極限難易度！"
+    },
+    "MENU_CHAR_SELECT": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "选择可操作角色",
+      "en_US": "Select Playable Character",
+      "ja_JP": "プレイヤーキャラ選択"
+    },
+    "CHAR_JOE_NAME": {
+      "palette": "HeroRed",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "红侠乔伊（Viewtiful Joe）",
+      "en_US": "Viewtiful Joe",
+      "ja_JP": "ビューティフル・ジョー"
+    },
+    "CHAR_JOE_BIO": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "热爱特摄电影的热血青年，均衡掌握 Slow、Mach Speed 与 Zoom 三大特效！",
+      "en_US": "A passionate movie buff wielding balanced Slow, Mach Speed, and Zoom powers!",
+      "ja_JP": "特撮映画を愛する熱血青年。スロー・マッハ・ズームを自在に操る！"
+    },
+    "CHAR_SYLVIA_NAME": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "性感希尔维娅（Sexy Silvia）",
+      "en_US": "Sexy Silvia",
+      "ja_JP": "セクシー・シルヴィア"
+    },
+    "CHAR_SYLVIA_BIO": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "配备双枪绒球手枪与专属“回放（Replay）”VFX，一击可连续重演三次重创！",
+      "en_US": "Wields twin pom-pom pistols and Replay VFX—repeating every strike three times!",
+      "ja_JP": "二丁拳銃と専用VFX『リプレイ』で、一撃のダメージを3倍に増幅する！"
+    },
+    "CHAR_SYLVIA_VFX_TIP": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "希尔维娅技巧：将 Zoom 替换为 Replay，可将单次重击瞬间化作三连暴击！",
+      "en_US": "Silvia Tip: Replay replaces Zoom, repeating your heaviest strike three times!",
+      "ja_JP": "シルヴィア助言：ズームの代わりに発動するリプレイで一撃を3連ヒット化！"
+    },
+    "CHAR_ALASTOR_NAME": {
+      "palette": "HeroRed",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "雷鸣剑魔 阿拉斯托（Alastor）",
+      "en_US": "Alastor",
+      "ja_JP": "アラストル"
+    },
+    "CHAR_ALASTOR_BIO": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "挥舞雷电大剑“闪电刃”，可在空中滑翔并召唤落雷撕裂战场！",
+      "en_US": "Wields the thunder blade, glides through the air, and calls down lightning!",
+      "ja_JP": "雷の大剣を振るい、空中滑空と落雷攻撃で戦場を支配する剣魔！"
+    },
+    "CHAR_ALASTOR_VFX_TIP": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "阿拉斯托技巧：释放魔人形态召唤分身剑影，攻势如暴风骤雨般连绵不绝！",
+      "en_US": "Alastor Tip: Trigger Vortex & Devil clones to overwhelm crowds with lightning!",
+      "ja_JP": "アラストル助言：分身と落雷の連携で敵陣を一気に制圧しろ！"
+    },
+    "CHAR_CAPTAIN_BLUE_NAME": {
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "蓝队长（Captain Blue）",
+      "en_US": "Captain Blue",
+      "ja_JP": "キャプテン・ブルー"
+    },
+    "CHAR_CAPTAIN_BLUE_BIO": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "影都初代传奇英雄！可自由悬空飞行并投掷闪电球主宰全场！",
+      "en_US": "Movieland's original legend! Levitate freely and hurl crackling lightning orbs!",
+      "ja_JP": "ムービーランド初代伝説のヒーロー！空中浮遊と雷球で戦場を圧倒！"
+    },
+    "CHAR_CAPTAIN_BLUE_VFX_TIP": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "蓝队长技巧：按住跳跃即可悬浮空战，结合 Slow 精准轰击所有空中目标！",
+      "en_US": "Captain Blue Tip: Hold Jump to hover and dominate aerial targets with Slow!",
+      "ja_JP": "キャプテン・ブルー助言：ジャンプ長押しで空中浮遊し、上空から敵を制圧！"
+    },
+    "CHAR_SUPER_JOE_NAME": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "超级乔伊（Super Joe / 无限 VFX）",
+      "en_US": "Super Joe (Infinite VFX)",
+      "ja_JP": "スーパージョー（無限VFX）"
+    },
+    "CHAR_SUPER_JOE_BIO": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "通关终极V级解锁的终极形态：VFX 能量永不枯竭，尽情挥洒无限电影特效！",
+      "en_US": "Unlocked via Ultra V-Rated: Infinite VFX meter for limitless cinematic power!",
+      "ja_JP": "ULTRA V-RATED制覇の証：VFXゲージ無限で究極のアクションを体感！"
+    },
+    "CHAR_UNLOCK_CONDITION_SYLVIA": {
+      "palette": "AlertYellow",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "解锁条件：通关成人模式（Adults）",
+      "en_US": "Unlock: Clear Adults Mode",
+      "ja_JP": "開放条件：アダルトモードをクリア"
+    },
+    "CHAR_UNLOCK_CONDITION_ALASTOR": {
+      "palette": "AlertYellow",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "解锁条件：通关 V级模式（V-Rated）",
+      "en_US": "Unlock: Clear V-Rated Mode",
+      "ja_JP": "開放条件：V-RATEDモードをクリア"
+    },
+    "CHAR_UNLOCK_CONDITION_BLUE": {
+      "palette": "AlertYellow",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "解锁条件：通关终极V级模式（Ultra V-Rated）",
+      "en_US": "Unlock: Clear Ultra V-Rated Mode",
+      "ja_JP": "開放条件：ULTRA V-RATEDモードをクリア"
+    },
+    "MENU_CONFIRM_YES": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "确认",
+      "en_US": "Yes / Confirm",
+      "ja_JP": "はい／決定"
+    },
+    "MENU_CONFIRM_NO": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "取消",
+      "en_US": "No / Cancel",
+      "ja_JP": "いいえ／キャンセル"
+    },
+    "MENU_BACK_LABEL": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "返回上一级",
+      "en_US": "Back",
+      "ja_JP": "戻る"
+    },
+    "MENU_PRESS_A_CONTINUE": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "按 A 键继续",
+      "en_US": "Press A to Continue",
+      "ja_JP": "Aボタンで次へ"
+    },
+    "MENU_PRESS_START_BEGIN": {
+      "palette": "HeroRed",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "按 START 键开拍！",
+      "en_US": "Press START to Roll Camera!",
+      "ja_JP": "STARTボタンで撮影開始！"
+    },
+    "MENU_RECORD_BEST_TIME": {
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "历史最快通关纪录",
+      "en_US": "Best Clear Time Record",
+      "ja_JP": "最速クリア記録"
+    }
+  }
+}

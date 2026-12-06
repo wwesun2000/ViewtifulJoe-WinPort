@@ -1,0 +1,904 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w5_enemy_barks_jokes_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 112,
+  "entries": {
+    "W5_BARK_BIANKY_01": {
+      "zh_CN": "比安基小兵：站住！那个穿红衣服的家伙，这里禁止闲人入内！",
+      "en_US": "Bianky Grunt: Freeze! Red suit, this film set is strictly off-limits!",
+      "ja_JP": "ビアンキー兵：止まれ！そこの赤い服、ここは関係者以外立ち入り禁止だ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_BIANKY_02": {
+      "zh_CN": "比安基小兵：哥几个上啊，抓住他就能拿到 Jadow 本月的全勤奖！",
+      "en_US": "Bianky Grunt: Rush him, boys! Catch him and we earn Jadow's monthly bonus!",
+      "ja_JP": "ビアンキー兵：みんな行け！あいつを捕まえれば今月の特別手当が出るぞ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_BIANKY_03": {
+      "zh_CN": "比安基小兵：咦？他刚才是不是突然变慢了？不对，是咱们变慢了！",
+      "en_US": "Bianky Grunt: Huh? Did he just slow down? Wait, we are the ones slowing down!",
+      "ja_JP": "ビアンキー兵：あれ？あいつ遅くなったか？いや、俺たちが遅くなってるんだ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_BIANKY_04": {
+      "zh_CN": "比安基小兵：别看我个子小，吃我一记标准直拳！",
+      "en_US": "Bianky Grunt: Do not judge my height! Taste my regulation straight punch!",
+      "ja_JP": "ビアンキー兵：小柄だからってなめるな！規定通りのストレートを食らえ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_BIANKY_05": {
+      "zh_CN": "比安基小兵：糟了，我的头盔被打飞到摄影棚外面去了！",
+      "en_US": "Bianky Grunt: Uh-oh! He knocked my helmet clear out of the studio!",
+      "ja_JP": "ビアンキー兵：まずい、ヘルメットがスタジオの外まで吹っ飛んだ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_BIANKY_06": {
+      "zh_CN": "比安基小兵：报告队长，目标正在镜头前摆帅气姿势，请求火力支援！",
+      "en_US": "Bianky Grunt: Captain, target is posing for the camera! Requesting backup!",
+      "ja_JP": "ビアンキー兵：隊長、標的がカメラ前でキメ顔をしています！援護を要請！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_BIANKY_07": {
+      "zh_CN": "比安基小兵：谁把我的午饭便当撞翻了？今天绝不放过你！",
+      "en_US": "Bianky Grunt: Who knocked over my lunch box? You are not walking away today!",
+      "ja_JP": "ビアンキー兵：俺の弁当をひっくり返したのは誰だ！今日は絶対に許さん！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_BIANKY_08": {
+      "zh_CN": "比安基小兵：小心！红侠乔开启 Mach Speed 了，整排弟兄都着火啦！",
+      "en_US": "Bianky Grunt: Watch out! Viewtiful Joe hit Mach Speed and set the squad ablaze!",
+      "ja_JP": "ビアンキー兵：危ない！ジョーのマッハスピードで隊列ごと燃えているぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_BIANKY_09": {
+      "zh_CN": "比安基小兵：哎呀，我的下段扫腿竟然被他原地跳过去了！",
+      "en_US": "Bianky Grunt: Aw man, he hopped right over my low sweep!",
+      "ja_JP": "ビアンキー兵：くそっ、俺の下段蹴りをあっさり飛び越えやがった！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_BIANKY_10": {
+      "zh_CN": "比安基小兵：等等！我只是个跑龙套的，别用特写打我呀！",
+      "en_US": "Bianky Grunt: Hold on! I am just an extra! Do not hit me with Zoom In!",
+      "ja_JP": "ビアンキー兵：待ってくれ！俺はただのエキストラだ、ズームインだけはやめて！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_BIANKY_11": {
+      "zh_CN": "比安基小兵：快摆出包围阵型，别让他再攒连击倍率了！",
+      "en_US": "Bianky Grunt: Form a circle! Stop letting him stack that combo multiplier!",
+      "ja_JP": "ビアンキー兵：包囲陣形を組め！これ以上コンボ倍率を稼がせるな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_BIANKY_12": {
+      "zh_CN": "比安基小兵：这班我不上了！红侠乔太离谱了！",
+      "en_US": "Bianky Grunt: I quit this shift! Viewtiful Joe is way out of our league!",
+      "ja_JP": "ビアンキー兵：こんな現場やってられるか！ビューティフル ジョーは反則級だ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_BIANKY_13": {
+      "zh_CN": "银色比安基：普通杂兵靠边站，让我用铁盾挡住他的拳头！",
+      "en_US": "Silver Bianky: Step aside, rookies! My iron shield will stop his fists!",
+      "ja_JP": "シルバービアンキー：下っ端は下がれ！俺の鉄盾で奴の拳を受け止める！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_BIANKY_14": {
+      "zh_CN": "银色比安基：嘿嘿，普通拳脚对我没用，有本事来破我的防啊！",
+      "en_US": "Silver Bianky: Heh, regular punches bounce right off! Try breaking my guard!",
+      "ja_JP": "シルバービアンキー：へへっ、普通の拳は効かないぜ！ガードを崩してみろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_BIANKY_15": {
+      "zh_CN": "银色比安基：什么？！慢动作重击竟然把我的护盾震碎了！",
+      "en_US": "Silver Bianky: What?! A Slow heavy blow shattered my shield!",
+      "ja_JP": "シルバービアンキー：なにっ！？スローの重撃で盾が砕け散っただと！？",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_BIANKY_16": {
+      "zh_CN": "黑色比安基：别眨眼！看我这记高速回旋踢！",
+      "en_US": "Black Bianky: Do not blink! Eat this high-speed spinning kick!",
+      "ja_JP": "ブラックビアンキー：瞬きするな！俺の高速回し蹴りを食らいやがれ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_BIANKY_17": {
+      "zh_CN": "黑色比安基：居然连续闪开我三招……你这家伙有点本事！",
+      "en_US": "Black Bianky: Dodged three strikes in a row? Okay, you actually have skills!",
+      "ja_JP": "ブラックビアンキー：三連撃をすべて見切ったか……やるじゃねえか！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_BIANKY_18": {
+      "zh_CN": "飞行比安基：天空归我们管！地面上的红衣小子够得着吗？",
+      "en_US": "Wing Bianky: The skies belong to us! Can you reach up here, red suit?",
+      "ja_JP": "ウイングビアンキー：空は俺たちの縄張りだ！地上の赤い小僧に届くかな？",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_BIANKY_19": {
+      "zh_CN": "飞行比安基：惨了！他用空中连击追上来了，螺旋桨要冒烟了！",
+      "en_US": "Wing Bianky: Trouble! He chased me up with Air Joe! My rotors are smoking!",
+      "ja_JP": "ウイングビアンキー：やばい！エアジョーで追いつかれた、プロペラが煙を吹いてる！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_BIANKY_20": {
+      "zh_CN": "爆弹比安基：送你一份会倒计时的惊喜大礼，接着！",
+      "en_US": "Bomb Bianky: Catch this ticking surprise package, hero!",
+      "ja_JP": "ボムビアンキー：カウントダウン付きの特製ギフトだ、受け取りな！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_BIANKY_21": {
+      "zh_CN": "爆弹比安基：喂！你怎么把炸弹又踢回我怀里了？！",
+      "en_US": "Bomb Bianky: Hey! Why did you kick my own bomb right back at me?!",
+      "ja_JP": "ボムビアンキー：おい！自分の爆弾をこっちへ蹴り返すなんて反則だぞ！？",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_BIANKY_22": {
+      "zh_CN": "比安基小兵：救命啊，连队友都被他当成保龄球撞过来了！",
+      "en_US": "Bianky Grunt: Help! He is bowling our own squadmates right into us!",
+      "ja_JP": "ビアンキー兵：助けてくれ！仲間ごとボウリングの玉みたいに飛ばしてくるぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_BIANKY_23": {
+      "zh_CN": "比安基小兵：我的墨镜碎了……这下在镜头里彻底没形象了！",
+      "en_US": "Bianky Grunt: My shades cracked! There goes my screen presence!",
+      "ja_JP": "ビアンキー兵：サングラスが割れた……これじゃカメラ映りが台無しだ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_BIANKY_24": {
+      "zh_CN": "比安基小兵：撤退！快向 Six Majin 汇报红侠乔杀进来了！",
+      "en_US": "Bianky Grunt: Retreat! Tell the Six Majin that Viewtiful Joe broke through!",
+      "ja_JP": "ビアンキー兵：撤退だ！Six Majinへ紅の英雄が突破したと急報しろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_JOKER_01": {
+      "zh_CN": "小丑兵：嘻嘻嘻！欢迎来到死亡马戏团，先吃我一发双枪齐射！",
+      "en_US": "Joker: Hee-hee! Welcome to the deadly circus! Eat twin-pistol fire!",
+      "ja_JP": "ジョーカー：ヒヒヒ！死のサーカスへようこそ、二丁拳銃の洗礼だ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_JOKER_02": {
+      "zh_CN": "小丑兵：猜猜这颗子弹是打头还是打脚？慢半拍就中招咯！",
+      "en_US": "Joker: Guess if this shot goes high or low? Blink and you eat lead!",
+      "ja_JP": "ジョーカー：この弾は上か下か当ててみな！一瞬でも迷えば命中だぜ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_JOKER_03": {
+      "zh_CN": "小丑兵：哇啊！他竟然在慢动作里把子弹直接打飞了！",
+      "en_US": "Joker: Whoa! He just batted my bullets straight back in Slow!",
+      "ja_JP": "ジョーカー：うわっ！スローの中で弾丸をそのまま打ち返しやがった！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_JOKER_04": {
+      "zh_CN": "小丑兵：别得意，我的扑克飞刀可比子弹刁钻得多！",
+      "en_US": "Joker: Do not celebrate yet! My razor cards cut sharper than lead!",
+      "ja_JP": "ジョーカー：調子に乗るな、俺のトランプ手裏剣は弾丸より厄介だぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_JOKER_05": {
+      "zh_CN": "小丑兵：哈哈，打空了吧！杂技后空翻了解一下！",
+      "en_US": "Joker: Haha, missed me! How do you like my circus backflip?!",
+      "ja_JP": "ジョーカー：ははっ、空振りだ！サーカス仕込みのバク転を味わいな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_JOKER_06": {
+      "zh_CN": "小丑兵：哎哟！谁把香蕉皮扔在片场地板上了？",
+      "en_US": "Joker: Ouch! Who left a banana peel on the soundstage floor?!",
+      "ja_JP": "ジョーカー：いてっ！スタジオの床にバナナの皮を捨てたのは誰だ！？",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_JOKER_07": {
+      "zh_CN": "小丑兵：手榴弹抛物线完美！看你怎么同时躲开三颗！",
+      "en_US": "Joker: Perfect grenade arc! Try dodging all three at once!",
+      "ja_JP": "ジョーカー：手榴弾の放物線は完璧だ！三発同時に避けられるかな？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_JOKER_08": {
+      "zh_CN": "小丑兵：不妙！他用特写红热踢把我的手榴弹全引爆了！",
+      "en_US": "Joker: Uh-oh! His Zoom In kick detonated my grenades midair!",
+      "ja_JP": "ジョーカー：まずい！ズームインの蹴りで手榴弾が全部空中で爆発した！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_JOKER_09": {
+      "zh_CN": "小丑兵：嘿嘿，看我这顶高礼帽里藏着什么——是连发机枪！",
+      "en_US": "Joker: Hee-hee, guess what is inside my top hat? A rapid-fire blaster!",
+      "ja_JP": "ジョーカー：ヒヒッ、シルクハットの中身はなんだ？連射マシンガンだぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_JOKER_10": {
+      "zh_CN": "小丑兵：等一下，我还没换弹夹呢，讲点武德行不行！",
+      "en_US": "Joker: Hold on, I am still reloading! Where is your hero sportsmanship?!",
+      "ja_JP": "ジョーカー：ちょっと待て、今リロード中だ！ヒーローなら正々堂々と待てよ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_JOKER_11": {
+      "zh_CN": "小丑兵：嘻嘻，就算被打晕，我的笑脸妆容也绝不花掉！",
+      "en_US": "Joker: Hee, even when dizzy, my clown makeup stays spotless!",
+      "ja_JP": "ジョーカー：ヒヒッ、目を回してもピエロのメイクだけは崩さないぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_JOKER_12": {
+      "zh_CN": "小丑兵：快闪开，红侠乔的回旋镖正朝咱们飞过来呢！",
+      "en_US": "Joker: Duck! Viewtiful Joe's Voomerang is curving straight at us!",
+      "ja_JP": "ジョーカー：伏せろ！ジョーのブーメランがこっちへ曲がってくるぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_JOKER_13": {
+      "zh_CN": "小丑兵：天哪，这家伙的连击数都飙到天上去了！",
+      "en_US": "Joker: Good grief, his combo counter is shooting through the roof!",
+      "ja_JP": "ジョーカー：なんてこった、あいつのコンボ数が天井を突き抜けてるぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_JOKER_14": {
+      "zh_CN": "小丑兵：双倍火药，双倍欢乐，今晚票房归我们 Jadow！",
+      "en_US": "Joker: Double powder, double laughs! Tonight's box office belongs to Jadow!",
+      "ja_JP": "ジョーカー：火薬も笑いも二倍だ！今夜の興行収入はジャドーの独り占めだぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_JOKER_15": {
+      "zh_CN": "小丑兵：救命，我的彩带枪卡壳了，只喷出一朵假花！",
+      "en_US": "Joker: Help, my blaster jammed and only popped out a fake flower!",
+      "ja_JP": "ジョーカー：助けてくれ、銃が詰まって造花しか出てこない！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_JOKER_16": {
+      "zh_CN": "小丑兵：别小看丑角，逼急了我也敢和主角抢镜头！",
+      "en_US": "Joker: Never underestimate a clown! Push me and I steal the spotlight!",
+      "ja_JP": "ジョーカー：道化を甘く見るなよ！本気を出せば主役からカメラを奪うぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_JOKER_17": {
+      "zh_CN": "小丑兵：哇，这一拳把我打得看见满天都是金星星！",
+      "en_US": "Joker: Whoa, that punch left me seeing golden stars everywhere!",
+      "ja_JP": "ジョーカー：うわぁ、その一撃で視界いっぱいに金色の星が舞ってるぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_JOKER_18": {
+      "zh_CN": "小丑兵：兄弟们掩护我，我去后面找个更大的炮仗！",
+      "en_US": "Joker: Cover me, boys! I am fetching a bigger firecracker from backstage!",
+      "ja_JP": "ジョーカー：みんな援護してくれ、舞台裏からもっとデカい花火を持ってくる！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_JOKER_19": {
+      "zh_CN": "小丑兵：什么？连希尔维娅的枪法都比我准？！",
+      "en_US": "Joker: What?! Even Silvia outshoots me?!",
+      "ja_JP": "ジョーカー：なんだって！？シルヴィアの方が俺より射撃が上手いだと！？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_JOKER_20": {
+      "zh_CN": "小丑兵：谢幕啦……记得给我的特技表演打个好评啊！",
+      "en_US": "Joker: Curtain call... Leave a good review for my stunt work!",
+      "ja_JP": "ジョーカー：閉幕だ……俺のスタント演技に高評価を頼むぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_CROM_01": {
+      "zh_CN": "克罗马蒂重兵：全员让开！重装甲部队克罗马蒂进场清屏！",
+      "en_US": "Cromarty: Clear the lane! Heavy armor unit Cromarty sweeping the set!",
+      "ja_JP": "クロマティ：全員どけ！重装甲部隊クロマティが掃除してやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_CROM_02": {
+      "zh_CN": "克罗马蒂重兵：哈哈哈哈！你的拳头打在我的铁甲上就像挠痒痒！",
+      "en_US": "Cromarty: Hahaha! Your fists feel like tickles on my steel plating!",
+      "ja_JP": "クロマティ：はははは！その拳、俺の鋼鉄装甲にはくすぐり程度だぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_CROM_03": {
+      "zh_CN": "克罗马蒂重兵：尝尝这记重锤冲锋，连摄影机支架都给你撞碎！",
+      "en_US": "Cromarty: Taste this heavy charge! I will smash even the camera rig!",
+      "ja_JP": "クロマティ：この重戦車タックルを食らえ！カメラ機材ごと粉砕してやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_CROM_04": {
+      "zh_CN": "克罗马蒂重兵：别乱跑，红衣小鬼！站着挨我一记铁肩撞击！",
+      "en_US": "Cromarty: Quit zipping around, red kid! Take my shoulder tackle head-on!",
+      "ja_JP": "クロマティ：ちょろちょろ動くな赤い小僧！俺のショルダータックルを受けろ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_CROM_05": {
+      "zh_CN": "克罗马蒂重兵：不可能！我的重甲怎么在炽热百烈拳下发红融化了？！",
+      "en_US": "Cromarty: No way! My heavy plate is glowing red under Red Hot One Hundred?!",
+      "ja_JP": "クロマティ：馬鹿な！レッドホットワンハンドレッドで重装甲が真っ赤に！？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_CROM_06": {
+      "zh_CN": "克罗马蒂重兵：盾牌举高！绝不让红侠乔绕到咱们背后！",
+      "en_US": "Cromarty: Shields high! Never let Viewtiful Joe flank behind us!",
+      "ja_JP": "クロマティ：盾を構えろ！ビューティフル ジョーに背後を取らせるな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_CROM_07": {
+      "zh_CN": "克罗马蒂重兵：震地重踏！看你还能在地板上站稳吗！",
+      "en_US": "Cromarty: Quake stomp! Let us see you keep your footing now!",
+      "ja_JP": "クロマティ：大地を揺らす踏みつけだ！立っていられるかな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_CROM_08": {
+      "zh_CN": "克罗马蒂重兵：可恶，刚才那下明明打中了，怎么只是残影？！",
+      "en_US": "Cromarty: Curse it! That hit square, how was it only an afterimage?!",
+      "ja_JP": "クロマティ：くそっ、今の直撃したはずなのに残像だっただと！？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_CROM_09": {
+      "zh_CN": "克罗马蒂重兵：我的战斧涂了特种防火漆，极速火焰也烧不坏！",
+      "en_US": "Cromarty: My battle axe has heatproof paint! Even Mach Speed flames cannot melt it!",
+      "ja_JP": "クロマティ：俺の戦斧は耐熱仕様だ！マッハスピードの炎でも溶けねえぞ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_CROM_10": {
+      "zh_CN": "克罗马蒂重兵：呜哇！下盘失衡了，快扶住我这三百斤的盔甲！",
+      "en_US": "Cromarty: Whoa! Lost my balance! Somebody catch this heavy armor!",
+      "ja_JP": "クロマティ：うわっ！足元が滑った、この重い鎧を支えてくれ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_CROM_11": {
+      "zh_CN": "克罗马蒂重兵：重火力掩护已就位，把整个走廊封死！",
+      "en_US": "Cromarty: Heavy cover in position! Lock down the entire corridor!",
+      "ja_JP": "クロマティ：重火力支援配置完了！廊下を完全に封鎖する！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_CROM_12": {
+      "zh_CN": "克罗马蒂重兵：那颗粉红冲击炸弹怎么黏在我头盔顶上了？！",
+      "en_US": "Cromarty: How did a Shocking Pink bomb stick right onto my helmet?!",
+      "ja_JP": "クロマティ：なんでショッキングピンク爆弾が俺の兜に張り付いてるんだ！？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_CROM_13": {
+      "zh_CN": "克罗马蒂重兵：别以为破了一次防就能赢，我还有备用护胸！",
+      "en_US": "Cromarty: One guard break will not beat me! I wear a spare chestplate!",
+      "ja_JP": "クロマティ：ガードを一度崩したくらいで勝つなよ、予備の胸当てがあるんだ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_CROM_14": {
+      "zh_CN": "克罗马蒂重兵：这股特写冲击波……连我的重盾都被弹开了！",
+      "en_US": "Cromarty: That Zoom In shockwave blew my heavy shield wide open!",
+      "ja_JP": "クロマティ：このズームインの衝撃波……俺の重盾が弾き飛ばされただと！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_CROM_15": {
+      "zh_CN": "克罗马蒂重兵：全体重兵注意，优先保护后排的狙击与炮台！",
+      "en_US": "Cromarty: All heavies, shield the rear snipers and turrets!",
+      "ja_JP": "クロマティ：重装隊員は後衛の狙撃手と砲台を最優先で守れ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_CROM_16": {
+      "zh_CN": "克罗马蒂重兵：痛痛痛！脚趾被滑铲踢到了，护甲没包住那儿啊！",
+      "en_US": "Cromarty: Ow-ow-ow! That Sliding kick hit my toes where the armor ends!",
+      "ja_JP": "クロマティ：痛たたた！スライディングが鎧のないつま先に直撃したぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_CROM_17": {
+      "zh_CN": "克罗马蒂重兵：就算倒下，我也要压扁一块摄影棚地砖！",
+      "en_US": "Cromarty: Even if I drop, I am cracking a studio floor tile on the way down!",
+      "ja_JP": "クロマティ：倒れるならスタジオの床タイルを一枚割ってからにしてやる！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_CROM_18": {
+      "zh_CN": "克罗马蒂重兵：这小子明明比我矮一头，力气怎么像推土机一样！",
+      "en_US": "Cromarty: This kid is half my size, why does he hit like a bulldozer?!",
+      "ja_JP": "クロマティ：俺よりずっと小柄なのに、なんでブルドーザー並みの怪力なんだ！？",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_CROM_19": {
+      "zh_CN": "克罗马蒂重兵：装甲完整度归零……看来今天得去维修车间报到了。",
+      "en_US": "Cromarty: Armor integrity at zero... Guess I am heading to the repair bay.",
+      "ja_JP": "クロマティ：装甲耐久値がゼロ……今日は整備ドック行き確定だな。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_CROM_20": {
+      "zh_CN": "克罗马蒂重兵：轰隆——记得给我报销这套定制钛合金铠甲！",
+      "en_US": "Cromarty: Crash! Somebody better reimburse this custom titanium armor!",
+      "ja_JP": "クロマティ：どしゃーん――特注チタン鎧の修理費、ちゃんと経費で落としてくれよ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_GELH_01": {
+      "zh_CN": "盖尔哈特机兵：目标红侠乔已锁定，开始计算最优截击弹道。",
+      "en_US": "Gelhart Unit: Target Viewtiful Joe locked. Computing optimal intercept vector.",
+      "ja_JP": "ゲルハルト機兵：標的ジョーを捕捉。最適迎撃弾道を計算開始。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_GELH_02": {
+      "zh_CN": "盖尔哈特机兵：警告，检测到未知时间减速场，处理器时钟出现偏差。",
+      "en_US": "Gelhart Unit: Warning! Unknown time-dilation field detected. Clock drift rising.",
+      "ja_JP": "ゲルハルト機兵：警告、未知の時間減速場を検知。クロックに誤差発生。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_GELH_03": {
+      "zh_CN": "盖尔哈特机兵：装甲电弧已充能，近身格斗将被高压电流反伤。",
+      "en_US": "Gelhart Unit: Arc armor charged. Melee contact will trigger high-voltage shock.",
+      "ja_JP": "ゲルハルト機兵：電撃装甲チャージ完了。近接接触時は高圧電流で反撃する。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_GELH_04": {
+      "zh_CN": "盖尔哈特机兵：错误，目标以 Mach Speed 绕过电弧判定，重新校准。",
+      "en_US": "Gelhart Unit: Error! Target bypassed arc field via Mach Speed. Recalibrating.",
+      "ja_JP": "ゲルハルト機兵：エラー、標的がマッハスピードで電撃網を突破。再較正中。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_GELH_05": {
+      "zh_CN": "盖尔哈特机兵：正在展开双联激光刃，封锁空中滞留区域。",
+      "en_US": "Gelhart Unit: Deploying twin laser blades. Airspace denial engaged.",
+      "ja_JP": "ゲルハルト機兵：ツインレーザーブレード展開。空中滞留エリアを封鎖する。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_GELH_06": {
+      "zh_CN": "盖尔哈特机兵：检测到回旋镖高频切割，外层伺服马达受损。",
+      "en_US": "Gelhart Unit: High-frequency Voomerang impact detected. Outer servos damaged.",
+      "ja_JP": "ゲルハルト機兵：ブーメランの高速斬撃を検知。外装サーボモーターに損傷。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_GELH_07": {
+      "zh_CN": "盖尔哈特机兵：进入超频突击姿态，准备执行三段连续斩击。",
+      "en_US": "Gelhart Unit: Overclocked assault mode active. Initiating triple slash combo.",
+      "ja_JP": "ゲルハルト機兵：オーバークロック突撃態勢。三連斬撃シーケンスを実行。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_GELH_08": {
+      "zh_CN": "盖尔哈特机兵：防空导弹舱已开启，请勿在镜头边缘停留。",
+      "en_US": "Gelhart Unit: Anti-air missile pods open. Do not linger at screen edges.",
+      "ja_JP": "ゲルハルト機兵：対空ミサイルポッド開放。画面端での滞留は危険だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_GELH_09": {
+      "zh_CN": "盖尔哈特机兵：核心温度异常升高，紧急冷却阀门无法闭合！",
+      "en_US": "Gelhart Unit: Core temperature critical! Emergency cooling vents jammed!",
+      "ja_JP": "ゲルハルト機兵：コア温度が異常上昇！緊急冷却バルブが閉鎖不能！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_GELH_10": {
+      "zh_CN": "盖尔哈特机兵：分析结论——对手的英雄气势超出了硬件运算上限。",
+      "en_US": "Gelhart Unit: Analysis complete. Opponent's hero spirit exceeds hardware limits.",
+      "ja_JP": "ゲルハルト機兵：解析完了――敵のヒーロー魂はハードウェア演算限界を超過。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_GELH_11": {
+      "zh_CN": "盖尔哈特机兵：侦测到希尔维娅的 Replay 波动，弹道预测失效！",
+      "en_US": "Gelhart Unit: Silvia's Replay wave detected. Trajectory prediction failed!",
+      "ja_JP": "ゲルハルト機兵：シルヴィアのリプレイ波動を検知。弾道予測が無効化！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_GELH_12": {
+      "zh_CN": "盖尔哈特机兵：侦测到魔剑阿拉斯托尔的高压雷暴，护盾过载！",
+      "en_US": "Gelhart Unit: Alastor's lightning storm detected. Shield capacitors overloaded!",
+      "ja_JP": "ゲルハルト機兵：アラストルの高圧雷撃を検知。シールド容量が過負荷！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_GELH_13": {
+      "zh_CN": "盖尔哈特机兵：正在尝试受身稳住机身，但重力补偿已离线。",
+      "en_US": "Gelhart Unit: Attempting Ukemi stabilization, yet gravity compensators are offline.",
+      "ja_JP": "ゲルハルト機兵：ウケミによる姿勢制御を試行。だが重力制御がオフライン。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_GELH_14": {
+      "zh_CN": "盖尔哈特机兵：战术撤离协议被拒绝，继续执行最终拦截命令。",
+      "en_US": "Gelhart Unit: Tactical retreat denied. Continuing final intercept directive.",
+      "ja_JP": "ゲルハルト機兵：戦術撤退プロトコル却下。最終迎撃命令を続行する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_GELH_15": {
+      "zh_CN": "盖尔哈特机兵：视觉传感器故障，画面里全是红色的拳影！",
+      "en_US": "Gelhart Unit: Optical sensors failing! Display flooded with crimson fists!",
+      "ja_JP": "ゲルハルト機兵：視覚センサー異常！視界が紅い拳の残像で埋め尽くされた！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_GELH_16": {
+      "zh_CN": "盖尔哈特机兵：系统关机……下个镜头再见，红侠乔。",
+      "en_US": "Gelhart Unit: Shutting down... See you in the next reel, Viewtiful Joe.",
+      "ja_JP": "ゲルハルト機兵：システム停止……次のフィルムでまた会おう、ジョー。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DODGE_01": {
+      "zh_CN": "红侠乔：差得远呢！上段攻击只需低头就能优雅闪过！",
+      "en_US": "Viewtiful Joe: Not even close! Duck right under those high swings!",
+      "ja_JP": "ビューティフル ジョー：まだまだだな！上段攻撃はしゃがんで華麗にかわすぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DODGE_02": {
+      "zh_CN": "红侠乔：下段横扫？轻轻松松一跳就让你们扑个空！",
+      "en_US": "Viewtiful Joe: A low sweep? One easy hop leaves you swinging at air!",
+      "ja_JP": "ビューティフル ジョー：下段払いだと？軽く跳べば空振り確定だぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DODGE_03": {
+      "zh_CN": "完美闪避：敌人露出巨大破绽，立刻反击打出晕眩！",
+      "en_US": "Perfect Dodge: Enemy wide open! Counter now to trigger a dizzy stun!",
+      "ja_JP": "完璧回避：敵に大きな隙が発生！今すぐ反撃してピヨりを奪おう！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BARK_DODGE_04": {
+      "zh_CN": "红侠乔：太慢了太慢了！你们的出招早被我看穿啦！",
+      "en_US": "Viewtiful Joe: Way too slow! I read your windup a mile away!",
+      "ja_JP": "ビューティフル ジョー：遅い遅い！そんな大振り、とっくに見切ってるぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DODGE_05": {
+      "zh_CN": "敌人惊呼：什么？！我这必中的一击怎么擦着他的围巾飞过去了！",
+      "en_US": "Enemy Gasp: What?! My surefire strike only grazed his red scarf!",
+      "ja_JP": "敵の驚愕：なにっ！？必中の一撃が赤いマフラーをかすめただけだと！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DODGE_06": {
+      "zh_CN": "敌人惊呼：慢动作一开，我连收拳都来不及就被反打了！",
+      "en_US": "Enemy Gasp: Once Slow kicks in, I cannot pull my punch back in time!",
+      "ja_JP": "敵の驚愕：スローを発動されたら拳を引く前にカウンターされるぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DODGE_07": {
+      "zh_CN": "红侠乔：闪避接特写上勾拳——这才是主角的招牌反击！",
+      "en_US": "Viewtiful Joe: Dodge into a Zoom In uppercut! That is a star's signature counter!",
+      "ja_JP": "ビューティフル ジョー：回避からズームインアッパー！これぞ主役の看板カウンター！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DODGE_08": {
+      "zh_CN": "连环闪避：连续闪避三次成功，额外 V 点数奖励激活！",
+      "en_US": "Chain Dodge: Three consecutive dodges! Bonus V-Points multiplier active!",
+      "ja_JP": "連続回避：三連続回避成功！ボーナスVポイント倍率が発動！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BARK_DODGE_09": {
+      "zh_CN": "敌人惊呼：别光顾着躲啊，有种站着不动吃我一拳！",
+      "en_US": "Enemy Gasp: Quit dodging and hold still for one punch, will you?!",
+      "ja_JP": "敵の驚愕：避けてばかりいないで、たまには棒立ちで一発食らえよ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DODGE_10": {
+      "zh_CN": "红侠乔：站着挨打可拿不到 Rainbow-V，抱歉啦！",
+      "en_US": "Viewtiful Joe: Standing still will not earn a Rainbow-V, sorry pal!",
+      "ja_JP": "ビューティフル ジョー：棒立ちじゃレインボーVは取れないんでね、悪ィな！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DODGE_11": {
+      "zh_CN": "反击提示：空中弹反子弹可瞬间清空附近杂兵并延长连击时间。",
+      "en_US": "Counter Tip: Deflecting bullets midair clears nearby grunts and extends combos.",
+      "ja_JP": "反撃ヒント：空中で弾を弾き返すと周囲の敵を一掃しコンボ時間も延長できる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DODGE_12": {
+      "zh_CN": "敌人惊呼：可恶，他甚至没看我就偏头躲开了我的偷袭！",
+      "en_US": "Enemy Gasp: No way! He tilted his head and dodged my ambush without looking!",
+      "ja_JP": "敵の驚愕：嘘だろ！こっちを見もせずに首を傾けて不意打ちを避けたぞ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DODGE_13": {
+      "zh_CN": "红侠乔：背后偷袭？我的英雄直觉早就响警报了！",
+      "en_US": "Viewtiful Joe: A sneak attack? My hero instincts sounded the alarm already!",
+      "ja_JP": "ビューティフル ジョー：背後からの不意打ちか？ヒーローの勘はとっくに鳴ってるぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DODGE_14": {
+      "zh_CN": "希尔维娅：漂亮！刚才那个闪避镜头简直可以当电影海报！",
+      "en_US": "Silvia: Gorgeous! That dodge frame belongs right on a movie poster!",
+      "ja_JP": "シルヴィア：見事よ！今の回避カット、そのまま映画ポスターにできるわ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DODGE_15": {
+      "zh_CN": "魔剑阿拉斯托尔：哼，连这种程度的攻击都躲不开，怎么配称劲敌？",
+      "en_US": "Alastor: Hmph, if you cannot evade a blow that crude, you are no rival of mine.",
+      "ja_JP": "アラストル：フン、この程度の攻撃も避けられぬようでは好敵手とは呼べぬな。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DODGE_16": {
+      "zh_CN": "极速闪避：利用 Mach Speed 穿身绕背，立刻触发背击暴击！",
+      "en_US": "Speed Evade: Slip behind foes with Mach Speed to trigger a back-attack crit!",
+      "ja_JP": "高速回避：マッハスピードで背後に回り込み、バックアタックを決めろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BARK_DIZZY_01": {
+      "zh_CN": "晕眩哀嚎：咕噜噜……摄影棚怎么开始绕着我转圈圈了？",
+      "en_US": "Dizzy Groan: Whoa... Why is the entire soundstage spinning around me?",
+      "ja_JP": "ピヨり悲鳴：ぐるぐる……スタジオ全体が俺の周りを回ってるぞ？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DIZZY_02": {
+      "zh_CN": "晕眩哀嚎：小鸟在头上飞……等等，那是红侠乔的拳头！",
+      "en_US": "Dizzy Groan: Little birds circling my head... Wait, that is Joe's fist!",
+      "ja_JP": "ピヨり悲鳴：頭の上を小鳥が飛んでる……いや、ジョーの拳だ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DIZZY_03": {
+      "zh_CN": "晕眩哀嚎：我看见三个红侠乔……不对，全都是真的！",
+      "en_US": "Dizzy Groan: I am seeing three Viewtiful Joes... Wait, they are all real!",
+      "ja_JP": "ピヨり悲鳴：ビューティフル ジョーが三人に見える……いや、全員本物か！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DIZZY_04": {
+      "zh_CN": "连击提示：击飞晕眩中的敌人撞向同伴，可触发多倍 V 点数连锁！",
+      "en_US": "Combo Tip: Launch a dizzy enemy into allies to spark a multi-hit V-Points chain!",
+      "ja_JP": "コンボヒント：ピヨり中の敵を仲間へ吹き飛ばすとVポイント大連鎖が発生！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BARK_DIZZY_05": {
+      "zh_CN": "晕眩哀嚎：呜啊，别把我当成乒乓球在墙上弹来弹去！",
+      "en_US": "Dizzy Groan: Urgh, quit bouncing me off the walls like a ping-pong ball!",
+      "ja_JP": "ピヨり悲鳴：うわっ、俺をピンポン玉みたいに壁へ跳ね返すな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DIZZY_06": {
+      "zh_CN": "晕眩哀嚎：我的脑袋嗡嗡响，今天导演能让我提前收工吗？",
+      "en_US": "Dizzy Groan: My head is ringing! Can the director let me wrap early today?",
+      "ja_JP": "ピヨり悲鳴：頭がガンガンする！監督、今日は早上がりさせてくれませんか？",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DIZZY_07": {
+      "zh_CN": "晕眩哀嚎：妈妈呀，红侠乔的慢动作重拳简直像火车撞过来！",
+      "en_US": "Dizzy Groan: Mama! Viewtiful Joe's Slow punch hits like a freight train!",
+      "ja_JP": "ピヨり悲鳴：母ちゃん、ジョーのスローパンチは貨物列車並みの衝撃だ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DIZZY_08": {
+      "zh_CN": "晕眩哀嚎：别晃我了，我连东南西北都分不清啦！",
+      "en_US": "Dizzy Groan: Stop shaking me! I cannot tell north from south anymore!",
+      "ja_JP": "ピヨり悲鳴：揺らさないでくれ、もう東西南北も分からないんだ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DIZZY_09": {
+      "zh_CN": "晕眩连锁：一击穿透两名晕眩目标，华丽度飙升！",
+      "en_US": "Dizzy Chain: One strike pierced two stunned foes! Style rating soaring!",
+      "ja_JP": "ピヨり連鎖：二体のピヨり敵を一撃で貫通！華麗度が一気に上昇！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BARK_DIZZY_10": {
+      "zh_CN": "晕眩连锁：全屏连锁弹射达成！这就是 VIEWTIFUL! 级演出！",
+      "en_US": "Dizzy Chain: Full-screen ricochet chain! That is a VIEWTIFUL! showcase!",
+      "ja_JP": "ピヨり連鎖：画面全体へ跳弾連鎖達成！これぞVIEWTIFUL!級の演出！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BARK_DIZZY_11": {
+      "zh_CN": "晕眩哀嚎：等等，我的牙好像飞进胶片放映机里了！",
+      "en_US": "Dizzy Groan: Hang on, I think my tooth just flew into the projector!",
+      "ja_JP": "ピヨり悲鳴：待て、俺の歯が映写機の中へ飛んでいった気がする！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DIZZY_12": {
+      "zh_CN": "晕眩哀嚎：头好晕……谁能借我一杯冰水醒醒神？",
+      "en_US": "Dizzy Groan: So dizzy... Somebody pass me a glass of ice water!",
+      "ja_JP": "ピヨり悲鳴：目が回る……誰か冷たい水をくれないか？",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DIZZY_13": {
+      "zh_CN": "清醒喊话：终于缓过神来了！刚才那一笔账现在连本带利讨回来！",
+      "en_US": "Recovery Shout: Head is clear at last! Time to pay you back with interest!",
+      "ja_JP": "復帰叫び：ようやく正気に戻ったぞ！さっきの借りを利子付きで返してやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DIZZY_14": {
+      "zh_CN": "清醒喊话：可恶，居然让我出了这么大丑，全体加强戒备！",
+      "en_US": "Recovery Shout: Curse you for embarrassing me! Squad, tighten your guard!",
+      "ja_JP": "復帰叫び：よくも恥をかかせたな！全員、警戒レベルを引き上げろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DIZZY_15": {
+      "zh_CN": "红侠乔：晕眩时间还没结束呢，再吃我一记空中旋风踢！",
+      "en_US": "Viewtiful Joe: Your dizzy time is not over yet! Eat an aerial cyclone kick!",
+      "ja_JP": "ビューティフル ジョー：ピヨりタイムはまだ終わってねえぜ！空中旋風脚を食らえ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BARK_DIZZY_16": {
+      "zh_CN": "教学提示：对晕眩目标同时开启慢动作与特写，伤害与评分将大幅提升。",
+      "en_US": "Tutorial Tip: Combine Slow and Zoom In on dizzy foes for massive damage and score.",
+      "ja_JP": "チュートリアル：ピヨり中の敵へスローとズームインを併用すると威力とスコアが激増。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

@@ -1,0 +1,903 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_patch_w6_04_ep3_submarine",
+  "game_id": "GVFJ08",
+  "entries": {
+    "W6_EP3A_HULL_001": {
+      "zh_CN": "深海潜艇警报拉响！第三隔水舱出现高压渗水，红色警灯疯狂旋转！",
+      "en_US": "Submarine hull alarm blaring! High-pressure leak in Bulkhead Three as red strobes spin!",
+      "ja_JP": "潜水艦の船体警報が鳴り響く！第三防水区画で高圧浸水発生、赤色灯が激しく回転！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP3A_HULL_002": {
+      "zh_CN": "红侠乔：深海两百万里的水压可真够呛，连窗外的水母都在冲我眨眼！",
+      "en_US": "Joe: Pressure at two million leagues is no joke! Even jellyfish outside are blinking at me!",
+      "ja_JP": "ジョー：海底二百万マイルの水圧は半端ないな！窓の外のクラゲまで瞬きしてるぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_HULL_003": {
+      "zh_CN": "希尔维娅：快看压力表！如果在水密门关闭前不冲过去，整条走廊都会被淹没！",
+      "en_US": "Silvia: Check the pressure gauge! Dash through before the watertight door seals the corridor!",
+      "ja_JP": "シルヴィア：圧力計を見て！水密扉が閉まる前に抜けないと通路ごと水没するわ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_HULL_004": {
+      "zh_CN": "舱壁语音播报：深度三千二百米，外甲板水密阀紧急锁定程序启动。",
+      "en_US": "Bulkhead PA: Depth three thousand two hundred meters. Emergency deck valve lock engaged.",
+      "ja_JP": "隔壁音声案内：深度三千二百メートル。外甲板水密弁の緊急ロックを開始します。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP3A_HULL_005": {
+      "zh_CN": "蓝队长：水下阻力会减慢跳跃速度，但开启极速冲刺仍能劈开水流前进！",
+      "en_US": "Captain Blue: Water drag slows jumps, yet Mach Speed still slices straight through the current!",
+      "ja_JP": "キャプテン・ブルー：水の抵抗で跳躍は鈍るが、マッハスピードなら水流を切り裂いて進める！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_HULL_006": {
+      "zh_CN": "船体警报：右舷观察窗出现蛛网裂纹，请避开高压水柱冲击！",
+      "en_US": "Hull Alert: Spiderweb cracks on starboard porthole. Evade the high-pressure water jet!",
+      "ja_JP": "船体警報：右舷の覗き窓に亀裂発生！高圧水流の直撃を回避せよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP3A_HULL_007": {
+      "zh_CN": "红侠乔：这高压水柱冲得比消防水龙还猛，开启慢动作把它当跳台踩过去！",
+      "en_US": "Joe: Stronger than a fire hose! Trigger Slow and use that water jet as a stepping stone!",
+      "ja_JP": "ジョー：消防ホースより強烈な水流だぜ！スローを使って足場代わりに渡ってやる！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_HULL_008": {
+      "zh_CN": "潜艇轮机兵甲：入侵者闯进压载舱了！快放水把他冲回垃圾通道！",
+      "en_US": "Sub Crewman A: Intruder in the ballast bay! Flood the chamber and flush him out!",
+      "ja_JP": "機関兵A：バラスト区画に侵入者だ！注水してゴミ排出管へ押し流せ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_HULL_009": {
+      "zh_CN": "轮机室排水阀提示：用特写重拳转动红色手轮，可迅速排空积水降低水位。",
+      "en_US": "Drain Valve Tip: Spin the red handwheel with Zoom In strikes to drain the flooded deck.",
+      "ja_JP": "排水弁ヒント：赤いハンドルをズームイン強打で回せば、浸水を一気に排水できるぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP3A_HULL_010": {
+      "zh_CN": "积水轰隆退去，露出潜艇底层被淹没的通电轨道与补给宝箱。",
+      "en_US": "Floodwater roars down the drains, exposing submerged rails and a supply crate below.",
+      "ja_JP": "浸水が轟音とともに引き、沈んでいた通電レールと補給箱が姿を現した。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_HULL_011": {
+      "zh_CN": "希尔维娅：船体警报暂时解除，但声呐显示船尾还有更庞大的生物正在靠近！",
+      "en_US": "Silvia: Hull alarms paused, yet sonar shows an enormous creature closing from the stern!",
+      "ja_JP": "シルヴィア：船体警報は止まったけど、ソナーに艦尾から巨大な生物の影が迫っているわ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_HULL_012": {
+      "zh_CN": "应急氧气提示：水下行动时请留意气泡喷口，靠近即可瞬间补满呼吸槽。",
+      "en_US": "Oxygen Tip: Watch for rising bubble vents underwater to refill your breath gauge instantly.",
+      "ja_JP": "酸素ヒント：水中行動時は気泡噴出口を探そう。近づけば呼吸ゲージが即座に回復する。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP3A_HULL_013": {
+      "zh_CN": "红侠乔：深海潜水还能顺便吃口气泡补充能量，这潜艇服务真周到！",
+      "en_US": "Joe: Gulping fresh bubbles mid-brawl! This submarine's room service is top notch!",
+      "ja_JP": "ジョー：戦いの合間に泡で一息つけるとは、この潜水艦はサービス満点だな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_HULL_014": {
+      "zh_CN": "隔舱警报灯转绿，通往鱼雷发射舱的厚重圆盘舱门发出泄压白雾。",
+      "en_US": "Bulkhead lamps turn green as the heavy circular hatch to the torpedo bay vents steam.",
+      "ja_JP": "隔壁ランプが緑に変わり、魚雷発射室への重厚な円形ハッチが蒸気を噴き出した。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_HULL_015": {
+      "zh_CN": "蓝队长：鱼雷舱里堆满了高爆弹头，战斗时切记利用慢动作控制爆炸时机。",
+      "en_US": "Captain Blue: High-explosive warheads pack the torpedo bay. Time blasts carefully with Slow.",
+      "ja_JP": "キャプテン・ブルー：魚雷室は高性能弾頭だらけだ。スローで起爆タイミングを見極めろ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_HULL_016": {
+      "zh_CN": "红侠乔：鱼雷配慢动作？听起来就像一场水下烟花大片！走着！",
+      "en_US": "Joe: Torpedoes plus Slow? Sounds like an underwater fireworks blockbuster! Let us roll!",
+      "ja_JP": "ジョー：魚雷とスローの組み合わせか？海中花火の超大作になりそうだな！行くぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_TORP_001": {
+      "zh_CN": "鱼雷发射舱全貌展开：一排排锃亮钢制鱼雷正沿着吊轨缓缓装填！",
+      "en_US": "The torpedo bay unfolds as gleaming steel torpedoes glide along overhead loading rails!",
+      "ja_JP": "魚雷発射室が広がる！磨き上げられた鋼鉄魚雷が天井レールを滑って装填されている！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_TORP_002": {
+      "zh_CN": "发射管提示：击打鱼雷尾翼可改变推进方向，用来轰开前方封锁的装甲闸门！",
+      "en_US": "Tube Tip: Strike torpedo fins to redirect launch trajectories and blast the armored bulkhead!",
+      "ja_JP": "発射管ヒント：魚雷の尾翼を叩いて軌道を変え、前方の装甲隔壁を吹き飛ばせ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP3A_TORP_003": {
+      "zh_CN": "红侠乔：把敌人的鱼雷当保龄球打，一发全中砸开铁门！",
+      "en_US": "Joe: Bowling with enemy torpedoes! Strike right through that steel bulkhead!",
+      "ja_JP": "ジョー：敵の魚雷でボウリングだ！ストライク一発で鉄扉をぶち抜いてやる！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_TORP_004": {
+      "zh_CN": "深水雷区警报：前方水闸漂浮着感应水雷，触碰即会引发连锁引爆！",
+      "en_US": "Minefield Alert: Proximity sea mines drift ahead. Contact triggers a chain blast!",
+      "ja_JP": "機雷原警報：前方の水門に感応機雷が浮遊中！接触すれば連鎖爆発を起こすぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP3A_TORP_005": {
+      "zh_CN": "希尔维娅：用回旋镖远程引爆最外侧水雷，就能一次性清出安全航道！",
+      "en_US": "Silvia: Detonate the outer mine with a Voomerang to clear a safe lane in one shot!",
+      "ja_JP": "シルヴィア：一番外側の機雷をブーメランで起爆すれば、一気に安全な航路が開けるわ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_TORP_006": {
+      "zh_CN": "装填机械臂卡壳，需用极速连击启动控制台上的三盏蓝色指示灯。",
+      "en_US": "Loading crane jammed. Use Mach Speed combos to light all three blue console lamps.",
+      "ja_JP": "装填アームが停止中。マッハスピード連打で制御盤の青いランプを三つ点灯させろ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP3A_TORP_007": {
+      "zh_CN": "三号发射管点火！鱼雷拖着白色气泡尾迹呼啸而出，精准击碎合金挡板！",
+      "en_US": "Tube Three fires! The torpedo streaks through white bubbles and shatters the alloy barrier!",
+      "ja_JP": "三番発射管発射！白い泡を引く魚雷が唸りを上げ、合金バリアを真っ二つに砕いた！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_TORP_008": {
+      "zh_CN": "鱼雷舱杂兵队长：快关掉总闸！这红衣服疯子把咱们的弹药库全掀翻了！",
+      "en_US": "Torpedo Chief: Cut the main breaker! This crimson maniac is wrecking the whole armory!",
+      "ja_JP": "魚雷班長：主電源を落とせ！赤い服の暴れ者が弾薬庫を滅茶苦茶にしてるぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_TORP_009": {
+      "zh_CN": "红侠乔：别紧张，我只是帮你们做个免费的安全质检，顺便收点 V 点数！",
+      "en_US": "Joe: Relax! Just running a free safety audit and collecting a few V-Points!",
+      "ja_JP": "ジョー：慌てるな、無料の安全点検ついでにVポイントを頂いてるだけだぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_TORP_010": {
+      "zh_CN": "蓝队长：注意发射管口喷出的高压气泡，乘着上升气流可以直达上层炮台！",
+      "en_US": "Captain Blue: Ride the rising bubble column from the hatch to reach the upper gun deck!",
+      "ja_JP": "キャプテン・ブルー：ハッチから噴き上がる上昇気泡に乗れば上層の砲台デッキへ届くぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_TORP_011": {
+      "zh_CN": "鱼雷弹药架震动，隐藏在钢板夹层里的黄金 V 胶片滑落至甲板中央！",
+      "en_US": "The torpedo rack shakes loose a golden V-Film hidden behind the steel plating!",
+      "ja_JP": "魚雷ラックが揺れ、鋼板の隙間から黄金のVフィルムが甲板中央へ滑り落ちた！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_TORP_012": {
+      "zh_CN": "鱼雷发射倒计时：十秒后全舱自动注水，请迅速转移至高处安全平台！",
+      "en_US": "Launch Countdown: Bay floods automatically in ten seconds. Climb to the high deck now!",
+      "ja_JP": "発射カウントダウン：十秒後に全室注水開始！速やかに高所の安全デッキへ退避せよ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP3A_TORP_013": {
+      "zh_CN": "希尔维娅：安全平台已经升起，快抓紧栏杆别被回流漩涡卷走啦！",
+      "en_US": "Silvia: Safety platform raised! Hold the rail tight so the undertow cannot drag you back!",
+      "ja_JP": "シルヴィア：安全デッキが上がったわ！逆流の渦に飲まれないよう手すりを掴んで！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_TORP_014": {
+      "zh_CN": "红侠乔：这漩涡转得跟洗衣机甩干模式似的，开启慢动作就能轻松稳住身形！",
+      "en_US": "Joe: Spinning like a washing machine! Slow time keeps my footing rock solid!",
+      "ja_JP": "ジョー：洗濯機の脱水モード並みの渦だな！スローを使えば足腰もビクともしないぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_TORP_015": {
+      "zh_CN": "鱼雷舱突破成功！通往海底巨鲨竞技场的巨型防爆闸门轰然开启。",
+      "en_US": "Torpedo bay cleared! The colossal blast door to the shark arena rumbles open.",
+      "ja_JP": "魚雷発射室を突破！巨大ザメの決戦アリーナへ続く防爆ゲートが轟音とともに開く。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_TORP_016": {
+      "zh_CN": "水下声呐发出尖锐长鸣，一个满口钢牙的庞然大物正从深蓝暗影中游出！",
+      "en_US": "Sonar wails as a colossal steel-toothed silhouette glides out from the deep-blue gloom!",
+      "ja_JP": "ソナーが鋭く鳴り響き、鋼鉄の牙を持つ巨体が深海の闇から姿を現した！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_BRUCE_001": {
+      "zh_CN": "格兰·布鲁斯：嘿嘿嘿！新鲜的红衣外卖自己游进潜艇厨房了，正好当宵夜！",
+      "en_US": "Gran Bruce: Heh heh! Fresh crimson takeout swam right into my sub kitchen for supper!",
+      "ja_JP": "グラン・ブルース：ヘヘッ！新鮮な赤タイツの出前が潜水艦の厨房に飛び込んできたぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_BRUCE_002": {
+      "zh_CN": "红侠乔：大白鲨还戴墨镜耍帅？可惜这片海里只能有一位墨镜主角！",
+      "en_US": "Joe: A great white wearing shades? Sorry pal, this ocean only fits one sunglasses star!",
+      "ja_JP": "ジョー：サメのくせにサングラスで気取る気か？悪いがこの海に主役は一人で十分だ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_BRUCE_003": {
+      "zh_CN": "格兰·布鲁斯：敢吐槽大爷的墨镜？看我这副钢铁巨颚把你嚼成胶片碎屑！",
+      "en_US": "Gran Bruce: Mocking my shades? Let these steel jaws crunch you into film confetti!",
+      "ja_JP": "グラン・ブルース：俺様のサングラスにケチつけたな？鋼の顎でフィルム屑にしてやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_BRUCE_004": {
+      "zh_CN": "头目提示：格兰·布鲁斯张嘴猛扑时，可将浮雷打入其口中造成巨额硬直！",
+      "en_US": "Boss Tip: When Gran Bruce lunges wide-jawed, knock a sea mine into his mouth to stun him!",
+      "ja_JP": "ボスヒント：グラン・ブルースが大口で突進したら、機雷を口へ叩き込んで大気絶を狙え！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP3A_BRUCE_005": {
+      "zh_CN": "格兰·布鲁斯：呸呸呸！谁往大爷嘴里塞黑铁水雷的？辣得我牙龈冒烟！",
+      "en_US": "Gran Bruce: Blech! Who stuffed an iron mine down my gullet? My gums are smoking!",
+      "ja_JP": "グラン・ブルース：ペッペッ！誰だ俺の口に鉄機雷を突っ込んだ奴は！歯茎から煙が出るぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_BRUCE_006": {
+      "zh_CN": "红侠乔：海鲜配铁雷，火候刚刚好！再吃我一套特写慢动作连打！",
+      "en_US": "Joe: Seafood seared with sea mines, cooked just right! Now taste a Slow Zoom In combo!",
+      "ja_JP": "ジョー：海鮮の機雷添え、焼き加減抜群だぜ！仕上げにスローズーム連打を食らいな！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_BRUCE_007": {
+      "zh_CN": "希尔维娅：小心！他钻到甲板下面掀浪了，快跳上浮标避开冲撞！",
+      "en_US": "Silvia: Watch out! He dived beneath the deck to breach. Hop on the buoys to dodge!",
+      "ja_JP": "シルヴィア：気をつけて！甲板の下から突き上げてくるわ、ブイの上へ跳んで避けて！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_BRUCE_008": {
+      "zh_CN": "格兰·布鲁斯：尝尝深海鱼雷齐射！躲得过第一排，躲不过第二排！",
+      "en_US": "Gran Bruce: Taste a deep-sea torpedo salvo! Dodge wave one, eat wave two!",
+      "ja_JP": "グラン・ブルース：深海魚雷の一斉射撃だ！一陣目を避けても二陣目は逃さんぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_BRUCE_009": {
+      "zh_CN": "蓝队长：用慢动作反弹他的追踪鱼雷，直接炸裂他背上的推进鳍！",
+      "en_US": "Captain Blue: Deflect his homing torpedoes in Slow to shatter the thruster fin on his back!",
+      "ja_JP": "キャプテン・ブルー：スローで誘導魚雷を打ち返し、背中の推進ヒレを粉砕しろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_BRUCE_010": {
+      "zh_CN": "格兰·布鲁斯：嗷呜！我的背鳍引擎熄火了！这小子拳头怎么比鱼雷还硬？",
+      "en_US": "Gran Bruce: Yeowch! My dorsal thruster stalled! How are his punches harder than torpedoes?",
+      "ja_JP": "グラン・ブルース：ギャーッ！背ビレエンジンが止まった！こいつの拳は魚雷より硬いのか？",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_BRUCE_011": {
+      "zh_CN": "红侠乔：这就是红侠之魂的威力！Six Majin 的水产部今天提前打烊！",
+      "en_US": "Joe: That is the power of a Viewtiful soul! Six Majin's seafood dept closes early today!",
+      "ja_JP": "ジョー：これがビューティフル魂の威力だ！Six Majinの水産部は本日早仕舞いだぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_BRUCE_012": {
+      "zh_CN": "格兰·布鲁斯：少得意！大爷就算浮在水面也能卷起深海大漩涡吞掉你！",
+      "en_US": "Gran Bruce: Do not gloat! Even surfacing I can whip up a maelstrom to swallow you whole!",
+      "ja_JP": "グラン・ブルース：調子に乗るな！水面でも大渦を巻き起こして丸呑みにしてやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_BRUCE_013": {
+      "zh_CN": "战术提示：漩涡吸力启动时，反方向开启极速疾跑即可挣脱并反击！",
+      "en_US": "Tactical Tip: Sprint opposite the whirlpool pull in Mach Speed to break free and counter!",
+      "ja_JP": "戦術ヒント：大渦の吸引が始まったら逆方向へマッハスピードで走り抜け反撃しろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP3A_BRUCE_014": {
+      "zh_CN": "格兰·布鲁斯：咕噜咕噜……我的墨镜掉海沟里了……大爷我还会游回来的！",
+      "en_US": "Gran Bruce: Glub glub... My shades sank to the trench... I will swim back someday!",
+      "ja_JP": "グラン・ブルース：ゴボゴボ……俺様のサングラスが海溝に……覚えてやがれ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_BRUCE_015": {
+      "zh_CN": "巨鲨格兰·布鲁斯仰面翻起白肚皮沉入深蓝泡沫，潜艇危机正式解除！",
+      "en_US": "Gran Bruce flips belly-up into deep blue foam as the submarine crisis finally ends!",
+      "ja_JP": "巨大ザメのグラン・ブルースが腹を見せて泡の中へ沈み、潜水艦の危機が去った！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_BRUCE_016": {
+      "zh_CN": "红侠乔：深海大戏圆满杀青！快让潜艇上浮，我要晒晒太阳了！",
+      "en_US": "Joe: Deep-sea feature wrapped! Surface this sub, I need some sunshine!",
+      "ja_JP": "ジョー：深海アクション無事クランクアップ！早く浮上して太陽を浴びたいぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_SONAR_001": {
+      "zh_CN": "声呐指挥室绿光闪烁，圆形雷达屏幕上跳动着密密麻麻的敌舰光点。",
+      "en_US": "Green sonar sweeps pulse across the command room radar, crowded with hostile blips.",
+      "ja_JP": "ソナー司令室に緑の光が瞬き、円形レーダーに敵艦の輝点がびっしりと浮かぶ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_SONAR_002": {
+      "zh_CN": "潜望镜观察日志：海面舰队已被黑云遮蔽，港湾影棚轮廓隐约可见。",
+      "en_US": "Periscope Log: Dark clouds shroud the surface fleet while the harbor studio rises ahead.",
+      "ja_JP": "潜望鏡観測日誌：海上の艦隊は黒雲に覆われ、彼方に港湾スタジオの輪郭が見える。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_SONAR_003": {
+      "zh_CN": "希尔维娅：指挥台上有潜艇自动导航图，按下蓝色开关就能启动紧急上浮！",
+      "en_US": "Silvia: The helm holds the autopilot chart. Hit the blue switch for emergency surfacing!",
+      "ja_JP": "シルヴィア：司令台に自動航法図があるわ。青いスイッチで緊急浮上を起動して！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_SONAR_004": {
+      "zh_CN": "声呐干扰提示：电磁干扰器正在阻断通讯，请优先击碎天花板上的线圈！",
+      "en_US": "Sonar Jamming: An EM jammer blocks comms. Smash the ceiling coil first!",
+      "ja_JP": "ソナー妨害警報：電磁ジャマーが通信を遮断中。天井のコイルを優先破壊せよ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP3A_SONAR_005": {
+      "zh_CN": "红侠乔：滋滋啦啦吵得我耳膜发痒，一记飞踢帮你们调好频道！",
+      "en_US": "Joe: That static is grating on my ears! One flying kick to retune your frequency!",
+      "ja_JP": "ジョー：雑音がうるさくて耳が痒いぜ！飛び蹴り一発でチャンネルを合わせてやる！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_SONAR_006": {
+      "zh_CN": "电磁干扰器爆出蓝白色电弧后熄火，蓝队长的清晰语音重新接通！",
+      "en_US": "The jammer sparks white-blue and dies, restoring Captain Blue's crisp voice channel!",
+      "ja_JP": "電磁ジャマーが青白い火花を散らして停止し、キャプテン・ブルーの通信が復旧した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_SONAR_007": {
+      "zh_CN": "蓝队长：干得漂亮，乔！前方海湾就是 Jadow 的大型水上片场蓝港。",
+      "en_US": "Captain Blue: Nice work, Joe! Ahead lies Blue Harbor, Jadow's massive waterfront soundstage.",
+      "ja_JP": "キャプテン・ブルー：よくやったジョー！前方の湾こそジャドーの水上撮影所ブルーハーバーだ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_SONAR_008": {
+      "zh_CN": "声呐室暗格：在控制台下方发现一卷标注机密的深海分镜脚本。",
+      "en_US": "Sonar Vault: Found a classified deep-sea storyboard scroll tucked under the console.",
+      "ja_JP": "ソナー室隠し棚：制御盤の下から極秘と記された深海絵コンテ巻物を発見した。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_SONAR_009": {
+      "zh_CN": "轮机甲板提示：蒸汽阀门每五秒喷发一次，请把握间隙通过狭窄通道。",
+      "en_US": "Engine Deck Tip: Steam valves vent every five seconds. Time your sprint across the catwalk.",
+      "ja_JP": "機関甲板ヒント：蒸気弁は五秒おきに噴き出す。合間を見極めて狭い通路を抜けろ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP3A_SONAR_010": {
+      "zh_CN": "红侠乔：这潜艇里到处都是漏气的管子，Jadow 的维修预算都拿去做水雷了吧？",
+      "en_US": "Joe: Leaky pipes everywhere! Did Jadow spend the whole repair budget on sea mines?",
+      "ja_JP": "ジョー：あちこち蒸気漏れだらけだな。ジャドーは修理費を全部機雷に使ったのか？",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_SONAR_011": {
+      "zh_CN": "舰桥广播：所有船员注意，主压载水箱开始排水，潜艇仰角上升十五度！",
+      "en_US": "Bridge PA: All hands, blowing main ballast tanks! Submarine pitching up fifteen degrees!",
+      "ja_JP": "艦橋放送：総員に告ぐ、主バラストタンク排水開始！艦首仰角十五度上昇！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP3A_SONAR_012": {
+      "zh_CN": "希尔维娅：抓紧扶手！倾斜甲板上的货箱全都顺着坡道滑下来了！",
+      "en_US": "Silvia: Hold tight! Cargo crates are sliding straight down the tilted deck!",
+      "ja_JP": "シルヴィア：手すりを掴んで！傾いた甲板から貨物箱が一斉に滑り落ちてくるわ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_SONAR_013": {
+      "zh_CN": "红侠乔：踩着滑落货箱一路向上跳跃，这镜头拍出来绝对帅翻全场！",
+      "en_US": "Joe: Hopping up sliding cargo crates! This shot is going to blow the audience away!",
+      "ja_JP": "ジョー：滑り落ちる貨物箱を飛び移って登る！このカット、絶対会場が沸くぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_SONAR_014": {
+      "zh_CN": "上层指挥塔灯光大亮，潜艇破水而出的浪花轰鸣隔着钢板传来！",
+      "en_US": "Conning tower lights blaze as crashing surface waves thunder against the steel hull!",
+      "ja_JP": "司令塔の照明が点き、浮上する波の轟音が鋼鉄の船体越しに響き渡る！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_SONAR_015": {
+      "zh_CN": "声呐室全清奖励：成功保住通讯设备并击退水兵围攻，获赠额外 V 点数！",
+      "en_US": "Sonar Room Clear: Comms secured and crew repelled! Extra V-Points awarded!",
+      "ja_JP": "ソナー室制圧ボーナス：通信設備を守り抜き水兵を撃退、追加Vポイント獲得！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP3A_SONAR_016": {
+      "zh_CN": "顶盖舱门缓缓旋转开启，久违的海风与阳光瞬间涌入潜艇舰桥。",
+      "en_US": "The conning hatch spins open, flooding the bridge with fresh sea breeze and sunlight.",
+      "ja_JP": "上部ハッチが回転して開き、待ちわびた潮風と陽光が艦橋へ一気に流れ込んだ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_DIVE_001": {
+      "zh_CN": "深海潜水杂兵从气闸游出，手持高压鱼叉枪摆出包围阵型！",
+      "en_US": "Diver Bianky swim out of the airlock, raising high-pressure harpoon guns in formation!",
+      "ja_JP": "潜水雑兵がエアロックから泳ぎ出し、高圧モリ銃を構えて包囲陣を敷いた！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_DIVE_002": {
+      "zh_CN": "战术提示：鱼叉飞行轨迹笔直，开启慢动作后可轻易跃起踩踏反击！",
+      "en_US": "Tactical Tip: Harpoons travel straight. Trigger Slow to hop over and counter cleanly!",
+      "ja_JP": "戦術ヒント：モリは一直線に飛ぶ。スローで軽く跳び越えて反撃を叩き込め！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP3A_DIVE_003": {
+      "zh_CN": "红侠乔：水下打拳带起的气泡尾流看起来像特效大师亲手画出来的！",
+      "en_US": "Joe: Bubble trails off my underwater punches look hand-drawn by an effects master!",
+      "ja_JP": "ジョー：水中パンチの泡の軌跡、特撮職人の手描きエフェクトみたいだぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_DIVE_004": {
+      "zh_CN": "深海电鳗机器人现身！浑身缠绕高压电弧，近身攻击前请留意放电周期！",
+      "en_US": "Electric Eel Drone Spotted! High-voltage arcs wrap its hull. Watch the discharge cycle!",
+      "ja_JP": "電気ウナギロボ出現！高圧電撃を纏っている、近接攻撃前に放電周期を見極めろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP3A_DIVE_005": {
+      "zh_CN": "希尔维娅：它放电的时候全身变亮，等电流熄灭再冲上去连击吧！",
+      "en_US": "Silvia: Its hull flashes during discharge. Wait for the arcs to fade before rushing in!",
+      "ja_JP": "シルヴィア：放電中は全身が光るわ。電撃が収まった瞬間に一気に連撃を仕掛けて！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_DIVE_006": {
+      "zh_CN": "蓝队长：如果被电流击中会短暂麻痹，善用回旋镖远程打断它的蓄力！",
+      "en_US": "Captain Blue: Shock hits stun briefly. Interrupt its charge from afar with a Voomerang!",
+      "ja_JP": "キャプテン・ブルー：感電すると一瞬動けなくなる。ブーメランで遠距離から溜めを崩せ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_DIVE_007": {
+      "zh_CN": "红侠乔：烤鳗鱼配电火花？算了，还是直接拆成废铁比较环保！",
+      "en_US": "Joe: Grilled eel with sparks? Nah, scrapping it into spare parts is cleaner!",
+      "ja_JP": "ジョー：火花付きウナギか？いや、そのままスクラップにした方がエコだな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_DIVE_008": {
+      "zh_CN": "气闸减压提示：启动抽水泵后须等待五秒减压，方可开启下一道防爆门。",
+      "en_US": "Airlock Tip: Wait five seconds after starting the pump for pressure to equalize.",
+      "ja_JP": "エアロック減圧ヒント：排水ポンプ起動後五秒待てば減圧完了し次の扉が開く。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP3A_DIVE_009": {
+      "zh_CN": "水下暗流加速！顺流开启极速可飞跃断层，逆流则需借助慢动作稳步前行。",
+      "en_US": "Undercurrent surging! Ride Mach Speed downstream, or hold steady upstream in Slow.",
+      "ja_JP": "深海潮流加速！追い風はマッハスピードで跳び、逆流はスローで踏ん張って進め。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP3A_DIVE_010": {
+      "zh_CN": "红侠乔：顺流漂移加特写姿势，海豚见了都得给我鼓掌！",
+      "en_US": "Joe: Downstream drift into a Zoom In pose! Even dolphins would applaud!",
+      "ja_JP": "ジョー：潮流ドリフトからのズームポーズ！イルカが見ても拍手喝采だぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_DIVE_011": {
+      "zh_CN": "沉船残骸区发现一座生锈电影摄影机，镜头盖上刻着蓝队长的签名。",
+      "en_US": "Found a rusted cinema camera in the wreckage, signed by Captain Blue on the lens cap.",
+      "ja_JP": "沈没船の残骸に錆びた映画カメラを発見。レンズキャップにブルーのサインがある。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_DIVE_012": {
+      "zh_CN": "希尔维娅：连海底都留着蓝队长的拍摄痕迹，他当年肯定来这里取过景！",
+      "en_US": "Silvia: Captain Blue filmed even down here! He must have scouted this reef years ago!",
+      "ja_JP": "シルヴィア：海底にまでブルーの撮影跡があるわ、昔ここでロケをしたのね！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_DIVE_013": {
+      "zh_CN": "潜艇装甲舱壁传出轰隆撞击声，似乎有敌方潜航器正试图强行对接！",
+      "en_US": "Thudding impacts echo on the hull as an enemy mini-sub tries to force a docking seal!",
+      "ja_JP": "船体隔壁に激しい衝撃音！敵の小型潜航艇が強行ドッキングを試みている！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_DIVE_014": {
+      "zh_CN": "红侠乔：想来串门？先问问我这双红手套答不答应！",
+      "en_US": "Joe: Dropping in uninvited? Ask my crimson gloves if you are on the guest list!",
+      "ja_JP": "ジョー：アポなし訪問か？俺の赤いグローブが許すかどうか聞いてみな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_DIVE_015": {
+      "zh_CN": "敌方潜航器被一记慢动作重拳震退，水密闸门成功恢复完整密封。",
+      "en_US": "A Slow heavy punch knocks the mini-sub away, restoring the watertight seal cleanly.",
+      "ja_JP": "スロー強打で敵潜航艇を弾き返し、水密ゲートは完全に密閉を保った。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_DIVE_016": {
+      "zh_CN": "水下作战模块校准完成，所有深海区域均已安全肃清！",
+      "en_US": "Underwater combat check complete. Every deep-sea sector is now clear!",
+      "ja_JP": "水中戦闘区画の制圧完了。すべての深海エリアの安全が確保された！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP3A_VAULT_001": {
+      "zh_CN": "深海金库铁门紧锁，门锁需要同时注入三道水压阀门的推力才能开启。",
+      "en_US": "The deep vault door stands locked, needing pressure from three water valves at once.",
+      "ja_JP": "深海金庫の鉄扉は固く閉ざされ、三つの水圧弁を同時に開く必要がある。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP3A_VAULT_002": {
+      "zh_CN": "红侠乔：三道阀门隔这么远？交给我和极速残影，眨眼间全拧开！",
+      "en_US": "Joe: Three valves spread wide? Leave it to Mach Speed! Turned in a blink!",
+      "ja_JP": "ジョー：三つの弁が離れてるな？俺とマッハスピードなら瞬きする間に全開だぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_VAULT_003": {
+      "zh_CN": "水压表指针齐齐冲向绿区，沉重的深海金库门发出低沉轰鸣缓缓敞开。",
+      "en_US": "Pressure needles surge into the green as the heavy vault door rumbles wide open.",
+      "ja_JP": "水圧計の針が一斉に緑を指し、重い深海金庫の扉が低い唸りを上げて開いた。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_VAULT_004": {
+      "zh_CN": "金库内藏着珍贵的 V 胶片串与特制体力药剂，光芒映亮了整面钢壁。",
+      "en_US": "Valuable V-Film strings and a special tonic glow brightly inside the steel vault.",
+      "ja_JP": "金庫の中には貴重なVフィルムの束と特製回復薬が納められ、鋼壁を照らしている。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_VAULT_005": {
+      "zh_CN": "希尔维娅：太棒了！有了这批补给，去下一话影棚挑战也底气十足了！",
+      "en_US": "Silvia: Awesome! With these supplies we are set for the next soundstage episode!",
+      "ja_JP": "シルヴィア：最高ね！この補給があれば次のスタジオ撮影所も安心だわ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_VAULT_006": {
+      "zh_CN": "潜艇货舱备忘：二号舱的红色集装箱内装有易燃特效烟雾弹，轻拿轻放。",
+      "en_US": "Cargo Memo: Red container two holds flammable FX smoke bombs. Handle with care.",
+      "ja_JP": "貨物室メモ：二番赤いコンテナには可燃性特撮スモーク弾を収納。取扱注意。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_VAULT_007": {
+      "zh_CN": "红侠乔：易燃特效烟雾弹？留着给围攻上来的杂兵加点舞台气氛吧！",
+      "en_US": "Joe: Flammable FX smoke bombs? Perfect stage mood for incoming Bianky squads!",
+      "ja_JP": "ジョー：可燃性スモーク弾か？押し寄せる雑兵の舞台演出に拝借するとしよう！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_VAULT_008": {
+      "zh_CN": "货舱吊钩开关启动，钢索拉起沉重铁箱露出了隐藏在底部的通风管道。",
+      "en_US": "Hoist switch engaged. Cables lift the heavy crate to reveal a hidden floor duct.",
+      "ja_JP": "貨物クレーン起動。ワイヤーが重箱を引き上げ、床下の隠し通気ダクトが現れた。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_VAULT_009": {
+      "zh_CN": "蓝队长：通风管道虽窄，但能绕开前方重兵把守的鱼雷警卫岗。",
+      "en_US": "Captain Blue: Tight duct, yet it bypasses the heavily guarded torpedo checkpoint ahead.",
+      "ja_JP": "キャプテン・ブルー：狭いダクトだが、前方の厳重な魚雷検問所を迂回できるぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_VAULT_010": {
+      "zh_CN": "深海生态观测窗：成群发光热带鱼游过玻璃，短暂冲淡了紧张的战意。",
+      "en_US": "Observation Window: Glowing tropical fish drift past the glass, easing the tension.",
+      "ja_JP": "深海観測窓：発光する熱帯魚の群れがガラス越しに泳ぎ、張り詰めた空気を和らげる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_VAULT_011": {
+      "zh_CN": "希尔维娅：真想在这扇窗户前拍张纪念照，等救出蓝队长一定要再来！",
+      "en_US": "Silvia: I want a souvenir photo by this window! Let us come back once Captain Blue is safe!",
+      "ja_JP": "シルヴィア：この窓辺で記念写真を撮りたいわ！ブルーを救ったらまた来ましょうね！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_VAULT_012": {
+      "zh_CN": "红侠乔：没问题！到时候我摆个双 V 手势，保证刷爆影城头条！",
+      "en_US": "Joe: Deal! I will flash a double-V pose that tops every Movieland front page!",
+      "ja_JP": "ジョー：任せておけ！ダブルVサインでムービーランドの一面を飾ってやるぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_VAULT_013": {
+      "zh_CN": "深海潜艇日志：本舰由 Six Majin 资助建造，专为阻截蓝队长残部而设。",
+      "en_US": "Submarine Log: Funded by the Six Majin to intercept Captain Blue's remaining allies.",
+      "ja_JP": "潜水艦日誌：本艦はSix Majinの出資で建造され、ブルー残党の迎撃を任務とする。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_VAULT_014": {
+      "zh_CN": "隐藏奖励提示：本话所有黄金 V 胶片已收集完毕，额外 V 点数已入账！",
+      "en_US": "Secret Bonus: All Episode 3 golden V-Films collected! Bonus V-Points credited!",
+      "ja_JP": "隠し報酬：第三話の黄金Vフィルムを全回収！ボーナスVポイントが加算された！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP3A_VAULT_015": {
+      "zh_CN": "货舱出口绿灯闪烁，通往主甲板登机梯的通道畅通无阻。",
+      "en_US": "Cargo exit lamp blinks green. The passage up to the main boarding ladder is clear.",
+      "ja_JP": "貨物室出口の緑ランプが点滅し、主甲板タラップへの通路が開通した。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_VAULT_016": {
+      "zh_CN": "深海补给整备完毕，红侠乔正准备踏出舱门迎向海港烈风！",
+      "en_US": "Deep-sea resupply complete. Joe steps toward the hatch to greet the harbor gale!",
+      "ja_JP": "深海補給完了。ジョーは港湾の潮風を迎えるべくハッチへと歩み出した！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_OUTRO_001": {
+      "zh_CN": "潜艇冲破翻涌浪花浮出水面，远处宏伟的水上片场蓝港映入眼帘！",
+      "en_US": "The submarine breaches surging waves as the grand Blue Harbor soundstage looms ahead!",
+      "ja_JP": "潜水艦が白波を割って浮上し、彼方に壮大な水上撮影所ブルーハーバーが姿を現した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_OUTRO_002": {
+      "zh_CN": "红侠乔：呼哈！海面空气真清新！格兰·布鲁斯的深海剧场到此剧终！",
+      "en_US": "Joe: Whoo! Fresh sea air! Gran Bruce's deep-sea theater is officially wrapped!",
+      "ja_JP": "ジョー：ぷはっ！海上の空気は最高だぜ！グラン・ブルースの深海劇場はこれにて終幕！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_OUTRO_003": {
+      "zh_CN": "希尔维娅：慢着！码头灯塔顶上站着一个戴红围巾的身影……难道是另一个你？",
+      "en_US": "Silvia: Wait! A figure in a red scarf stands atop the pier lighthouse... Another Joe?",
+      "ja_JP": "シルヴィア：待って！埠頭の灯台の上に赤いマフラーの影が……もう一人のあなた？",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_OUTRO_004": {
+      "zh_CN": "红侠乔：什么？竟敢冒充红侠乔抢我的片酬？走，去片场揭穿他的真面目！",
+      "en_US": "Joe: What? Impersonating Joe to steal my paycheck? Let us unmask him on set!",
+      "ja_JP": "ジョー：なに？俺に成りすましてギャラを横取りする気か？撮影所で正体を暴いてやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_OUTRO_005": {
+      "zh_CN": "蓝队长通讯：小心那位神秘劲敌另一位乔，他的身手与 VFX 节奏和你如出一辙！",
+      "en_US": "Captain Blue Comms: Beware Another Joe! His agility and VFX rhythm mirror your own!",
+      "ja_JP": "キャプテン・ブルー通信：謎の宿敵アナザージョーに気をつけろ！VFXの拍子まで君に瓜二つだ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_OUTRO_006": {
+      "zh_CN": "第三话结算完成：鱼雷舱突破与格兰·布鲁斯头目战成绩已载入荣誉榜。",
+      "en_US": "Episode 3 tally complete. Torpedo bay and Gran Bruce duel scores recorded.",
+      "ja_JP": "第三話リザルト集計完了。魚雷室突破とグラン・ブルース戦の記録を登録しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP3A_OUTRO_007": {
+      "zh_CN": "V-Watch 商店提示：面对镜面劲敌前，推荐升级受身与空中连击以抢占先机！",
+      "en_US": "V-Watch Shop Tip: Upgrade Ukemi and Air Joe before facing a mirror rival!",
+      "ja_JP": "Vウォッチショップヒント：鏡の宿敵に挑む前に受身とエアジョーを強化しておこう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP3A_OUTRO_008": {
+      "zh_CN": "六号机滑行停靠在蓝港木质栈桥旁，引擎平稳怠速待命。",
+      "en_US": "Six Machine glides beside Blue Harbor's timber pier, idling smoothly on standby.",
+      "ja_JP": "シックスマシンがブルーハーバーの木製桟橋へ接岸し、静かにアイドリングを続ける。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_OUTRO_009": {
+      "zh_CN": "希尔维娅：片场布景里挂满了吊车、灯架与假墙，看起来机关重重哦。",
+      "en_US": "Silvia: Cranes, rigs, and false walls pack the soundstage. Expect plenty of tricks!",
+      "ja_JP": "シルヴィア：撮影所にはクレーンや照明架、書き割り壁がいっぱい。仕掛けだらけよ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_OUTRO_010": {
+      "zh_CN": "红侠乔：假货永远赢不了正品！下一话我要让全场观众认清谁才是真红侠！",
+      "en_US": "Joe: A knockoff never beats the original! Next episode everyone sees the real star!",
+      "ja_JP": "ジョー：偽物が本物に勝てるもんか！次の話で真のヒーローが誰か見せつけてやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_OUTRO_011": {
+      "zh_CN": "预告字幕：下一话《蓝港摄影棚》——吊车谜题与另一位乔的宿命镜面决战！",
+      "en_US": "Next Episode Preview: Blue Harbor Studio! Crane puzzles and a mirror duel with Another Joe!",
+      "ja_JP": "次回予告：第四話『ブルーハーバー撮影所』——クレーン謎解きとアナザージョーとの宿命対決！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_OUTRO_012": {
+      "zh_CN": "解锁奖励：格兰·布鲁斯角色档案与深海潜艇原画集现已开放阅览！",
+      "en_US": "Unlock Reward: Gran Bruce profile and submarine concept art are now unlocked!",
+      "ja_JP": "解放報酬：グラン・ブルース資料と深海潜水艦アート集が解放されました！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP3A_OUTRO_013": {
+      "zh_CN": "海鸥掠过蓝色港湾，摄影棚巨大的编号霓虹灯牌在暮色中骤然亮起！",
+      "en_US": "Seagulls skim Blue Harbor as the massive numbered soundstage neon sign blazes to life!",
+      "ja_JP": "カモメが蒼い湾を横切り、撮影所の巨大な番号ネオンが夕暮れに点灯した！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_OUTRO_014": {
+      "zh_CN": "红侠乔：灯光就位，机位锁定！Henshin-a-Go-Go, Baby！第四话开机！",
+      "en_US": "Joe: Lights set, cameras locked! Henshin-a-Go-Go, Baby! Rolling Episode 4!",
+      "ja_JP": "ジョー：照明よし、カメラよし！ヘンシン・ア・ゴー・ゴー、ベイビー！第四話クランクイン！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP3A_OUTRO_015": {
+      "zh_CN": "第三话存档写入完毕，可随时在主菜单重温深海两百万里。",
+      "en_US": "Episode 3 save written cleanly. Replay 2,000,000 Leagues anytime from the main menu.",
+      "ja_JP": "第三話のセーブ完了。メインメニューからいつでも海底二百万マイルへ再挑戦可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP3A_OUTRO_016": {
+      "zh_CN": "第三话完结！按下确认键踏入第四话蓝港摄影棚！",
+      "en_US": "Episode 3 Complete! Press Confirm to step into Episode 4 Blue Harbor Studio!",
+      "ja_JP": "第三話クリア！決定ボタンで第四話・ブルーハーバー撮影所へ進もう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    }
+  }
+}

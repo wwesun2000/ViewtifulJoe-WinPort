@@ -1,0 +1,114 @@
+# Copyrighted GameCube disc images, BIOS/console firmware & extracted assets (zero copyrighted assets)
+*.iso
+*.gcm
+*.nkit.iso
+*.ciso
+*.gcz
+*.rvz
+*.wia
+*.wbfs
+*.wux
+*.dol
+*.rel
+*.elf
+*.gci
+*.bnr
+*.bin
+*.img
+*.rom
+*bios*
+IPL*.bin
+dsp_*.bin
+GAME_EXTRACTED/
+PN03/
+Dolphin-x64/
+assets/ui/pn03_banner_96x32.bmp
+assets/ui/pn03_icon_32x32.bmp
+
+# Build outputs & MSVC / CMake artifacts
+build/
+out/
+.vs/
+CMakeUserPresets.json
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.idb
+*.tlog
+
+# Keep curated prebuilt Windows x64 binaries in release/
+!release/
+!release/*.exe
+!release/*.bat
+
+# Runtime logs, frame captures, recordings & stray dumps
+logs/
+error/
+dist/
+dist_stage/
+/scratch/
+*.log
+*.bmp
+!assets/ui/pn03_header_*.bmp
+*.mp4
+*.mkv
+*.avi
+*.mov
+
+# User runtime saves
+saves/*.sav
+saves/*.bin
+saves/*.raw
+
+# Archives & snapshots (large zips / duplicate snapshot trees)
+*.zip
+pn03_winport/
+handoff/*.zip
+handoff/PN03_4ISSUES_ARGON_BRIEF.md
+
+# Viewtiful Joe: ISO-derived reverse-engineering intermediates & local configs (DEC-011)
+# Everything under re_data/ stays local, EXCEPT the address-only function-entry
+# manifest required by the CI zero-non-entry HLE audit (no game bytes inside).
+re_data/*
+!re_data/vj_text_symbols.json
+re_data/rea_evidence/
+src/decompiled/*
+!src/decompiled/CMakeLists.txt
+!src/decompiled/vj_decomp_*.hpp
+!src/decompiled/vj_decomp_*.cpp
+src/decompiled_hl/
+*.eff
+*.bkr
+*.sbb
+*.tpl
+*.blk
+*.pcm
+*.h4m
+*.mt2
+*.dat
+config/*.json
+!config/*.template.json
+saves/*
+!saves/.gitkeep
+media/showcase/raw/
+media/showcase/*.mp4
+media/showcase/*.mkv
+media/showcase/*.avi
+media/showcase/*.mov
+README.TXT
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Web Gemini Neon Work-mode multi-batch handoffs (outgoing DOL/RE packets & incoming result zips)
+web_handoff/
+web_handoff/**/outgoing/
+web_handoff/**/incoming/
+web_handoff/**/*.zip

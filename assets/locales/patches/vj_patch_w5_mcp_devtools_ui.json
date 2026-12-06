@@ -1,0 +1,904 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w5_mcp_devtools_ui_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 112,
+  "entries": {
+    "W5_MCP_TITLE": {
+      "zh_CN": "开发者 MCP 调试覆盖层",
+      "en_US": "DEVELOPER MCP DIAGNOSTICS OVERLAY",
+      "ja_JP": "開発者MCP診断オーバーレイ",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_STATUS_ONLINE": {
+      "zh_CN": "MCP 服务端状态：在线就绪",
+      "en_US": "MCP Server Status: Online & Ready",
+      "ja_JP": "MCPサーバ状態：オンライン準備完了",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_STATUS_OFFLINE": {
+      "zh_CN": "MCP 服务端状态：未启动",
+      "en_US": "MCP Server Status: Offline",
+      "ja_JP": "MCPサーバ状態：オフライン",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_STATUS_LISTENING": {
+      "zh_CN": "正在监听本地回环调试通道",
+      "en_US": "Listening on local loopback debug transport",
+      "ja_JP": "ローカルループバック診断チャネルで待機中",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_MCP_CLIENT_CONNECTED": {
+      "zh_CN": "调试客户端已连接，允许只读与步进指令。",
+      "en_US": "Debug client attached; read and step commands active.",
+      "ja_JP": "デバッグクライアント接続済。参照・ステップ操作が有効です。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_MCP_CLIENT_DISCONNECTED": {
+      "zh_CN": "调试客户端已断开，仿真恢复自由运行。",
+      "en_US": "Debug client detached; emulation resumed.",
+      "ja_JP": "デバッグクライアント切断。エミュレーションを再開しました。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_MCP_TOOL_BOOT": {
+      "zh_CN": "指令 boot：加载镜像并初始化 GVFJ08 运行时",
+      "en_US": "Tool boot: Mount disc image and initialize GVFJ08 runtime",
+      "ja_JP": "ツール boot：イメージ読込とGVFJ08ランタイム初期化",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TOOL_RESET": {
+      "zh_CN": "指令 reset：重置 CPU、MEM1 与 HLE 子系统",
+      "en_US": "Tool reset: Reset CPU, MEM1, and HLE subsystems",
+      "ja_JP": "ツール reset：CPU・MEM1・HLEサブシステム初期化",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TOOL_STEP": {
+      "zh_CN": "指令 step_frames：按精确帧预算单步推进",
+      "en_US": "Tool step_frames: Advance by exact frame budget",
+      "ja_JP": "ツール step_frames：指定フレーム数だけ厳密進行",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TOOL_INJECT_PAD": {
+      "zh_CN": "指令 inject_pad：向端口 0 注入 GameCube 手柄态",
+      "en_US": "Tool inject_pad: Inject GameCube PAD state on Port 0",
+      "ja_JP": "ツール inject_pad：ポート0へGameCube入力を注入",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TOOL_READ_BE32": {
+      "zh_CN": "指令 read_be_u32：读取大端 MEM1 32 位字",
+      "en_US": "Tool read_be_u32: Read big-endian MEM1 32-bit word",
+      "ja_JP": "ツール read_be_u32：ビッグエンディアンMEM1 32bit読出",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TOOL_WRITE_BE32": {
+      "zh_CN": "指令 write_be_u32：写入大端 MEM1 32 位字",
+      "en_US": "Tool write_be_u32: Write big-endian MEM1 32-bit word",
+      "ja_JP": "ツール write_be_u32：ビッグエンディアンMEM1 32bit書込",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TOOL_READ_REGS": {
+      "zh_CN": "指令 read_regs：抓取 PPC 通用与浮点寄存器快照",
+      "en_US": "Tool read_regs: Capture PPC GPR and FPR register snapshot",
+      "ja_JP": "ツール read_regs：PPC汎用・浮動小数点レジスタ取得",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TOOL_SCREENSHOT": {
+      "zh_CN": "指令 screenshot：导出当前 XFB 无损 BMP 画面",
+      "en_US": "Tool screenshot: Export current XFB as lossless BMP",
+      "ja_JP": "ツール screenshot：現在のXFBを無劣化BMP出力",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TOOL_GX_DIAG": {
+      "zh_CN": "指令 gx_diag：检查 GX 投影矩阵与视口统计",
+      "en_US": "Tool gx_diag: Inspect GX projection matrix and viewport stats",
+      "ja_JP": "ツール gx_diag：GX投影行列とビューポート統計を確認",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TOOL_L10N_DIAG": {
+      "zh_CN": "指令 l10n_diag：检查三语覆盖层词条命中率",
+      "en_US": "Tool l10n_diag: Inspect trilingual overlay hit stats",
+      "ja_JP": "ツール l10n_diag：三言語オーバーレイ一致統計を確認",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TOOL_AUDIO_DIAG": {
+      "zh_CN": "指令 audio_diag：检查 AX 声道与 DMA 缓冲状态",
+      "en_US": "Tool audio_diag: Inspect AX voices and DMA ring status",
+      "ja_JP": "ツール audio_diag：AXボイス数とDMAリング状態を確認",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TOOL_LIST_FST": {
+      "zh_CN": "指令 list_fst：按关键字过滤列出光盘 FST 目录",
+      "en_US": "Tool list_fst: Filter and list disc FST entries",
+      "ja_JP": "ツール list_fst：条件指定でディスクFST一覧を取得",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_WATCH_GSYS": {
+      "zh_CN": "监视点 g_sys：帧计数、视口与 VFX 位掩码",
+      "en_US": "Watchpoint g_sys: Frame counter, viewport, and VFX bitmask",
+      "ja_JP": "ウォッチポイント g_sys：フレーム数・視界・VFXマスク",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_WATCH_TITLE_FSM": {
+      "zh_CN": "监视点 g_title_ctx：标题主状态与子状态机",
+      "en_US": "Watchpoint g_title_ctx: Title major and sub state machine",
+      "ja_JP": "ウォッチポイント g_title_ctx：タイトル主状態・副状態",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_WATCH_PORT0_PAD": {
+      "zh_CN": "监视点 Port 0 PAD：held／trig／release／repeat",
+      "en_US": "Watchpoint Port 0 PAD: held, trig, release, and repeat",
+      "ja_JP": "ウォッチポイント Port 0 PAD：held／trig／release／repeat",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_WATCH_CAMERA_FOV": {
+      "zh_CN": "监视点相机视场角（g_sys+0x1B8C）",
+      "en_US": "Watchpoint Camera FOVY (g_sys+0x1B8C)",
+      "ja_JP": "ウォッチポイント カメラ視野角（g_sys+0x1B8C）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_WATCH_VFX_MASK": {
+      "zh_CN": "监视点 VFX 激活掩码（g_sys+0xAB8）",
+      "en_US": "Watchpoint VFX Active Bitmask (g_sys+0xAB8)",
+      "ja_JP": "ウォッチポイント VFX有効マスク（g_sys+0xAB8）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_WATCH_UNLOCK_FLAGS": {
+      "zh_CN": "监视点难度解锁标志（g_sys+0x00D4）",
+      "en_US": "Watchpoint Difficulty Unlock Flags (g_sys+0x00D4)",
+      "ja_JP": "ウォッチポイント 難易度解放フラグ（g_sys+0x00D4）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_ERR_OUT_OF_BOUNDS": {
+      "zh_CN": "拒绝访问：目标虚拟地址超出 24 MB MEM1 范围。",
+      "en_US": "Access denied: Target VA is outside 24 MB MEM1 range.",
+      "ja_JP": "アクセス拒否：指定アドレスが24 MB MEM1範囲外です。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_MCP_ERR_UNALIGNED": {
+      "zh_CN": "拒绝访问：32 位大端读写要求 4 字节对齐。",
+      "en_US": "Access denied: 32-bit BE access requires 4-byte alignment.",
+      "ja_JP": "アクセス拒否：32bitアクセスは4バイト境界整列が必要です。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_MCP_ERR_NON_ENTRY_HOOK": {
+      "zh_CN": "安全拦截：禁止在非函数入口地址挂接静态重编译钩子。",
+      "en_US": "Blocked: Non-entry hook addresses are strictly forbidden.",
+      "ja_JP": "安全遮断：関数エントリ以外のフック登録は禁止されています。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_MCP_ERR_PATH_TRAVERSAL": {
+      "zh_CN": "安全拦截：已阻止包含上级目录跳转的非法路径。",
+      "en_US": "Blocked: Path traversal outside sandbox root rejected.",
+      "ja_JP": "安全遮断：不正なディレクトリトラバーサルを拒否しました。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_MCP_PROF_TITLE": {
+      "zh_CN": "性能分析器 HUD 图例",
+      "en_US": "PROFILER HUD LEGENDS",
+      "ja_JP": "プロファイラHUD凡例",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_FPS": {
+      "zh_CN": "实时帧率（FPS）",
+      "en_US": "Live Frame Rate (FPS)",
+      "ja_JP": "リアルタイムFPS",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_FRAME_MS": {
+      "zh_CN": "单帧耗时（ms）",
+      "en_US": "Frame Time (ms)",
+      "ja_JP": "フレーム時間（ms）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_P99_MS": {
+      "zh_CN": "99 分位帧耗时（P99 ms）",
+      "en_US": "99th-Percentile Frame Time (P99 ms)",
+      "ja_JP": "99パーセンタイル時間（P99 ms）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_CPU_PPC": {
+      "zh_CN": "PPC 解释／重编译耗时",
+      "en_US": "PPC Exec / Recomp Time",
+      "ja_JP": "PPC実行・再コンパイル時間",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_GX_FIFO": {
+      "zh_CN": "GX FIFO 指令解码耗时",
+      "en_US": "GX FIFO Decode Time",
+      "ja_JP": "GX FIFOデコード時間",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_GPU_SUBMIT": {
+      "zh_CN": "GPU 渲染提交耗时",
+      "en_US": "GPU Render Submit Time",
+      "ja_JP": "GPU描画提出時間",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_AUDIO_AX": {
+      "zh_CN": "AX 音频子帧混音耗时",
+      "en_US": "AX Audio Subframe Mix Time",
+      "ja_JP": "AX音声サブフレーム合成時間",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_DRAW_CALLS": {
+      "zh_CN": "单帧绘制调用次数（Draw Calls）",
+      "en_US": "Draw Calls per Frame",
+      "ja_JP": "1フレームあたりのドローコール数",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_TRIANGLES": {
+      "zh_CN": "单帧三角形吞吐量",
+      "en_US": "Triangles Submitted per Frame",
+      "ja_JP": "1フレームあたりの三角形数",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_TEV_STAGES": {
+      "zh_CN": "活跃 TEV 管线着色器数",
+      "en_US": "Active TEV Pipeline Shaders",
+      "ja_JP": "アクティブTEVシェーダー数",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_TEX_CACHE": {
+      "zh_CN": "纹理缓存命中率",
+      "en_US": "Texture Cache Hit Rate",
+      "ja_JP": "テクスチャキャッシュ命中率",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_FONT_ATLAS": {
+      "zh_CN": "漫画字形图集占用率",
+      "en_US": "Comic Font Atlas Occupancy",
+      "ja_JP": "コミックフォントアトラス占有率",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_DVD_READS": {
+      "zh_CN": "DVD／Mod VFS 读取次数",
+      "en_US": "DVD / Mod VFS Read Count",
+      "ja_JP": "DVD／Mod VFS読込回数",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_DVD_THROUGHPUT": {
+      "zh_CN": "虚拟光驱吞吐速率（MB/s）",
+      "en_US": "Virtual Disc Throughput (MB/s)",
+      "ja_JP": "仮想ディスク転送速度（MB/s）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_AX_VOICES": {
+      "zh_CN": "活跃 AX 声道计数",
+      "en_US": "Active AX Voice Count",
+      "ja_JP": "アクティブAXボイス数",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_AUDIO_UNDERRUN": {
+      "zh_CN": "音频缓冲欠载计数",
+      "en_US": "Audio Buffer Underruns",
+      "ja_JP": "音声バッファアンダーラン数",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_MEM1_USAGE": {
+      "zh_CN": "MEM1 24 MB 内存活跃区段",
+      "en_US": "MEM1 24 MB Active Span",
+      "ja_JP": "MEM1 24 MB使用領域",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_ARAM_USAGE": {
+      "zh_CN": "ARAM 16 MB 音效缓存占用",
+      "en_US": "ARAM 16 MB Audio Buffer Usage",
+      "ja_JP": "ARAM 16 MB音声キャッシュ使用量",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_VFX_STATE": {
+      "zh_CN": "当前 VFX 时间缩放状态",
+      "en_US": "Active VFX Time-Scale State",
+      "ja_JP": "現在のVFX時間スケール状態",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_VFX_NORMAL": {
+      "zh_CN": "VFX 状态：标准（1.0x）",
+      "en_US": "VFX State: Normal (1.0x)",
+      "ja_JP": "VFX状態：通常（1.0x）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_VFX_SLOW": {
+      "zh_CN": "VFX 状态：慢动作（0.5x）",
+      "en_US": "VFX State: Slow (0.5x)",
+      "ja_JP": "VFX状態：スロー（0.5x）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_VFX_MACH": {
+      "zh_CN": "VFX 状态：Mach Speed（1.5x）",
+      "en_US": "VFX State: Mach Speed (1.5x)",
+      "ja_JP": "VFX状態：マッハスピード（1.5x）",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_VFX_ZOOM": {
+      "zh_CN": "VFX 状态：特写镜头（Zoom In）",
+      "en_US": "VFX State: Zoom In",
+      "ja_JP": "VFX状態：ズームイン",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_VFX_BURNOUT": {
+      "zh_CN": "VFX 状态：能量过载冷却中",
+      "en_US": "VFX State: Burnout Cooldown",
+      "ja_JP": "VFX状態：バーンアウト回復中",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_LEGEND_GREEN": {
+      "zh_CN": "绿色标尺：低于 16.6 ms 目标预算",
+      "en_US": "Green Bar: Within 16.6 ms Frame Budget",
+      "ja_JP": "緑バー：16.6 ms目標予算内",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_LEGEND_YELLOW": {
+      "zh_CN": "黄色标尺：接近帧预算上限（16.6–24 ms）",
+      "en_US": "Yellow Bar: Near Frame Budget (16.6-24 ms)",
+      "ja_JP": "黄バー：フレーム予算上限付近（16.6～24 ms）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_LEGEND_RED": {
+      "zh_CN": "红色标尺：超时卡顿帧（超过 24 ms）",
+      "en_US": "Red Bar: Frame Spike Over 24 ms",
+      "ja_JP": "赤バー：24 ms超過のスパイクフレーム",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_PROF_SNAPSHOT_SAVED": {
+      "zh_CN": "性能采样快照已导出为 JSON 报告。",
+      "en_US": "Profiler telemetry snapshot exported to JSON.",
+      "ja_JP": "プロファイラ計測スナップショットをJSON出力しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_MCP_PROF_RESET_STATS": {
+      "zh_CN": "重置性能统计峰值与计数器",
+      "en_US": "Reset Profiler Peaks & Counters",
+      "ja_JP": "プロファイラ統計・ピーク値をリセット",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_BP_TITLE": {
+      "zh_CN": "断点与看门狗监控面板",
+      "en_US": "BREAKPOINT & WATCHDOG MONITOR",
+      "ja_JP": "ブレークポイント＆ウォッチドッグ監視",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_BP_BADGE_ARMED": {
+      "zh_CN": "断点徽章：已布防",
+      "en_US": "BP BADGE: ARMED",
+      "ja_JP": "BPバッジ：待機中",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_BP_BADGE_HIT": {
+      "zh_CN": "断点徽章：已命中暂停",
+      "en_US": "BP BADGE: HIT & PAUSED",
+      "ja_JP": "BPバッジ：ヒット一時停止",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_BP_BADGE_DISABLED": {
+      "zh_CN": "断点徽章：已禁用",
+      "en_US": "BP BADGE: DISABLED",
+      "ja_JP": "BPバッジ：無効",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_BP_ADD_EXEC": {
+      "zh_CN": "添加代码入口执行断点",
+      "en_US": "Add Code Entry Execution Breakpoint",
+      "ja_JP": "コードエントリ実行ブレークポイントを追加",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_BP_ADD_MEM_WRITE": {
+      "zh_CN": "添加 MEM1 写入监视断点",
+      "en_US": "Add MEM1 Write Watchpoint",
+      "ja_JP": "MEM1書込ウォッチポイントを追加",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_BP_CLEAR_ALL": {
+      "zh_CN": "清除全部断点与监视点",
+      "en_US": "Clear All Breakpoints & Watchpoints",
+      "ja_JP": "全ブレークポイント・監視点を解除",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_BP_STEP_INSN": {
+      "zh_CN": "单步执行一条 PPC 指令",
+      "en_US": "Step Single PPC Instruction",
+      "ja_JP": "PPC命令を1ステップ実行",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_BP_STEP_OVER": {
+      "zh_CN": "单步步过函数调用",
+      "en_US": "Step Over Function Call",
+      "ja_JP": "関数呼び出しをステップオーバー",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_BP_CONTINUE": {
+      "zh_CN": "继续全速运行",
+      "en_US": "Continue Full-Speed Execution",
+      "ja_JP": "フルスピード実行を再開",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_BP_BACKTRACE": {
+      "zh_CN": "调用栈回溯（最多 8 层 LR 帧）",
+      "en_US": "Call Stack Backtrace (Up to 8 LR Frames)",
+      "ja_JP": "コールスタック追跡（最大8階層LR）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_BP_REG_PC_LR": {
+      "zh_CN": "当前 PC／LR／CTR／SP 寄存器状态",
+      "en_US": "Current PC / LR / CTR / SP Registers",
+      "ja_JP": "現在のPC／LR／CTR／SPレジスタ",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_BP_HALT_ZERO": {
+      "zh_CN": "检测到跳转至零地址停机，已自动捕获现场堆栈。",
+      "en_US": "Halt-to-zero detected; stack backtrace captured.",
+      "ja_JP": "ゼロアドレス停止を検出。スタック情報を保存しました。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_MCP_BP_PANIC_CAUGHT": {
+      "zh_CN": "捕获 OSReport／OSPanic 诊断输出并写入日志。",
+      "en_US": "Captured OSReport / OSPanic output to diagnostics log.",
+      "ja_JP": "OSReport／OSPanic出力を診断ログへ記録しました。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_MCP_WD_BADGE_OK": {
+      "zh_CN": "看门狗徽章：心跳正常",
+      "en_US": "WATCHDOG: HEALTHY",
+      "ja_JP": "ウォッチドッグ：正常",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_WD_BADGE_PAUSED": {
+      "zh_CN": "看门狗徽章：暂停冻结",
+      "en_US": "WATCHDOG: FROZEN (PAUSED)",
+      "ja_JP": "ウォッチドッグ：一時停止中",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_WD_BADGE_TRIPPED": {
+      "zh_CN": "看门狗徽章：帧停滞告警！",
+      "en_US": "WATCHDOG: STALL TRIPPED!",
+      "ja_JP": "ウォッチドッグ：フレーム停止検知！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_WD_TIMEOUT_CFG": {
+      "zh_CN": "看门狗超时阈值（毫秒）",
+      "en_US": "Watchdog Timeout Threshold (ms)",
+      "ja_JP": "ウォッチドッグタイムアウト閾値（ms）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_WD_RECOVERY_HINT": {
+      "zh_CN": "提示：检测到帧停滞，可使用 MCP reset 或安全关停恢复。",
+      "en_US": "Tip: Frame stall detected. Recover via MCP reset or ordered shutdown.",
+      "ja_JP": "ヒント：停止を検知。MCPリセットまたは安全終了で復旧できます。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_MCP_HOTPATCH_ACTIVE": {
+      "zh_CN": "热补丁徽章：MEM1 补丁已激活",
+      "en_US": "HOTPATCH: MEM1 PATCH ACTIVE",
+      "ja_JP": "ホットパッチ：MEM1適用中",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_HOTPATCH_ROLLBACK": {
+      "zh_CN": "热补丁徽章：已原子回滚至原值",
+      "en_US": "HOTPATCH: ATOMIC ROLLBACK COMPLETE",
+      "ja_JP": "ホットパッチ：ロールバック完了",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_HOTPATCH_OOB_DENY": {
+      "zh_CN": "热补丁拦截：目标地址超出允许写入区间。",
+      "en_US": "Hotpatch rejected: Address outside allowed region.",
+      "ja_JP": "ホットパッチ拒否：許可領域外のアドレスです。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_MCP_MOD_VFS_OVERRIDE": {
+      "zh_CN": "VFS 徽章：Mod 优先级覆盖生效",
+      "en_US": "VFS: MOD PRIORITY OVERRIDE",
+      "ja_JP": "VFS：Mod優先上書き有効",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_MOD_VFS_FALLBACK": {
+      "zh_CN": "VFS 徽章：回退至原版 FST 读取",
+      "en_US": "VFS: BASE ISO FST FALLBACK",
+      "ja_JP": "VFS：原盤ISO FSTフォールバック",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_LIFECYCLE_RUNNING": {
+      "zh_CN": "宿主状态机：Running（运行中）",
+      "en_US": "Host FSM: Running",
+      "ja_JP": "ホストFSM：実行中（Running）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_LIFECYCLE_SHUTDOWN": {
+      "zh_CN": "宿主状态机：已按确定性优先级安全关停",
+      "en_US": "Host FSM: Deterministic Ordered Shutdown Complete",
+      "ja_JP": "ホストFSM：順序シャットダウン完了",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_MCP_TAS_TITLE": {
+      "zh_CN": "TAS 录制与确定性回放徽章",
+      "en_US": "TAS RECORDING & REPLAY BADGES",
+      "ja_JP": "TAS録画・決定論リプレイバッジ",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TAS_BADGE_IDLE": {
+      "zh_CN": "TAS 状态：待机（实时手柄输入）",
+      "en_US": "TAS: IDLE (LIVE PAD INPUT)",
+      "ja_JP": "TAS：待機中（ライブ入力）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TAS_BADGE_REC": {
+      "zh_CN": "TAS 状态：录制中（逐帧记录）",
+      "en_US": "TAS: RECORDING (FRAME-EXACT)",
+      "ja_JP": "TAS：録画中（フレーム精密記録）",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TAS_BADGE_PLAY": {
+      "zh_CN": "TAS 状态：回放中（确定性覆写）",
+      "en_US": "TAS: REPLAYING (DETERMINISTIC)",
+      "ja_JP": "TAS：再生中（決定論上書き）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TAS_BADGE_PAUSED": {
+      "zh_CN": "TAS 状态：逐帧步进暂停",
+      "en_US": "TAS: FRAME-ADVANCE PAUSED",
+      "ja_JP": "TAS：コマ送り一時停止",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TAS_FRAME_COUNTER": {
+      "zh_CN": "TAS 帧序号／总录制帧数",
+      "en_US": "TAS Frame Index / Total Frames",
+      "ja_JP": "TASフレーム番号／総フレーム数",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TAS_INPUT_DISPLAY": {
+      "zh_CN": "按键输入监视器（A／B／X／Y／L／R／Z／START）",
+      "en_US": "Input Display (A / B / X / Y / L / R / Z / START)",
+      "ja_JP": "入力表示（A／B／X／Y／L／R／Z／START）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TAS_STICK_COORDS": {
+      "zh_CN": "主摇杆与 C 摇杆钳位坐标",
+      "en_US": "Clamped Main Stick & C-Stick Coordinates",
+      "ja_JP": "クランプ済スティック＆Cスティック座標",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TAS_START_REC": {
+      "zh_CN": "开始录制全新 TAS 剧本",
+      "en_US": "Start New TAS Recording",
+      "ja_JP": "新規TAS録画を開始",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TAS_STOP_REC": {
+      "zh_CN": "停止录制并保存输入流",
+      "en_US": "Stop Recording & Save Input Stream",
+      "ja_JP": "録画を停止して入力ログを保存",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TAS_LOAD_MOVIE": {
+      "zh_CN": "载入 TAS 输入脚本文件",
+      "en_US": "Load TAS Input Script",
+      "ja_JP": "TAS入力スクリプトを読込",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TAS_READ_ONLY": {
+      "zh_CN": "回放模式：只读保护（防止误覆写录制轨）",
+      "en_US": "Replay Mode: Read-Only Protection",
+      "ja_JP": "再生モード：読取専用保護（誤上書き防止）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TAS_READ_WRITE": {
+      "zh_CN": "回放模式：可接管续录（从当前帧分支）",
+      "en_US": "Replay Mode: Read-Write Splice Allowed",
+      "ja_JP": "再生モード：現在フレームから追記可能",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TAS_AUTO_LAP": {
+      "zh_CN": "自动分段计时（Auto-Lap 触发器）",
+      "en_US": "Auto-Lap Split Timer",
+      "ja_JP": "オートラップ区間計測",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TAS_SPLIT_DELTA": {
+      "zh_CN": "分段差值（对比个人最佳纪录）",
+      "en_US": "Split Delta vs Personal Best",
+      "ja_JP": "自己ベストとの区間差分",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TAS_DESYNC_OK": {
+      "zh_CN": "确定性校验：帧哈希 100 percent 匹配，零不同步。",
+      "en_US": "Determinism Check: Frame hash 100 percent matched, zero desync.",
+      "ja_JP": "決定論検証：フレームハッシュ完全一致、ズレなし。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_MCP_TAS_DESYNC_WARN": {
+      "zh_CN": "警告：检测到帧哈希偏移，请核对区域版本与 Mod 列表！",
+      "en_US": "Warning: Frame hash diverged. Verify disc region and active mods!",
+      "ja_JP": "警告：フレームハッシュのズレを検知。リージョンとModを確認してください！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_MCP_TAS_SEED_HASH": {
+      "zh_CN": "初始随机种子与 FST 指纹哈希",
+      "en_US": "Initial RNG Seed & FST Fingerprint Hash",
+      "ja_JP": "初期乱数シード＆FST指紋ハッシュ",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TAS_FRAME_HASH": {
+      "zh_CN": "当前帧 XFB FNV-1a 校验值",
+      "en_US": "Current Frame XFB FNV-1a Checksum",
+      "ja_JP": "現在フレームXFB FNV-1aチェックサム",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TAS_EXPORT_CSV": {
+      "zh_CN": "导出逐帧性能与按键 CSV 日志",
+      "en_US": "Export Frame-by-Frame Telemetry CSV",
+      "ja_JP": "フレーム単位の計測・入力CSVを出力",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TAS_BENCH_START": {
+      "zh_CN": "启动 600 帧无头自动化压测",
+      "en_US": "Start 600-Frame Headless Benchmark",
+      "ja_JP": "600フレーム自動ベンチマークを開始",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TAS_BENCH_DONE": {
+      "zh_CN": "自动化压测完成，全部帧预算与校验均已通过。",
+      "en_US": "Headless benchmark complete; all budgets and checks passed.",
+      "ja_JP": "自動ベンチマーク完了。全フレーム予算と検証に合格しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_MCP_TAS_SAVESTATE_SLOT": {
+      "zh_CN": "调试快照槽位（仅限开发与 TAS 回归）",
+      "en_US": "Debug Snapshot Slot (Dev & TAS Regression Only)",
+      "ja_JP": "デバッグスナップショット（開発・TAS検証専用）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TAS_SAVE_OK": {
+      "zh_CN": "已保存确定性内存与寄存器调试快照。",
+      "en_US": "Deterministic memory and register snapshot saved.",
+      "ja_JP": "決定論メモリ＆レジスタスナップショットを保存しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_MCP_TAS_LOAD_OK": {
+      "zh_CN": "已恢复调试快照，帧计数器已同步。",
+      "en_US": "Debug snapshot restored; frame counter synchronized.",
+      "ja_JP": "デバッグスナップショットを復元しフレーム数を同期しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_MCP_TAS_STAGE_JUMP": {
+      "zh_CN": "关卡验证书签：快速定位第一集至终章测试点",
+      "en_US": "Stage Bookmark: Jump to Episode 1-7 Test Anchors",
+      "ja_JP": "ステージ検証ブックマーク：第1～7話テスト地点へ移動",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TAS_OVERLAY_TOGGLE": {
+      "zh_CN": "切换 MCP 开发者覆盖层显示（快捷键 F9）",
+      "en_US": "Toggle MCP Developer Overlay (Hotkey F9)",
+      "ja_JP": "MCP開発者オーバーレイ表示切替（F9）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_MCP_TAS_FOOTER_NOTE": {
+      "zh_CN": "所有 MCP 诊断界面遵循 DEC-004 静态渲染规范，不引入额外定时器。",
+      "en_US": "All MCP diagnostic panels follow DEC-004 static rendering with zero timers.",
+      "ja_JP": "全MCP診断パネルはDEC-004静止描画方針に準拠し、タイマーを使いません。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

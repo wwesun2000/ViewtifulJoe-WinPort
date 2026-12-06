@@ -1,0 +1,903 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_patch_w6_22_hd_modding_ui",
+  "game_id": "GVFJ08",
+  "entries": {
+    "W6_MODS_TITLE_MAIN": {
+      "zh_CN": "社区高清材质与模组管理器",
+      "en_US": "Community HD Texture & Mod Manager",
+      "ja_JP": "コミュニティHDテクスチャ＆MODマネージャー",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_SUBTITLE_GVFJ": {
+      "zh_CN": "《红侠乔》高清重制版模组加载中心",
+      "en_US": "Viewtiful Joe HD Port Mod Loader Hub",
+      "ja_JP": "ビューティフル ジョーHD移植版MODローダー",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TAB_TEXTURES": {
+      "zh_CN": "高清材质包",
+      "en_US": "HD Texture Packs",
+      "ja_JP": "HDテクスチャパック",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TAB_FST_OVERRIDES": {
+      "zh_CN": "ISO 文件系统覆写",
+      "en_US": "ISO FST Overrides",
+      "ja_JP": "ISO FST上書き",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TAB_AUDIO_PACKS": {
+      "zh_CN": "音效与配乐替换",
+      "en_US": "Audio & BGM Packs",
+      "ja_JP": "音声＆BGMパック",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TAB_SHADERS": {
+      "zh_CN": "赛璐璐着色器预设",
+      "en_US": "Cel-Shader Presets",
+      "ja_JP": "トゥーンシェーダープリセット",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TAB_CONFLICTS": {
+      "zh_CN": "冲突与优先级诊断",
+      "en_US": "Conflict & Priority Diagnostics",
+      "ja_JP": "競合＆優先度診断",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TAB_PROFILES": {
+      "zh_CN": "模组方案预设",
+      "en_US": "Mod Loadout Profiles",
+      "ja_JP": "MOD構成プロファイル",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_BTN_ENABLE": {
+      "zh_CN": "启用此模组",
+      "en_US": "Enable Mod",
+      "ja_JP": "このMODを有効化",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_BTN_DISABLE": {
+      "zh_CN": "停用此模组",
+      "en_US": "Disable Mod",
+      "ja_JP": "このMODを無効化",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_BTN_MOVE_UP": {
+      "zh_CN": "提高加载优先级",
+      "en_US": "Raise Load Priority",
+      "ja_JP": "読み込み優先度を上げる",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_BTN_MOVE_DOWN": {
+      "zh_CN": "降低加载优先级",
+      "en_US": "Lower Load Priority",
+      "ja_JP": "読み込み優先度を下げる",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_BTN_RESCAN": {
+      "zh_CN": "重新扫描模组目录",
+      "en_US": "Rescan Mod Directory",
+      "ja_JP": "MODフォルダを再スキャン",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_BTN_APPLY_RELOAD": {
+      "zh_CN": "应用并热重载材质",
+      "en_US": "Apply & Hot-Reload Textures",
+      "ja_JP": "適用してテクスチャを再読み込み",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_BTN_RESET_VANILLA": {
+      "zh_CN": "恢复原版纯净状态",
+      "en_US": "Restore Vanilla Defaults",
+      "ja_JP": "オリジナル状態に戻す",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_BTN_EXPORT_ORDER": {
+      "zh_CN": "导出模组加载顺序",
+      "en_US": "Export Load Order",
+      "ja_JP": "読み込み順をエクスポート",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TEX_RES_2X": {
+      "zh_CN": "材质倍率：2 倍高清",
+      "en_US": "Texture Scale: 2x HD",
+      "ja_JP": "テクスチャ倍率：2倍HD",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TEX_RES_4X": {
+      "zh_CN": "材质倍率：4 倍超清",
+      "en_US": "Texture Scale: 4x UHD",
+      "ja_JP": "テクスチャ倍率：4倍UHD",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TEX_RES_8X": {
+      "zh_CN": "材质倍率：8 倍发烧级",
+      "en_US": "Texture Scale: 8x Enthusiast",
+      "ja_JP": "テクスチャ倍率：8倍高精細",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TEX_FMT_DDS_BC7": {
+      "zh_CN": "压缩格式：DDS BC7（推荐）",
+      "en_US": "Compression Format: DDS BC7 (Recommended)",
+      "ja_JP": "圧縮形式：DDS BC7（推奨）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TEX_FMT_PNG_LOSSLESS": {
+      "zh_CN": "压缩格式：无损 PNG（显存占用较高）",
+      "en_US": "Compression Format: Lossless PNG (Higher VRAM)",
+      "ja_JP": "圧縮形式：可逆PNG（VRAM消費増）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TEX_MIPMAP_ON": {
+      "zh_CN": "预生成多级渐远纹理：已开启",
+      "en_US": "Pre-Generated Mipmaps: Enabled",
+      "ja_JP": "事前生成ミップマップ：有効",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TEX_MIPMAP_OFF": {
+      "zh_CN": "预生成多级渐远纹理：运行时自动生成",
+      "en_US": "Pre-Generated Mipmaps: Runtime Auto-Gen",
+      "ja_JP": "事前生成ミップマップ：実行時自動生成",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TEX_HASH_DOLPHIN": {
+      "zh_CN": "哈希规范：兼容 Dolphin 纹理命名规则",
+      "en_US": "Hash Spec: Dolphin Texture Naming Compatible",
+      "ja_JP": "ハッシュ規格：Dolphin命名規則互換",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TEX_HASH_GVFJ08": {
+      "zh_CN": "目标镜像标识：GVFJ08（复活版）",
+      "en_US": "Target Disc ID: GVFJ08 (Revival)",
+      "ja_JP": "対象ディスクID：GVFJ08（リバイバル版）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TEX_PREFETCH_ON": {
+      "zh_CN": "启动时预载高清纹理至显存",
+      "en_US": "Prefetch HD Textures to VRAM on Boot",
+      "ja_JP": "起動時にHDテクスチャをVRAMへ先読み",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TEX_PREFETCH_OFF": {
+      "zh_CN": "按需流式加载高清纹理（节省显存）",
+      "en_US": "Stream HD Textures On-Demand (Saves VRAM)",
+      "ja_JP": "HDテクスチャをオンデマンド読込（省VRAM）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TEX_PACK_HERO": {
+      "zh_CN": "角色高清包：红侠乔与希尔维娅服装重绘",
+      "en_US": "Hero Pack: Viewtiful Joe & Silvia Costume Redraw",
+      "ja_JP": "ヒーローパック：ジョー＆シルヴィア高精細衣装",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TEX_PACK_BLUE": {
+      "zh_CN": "角色高清包：蓝队长与魔剑阿拉斯托尔",
+      "en_US": "Hero Pack: Captain Blue & Alastor HD",
+      "ja_JP": "ヒーローパック：キャプテン・ブルー＆アラストル",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TEX_PACK_MAJIN": {
+      "zh_CN": "首领高清包：Six Majin 全体纹理重制",
+      "en_US": "Boss Pack: Six Majin Complete Texture Remaster",
+      "ja_JP": "ボスパック：Six Majin全テクスチャリマスター",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TEX_PACK_HUD": {
+      "zh_CN": "界面高清包：矢量红心与 VFX 胶片槽",
+      "en_US": "UI Pack: Vector Hearts & VFX Film Gauge",
+      "ja_JP": "UIパック：ベクターハート＆VFXフィルムゲージ",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TEX_PACK_COMIC_SFX": {
+      "zh_CN": "拟声词高清包：美漫网点与爆裂特效",
+      "en_US": "SFX Pack: Comic Halftone & Impact Overlays",
+      "ja_JP": "効果音パック：アメコミ網点＆衝撃演出",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TEX_PACK_MOVIELAND": {
+      "zh_CN": "场景高清包：电影世界全七章建筑重绘",
+      "en_US": "Stage Pack: All Seven Movieland Episodes HD",
+      "ja_JP": "ステージパック：ムービーランド全7章HD化",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TEX_PACK_FONT": {
+      "zh_CN": "字体高清包：高分辨率描边漫画字库",
+      "en_US": "Font Pack: High-Resolution Outlined Comic Font",
+      "ja_JP": "フォントパック：高解像度縁取りコミック書体",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TEX_VRAM_USAGE": {
+      "zh_CN": "当前高清材质显存占用：{mb} MB",
+      "en_US": "Current HD Texture VRAM Usage: {mb} MB",
+      "ja_JP": "現在のHDテクスチャVRAM使用量：{mb} MB",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_TEX_MATCH_COUNT": {
+      "zh_CN": "已命中替换纹理数：{count} 张",
+      "en_US": "Matched Replacement Textures: {count}",
+      "ja_JP": "置換一致テクスチャ数：{count}枚",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_FST_STATUS_ACTIVE": {
+      "zh_CN": "ISO 虚拟文件系统挂钩：运行中",
+      "en_US": "ISO Virtual FST Hook: Active",
+      "ja_JP": "ISO仮想FSTフック：稼働中",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_FST_STATUS_IDLE": {
+      "zh_CN": "ISO 虚拟文件系统挂钩：未挂载覆写",
+      "en_US": "ISO Virtual FST Hook: No Overrides Mounted",
+      "ja_JP": "ISO仮想FSTフック：上書き未マウント",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_FST_READONLY_GUARD": {
+      "zh_CN": "只读保护：绝不修改原始光盘镜像文件",
+      "en_US": "Read-Only Guard: Original Disc Image Untouched",
+      "ja_JP": "読取専用保護：元ディスクイメージは非改変",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_FST_LAYER_COUNT": {
+      "zh_CN": "当前挂载的 FST 覆写层数：{layers}",
+      "en_US": "Mounted FST Override Layers: {layers}",
+      "ja_JP": "マウント済みFST上書きレイヤー数：{layers}",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_FST_FILE_COUNT": {
+      "zh_CN": "已重定向虚拟文件数：{files}",
+      "en_US": "Redirected Virtual Files: {files}",
+      "ja_JP": "リダイレクト済み仮想ファイル数：{files}",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_FST_DAT_ARCHIVE": {
+      "zh_CN": "覆写目标：关卡数据归档（.dat）",
+      "en_US": "Override Target: Stage Data Archive (.dat)",
+      "ja_JP": "上書き対象：ステージデータアーカイブ（.dat）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_FST_EFF_ARCHIVE": {
+      "zh_CN": "覆写目标：特效脚本资源（.eff）",
+      "en_US": "Override Target: VFX Effect Bundle (.eff)",
+      "ja_JP": "上書き対象：VFXエフェクトバンドル（.eff）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_FST_BKR_AUDIO": {
+      "zh_CN": "覆写目标：音频流容器（.bkr）",
+      "en_US": "Override Target: Audio Stream Container (.bkr)",
+      "ja_JP": "上書き対象：音声ストリームコンテナ（.bkr）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_FST_THP_MOVIE": {
+      "zh_CN": "覆写目标：过场影片流（.thp）",
+      "en_US": "Override Target: Cutscene Video Stream (.thp)",
+      "ja_JP": "上書き対象：カットシーン動画（.thp）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_FST_PATH_MAP": {
+      "zh_CN": "虚拟路径映射：{vpath}",
+      "en_US": "Virtual Path Mapping: {vpath}",
+      "ja_JP": "仮想パスマッピング：{vpath}",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_FST_SIZE_DELTA": {
+      "zh_CN": "覆写体积变化：{delta} KB",
+      "en_US": "Override Size Delta: {delta} KB",
+      "ja_JP": "上書きサイズ差分：{delta} KB",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_FST_CACHE_HIT": {
+      "zh_CN": "FST 虚拟目录索引缓存命中",
+      "en_US": "FST Virtual Directory Index Cache Hit",
+      "ja_JP": "FST仮想ディレクトリ索引キャッシュ一致",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_FST_CACHE_REBUILD": {
+      "zh_CN": "正在重建虚拟 FST 偏移索引表……",
+      "en_US": "Rebuilding Virtual FST Offset Index...",
+      "ja_JP": "仮想FSTオフセット索引表を再構築中……",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_FST_VERIFY_OK": {
+      "zh_CN": "虚拟 FST 校验通过，所有文件边界对齐。",
+      "en_US": "Virtual FST Verified: All File Boundaries Aligned.",
+      "ja_JP": "仮想FST検証完了、全ファイル境界が整列済み。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_FST_VERIFY_FAIL": {
+      "zh_CN": "虚拟 FST 校验失败：检测到截断的覆写文件。",
+      "en_US": "Virtual FST Failed: Truncated Override File Detected.",
+      "ja_JP": "仮想FST検証失敗：破損した上書きファイルを検出。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_FST_PATH_INVALID": {
+      "zh_CN": "路径非法：拒绝越界访问模组目录之外的文件。",
+      "en_US": "Invalid Path: Blocked Escape Outside Mod Directory.",
+      "ja_JP": "不正パス：MODディレクトリ外への参照を遮断。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_FST_CASE_FOLD": {
+      "zh_CN": "文件名大小写自动归一以兼容主机路径",
+      "en_US": "Filename Case Folding Enabled for Host Paths",
+      "ja_JP": "ホストパス互換のため大文字小文字を正規化",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_FST_HOTSWAP_READY": {
+      "zh_CN": "支持在章节切换间隙热切换 FST 模组",
+      "en_US": "FST Mod Hot-Swap Ready Between Episode Transitions",
+      "ja_JP": "エピソード切替時にFSTのホットスワップが可能",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_FST_HOTSWAP_LOCKED": {
+      "zh_CN": "战斗进行中，暂缓应用 FST 文件层变更。",
+      "en_US": "Combat Active: Deferring FST Layer Changes.",
+      "ja_JP": "戦闘中のためFSTレイヤー変更を保留中。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_FST_FALLBACK_DISC": {
+      "zh_CN": "未找到覆写副本，已安全回退至原始镜像。",
+      "en_US": "No Override Copy Found: Safely Falling Back to Disc.",
+      "ja_JP": "上書き未検出のため元ディスクへ安全にフォールバック。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_CONF_NONE": {
+      "zh_CN": "未检测到任何模组冲突，当前加载顺序健康。",
+      "en_US": "No Mod Conflicts Detected: Load Order Healthy.",
+      "ja_JP": "MOD競合なし、現在の読み込み順は正常です。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_CONF_COUNT_WARN": {
+      "zh_CN": "检测到 {count} 处文件覆写冲突，请核对优先级。",
+      "en_US": "Detected {count} File Override Conflicts: Check Priority.",
+      "ja_JP": "{count}件のファイル上書き競合を検出、優先度を確認。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_CONF_CRITICAL": {
+      "zh_CN": "严重冲突：两个高危模组同时修改了核心脚本。",
+      "en_US": "Critical Conflict: Two Mods Modify Core Scripts.",
+      "ja_JP": "重大な競合：2つのMODが中核スクリプトを重複改変。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_CONF_WINNER_TAG": {
+      "zh_CN": "生效胜出方（高优先级）",
+      "en_US": "Active Winner (Higher Priority)",
+      "ja_JP": "適用勝者（高優先度）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_CONF_SHADOWED_TAG": {
+      "zh_CN": "已被覆盖（低优先级）",
+      "en_US": "Shadowed (Lower Priority)",
+      "ja_JP": "上書き済み（低優先度）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_CONF_TEX_OVERLAP": {
+      "zh_CN": "纹理哈希重叠：{mod_a} 覆盖了 {mod_b} 的贴图。",
+      "en_US": "Texture Hash Overlap: {mod_a} Overrides {mod_b}.",
+      "ja_JP": "テクスチャ重複：{mod_a}が{mod_b}を上書き。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_CONF_FST_OVERLAP": {
+      "zh_CN": "FST 路径重叠：{mod_a} 覆盖了 {mod_b} 的资源。",
+      "en_US": "FST Path Overlap: {mod_a} Overrides {mod_b}.",
+      "ja_JP": "FSTパス重複：{mod_a}が{mod_b}を上書き。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_CONF_LOCALE_OVERLAP": {
+      "zh_CN": "本地化补丁键名重叠，已按顺序保留高优先级译文。",
+      "en_US": "Locale Patch Key Overlap: Kept Higher-Priority String.",
+      "ja_JP": "翻訳キー重複：高優先度の訳文を採用しました。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_CONF_AUDIO_OVERLAP": {
+      "zh_CN": "音频替换冲突：同一曲目存在多个模组版本。",
+      "en_US": "Audio Replacement Conflict: Multiple Track Variants.",
+      "ja_JP": "音声競合：同一楽曲に複数のMOD版が存在します。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_CONF_PRIO_NUMBER": {
+      "zh_CN": "加载序号：第 {rank} 位（数字越小优先级越高）",
+      "en_US": "Load Rank: #{rank} (Lower Number Wins)",
+      "ja_JP": "読み込み順位：第{rank}位（小さいほど優先）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_CONF_PRIO_LOCKED": {
+      "zh_CN": "系统核心补丁已锁定置顶，不可下移。",
+      "en_US": "System Core Patch Locked at Top Priority.",
+      "ja_JP": "システム中核パッチは最優先に固定されています。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_CONF_AUTO_SORT": {
+      "zh_CN": "按推荐规则自动排序模组",
+      "en_US": "Auto-Sort Mods by Recommended Rules",
+      "ja_JP": "推奨ルールでMODを自動整列",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_CONF_AUTO_SORT_DONE": {
+      "zh_CN": "已完成模组优先级自动重排，冲突数降至最低。",
+      "en_US": "Auto-Sort Complete: Override Conflicts Minimized.",
+      "ja_JP": "自動整列完了、上書き競合を最小化しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_CONF_DEP_MISSING": {
+      "zh_CN": "缺少前置依赖：{mod} 需要先启用 {dep}。",
+      "en_US": "Missing Dependency: {mod} Requires {dep}.",
+      "ja_JP": "依存不足：{mod}には{dep}の有効化が必要です。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_CONF_DEP_VERSION": {
+      "zh_CN": "依赖版本不匹配：需要 {req} 或更高版本。",
+      "en_US": "Dependency Version Mismatch: Requires {req} or Newer.",
+      "ja_JP": "依存バージョン不一致：{req}以降が必要です。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_CONF_INCOMPATIBLE": {
+      "zh_CN": "互斥警告：{mod_a} 与 {mod_b} 不可同时启用。",
+      "en_US": "Incompatible Mods: {mod_a} and {mod_b} Cannot Coexist.",
+      "ja_JP": "非互換警告：{mod_a}と{mod_b}は併用不可です。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_CONF_GAMEID_MISMATCH": {
+      "zh_CN": "游戏编号不符：此模组并非面向 GVFJ08 制作。",
+      "en_US": "Game ID Mismatch: Mod Was Not Built for GVFJ08.",
+      "ja_JP": "ゲームID不一致：このMODはGVFJ08用ではありません。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_CONF_SCHEMA_OLD": {
+      "zh_CN": "清单版本过旧，已自动启用兼容解析模式。",
+      "en_US": "Legacy Manifest Schema: Compatibility Parser Active.",
+      "ja_JP": "旧形式マニフェスト：互換パーサーで読み込み中。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_CONF_CHECKSUM_WARN": {
+      "zh_CN": "模组校验和与清单不符，文件可能已被手动改动。",
+      "en_US": "Mod Checksum Mismatch: Files May Be Modified.",
+      "ja_JP": "チェックサム不一致：手動変更の可能性があります。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_CONF_VRAM_BUDGET": {
+      "zh_CN": "显存预警：当前已启用模组超出推荐容量 85 percent。",
+      "en_US": "VRAM Warning: Active Mods Exceed 85 percent Budget.",
+      "ja_JP": "VRAM警告：有効MODが推奨容量の85 percentを超過。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_CONF_CYCLIC_DEP": {
+      "zh_CN": "检测到循环依赖链，已自动停用冲突模组。",
+      "en_US": "Cyclic Dependency Chain Detected: Disabled Conflict.",
+      "ja_JP": "循環依存を検出したため競合MODを無効化しました。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_CONF_RESOLVE_KEEP_TOP": {
+      "zh_CN": "保留置顶模组并忽略低优先级重复项",
+      "en_US": "Keep Top Mod & Ignore Shadowed Duplicates",
+      "ja_JP": "上位MODを維持し下位の重複を無視",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_CONF_RESOLVE_DISABLE": {
+      "zh_CN": "一键停用存在严重冲突的模组",
+      "en_US": "Disable Conflicting Mods Now",
+      "ja_JP": "重大な競合MODを一括無効化",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_CONF_DIFF_VIEW": {
+      "zh_CN": "查看冲突文件明细列表",
+      "en_US": "Inspect Conflicting File Details",
+      "ja_JP": "競合ファイルの詳細一覧を表示",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_META_AUTHOR": {
+      "zh_CN": "作者：{author}",
+      "en_US": "Author: {author}",
+      "ja_JP": "制作者：{author}",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_META_VERSION": {
+      "zh_CN": "版本：{ver}",
+      "en_US": "Version: {ver}",
+      "ja_JP": "バージョン：{ver}",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_META_LICENSE": {
+      "zh_CN": "授权协议：{license}",
+      "en_US": "License: {license}",
+      "ja_JP": "ライセンス：{license}",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_META_CATEGORY": {
+      "zh_CN": "分类：{category}",
+      "en_US": "Category: {category}",
+      "ja_JP": "カテゴリ：{category}",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_META_UPDATED": {
+      "zh_CN": "更新日期：{date}",
+      "en_US": "Last Updated: {date}",
+      "ja_JP": "最終更新日：{date}",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_META_DESC_EMPTY": {
+      "zh_CN": "该模组未提供文字简介。",
+      "en_US": "No description provided for this mod.",
+      "ja_JP": "このMODの説明文はありません。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_META_TAGS": {
+      "zh_CN": "标签：{tags}",
+      "en_US": "Tags: {tags}",
+      "ja_JP": "タグ：{tags}",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_META_CLEANROOM": {
+      "zh_CN": "纯净合规：仅含社区原创高清重绘资源",
+      "en_US": "Clean-Room Verified: Original Community Art Only",
+      "ja_JP": "クリーンルーム検証済：独自制作素材のみ収録",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_PROF_DEFAULT": {
+      "zh_CN": "默认高清方案",
+      "en_US": "Default HD Profile",
+      "ja_JP": "標準HDプロファイル",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_PROF_PURIST": {
+      "zh_CN": "原版纯净方案（零模组）",
+      "en_US": "Purist Vanilla Profile (Zero Mods)",
+      "ja_JP": "完全オリジナル構成（MODなし）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_PROF_SPEEDRUN": {
+      "zh_CN": "速通合规方案（仅高清材质与界面）",
+      "en_US": "Speedrun Legal Profile (Visuals & HUD Only)",
+      "ja_JP": "RTA準拠構成（映像＆HUDのみ）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_PROF_CREATE": {
+      "zh_CN": "新建模组方案",
+      "en_US": "Create New Profile",
+      "ja_JP": "新規プロファイル作成",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_PROF_DUPLICATE": {
+      "zh_CN": "复制当前方案",
+      "en_US": "Duplicate Active Profile",
+      "ja_JP": "現在のプロファイルを複製",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_PROF_DELETE": {
+      "zh_CN": "删除选中方案",
+      "en_US": "Delete Selected Profile",
+      "ja_JP": "選択プロファイルを削除",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_PROF_SAVED": {
+      "zh_CN": "模组方案已保存至本地配置目录。",
+      "en_US": "Mod profile saved to local configuration directory.",
+      "ja_JP": "MODプロファイルをローカル設定へ保存しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_PROF_LOADED": {
+      "zh_CN": "已切换至模组方案：{name}",
+      "en_US": "Switched to Mod Profile: {name}",
+      "ja_JP": "MODプロファイルを切替：{name}",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_PROF_CONFIRM_DEL": {
+      "zh_CN": "确定要删除方案 {name} 吗？<04>此操作不会删除模组本体文件。",
+      "en_US": "Delete profile {name}?<04>Actual mod files on disk will not be removed.",
+      "ja_JP": "プロファイル{name}を削除しますか？<04>MOD本体ファイルは削除されません。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_PROF_IMPORT_OK": {
+      "zh_CN": "已成功导入社区分享的模组加载清单。",
+      "en_US": "Successfully imported shared community mod loadout.",
+      "ja_JP": "共有MOD構成リストのインポートに成功しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_RELOAD_PROGRESS": {
+      "zh_CN": "正在热重载高清材质包，请稍候……",
+      "en_US": "Hot-reloading HD texture packs, please wait...",
+      "ja_JP": "HDテクスチャを再読み込み中、お待ちください……",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_RELOAD_COMPLETE": {
+      "zh_CN": "材质热重载完成，共更新 {count} 张贴图。",
+      "en_US": "Texture hot-reload complete: {count} textures updated.",
+      "ja_JP": "再読み込み完了、{count}枚のテクスチャを更新。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_RELOAD_FAILED": {
+      "zh_CN": "部分材质重载失败，已保留原版纹理以防花屏。",
+      "en_US": "Partial reload failed: kept vanilla fallback textures.",
+      "ja_JP": "一部再読込に失敗、表示崩れ防止のため元素材を維持。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_DIAG_LOG_EXPORT": {
+      "zh_CN": "导出模组加载诊断日志",
+      "en_US": "Export Mod Loader Diagnostic Log",
+      "ja_JP": "MODローダー診断ログを出力",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_DIAG_LOG_SAVED": {
+      "zh_CN": "诊断日志已写入日志目录，便于社区排错。",
+      "en_US": "Diagnostic log saved for community troubleshooting.",
+      "ja_JP": "診断ログを保存しました。不具合報告に活用できます。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_DIAG_MISSING_HASH": {
+      "zh_CN": "记录未匹配纹理哈希（用于制作材质包）",
+      "en_US": "Log Unmatched Texture Hashes (For Pack Authors)",
+      "ja_JP": "未一致ハッシュを記録（パック制作者向け）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_DIAG_DUMP_LIMIT": {
+      "zh_CN": "单次会话哈希记录上限：2000 条",
+      "en_US": "Session Hash Log Limit: 2000 Entries",
+      "ja_JP": "セッション記録上限：2000件",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_DIAG_BENCH_IO": {
+      "zh_CN": "测算高清材质流式加载耗时",
+      "en_US": "Benchmark HD Texture Streaming Latency",
+      "ja_JP": "HDテクスチャ読込遅延を計測",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MODS_DIAG_BENCH_RESULT": {
+      "zh_CN": "平均贴图解码耗时：{ms} 毫秒",
+      "en_US": "Average Texture Decode Latency: {ms} ms",
+      "ja_JP": "平均テクスチャ展開時間：{ms}ミリ秒",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_SAFE_BOOT_PROMPT": {
+      "zh_CN": "检测到上次启动异常，是否以安全模式跳过全部模组？",
+      "en_US": "Last boot failed. Launch in Safe Mode without mods?",
+      "ja_JP": "前回起動に異常発生。セーフモードで起動しますか？",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_SAFE_BOOT_ACTIVE": {
+      "zh_CN": "安全模式已激活：所有外部模组已临时挂起。",
+      "en_US": "Safe Mode Active: All external mods suspended.",
+      "ja_JP": "セーフモード稼働中：外部MODを一時停止しました。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MODS_EMPTY_DIR_HINT": {
+      "zh_CN": "模组目录为空。<04>将社区高清包放入 mods 文件夹后点击重新扫描即可。",
+      "en_US": "Mod folder is empty.<04>Drop community packs into mods and click Rescan.",
+      "ja_JP": "MODフォルダが空です。<04>modsフォルダへ配置後に再スキャンしてください。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MODS_TIP_MACH_SPEED": {
+      "zh_CN": "小贴士：在 Mach Speed 高速残影期间，预载显存可避免掉帧。",
+      "en_US": "Tip: VRAM prefetch prevents hitches during Mach Speed trails.",
+      "ja_JP": "ヒント：VRAM先読みでマッハスピード中のカクつきを防止。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MODS_TIP_ASPECT_HUD": {
+      "zh_CN": "小贴士：16:9 与 21:9 模式下，高清界面模组会自动居中对齐 4:3 安全区。",
+      "en_US": "Tip: HD UI packs auto-center to the 4:3 safe zone at 16:9 and 21:9.",
+      "ja_JP": "ヒント：16:9や21:9ではHDUIが4:3安全領域へ自動整列。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

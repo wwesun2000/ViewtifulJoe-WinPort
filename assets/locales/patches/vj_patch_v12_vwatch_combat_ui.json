@@ -1,0 +1,646 @@
+{
+  "schema_version": "1.1.0",
+  "patch_id": "vj_patch_v12_vwatch_combat_ui",
+  "entries": {
+    "VJV12_VWATCH_AWAKE_01": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝队长：年轻的影迷啊，收下这枚 V-Watch 吧！",
+      "en_US": "Captain Blue: Young movie fan, take this V-Watch!",
+      "ja_JP": "キャプテンブルー：若き映画ファンよ、この V-Watch を受け取れ！"
+    },
+    "VJV12_VWATCH_AWAKE_02": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔伊：这就是银幕传奇蓝队长的变身手表吗？",
+      "en_US": "Joe: Is this the transformation watch of the silver-screen legend Captain Blue?",
+      "ja_JP": "ジョー：これが銀幕の伝説キャプテンブルーの変身ウォッチか？"
+    },
+    "VJV12_VWATCH_AWAKE_03": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝队长：喊出那句口号，唤醒电影世界的 VFX 之力！",
+      "en_US": "Captain Blue: Shout the catchphrase and awaken the VFX power of Movieland!",
+      "ja_JP": "キャプテンブルー：決め台詞を叫び、映画世界の VFX パワーを呼び覚ませ！"
+    },
+    "VJV12_VWATCH_AWAKE_04": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔伊：变身开始！Henshin-a-go-go, baby！",
+      "en_US": "Joe: Transformation time! Henshin-a-go-go, baby!",
+      "ja_JP": "ジョー：変身だ！ヘンシン・ア・ゴーゴー、ベイビー！"
+    },
+    "VJV12_VWATCH_AWAKE_05": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "已获得 V-Watch！VFX 能量槽已解锁。",
+      "en_US": "V-Watch acquired! The VFX Gauge is now unlocked.",
+      "ja_JP": "V-Watch を入手！VFX ゲージが解放されました。"
+    },
+    "VJV12_VWATCH_AWAKE_06": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝队长：记住，红侠乔伊的力量来自你对动作电影的热爱。",
+      "en_US": "Captain Blue: Remember, Viewtiful Joe's strength comes from your love of action cinema.",
+      "ja_JP": "キャプテンブルー：忘れるな、ビューティフル ジョーの力はアクション映画への愛から生まれる。"
+    },
+    "VJV12_VWATCH_AWAKE_07": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔伊：希尔维娅还在前方等着我，我绝不会退缩！",
+      "en_US": "Joe: Silvia is waiting ahead, and I will never back down!",
+      "ja_JP": "ジョー：シルヴィアが先で待っている、絶対に退かないぞ！"
+    },
+    "VJV12_VWATCH_AWAKE_08": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝队长：注意头顶的胶片格数，耗尽 VFX 会强制解除变身。",
+      "en_US": "Captain Blue: Watch your film gauge above; draining VFX forces you back to normal.",
+      "ja_JP": "キャプテンブルー：上のフィルムゲージに注意しろ、VFX が尽きると変身が解ける。"
+    },
+    "VJV12_VWATCH_AWAKE_09": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔伊：只要保持帅气连击，VFX 胶片就能迅速回满对吧？",
+      "en_US": "Joe: As long as I keep stylish combos going, the VFX film refills quickly, right?",
+      "ja_JP": "ジョー：スタイリッシュにコンボを決めれば、VFX フィルムはすぐ回復するんだな？"
+    },
+    "VJV12_VWATCH_AWAKE_10": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝队长：没错！华丽闪避并反击，就是成为真英雄的秘诀。<04>现在就用你的拳头证明给我看吧！",
+      "en_US": "Captain Blue: Exactly! Stylish dodges and counters are the secret of a true hero.<04>Now prove it to me with your fists!",
+      "ja_JP": "キャプテンブルー：その通り！華麗な回避と反撃こそ真のヒーローの秘訣だ。<04>今すぐその拳で証明してみせろ！"
+    },
+    "VJV12_VWATCH_AWAKE_11": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔伊：红色围巾随风飘扬，主角正式登场！",
+      "en_US": "Joe: Red scarf flying in the wind, the leading star has arrived!",
+      "ja_JP": "ジョー：赤いマフラーが風になびく、主役の登場だぜ！"
+    },
+    "VJV12_VWATCH_AWAKE_12": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝队长：贾多组织的杂兵正在森林街道集结，别大意。",
+      "en_US": "Captain Blue: Jadow's foot soldiers are gathering on the forest street; stay sharp.",
+      "ja_JP": "キャプテンブルー：ジャドーの戦闘員が森の通りに集まっている、油断するな。"
+    },
+    "VJV12_VWATCH_AWAKE_13": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "提示：变身状态下可随时发动慢动作与极速 VFX。",
+      "en_US": "Tip: While transformed, trigger Slow and Mach Speed VFX at any time.",
+      "ja_JP": "ヒント：変身中はいつでもスローとマッハスピードの VFX を発動できます。"
+    },
+    "VJV12_VWATCH_AWAKE_14": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔伊：镜头对准我了吗？下一幕马上开拍！",
+      "en_US": "Joe: Is the camera rolling on me? The next take starts right now!",
+      "ja_JP": "ジョー：カメラは俺を映しているか？次のカットを始めるぜ！"
+    },
+    "VJV12_VWATCH_AWAKE_15": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝队长：善用变焦特写，你的招牌动作将释放惊人威力。",
+      "en_US": "Captain Blue: Use Zoom In wisely and your signature moves will unleash tremendous power.",
+      "ja_JP": "キャプテンブルー：ズームインを使いこなせば、必殺技が驚異的な威力を発揮する。"
+    },
+    "VJV12_VWATCH_AWAKE_16": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔伊：收到！救出希尔维娅之前，这场电影绝不散场！",
+      "en_US": "Joe: Got it! This movie is not ending until I rescue Silvia!",
+      "ja_JP": "ジョー：了解！シルヴィアを救い出すまで、この映画は終わらせない！"
+    },
+    "VJV12_VWATCH_AWAKE_17": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "警告：VFX 能量过低，请暂停释放并等待胶片自动恢复。",
+      "en_US": "Warning: VFX energy is low; pause VFX use to let the film reel recharge.",
+      "ja_JP": "警告：VFX ゲージが低下しています、使用を控えて回復を待ってください。"
+    },
+    "VJV12_VWATCH_AWAKE_18": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "V-Watch 同步完成！所有基础 VFX 特效均已就绪。",
+      "en_US": "V-Watch synchronization complete! All core VFX powers are ready.",
+      "ja_JP": "V-Watch 同期完了！すべての基本 VFX パワーが使用可能です。"
+    },
+    "VJV12_VWATCH_AWAKE_19": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝队长：去吧，乔伊！让整座电影世界记住你的名字！",
+      "en_US": "Captain Blue: Go, Joe! Make all of Movieland remember your name!",
+      "ja_JP": "キャプテンブルー：行け、ジョー！ムービーランド中にその名を刻め！"
+    },
+    "VJV12_VWATCH_AWAKE_20": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔伊：没问题，蓝队长！看我上演最 Viewtiful 的逆转！",
+      "en_US": "Joe: You got it, Captain Blue! Watch me pull off the most Viewtiful comeback!",
+      "ja_JP": "ジョー：任せてくれ、キャプテンブルー！最高に Viewtiful な逆転劇を見せてやる！"
+    },
+    "VJV12_TUT_VFX_01": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "按住 L 键发动慢动作 VFX，敌人的攻击破绽将一览无余。",
+      "en_US": "Hold L to activate Slow VFX and expose every enemy opening.",
+      "ja_JP": "L ボタン長押しでスロー VFX を発動、敵の隙を見切れます。"
+    },
+    "VJV12_TUT_VFX_02": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "在慢动作中挥拳，可打出高威力重击并弹飞子弹！",
+      "en_US": "Punch during Slow to unleash heavy blows and deflect bullets!",
+      "ja_JP": "スロー中にパンチを放つと強力な一撃で弾丸を弾き返せます！"
+    },
+    "VJV12_TUT_VFX_03": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "按住 R 键发动 Mach Speed，化作残影横扫敌阵！",
+      "en_US": "Hold R to activate Mach Speed and tear through foes with afterimages!",
+      "ja_JP": "R ボタン長押しでマッハスピード発動、残像と共に敵陣を駆け抜けろ！"
+    },
+    "VJV12_TUT_VFX_04": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "连续命中敌人后，Mach Speed 会在周身燃起炽热火焰！",
+      "en_US": "Landing rapid hits in Mach Speed ignites red-hot flames around Joe!",
+      "ja_JP": "マッハスピード中に連続攻撃を当てると炎をまといます！"
+    },
+    "VJV12_TUT_VFX_05": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "按下 Z 键发动 Zoom In，拉近镜头强化近身技能！",
+      "en_US": "Press Z to trigger Zoom In and supercharge close-range attacks!",
+      "ja_JP": "Z ボタンでズームイン発動、カメラを寄せて近接技を強化します！"
+    },
+    "VJV12_TUT_VFX_06": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "Zoom In 期间施展回旋踢，可同时击飞周围全部敌人！",
+      "en_US": "Perform a spinning kick during Zoom In to launch every nearby foe!",
+      "ja_JP": "ズームイン中の回し蹴りで周囲の敵を一掃できます！"
+    },
+    "VJV12_TUT_VFX_07": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "组合技巧：先开慢动作聚怪，再切换 Zoom In 触发重击终结！",
+      "en_US": "Combo Tip: Group foes with Slow, then switch to Zoom In for a heavy finisher!",
+      "ja_JP": "コンボのコツ：スローで敵を集め、ズームインの強打で決めよう！"
+    },
+    "VJV12_TUT_VFX_08": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "看清红色骷髅标记位置：上方攻击按“下”闪避，下方攻击按“上”闪避。",
+      "en_US": "Read the red skull marker: dodge high strikes with DOWN and low strikes with UP.",
+      "ja_JP": "赤いドクロ印に注目：上段攻撃は下で、下段攻撃は上で回避しよう。"
+    },
+    "VJV12_TUT_VFX_09": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "完美闪避会令敌人陷入晕眩，此时反击可获得大量 V-Point！",
+      "en_US": "A perfect dodge stuns the enemy, opening them for huge V-Point counters!",
+      "ja_JP": "ジャスト回避で敵が気絶し、反撃で大量の V ポイントを獲得できます！"
+    },
+    "VJV12_TUT_VFX_10": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "教学环节 VJ01/06：面对高段拳击时向下推摇杆完成下蹲闪避。",
+      "en_US": "Tutorial VJ01/06: Tilt DOWN against high punches to crouch-dodge.",
+      "ja_JP": "チュートリアル VJ01/06：上段パンチに下入力でしゃがみ回避を決めよう。"
+    },
+    "VJV12_TUT_VFX_11": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "教学环节 VJ02/06：面对低段扫腿时向上推摇杆完成跃起闪避。",
+      "en_US": "Tutorial VJ02/06: Tilt UP against low sweeps to hop-dodge.",
+      "ja_JP": "チュートリアル VJ02/06：下段キックに上入力でジャンプ回避を決めよう。"
+    },
+    "VJV12_TUT_VFX_12": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "按下 Z 键即可结束自由练习室，直接进入森林街道实战！",
+      "en_US": "Press Z to exit Free Practice and jump straight into Forest Street combat!",
+      "ja_JP": "Z ボタンでフリープラクティスを終了し、森の通りへ進みます！"
+    },
+    "VJV12_TUT_VFX_13": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "空中连击：跳跃后按 B 键踢击，可衔接慢动作下坠重踢。",
+      "en_US": "Air Combo: Kick with B mid-air and chain into a Slow dive kick.",
+      "ja_JP": "空中コンボ：ジャンプ後に B でキックし、スロー急降下蹴りへ繋げよう。"
+    },
+    "VJV12_TUT_VFX_14": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "利用慢动作减缓螺旋桨与机关转速，安全通过障碍区。",
+      "en_US": "Use Slow to decelerate propellers and traps for safe passage.",
+      "ja_JP": "スローでプロペラや仕掛けを減速させ、安全に突破しよう。"
+    },
+    "VJV12_TUT_VFX_15": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "使用 Mach Speed 攻击高速运转的开关，可瞬间触发机关。",
+      "en_US": "Strike rapid-fire switches with Mach Speed to trigger mechanisms instantly.",
+      "ja_JP": "マッハスピードで高速スイッチを叩き、仕掛けを瞬時に起動しよう。"
+    },
+    "VJV12_TUT_VFX_16": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "在 Zoom In 状态下按 A 键可发动强力赤红勾拳！",
+      "en_US": "Press A during Zoom In to unleash the devastating Red Hot Uppercut!",
+      "ja_JP": "ズームイン中に A ボタンで強力なレッドホットアッパーを放てます！"
+    },
+    "VJV12_TUT_VFX_17": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "连击评价达到 VIEWTIFUL! 时，本场结算奖励将大幅提升。",
+      "en_US": "Reaching a VIEWTIFUL! combo rating greatly boosts stage clear rewards.",
+      "ja_JP": "コンボ評価が VIEWTIFUL! に達すると報酬が大きくアップします。"
+    },
+    "VJV12_TUT_VFX_18": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "拾取场景中的粉色 V-Film 胶片，可立即补充 VFX 能量。",
+      "en_US": "Collect pink V-Film reels in the stage to restore VFX energy immediately.",
+      "ja_JP": "ステージ内のピンクの V フィルムを取ると VFX ゲージが即座に回復します。"
+    },
+    "VJV12_TUT_VFX_19": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "生命值不足时，请留意木箱与隐藏场景中的汉堡补给。",
+      "en_US": "When health runs low, check crates and hidden alcoves for cheeseburgers.",
+      "ja_JP": "体力が減ったら木箱や隠し場所のハンバーガーを探そう。"
+    },
+    "VJV12_TUT_VFX_20": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "基础 VFX 战斗训练全部完成！向着下一场首领战进发！",
+      "en_US": "All core VFX combat drills complete! Head toward the next boss showdown!",
+      "ja_JP": "基本 VFX バトル訓練完了！次のボス戦へ向かおう！"
+    },
+    "VJV12_BOSS_MAJIN_01": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "六魔人军团现身！准备迎接银幕最强反派的挑战！",
+      "en_US": "The Six Majin appear! Prepare to face Movieland's deadliest villains!",
+      "ja_JP": "六魔人が出現！銀幕最強の悪役たちに立ち向かえ！"
+    },
+    "VJV12_BOSS_MAJIN_02": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "首领登场：重装犀牛战士——浩克·戴维森！",
+      "en_US": "Boss Incoming: Heavy-Armored Rhino — Hulk Davidson!",
+      "ja_JP": "ボス出現：重装甲サイ戦士――ハルク・デビッドソン！"
+    },
+    "VJV12_BOSS_MAJIN_03": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "浩克·戴维森：尝尝我这把巨斧与烈焰导弹的厉害吧！",
+      "en_US": "Hulk Davidson: Taste the fury of my giant axe and blazing missiles!",
+      "ja_JP": "ハルク・デビッドソン：俺の巨大斧と炎のミサイルをくらえ！"
+    },
+    "VJV12_BOSS_MAJIN_04": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "对战提示：利用慢动作将浩克·戴维森的导弹反击回去！",
+      "en_US": "Battle Tip: Use Slow to punch Hulk Davidson's missiles right back at him!",
+      "ja_JP": "攻略ヒント：スローでハルクのミサイルを殴り返そう！"
+    },
+    "VJV12_BOSS_MAJIN_05": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "首领登场：深海巨鲨——格兰·布鲁斯！",
+      "en_US": "Boss Incoming: Deep-Sea Shark — Gran Bruce!",
+      "ja_JP": "ボス出現：深海の巨鮫――グラン・ブルース！"
+    },
+    "VJV12_BOSS_MAJIN_06": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "格兰·布鲁斯：在这片深海片场里，谁也逃不出我的利齿！",
+      "en_US": "Gran Bruce: In this underwater soundstage, nobody escapes my jaws!",
+      "ja_JP": "グラン・ブルース：この海底スタジオでは誰も俺の牙から逃げられん！"
+    },
+    "VJV12_BOSS_MAJIN_07": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "对战提示：在格兰·布鲁斯扑咬瞬间发动慢动作，击碎他的护盾！",
+      "en_US": "Battle Tip: Trigger Slow as Gran Bruce lunges to shatter his guard!",
+      "ja_JP": "攻略ヒント：グラン・ブルースの突進にスローを合わせて反撃しよう！"
+    },
+    "VJV12_BOSS_MAJIN_08": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "首领登场：漆黑雷刃魔人——阿拉斯托！",
+      "en_US": "Boss Incoming: The Midnight Thunder Blade — Alastor!",
+      "ja_JP": "ボス出現：漆黒の雷刃魔人――アラストル！"
+    },
+    "VJV12_BOSS_MAJIN_09": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "阿拉斯托：区区人类，也敢挑战我的雷霆之刃吗？",
+      "en_US": "Alastor: A mere mortal dares to challenge my blade of thunder?",
+      "ja_JP": "アラストル：ただの人間が、我が雷の刃に挑むというのか？"
+    },
+    "VJV12_BOSS_MAJIN_10": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "对战提示：阿拉斯托发动分身雷击时，用 Mach Speed 追击本体！",
+      "en_US": "Battle Tip: When Alastor summons thunder clones, chase the real body with Mach Speed!",
+      "ja_JP": "攻略ヒント：アラストルの分身雷撃はマッハスピードで本体を狙おう！"
+    },
+    "VJV12_BOSS_MAJIN_11": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "首领登场：炽焰狮王——烈焰雷欧！",
+      "en_US": "Boss Incoming: The Blazing Lion — Fire Leo!",
+      "ja_JP": "ボス出現：灼熱の獅子王――ファイヤーレオ！"
+    },
+    "VJV12_BOSS_MAJIN_12": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "烈焰雷欧：在我的熔岩咆哮面前化为灰烬吧！",
+      "en_US": "Fire Leo: Turn to ash before my molten roar!",
+      "ja_JP": "ファイヤーレオ：我が溶岩の咆哮の前に灰となれ！"
+    },
+    "VJV12_BOSS_MAJIN_13": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "对战提示：躲过烈焰雷欧的五连爪击后，用慢动作重创其弱点！",
+      "en_US": "Battle Tip: Dodge Fire Leo's five-hit claw rush, then punish his opening with Slow!",
+      "ja_JP": "攻略ヒント：ファイヤーレオの連続爪撃を回避し、スローで弱点を突け！"
+    },
+    "VJV12_BOSS_MAJIN_14": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔伊：不管是六魔人还是任何反派，主角光环永远在我这边！",
+      "en_US": "Joe: Six Majin or any other villain, the hero spotlight stays on me!",
+      "ja_JP": "ジョー：六魔人だろうが誰だろうが、主役のスポットライトは俺のものだ！"
+    },
+    "VJV12_BOSS_MAJIN_15": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "强敌破防！趁现在发动 Zoom In 连击扩大战果！",
+      "en_US": "Boss guard broken! Unleash a Zoom In combo now!",
+      "ja_JP": "ボスのガードを破壊！今すぐズームインコンボを叩き込め！"
+    },
+    "VJV12_BOSS_MAJIN_16": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "危险：首领正在蓄力必杀技，请准备闪避！",
+      "en_US": "Danger: The boss is charging a super attack; prepare to dodge!",
+      "ja_JP": "危険：ボスが必殺技をチャージ中、回避に備えろ！"
+    },
+    "VJV12_BOSS_MAJIN_17": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "首领击破！K.O.! 华丽的谢幕演出！",
+      "en_US": "Boss defeated! K.O.! A truly spectacular curtain call!",
+      "ja_JP": "ボス撃破！K.O.! 華麗なフィナーレだ！"
+    },
+    "VJV12_BOSS_MAJIN_18": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔伊：好戏才刚刚开始，下一位六魔人尽管放马过来！",
+      "en_US": "Joe: The show is just getting started; bring on the next of the Six Majin!",
+      "ja_JP": "ジョー：本番はこれからだ、次の六魔人もかかってこい！"
+    },
+    "VJV12_BOSS_MAJIN_19": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔伊：希尔维娅，我离你又近了一步！",
+      "en_US": "Joe: Silvia, I am one step closer to rescuing you!",
+      "ja_JP": "ジョー：シルヴィア、また一歩君に近づいたぜ！"
+    },
+    "VJV12_BOSS_MAJIN_20": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "关卡结算：本次首领战获得最高评价！",
+      "en_US": "Stage Clear: Top rating achieved in this boss encounter!",
+      "ja_JP": "ステージクリア：このボス戦で最高評価を獲得！"
+    },
+    "VJV12_DESKTOP_HUD_01": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "F5：快速存档至当前槽位",
+      "en_US": "F5: Quick Save to Active Slot",
+      "ja_JP": "F5：現在のスロットへクイックセーブ"
+    },
+    "VJV12_DESKTOP_HUD_02": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "F9：从当前槽位快速读档",
+      "en_US": "F9: Quick Load from Active Slot",
+      "ja_JP": "F9：現在のスロットからクイックロード"
+    },
+    "VJV12_DESKTOP_HUD_03": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "F10：循环切换画面比例（16:9 / 21:9 / 4:3）",
+      "en_US": "F10: Cycle Aspect Ratio (16:9 / 21:9 / 4:3)",
+      "ja_JP": "F10：アスペクト比切替（16:9 / 21:9 / 4:3）"
+    },
+    "VJV12_DESKTOP_HUD_04": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "F11：切换无边框全屏模式",
+      "en_US": "F11: Toggle Borderless Fullscreen",
+      "ja_JP": "F11：ボーダーレスフルスクリーン切替"
+    },
+    "VJV12_DESKTOP_HUD_05": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "F12：显示或隐藏静态诊断状态栏",
+      "en_US": "F12: Toggle Static Diagnostic Strip",
+      "ja_JP": "F12：静的診断ステータスバー表示切替"
+    },
+    "VJV12_DESKTOP_HUD_06": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "快捷存档成功（槽位已更新）",
+      "en_US": "Quick Save complete (slot updated)",
+      "ja_JP": "クイックセーブ完了（スロット更新済み）"
+    },
+    "VJV12_DESKTOP_HUD_07": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "快捷存档冷却中，请稍后再试",
+      "en_US": "Quick Save cooldown active; please wait briefly",
+      "ja_JP": "クイックセーブのクールダウン中です"
+    },
+    "VJV12_DESKTOP_HUD_08": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "快捷读档成功（状态已恢复）",
+      "en_US": "Quick Load complete (state restored)",
+      "ja_JP": "クイックロード完了（状態を復元しました）"
+    },
+    "VJV12_DESKTOP_HUD_09": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "当前快捷槽位为空，无法读档",
+      "en_US": "Active quick slot is empty; cannot load",
+      "ja_JP": "選択中のスロットは空のため読み込めません"
+    },
+    "VJV12_DESKTOP_HUD_10": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "画面比例已切换至 16:9 真宽屏",
+      "en_US": "Aspect ratio switched to 16:9 True Widescreen",
+      "ja_JP": "アスペクト比を 16:9 真ワイドスクリーンに切替"
+    },
+    "VJV12_DESKTOP_HUD_11": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "画面比例已切换至 21:9 超宽屏",
+      "en_US": "Aspect ratio switched to 21:9 Ultrawide",
+      "ja_JP": "アスペクト比を 21:9 ウルトラワイドに切替"
+    },
+    "VJV12_DESKTOP_HUD_12": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "画面比例已切换至 4:3 原版比例",
+      "en_US": "Aspect ratio switched to 4:3 Classic",
+      "ja_JP": "アスペクト比を 4:3 クラシックに切替"
+    },
+    "VJV12_DESKTOP_HUD_13": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "已开启无边框全屏显示",
+      "en_US": "Borderless Fullscreen enabled",
+      "ja_JP": "ボーダーレスフルスクリーンを有効化しました"
+    },
+    "VJV12_DESKTOP_HUD_14": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "已返回桌面窗口模式",
+      "en_US": "Returned to Desktop Windowed Mode",
+      "ja_JP": "デスクトップウィンドウモードへ戻りました"
+    },
+    "VJV12_DESKTOP_HUD_15": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "静态诊断栏：Vulkan 1.3 后端运行中",
+      "en_US": "Static Strip: Vulkan 1.3 Backend Active",
+      "ja_JP": "静的診断バー：Vulkan 1.3 バックエンド稼働中"
+    },
+    "VJV12_DESKTOP_HUD_16": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "静态诊断栏：Direct3D 11 后端运行中",
+      "en_US": "Static Strip: Direct3D 11 Backend Active",
+      "ja_JP": "静的診断バー：Direct3D 11 バックエンド稼働中"
+    },
+    "VJV12_DESKTOP_HUD_17": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "当前 VFX 状态：慢动作已激活",
+      "en_US": "Active VFX State: Slow Active",
+      "ja_JP": "現在の VFX 状態：スロー発動中"
+    },
+    "VJV12_DESKTOP_HUD_18": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "当前 VFX 状态：Mach Speed 已激活",
+      "en_US": "Active VFX State: Mach Speed Active",
+      "ja_JP": "現在の VFX 状態：マッハスピード発動中"
+    },
+    "VJV12_DESKTOP_HUD_19": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "当前 VFX 状态：Zoom In 已激活",
+      "en_US": "Active VFX State: Zoom In Active",
+      "ja_JP": "現在の VFX 状態：ズームイン発動中"
+    },
+    "VJV12_DESKTOP_HUD_20": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "当前 VFX 状态：待机就绪（零动效静态界面）",
+      "en_US": "Active VFX State: Standby Ready (Zero-Motion Static UI)",
+      "ja_JP": "現在の VFX 状態：待機中（ゼロモーション静的 UI）"
+    }
+  }
+}

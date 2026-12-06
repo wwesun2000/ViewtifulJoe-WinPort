@@ -1,0 +1,904 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w5_ep7_full_script_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 112,
+  "entries": {
+    "W5_EP7S_ELEV_BOARD_01": {
+      "zh_CN": "红侠乔：这就是通往宇宙的轨道电梯吗？电影高潮的舞台够气派！",
+      "en_US": "Viewtiful Joe: So this is the orbital elevator to space? What a stage for a climax!",
+      "ja_JP": "ビューティフル ジョー：これが宇宙へ続く軌道エレベーターか？最高の見せ場だぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_ELEV_BOARD_02": {
+      "zh_CN": "希尔维娅：乔，感应器显示顶层的能量读数一直在飙升，小心点！",
+      "en_US": "Silvia: Joe, the sensors show energy levels surging at the summit. Stay sharp!",
+      "ja_JP": "シルヴィア：ジョー、最上階のエネルギー反応が急上昇しているわ。気をつけて！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_ELEV_BOARD_03": {
+      "zh_CN": "系统提示：轨道电梯正在加速升空，请利用慢动作规避落石与激光闸门。",
+      "en_US": "System Tip: The orbital elevator is accelerating. Use Slow to evade debris and laser gates.",
+      "ja_JP": "システムヒント：軌道エレベーターが加速中。スローで落石やレーザーを回避しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_ELEV_BOARD_04": {
+      "zh_CN": "蓝王：欢迎来到最终片场，红侠乔。你的英雄梦将在大气层外谢幕。",
+      "en_US": "King Blue: Welcome to the final set, Viewtiful Joe. Your hero dream ends beyond the sky.",
+      "ja_JP": "キング・ブルー：最終ステージへようこそ、ビューティフル ジョー。夢は宇宙で終わる。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_ELEV_BOARD_05": {
+      "zh_CN": "红侠乔：少吹牛了！希尔维娅还在等你给个交代呢，蓝王！",
+      "en_US": "Viewtiful Joe: Save the speech! Silvia and I are here to settle the score, King Blue!",
+      "ja_JP": "ビューティフル ジョー：大口はそこまでだ！シルヴィアのためにも決着をつけるぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_ELEV_BOARD_06": {
+      "zh_CN": "轨道广播：高度一万米，外层舱壁锁定，Jadow 防卫中队已出击。",
+      "en_US": "Orbital PA: Altitude ten thousand meters. Outer bulkheads locked. Jadow guard deployed.",
+      "ja_JP": "軌道放送：高度一万メートル。外壁ロック完了、ジャドー防衛隊が出撃した。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_ELEV_BOARD_07": {
+      "zh_CN": "轨道广播：高度三万米，重力补偿启动，请注意高空横风干扰。",
+      "en_US": "Orbital PA: Altitude thirty thousand meters. Gravity dampers active. Watch for crosswinds.",
+      "ja_JP": "軌道放送：高度三万メートル。重力制御作動中、強風の干渉に注意せよ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_ELEV_BOARD_08": {
+      "zh_CN": "希尔维娅：电梯外的星空好美，但现在可不是看风景的时候！",
+      "en_US": "Silvia: The stars outside look stunning, though this is hardly the time for sightseeing!",
+      "ja_JP": "シルヴィア：窓の外の星空がきれいね。でも今は見とれている場合じゃないわ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_ELEV_BOARD_09": {
+      "zh_CN": "红侠乔：放心吧，等打完这场最终战，我请你去最好的影院看大片！",
+      "en_US": "Viewtiful Joe: Relax! After this finale, I am taking you to the best cinema in town!",
+      "ja_JP": "ビューティフル ジョー：任せな！最終決戦が終わったら最高の映画館へ連れて行くぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_ELEV_BOARD_10": {
+      "zh_CN": "战术提示：在电梯井道内使用 Mach Speed 可以快速冲破连环炮台防线。",
+      "en_US": "Tactical Tip: Use Mach Speed inside the elevator shaft to smash chained turret lines.",
+      "ja_JP": "戦術ヒント：エレベーター内ではマッハスピードで連続砲台を一気に突破しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_ELEV_BOARD_11": {
+      "zh_CN": "警报：电梯缆索过热，请迅速清除甲板上的全部 Jadow 部队！",
+      "en_US": "Alert: Elevator cables overheating! Clear all Jadow forces on the deck immediately!",
+      "ja_JP": "警告：ケーブルが過熱中！甲板上のジャドー部隊を今すぐ殲滅せよ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP7S_ELEV_BOARD_12": {
+      "zh_CN": "红侠乔：前面就是大气层突破口，坐稳了，VFX 全开！",
+      "en_US": "Viewtiful Joe: Atmospheric breach straight ahead! Hold tight and crank the VFX!",
+      "ja_JP": "ビューティフル ジョー：目の前は大気圏突破口だ！しっかりつかまれ、VFX全開だぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_ELEV_BOARD_13": {
+      "zh_CN": "轨道广播：已进入近地轨道，欢迎抵达 Jadow 宇宙要塞核心区。",
+      "en_US": "Orbital PA: Low orbit achieved. Welcome to the Jadow orbital fortress core sector.",
+      "ja_JP": "軌道放送：低軌道に到達。ジャドー宇宙要塞の中枢エリアへようこそ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_ELEV_BOARD_14": {
+      "zh_CN": "希尔维娅：那就是 Jadow 准备用来吞噬现实世界的巨型放映装置吗？",
+      "en_US": "Silvia: Is that the giant projector Jadow built to swallow the real world?",
+      "ja_JP": "シルヴィア：あれが現実世界を飲み込むための巨大映写装置なのね？",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_ELEV_BOARD_15": {
+      "zh_CN": "红侠乔：不管它有多大，只要一记特写飞踢就能让它彻底停机！",
+      "en_US": "Viewtiful Joe: No matter how huge it is, one Zoom In kick will shut it down for good!",
+      "ja_JP": "ビューティフル ジョー：どれだけデカくても、ズームインの蹴り一発で止めてやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_ELEV_BOARD_16": {
+      "zh_CN": "阶段提示：已抵达轨道电梯顶层停机坪，准备迎战宇宙防线。",
+      "en_US": "Stage Notice: Arrived at the orbital summit pad. Prepare to breach the space defense.",
+      "ja_JP": "ステージ通知：軌道エレベーター最上階に到着。宇宙防衛線の突破に備えよう。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP7S_OMNI_ACT_01": {
+      "zh_CN": "蓝王：见证真正的神机吧！六合神机 Six Machine，启动最终形态！",
+      "en_US": "King Blue: Behold true power! Six Machine, engage your ultimate configuration!",
+      "ja_JP": "キング・ブルー：真の力を見るがいい！シックスマシン、最終形態を起動せよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_OMNI_ACT_02": {
+      "zh_CN": "红侠乔：等等，那台机器竟然在轨道上展开了巨型装甲？！",
+      "en_US": "Viewtiful Joe: Wait, that machine is unfolding giant armor plates in orbit?!",
+      "ja_JP": "ビューティフル ジョー：おい、あのマシンが軌道上で巨大装甲を展開してるぞ！？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_OMNI_ACT_03": {
+      "zh_CN": "希尔维娅：乔，我的 Six Machine 也在共鸣！好像能变形成宇宙形态！",
+      "en_US": "Silvia: Joe, your Six Machine is resonating too! It can shift into a space form!",
+      "ja_JP": "シルヴィア：ジョー、シックスマシンが共鳴しているわ！宇宙形態に変形できるみたい！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_OMNI_ACT_04": {
+      "zh_CN": "系统提示：Six Machine 已切换为宇宙推进模式，长按攻击键可连续发射光束。",
+      "en_US": "System Tip: Six Machine is now in space thrust mode. Hold Attack for rapid beams.",
+      "ja_JP": "システムヒント：シックスマシンが宇宙推進モードへ移行。攻撃長押しで連射可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_OMNI_ACT_05": {
+      "zh_CN": "蓝王：区区改造载具，也敢挑战全能形态的 Omni-Six？",
+      "en_US": "King Blue: A patched-up craft daring to challenge the almighty Omni-Six?",
+      "ja_JP": "キング・ブルー：寄せ集めの機体で全能のオムニ・シックスに挑むつもりか？",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_OMNI_ACT_06": {
+      "zh_CN": "红侠乔：只要有梦想和 VFX，我的座驾就是全宇宙最帅的红侠战机！",
+      "en_US": "Viewtiful Joe: With dreams and VFX, my ride is the coolest starfighter in space!",
+      "ja_JP": "ビューティフル ジョー：夢とVFXがあれば、俺の愛機こそ宇宙最強のヒーロー機だぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_OMNI_ACT_07": {
+      "zh_CN": "战况警报：Omni-Six 正在蓄积胸口主炮能量，请立即开启慢动作反击！",
+      "en_US": "Battle Alert: Omni-Six is charging its chest cannon! Activate Slow to counter!",
+      "ja_JP": "戦闘警告：オムニ・シックスが胸部主砲をチャージ中！スローで反撃せよ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP7S_OMNI_ACT_08": {
+      "zh_CN": "战术提示：在慢动作下将 Omni-Six 发射的能量球击回，可重创其核心护盾。",
+      "en_US": "Tactical Tip: Reflect Omni-Six energy orbs during Slow to shatter its core shield.",
+      "ja_JP": "戦術ヒント：スロー中にエネルギー弾を打ち返すとコアシールドに大ダメージ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_OMNI_ACT_09": {
+      "zh_CN": "蓝王：不可能！我的全能装甲竟然出现了裂纹？！",
+      "en_US": "King Blue: Impossible! Cracks are forming across my invulnerable armor?!",
+      "ja_JP": "キング・ブルー：馬鹿な！この無敵の装甲に亀裂が入ったというのか！？",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_OMNI_ACT_10": {
+      "zh_CN": "红侠乔：再来一发！这次把你连同片尾字幕一起炸飞！",
+      "en_US": "Viewtiful Joe: Have another one! This blast is sending you straight to the credits!",
+      "ja_JP": "ビューティフル ジョー：もう一発だ！エンドロールまで吹き飛ばしてやるぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_OMNI_ACT_11": {
+      "zh_CN": "希尔维娅：能量核心暴露了！乔，趁现在集中火力猛攻！",
+      "en_US": "Silvia: The power core is exposed! Joe, focus all firepower right now!",
+      "ja_JP": "シルヴィア：動力コアが露出したわ！ジョー、今すぐ集中攻撃よ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_OMNI_ACT_12": {
+      "zh_CN": "系统提示：VFX 能量槽在宇宙战中会自动缓慢回复，切勿陷入能量过载。",
+      "en_US": "System Tip: The VFX gauge regenerates slowly in orbit. Avoid triggering Burnout.",
+      "ja_JP": "システムヒント：宇宙戦ではVFXゲージが徐々に回復。バーンアウトに注意しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_OMNI_ACT_13": {
+      "zh_CN": "蓝王：启动双肩拦截导弹！让这片星海成为你的葬身之地！",
+      "en_US": "King Blue: Launch shoulder interceptors! Let this starfield become your grave!",
+      "ja_JP": "キング・ブルー：両肩の迎撃ミサイル発射！この星海を貴様の墓場にしてやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_OMNI_ACT_14": {
+      "zh_CN": "红侠乔：导弹越多越好，慢动作一开全是送上门的加分道具！",
+      "en_US": "Viewtiful Joe: The more missiles the better! With Slow, they are free score bonuses!",
+      "ja_JP": "ビューティフル ジョー：ミサイル歓迎だぜ！スローにすれば全部ボーナス的だ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_OMNI_ACT_15": {
+      "zh_CN": "战况提示：Omni-Six 右臂推进器已损毁，移动速度大幅下降。",
+      "en_US": "Battle Notice: Omni-Six right thruster damaged. Its maneuver speed has dropped.",
+      "ja_JP": "戦闘通知：オムニ・シックスの右腕スラスターを破壊。機動力が大幅に低下した。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP7S_OMNI_ACT_16": {
+      "zh_CN": "战况提示：Omni-Six 左臂炮台已瘫痪，核心防壁即将崩溃！",
+      "en_US": "Battle Notice: Omni-Six left turret disabled. Core barrier is about to collapse!",
+      "ja_JP": "戦闘通知：オムニ・シックスの左腕砲台が沈黙。コア隔壁の崩壊まであと少し！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP7S_OMNI_ACT_17": {
+      "zh_CN": "蓝王：竟然连 Omni-Six 都无法阻挡你……那就由我亲自碾碎你！",
+      "en_US": "King Blue: Even Omni-Six cannot stop you? Then I shall crush you myself!",
+      "ja_JP": "キング・ブルー：オムニ・シックスでも止められぬか……ならば我が手で叩き潰す！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_OMNI_ACT_18": {
+      "zh_CN": "红侠乔：这就对了！英雄对决还是拳拳到肉才够 Viewtiful！",
+      "en_US": "Viewtiful Joe: Now you are talking! A real hero showdown needs fists to be Viewtiful!",
+      "ja_JP": "ビューティフル ジョー：そうこなくちゃ！ヒーロー対決は拳で語り合ってこそだぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_OMNI_ACT_19": {
+      "zh_CN": "希尔维娅：巨型机甲正在解体，乔，快跳向中央平台！",
+      "en_US": "Silvia: The giant mech is breaking apart! Joe, leap onto the central platform!",
+      "ja_JP": "シルヴィア：巨大メカが崩壊し始めたわ！ジョー、中央プラットフォームへ跳んで！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_OMNI_ACT_20": {
+      "zh_CN": "阶段完成：Omni-Six 装甲击破，进入最终决战舞台！",
+      "en_US": "Phase Complete: Omni-Six armor shattered. Entering the final showdown arena!",
+      "ja_JP": "フェーズ完了：オムニ・シックス撃破！いよいよ最終決戦の舞台へ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP7S_TRUTH_01": {
+      "zh_CN": "红侠乔：等等……你的声音，还有那身蓝色披风……难道你是？！",
+      "en_US": "Viewtiful Joe: Wait a second... That voice, and that blue cape... Could you be?!",
+      "ja_JP": "ビューティフル ジョー：待てよ……その声、その青いマント……まさかあんたは！？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_02": {
+      "zh_CN": "蓝王：终于察觉了吗，乔？摘下面具吧，让我以本来面目面对你。",
+      "en_US": "King Blue: You finally noticed, Joe? Then let me cast aside this mask at last.",
+      "ja_JP": "キング・ブルー：ようやく気づいたか、ジョー。仮面を外し、素顔で向き合おう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_03": {
+      "zh_CN": "希尔维娅：爸爸？！蓝王竟然就是蓝队长……也是我的父亲？！",
+      "en_US": "Silvia: Dad?! King Blue was Captain Blue all along... and my own father?!",
+      "ja_JP": "シルヴィア：パパ！？キング・ブルーがキャプテン・ブルーで……私のお父さん！？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_04": {
+      "zh_CN": "蓝队长：没错，希尔维娅。我曾是银幕上人人崇拜的蓝队长，也是这座电影世界的缔造者。",
+      "en_US": "Captain Blue: Yes, Silvia. I was the silver-screen Captain Blue who built this movie world.",
+      "ja_JP": "キャプテン・ブルー：そうだ、シルヴィア。私は銀幕の英雄であり、この映画世界の創造主だ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_05": {
+      "zh_CN": "红侠乔：为什么？！你是我最崇拜的超级英雄，为什么要建立 Jadow 军团？！",
+      "en_US": "Viewtiful Joe: Why?! You were my idol! Why would you lead the Jadow army?!",
+      "ja_JP": "ビューティフル ジョー：どうしてだよ！？俺の憧れのヒーローがなぜジャドーを！？",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_06": {
+      "zh_CN": "蓝队长：因为观众遗忘了真正的英雄电影！既然现实拒绝幻想，我就把电影变成现实！",
+      "en_US": "Captain Blue: Because the world forgot true hero cinema! So I will make film reality!",
+      "ja_JP": "キャプテン・ブルー：世間が真のヒーロー映画を忘れたからだ！ならば映画を現実にする！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_07": {
+      "zh_CN": "蓝队长：只要用希尔维娅的基因完成投影仪式，两个世界就会彻底合二为一！",
+      "en_US": "Captain Blue: With Silvia completing the projection rite, both worlds will merge as one!",
+      "ja_JP": "キャプテン・ブルー：シルヴィアの力で映写儀式を完遂すれば、二つの世界は一つになる！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_08": {
+      "zh_CN": "希尔维娅：爸爸，你错了！强行抹去现实，根本不是电影带给人们的感动！",
+      "en_US": "Silvia: You are wrong, Dad! Erasing reality is not what movies are meant to give people!",
+      "ja_JP": "シルヴィア：間違っているわ、パパ！現実を奪うのは映画の感動なんかじゃない！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_09": {
+      "zh_CN": "红侠乔：蓝队长，你教过我什么是勇气。把力量托付给我的，不正是你吗？",
+      "en_US": "Viewtiful Joe: Captain Blue, you taught me courage. You were the one who gave me this power!",
+      "ja_JP": "ビューティフル ジョー：キャプテン・ブルー、勇気を教えてくれたのはあんただろ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_10": {
+      "zh_CN": "蓝队长：正因如此，我才要亲自考验你。证明给我看，新一代英雄是否配得上这份 V-Watch！",
+      "en_US": "Captain Blue: That is why I test you now. Prove the next hero deserves that V-Watch!",
+      "ja_JP": "キャプテン・ブルー：だからこそ今試すのだ。次世代の英雄にVウォッチの資格があるか！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_11": {
+      "zh_CN": "红侠乔：好！那就让我用你教的 VFX，把你从执念里彻底打醒！",
+      "en_US": "Viewtiful Joe: Deal! I will use the VFX you gave me to wake you up from this obsession!",
+      "ja_JP": "ビューティフル ジョー：望むところだ！あんたから受け継いだVFXで目を覚まさせてやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_12": {
+      "zh_CN": "希尔维娅：乔，拜托你了！一定要把真正的爸爸带回来！",
+      "en_US": "Silvia: Joe, please! Bring my real father back to me!",
+      "ja_JP": "シルヴィア：ジョー、お願い！本当のパパを取り戻して！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_13": {
+      "zh_CN": "蓝王：来吧，红侠乔！接下这记贯穿星空的雷霆一击！",
+      "en_US": "King Blue: Come, Viewtiful Joe! Face the thunderbolt that splits the cosmos!",
+      "ja_JP": "キング・ブルー：来るがいい、ビューティフル ジョー！星空を裂く雷撃を受けよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_14": {
+      "zh_CN": "战术提示：蓝王的落雷攻击前会出现高空闪光，用慢动作闪避并反击。",
+      "en_US": "Tactical Tip: Watch for the overhead flash before King Blue drops lightning. Dodge with Slow.",
+      "ja_JP": "戦術ヒント：キング・ブルーの落雷は頭上の閃光が合図。スローで回避し反撃しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_15": {
+      "zh_CN": "战术提示：当蓝王召唤追踪雷球时，利用 Mach Speed 的残影快速拉开距离。",
+      "en_US": "Tactical Tip: When King Blue summons homing lightning orbs, dash away using Mach Speed.",
+      "ja_JP": "戦術ヒント：追尾雷球はマッハスピードの高速移動で一気に距離を取ろう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_16": {
+      "zh_CN": "蓝王：你的速度确实惊人，但还不足以看穿我的雷电步法！",
+      "en_US": "King Blue: Your speed is impressive, yet still too slow to read my thunder step!",
+      "ja_JP": "キング・ブルー：見事な速度だが、我が雷電の歩法を見切るにはまだ早い！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_17": {
+      "zh_CN": "红侠乔：只要看准骷髅标记的方向，再快的闪电我也能闪开！",
+      "en_US": "Viewtiful Joe: As long as I read the skull marker, I can dodge even your fastest bolt!",
+      "ja_JP": "ビューティフル ジョー：ドクロの合図を見切れば、どんな稲妻だって避けてみせるぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_18": {
+      "zh_CN": "蓝王：哼，看来你确实掌握了特写与慢动作的精髓！",
+      "en_US": "King Blue: Hmph, it seems you truly mastered the art of Zoom In and Slow!",
+      "ja_JP": "キング・ブルー：ふむ、ズームインとスローの極意を確かに体得したようだな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_19": {
+      "zh_CN": "战术提示：蓝王瞬移后会在地面释放冲击波，起跳滞空配合空中连击可安全输出。",
+      "en_US": "Tactical Tip: King Blue emits a ground shockwave after teleporting. Jump and counter midair.",
+      "ja_JP": "戦術ヒント：瞬間移動後の衝撃波はジャンプで回避し、空中コンボで反撃しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_20": {
+      "zh_CN": "希尔维娅：爸爸的雷电护盾变弱了！就是现在，乔！",
+      "en_US": "Silvia: Dad's lightning shield is fading! Strike now, Joe!",
+      "ja_JP": "シルヴィア：パパの雷シールドが弱まっているわ！今よ、ジョー！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_21": {
+      "zh_CN": "蓝王：这一拳的分量……竟让我回想起了当年初登银幕的热血！",
+      "en_US": "King Blue: The weight of that punch... it reminds me of my very first premiere!",
+      "ja_JP": "キング・ブルー：この拳の重み……初めて銀幕に立った日の熱き魂を思い出すぞ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_22": {
+      "zh_CN": "红侠乔：蓝队长！英雄不是活在过去，而是为眼前的观众而战！",
+      "en_US": "Viewtiful Joe: Captain Blue! A hero does not live in the past, we fight for everyone watching!",
+      "ja_JP": "ビューティフル ジョー：キャプテン・ブルー！ヒーローは過去じゃなく今を戦うんだ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_23": {
+      "zh_CN": "蓝王：说得好……那就接下我倾尽全力的最后一幕吧！",
+      "en_US": "King Blue: Well spoken... Then witness my final act with everything I have!",
+      "ja_JP": "キング・ブルー：見事な言葉だ……ならば我が全力を懸けた最終幕を受け止めよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_24": {
+      "zh_CN": "决战提示：蓝王进入最终狂暴阶段，请保持冷静并在反击窗口释放特写连击。",
+      "en_US": "Finale Tip: King Blue entered his final phase. Stay calm and punish openings with Zoom In.",
+      "ja_JP": "決戦ヒント：キング・ブルーが最終段階へ移行。冷静に反撃の隙へズームインを叩き込め。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP7S_TRUTH_25": {
+      "zh_CN": "红侠乔：Henshin-a-Go-Go, Baby！这是决定胜负的一击！",
+      "en_US": "Viewtiful Joe: Henshin-a-Go-Go, Baby! This blow decides it all!",
+      "ja_JP": "ビューティフル ジョー：ヘンシン・ア・ゴー・ゴー、ベイビー！これで決めるぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_26": {
+      "zh_CN": "蓝队长：呃啊……太精彩了，乔。你已经超越了银幕上的我。",
+      "en_US": "Captain Blue: Urgh... Magnificent, Joe. You have surpassed the hero I was on screen.",
+      "ja_JP": "キャプテン・ブルー：ぐっ……見事だ、ジョー。君は銀幕の私を超えたのだな。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_27": {
+      "zh_CN": "希尔维娅：爸爸！你没事吧？！",
+      "en_US": "Silvia: Dad! Are you okay?!",
+      "ja_JP": "シルヴィア：パパ！大丈夫なの！？",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_TRUTH_28": {
+      "zh_CN": "蓝队长：别担心，希尔维娅……我只是做了一场太长的梦，现在终于醒了。",
+      "en_US": "Captain Blue: Do not worry, Silvia... I only dreamed too long, and now I am awake.",
+      "ja_JP": "キャプテン・ブルー：心配するな、シルヴィア……長い夢からようやく目が覚めたよ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_RESOLVE_01": {
+      "zh_CN": "警报：宇宙要塞核心过载，投影装置即将崩塌，请全员撤离！",
+      "en_US": "Alert: Orbital fortress core overloading! Projector collapsing. Evacuate immediately!",
+      "ja_JP": "警告：宇宙要塞コアが過負荷！映写装置が崩壊する、直ちに脱出せよ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_EP7S_RESOLVE_02": {
+      "zh_CN": "蓝队长：快乘 Six Machine 返回影院！这里交给我来稳定通道！",
+      "en_US": "Captain Blue: Take Six Machine back to the cinema! I will hold the exit portal open!",
+      "ja_JP": "キャプテン・ブルー：シックスマシンで映画館へ戻れ！脱出路は私が支えておく！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_RESOLVE_03": {
+      "zh_CN": "红侠乔：开什么玩笑！一个真正的主角怎么能丢下搭档和前辈！",
+      "en_US": "Viewtiful Joe: No way! A real leading hero never leaves a mentor behind!",
+      "ja_JP": "ビューティフル ジョー：冗談じゃない！本物の主役は師匠を置いて逃げたりしないぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_RESOLVE_04": {
+      "zh_CN": "希尔维娅：没错，爸爸！这次我们三个人一起回去！",
+      "en_US": "Silvia: That is right, Dad! This time all three of us go home together!",
+      "ja_JP": "シルヴィア：そうよ、パパ！今度は三人で一緒に帰るの！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_RESOLVE_05": {
+      "zh_CN": "蓝队长：哈哈……看来我这个老导演，今天得听新主角的安排了。",
+      "en_US": "Captain Blue: Haha... Looks like this old director takes orders from the new star today.",
+      "ja_JP": "キャプテン・ブルー：はは……どうやら老監督も今日は新主役の指示に従うべきだな。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_RESOLVE_06": {
+      "zh_CN": "红侠乔：Six Machine，全速返航！下一站，电影院一号厅！",
+      "en_US": "Viewtiful Joe: Six Machine, full speed home! Next stop, Theater Screen One!",
+      "ja_JP": "ビューティフル ジョー：シックスマシン、全速帰還！次の停車駅は映画館シアター1だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_RESOLVE_07": {
+      "zh_CN": "系统提示：要塞脱离序列启动，正在穿越银幕边界返回现实世界。",
+      "en_US": "System Notice: Fortress escape sequence engaged. Crossing the screen boundary home.",
+      "ja_JP": "システム通知：要塞脱出シーケンス開始。スクリーンの境界を越えて現実世界へ帰還中。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_RESOLVE_08": {
+      "zh_CN": "希尔维娅：我们回来了……熟悉的红丝绒座椅，还有爆米花的香味！",
+      "en_US": "Silvia: We are back... Familiar red velvet seats and the smell of fresh popcorn!",
+      "ja_JP": "シルヴィア：帰ってきたのね……見慣れた赤いシートにポップコーンの香り！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_RESOLVE_09": {
+      "zh_CN": "红侠乔：而且你看，大银幕上的裂缝也彻底愈合了！",
+      "en_US": "Viewtiful Joe: And look, the tear across the big screen has completely healed!",
+      "ja_JP": "ビューティフル ジョー：それに見てくれ、スクリーンの亀裂もすっかり元通りだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_RESOLVE_10": {
+      "zh_CN": "蓝队长：电影世界恢复了平静，Six Majin 的野心也画上了句号。",
+      "en_US": "Captain Blue: Movieland is at peace once more, and the Six Majin plot has ended.",
+      "ja_JP": "キャプテン・ブルー：ムービーランドに平和が戻り、Six Majinの野望も幕を閉じた。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_RESOLVE_11": {
+      "zh_CN": "蓝队长：乔，这枚 V-Watch 就正式交给你保管了。随时准备迎接下一场危机。",
+      "en_US": "Captain Blue: Joe, this V-Watch is officially yours. Stay ready for the next crisis.",
+      "ja_JP": "キャプテン・ブルー：ジョー、このVウォッチは正式に君へ託そう。次の危機に備えてくれ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_RESOLVE_12": {
+      "zh_CN": "红侠乔：交给我吧，蓝队长！只要需要英雄，红侠乔随时变身！",
+      "en_US": "Viewtiful Joe: Count on me, Captain Blue! Whenever a hero is needed, I am ready!",
+      "ja_JP": "ビューティフル ジョー：任せとけ、キャプテン・ブルー！呼ばれりゃいつでも変身だぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_RESOLVE_13": {
+      "zh_CN": "希尔维娅：等等，那我呢？我也想要属于自己的变身手环！",
+      "en_US": "Silvia: Hey, what about me? I want my own transformation watch too!",
+      "ja_JP": "シルヴィア：ちょっと、私は？私にも専用の変身ウォッチが欲しいわ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_RESOLVE_14": {
+      "zh_CN": "蓝队长：呵呵，也许在下一部续集里，会有属于你的特别剧本呢。",
+      "en_US": "Captain Blue: Heh, perhaps the next sequel will feature a special script just for you.",
+      "ja_JP": "キャプテン・ブルー：ふふ、次の続編では君のための特別な脚本が用意されるかもな。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_RESOLVE_15": {
+      "zh_CN": "红侠乔：续集？听起来不错！观众朋友们，敬请期待！",
+      "en_US": "Viewtiful Joe: A sequel? Sounds awesome! Stay tuned, everyone in the audience!",
+      "ja_JP": "ビューティフル ジョー：続編か？最高だな！客席のみんな、次回作も乞うご期待だぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_RESOLVE_16": {
+      "zh_CN": "旁白：就这样，影院灯光重新亮起，但红侠乔的传说才刚刚开始。",
+      "en_US": "Narrator: The theater lights rose again, yet the legend of Viewtiful Joe had just begun.",
+      "ja_JP": "ナレーション：こうして劇場の灯りが戻った。だが紅の英雄の伝説はまだ始まったばかりだ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_RESOLVE_17": {
+      "zh_CN": "幕间字幕：第七集《最终决战》——全剧终。",
+      "en_US": "Intertitle: Episode 7 Final Battle — The End.",
+      "ja_JP": "幕間字幕：エピソード7「最終決戦」――完。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP7S_RESOLVE_18": {
+      "zh_CN": "系统提示：恭喜通关！你已解锁新的挑战难度与额外可操作角色。",
+      "en_US": "System Notice: Congratulations! You unlocked new difficulty tiers and bonus heroes.",
+      "ja_JP": "システム通知：クリアおめでとう！新たな難易度と追加プレイアブルキャラが解放された。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_EP7S_RESOLVE_19": {
+      "zh_CN": "通关奖励：V-Rated 高难模式现已开放，欢迎检验你的 VFX 极限。",
+      "en_US": "Clear Bonus: V-Rated difficulty is now unlocked. Push your VFX mastery to the limit.",
+      "ja_JP": "クリア特典：高難度V-Ratedが解放されました。VFXの極致に挑もう。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP7S_RESOLVE_20": {
+      "zh_CN": "通关奖励：Ultra V-Rated 终极模式已解锁，所有敌人攻击将取消骷髅提示！",
+      "en_US": "Clear Bonus: Ultra V-Rated unlocked! All enemy attack skull warnings are disabled!",
+      "ja_JP": "クリア特典：Ultra V-Rated解放！敵の攻撃予告ドクロが全て非表示になるぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP7S_RESOLVE_21": {
+      "zh_CN": "通关奖励：希尔维娅现已加入角色选择，体验专属 Replay 能力！",
+      "en_US": "Clear Bonus: Silvia is now playable! Experience her exclusive Replay power!",
+      "ja_JP": "クリア特典：シルヴィアが使用可能に！専用能力リプレイを体験しよう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP7S_RESOLVE_22": {
+      "zh_CN": "通关奖励：魔剑阿拉斯托尔现已解锁，施展雷霆 Vortex 纵横片场！",
+      "en_US": "Clear Bonus: Alastor is now playable! Unleash thunderous Vortex across the set!",
+      "ja_JP": "クリア特典：アラストルが解放！雷撃ヴォルテックスでステージを駆け抜けろ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP7S_RESOLVE_23": {
+      "zh_CN": "存档提示：是否保存通关记录？保存后可继承全部招式与 V 点数开启二周目。",
+      "en_US": "Save Prompt: Save clear data? Carry over all abilities and V-Points into a new run.",
+      "ja_JP": "セーブ確認：クリアデータを保存しますか？技とVポイントを引き継いで周回できます。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_EP7S_RESOLVE_24": {
+      "zh_CN": "系统提示：通关数据已写入记忆卡插槽 A，感谢游玩《红侠乔》！",
+      "en_US": "System Notice: Clear data saved to Memory Card Slot A. Thanks for playing Viewtiful Joe!",
+      "ja_JP": "システム通知：メモリーカード スロットAへ保存完了。プレイありがとう！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_EP7S_REEL_01": {
+      "zh_CN": "片尾胶片一：影院初遇——一切始于那场突如其来的银幕绑架。",
+      "en_US": "Ending Reel 1: Cinema Encounter — It all began with a sudden silver-screen abduction.",
+      "ja_JP": "エンディングリール1：劇場での出会い――すべては銀幕からの誘拐劇から始まった。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_REEL_02": {
+      "zh_CN": "片尾胶片二：初次变身——戴上 V-Watch，平凡影迷化身为红侠乔。",
+      "en_US": "Ending Reel 2: First Henshin — With the V-Watch, a film fan became Viewtiful Joe.",
+      "ja_JP": "エンディングリール2：初変身――Vウォッチを手に、映画好きは紅の英雄へ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_REEL_03": {
+      "zh_CN": "片尾胶片三：蝙蝠绅士查尔斯三世——在红毯与钟楼间展开的空中激斗。",
+      "en_US": "Ending Reel 3: Charles III — High-flying duels across red carpets and clock towers.",
+      "ja_JP": "エンディングリール3：チャールズ3世――鐘楼とレッドカーペットの空中激闘。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_REEL_04": {
+      "zh_CN": "片尾胶片四：烈焰犀牛浩克·戴维森——直面巨斧与导弹雨的硬派较量。",
+      "en_US": "Ending Reel 4: Hulk Davidson — Standing firm against flaming axes and missile storms.",
+      "ja_JP": "エンディングリール4：ハルク・デビッドソン――炎の斧とミサイル嵐との真っ向勝負。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_REEL_05": {
+      "zh_CN": "片尾胶片五：深海巨鲨格兰·布鲁斯——潜艇机舱里的水雷反击战。",
+      "en_US": "Ending Reel 5: Gran Bruce — Sea-mine counterstrikes deep inside the sunken sub.",
+      "ja_JP": "エンディングリール5：グラン・ブルース――深海潜水艦での機雷カウンター戦。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_REEL_06": {
+      "zh_CN": "片尾胶片六：影之宿敌另一位乔——分身与极限闪避的镜像对决。",
+      "en_US": "Ending Reel 6: Another Joe — A mirror duel of decoys and split-second dodges.",
+      "ja_JP": "エンディングリール6：アナザージョー――分身と極限回避が交錯する鏡の対決。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_REEL_07": {
+      "zh_CN": "片尾胶片七：魔剑阿拉斯托尔——在雷雨古堡中觉醒的黑色闪电。",
+      "en_US": "Ending Reel 7: Alastor — Black lightning awakened inside the storm-swept castle.",
+      "ja_JP": "エンディングリール7：アラストル――雷雨の古城で目覚めた黒き稲妻。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_REEL_08": {
+      "zh_CN": "片尾胶片八：烈焰狮子王——熔岩竞技场里灼烧一切的巅峰试炼。",
+      "en_US": "Ending Reel 8: Fire Leo — A scorching trial inside the molten arena.",
+      "ja_JP": "エンディングリール8：ファイヤーレオ――溶岩闘技場で燃え上がる頂上試練。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_REEL_09": {
+      "zh_CN": "片尾胶片九：蓝王与蓝队长——跨越银幕的父女羁绊与英雄传承。",
+      "en_US": "Ending Reel 9: King Blue & Captain Blue — Family bonds and a hero's legacy.",
+      "ja_JP": "エンディングリール9：キング・ブルーとキャプテン・ブルー――銀幕を越えた絆と継承。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_REEL_10": {
+      "zh_CN": "演职员表：主演——红侠乔。",
+      "en_US": "Credits: Starring — Viewtiful Joe.",
+      "ja_JP": "クレジット：主演――ビューティフル ジョー。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP7S_REEL_11": {
+      "zh_CN": "演职员表：女主角——希尔维娅。",
+      "en_US": "Credits: Heroine — Silvia.",
+      "ja_JP": "クレジット：ヒロイン――シルヴィア。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP7S_REEL_12": {
+      "zh_CN": "演职员表：传奇英雄与导演——蓝队长。",
+      "en_US": "Credits: Legendary Hero & Director — Captain Blue.",
+      "ja_JP": "クレジット：伝説の英雄・監督――キャプテン・ブルー。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP7S_REEL_13": {
+      "zh_CN": "演职员表：特别客串——魔剑阿拉斯托尔。",
+      "en_US": "Credits: Special Guest — Alastor.",
+      "ja_JP": "クレジット：特別出演――アラストル。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP7S_REEL_14": {
+      "zh_CN": "演职员表：反派阵容——Jadow 与 Six Majin 全员。",
+      "en_US": "Credits: Villains — Jadow and the Six Majin.",
+      "ja_JP": "クレジット：悪役陣――ジャドーおよびSix Majin一同。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP7S_REEL_15": {
+      "zh_CN": "结算画面：综合通关评价——Rainbow-V！你是真正的银幕传奇！",
+      "en_US": "Results: Final Clear Rank — Rainbow-V! You are a true silver-screen legend!",
+      "ja_JP": "リザルト：総合評価――レインボーV！君こそ真の銀幕レジェンドだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP7S_REEL_16": {
+      "zh_CN": "结算画面：综合通关评价——V 级！华丽的特效演出令人叹服！",
+      "en_US": "Results: Final Clear Rank — V Rank! A dazzling showcase of VFX mastery!",
+      "ja_JP": "リザルト：総合評価――Vランク！華麗なVFX演出に拍手喝采！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP7S_REEL_17": {
+      "zh_CN": "结算画面：综合通关评价——A 级！节奏流畅的动作大片！",
+      "en_US": "Results: Final Clear Rank — A Rank! A fast-paced action blockbuster!",
+      "ja_JP": "リザルト：総合評価――Aランク！テンポ抜群のアクション大作だ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP7S_REEL_18": {
+      "zh_CN": "结算画面：累计通关时间与总计获得 V 点数已载入荣誉殿堂。",
+      "en_US": "Results: Total clear time and lifetime V-Points recorded in the Hall of Fame.",
+      "ja_JP": "リザルト：総クリアタイムと累計Vポイントが殿堂に記録されました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP7S_REEL_19": {
+      "zh_CN": "彩蛋台词：乔，下次看电影记得提前买好超大份爆米花！",
+      "en_US": "Post-Credits: Joe, remember to grab the jumbo popcorn before the next movie!",
+      "ja_JP": "おまけ台詞：ジョー、次の映画では特大ポップコーンを忘れないでね！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_REEL_20": {
+      "zh_CN": "彩蛋台词：没问题，希尔维娅！不过这次咱们坐前排正中央！",
+      "en_US": "Post-Credits: You got it, Silvia! Front row center seats this time!",
+      "ja_JP": "おまけ台詞：了解だ、シルヴィア！今度は最前列のど真ん中に座ろうぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_REEL_21": {
+      "zh_CN": "彩蛋台词：远方宇宙中，一道神秘的红蓝光束再次划破了胶片星空。",
+      "en_US": "Post-Credits: Far in space, a mysterious crimson-and-blue beam streaks across the stars.",
+      "ja_JP": "おまけ台詞：遥かな宇宙の彼方、謎の紅と蒼の光芒が再びフィルムの星空を貫いた。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP7S_REEL_22": {
+      "zh_CN": "花絮提示：通关后可在标题界面进入影片鉴赏模式重温全部过场动画。",
+      "en_US": "Bonus Tip: Visit View Movie on the Title Screen to rewatch every cutscene.",
+      "ja_JP": "おまけヒント：クリア後はタイトルのムービー鑑賞から全デモ映像を再生できます。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP7S_REEL_23": {
+      "zh_CN": "花絮提示：收集全部隐藏胶片罐可解锁最高等级的终极英雄称号。",
+      "en_US": "Bonus Tip: Collect all hidden film canisters to earn the ultimate hero title.",
+      "ja_JP": "おまけヒント：隠しフィルムをすべて集めると最高ランクの英雄称号が解放される。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP7S_REEL_24": {
+      "zh_CN": "终幕致谢：感谢观赏！Henshin-a-Go-Go, Baby！",
+      "en_US": "Final Curtain: Thanks for watching! Henshin-a-Go-Go, Baby!",
+      "ja_JP": "終幕謝辞：ご鑑賞ありがとうございました！ヘンシン・ア・ゴー・ゴー、ベイビー！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

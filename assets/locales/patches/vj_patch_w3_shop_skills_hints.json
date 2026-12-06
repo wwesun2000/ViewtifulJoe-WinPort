@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w3_shop_skills_hints_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 96,
+  "entries": {
+    "W3_SHOP_HEADER": {
+      "zh_CN": "V-Watch 商店",
+      "en_US": "V-Watch Shop",
+      "ja_JP": "Vウォッチショップ",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_WELCOME": {
+      "zh_CN": "欢迎光临！用 V 点数强化红侠乔的华丽招式吧！",
+      "en_US": "Welcome! Spend V-Points to upgrade Viewtiful Joe's stylish arsenal!",
+      "ja_JP": "いらっしゃい！Vポイントでビューティフル ジョーの技を強化しよう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_CAT_SKILLS": {
+      "zh_CN": "动作技能",
+      "en_US": "Combat Skills",
+      "ja_JP": "アクションスキル",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_CAT_STATS": {
+      "zh_CN": "属性强化",
+      "en_US": "Stat Upgrades",
+      "ja_JP": "ステータス強化",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_CAT_ITEMS": {
+      "zh_CN": "消耗道具",
+      "en_US": "Consumables",
+      "ja_JP": "消費アイテム",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_CAT_SPECIAL": {
+      "zh_CN": "特技与秘籍",
+      "en_US": "Special Perks",
+      "ja_JP": "スペシャル特典",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_BALANCE": {
+      "zh_CN": "当前持有 V 点数",
+      "en_US": "Current V-Points",
+      "ja_JP": "所持Vポイント",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_PRICE_LABEL": {
+      "zh_CN": "所需 V 点数",
+      "en_US": "Cost (V-Points)",
+      "ja_JP": "必要Vポイント",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_BUY_CONFIRM": {
+      "zh_CN": "确定花费 V 点数购买此项目吗？",
+      "en_US": "Spend V-Points to purchase this item?",
+      "ja_JP": "Vポイントを消費してこのアイテムを購入しますか？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_SHOP_BUY_SUCCESS": {
+      "zh_CN": "购买成功！新能力已立即装备至 V-Watch！",
+      "en_US": "Purchase complete! The new ability is equipped on your V-Watch!",
+      "ja_JP": "購入完了！新しい能力がVウォッチに装備された！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_SHOP_MAXED_OUT": {
+      "zh_CN": "已达最高等级",
+      "en_US": "Max Level Reached",
+      "ja_JP": "最大レベル到達",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_LEAVE_PROMPT": {
+      "zh_CN": "整备完毕，前往下一话银幕片场！",
+      "en_US": "All geared up—head straight to the next film set!",
+      "ja_JP": "準備万端、次のステージへ出発しよう！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_SLIDING_NAME": {
+      "zh_CN": "滑铲",
+      "en_US": "Sliding",
+      "ja_JP": "スライディング",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_SLIDING_DESC": {
+      "zh_CN": "低姿态高速突进，可从下段击飞敌人并轻松破除盾牌防御。",
+      "en_US": "Low-profile dash that trips foes and shatters handheld shields.",
+      "ja_JP": "低姿勢で高速突進し、下段から敵を浮かせて盾ガードを崩す。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_SLIDING_TIP": {
+      "zh_CN": "滑铲命中后立刻接升龙拳，可无缝衔接到空中连击！",
+      "en_US": "Cancel Sliding straight into an uppercut to launch an air combo!",
+      "ja_JP": "スライディングヒット後にアッパーへ繋げば空中コンボへ移行可能！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_AIRJOE_NAME": {
+      "zh_CN": "空中连击（Air Joe）",
+      "en_US": "Air Joe",
+      "ja_JP": "エアジョー",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_AIRJOE_DESC": {
+      "zh_CN": "在半空中发动多段迅猛飞踢，延长滞空时间并压制飞行敌人。",
+      "en_US": "Unleash rapid midair kicks to extend hang time and juggle aerial foes.",
+      "ja_JP": "空中で連続キックを放ち、滞空時間を延ばして飛行敵を圧倒する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_AIRJOE_TIP": {
+      "zh_CN": "配合慢动作施展 Air Joe，每一脚都能触发强力吹飞效果！",
+      "en_US": "Combine Air Joe with Slow so every kick delivers heavy knockback!",
+      "ja_JP": "スロー中にエアジョーを決めると全ての蹴りに強力な吹き飛ばし効果！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_RHOH_NAME": {
+      "zh_CN": "炽热百烈拳",
+      "en_US": "Red Hot One Hundred",
+      "ja_JP": "レッドホットワンハンドレッド",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_RHOH_DESC": {
+      "zh_CN": "在特写状态下连打拳击，向正前方轰出疾风骤雨般的百烈连拳。",
+      "en_US": "Mash punch during Zoom In to unleash a blistering hundred-fist flurry.",
+      "ja_JP": "ズームイン中にパンチ連打で、前方へ怒涛の百烈パンチを叩き込む。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_RHOH_TIP": {
+      "zh_CN": "对眩晕的 Boss 叠加特写与慢动作施展炽热百烈拳，瞬间削减海量血量！",
+      "en_US": "Stack Zoom In and Slow on a stunned boss for massive Red Hot One Hundred burst!",
+      "ja_JP": "気絶したボスにズームイン＋スローで叩き込めば驚異の瞬間火力！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_VF_NAME": {
+      "zh_CN": "永恒红侠",
+      "en_US": "Viewtiful Forever",
+      "ja_JP": "ビューティフルフォーエバー",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_VF_DESC": {
+      "zh_CN": "在受到攻击的刹那摆出招牌英雄姿势，释放震撼全场的冲击波反击。",
+      "en_US": "Strike a heroic pose on impact to unleash a screen-clearing shockwave counter.",
+      "ja_JP": "攻撃を受けた瞬間にヒーローポーズを決め、衝撃波で周囲を一掃する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_VF_TIP": {
+      "zh_CN": "被杂兵包围时触发永恒红侠可同时眩晕多名敌人，瞬间逆转局势！",
+      "en_US": "Trigger Viewtiful Forever when surrounded to dizzy the whole crowd at once!",
+      "ja_JP": "囲まれた時にビューティフルフォーエバーを決めれば一気に形勢逆転！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_UKEMI_NAME": {
+      "zh_CN": "受身",
+      "en_US": "Ukemi",
+      "ja_JP": "ウケミ",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_UKEMI_DESC": {
+      "zh_CN": "被击飞落地瞬间按下跳跃键即可迅速翻身站起，大幅缩短硬直。",
+      "en_US": "Press Jump right as you hit the ground to recover cleanly without knockdown.",
+      "ja_JP": "吹き飛ばされた着地瞬間にジャンプで素早く体勢を立て直せる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_UKEMI_TIP": {
+      "zh_CN": "在高难度与 Boss 战中，受身能帮你避免被连环追击秒杀。",
+      "en_US": "In V-Rated and boss fights, Ukemi keeps you safe from follow-up hits.",
+      "ja_JP": "高難度やボス戦では、ウケミが追撃による大ダメージを防いでくれる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_MACH_LV2_NAME": {
+      "zh_CN": "Mach Speed 强化 Lv2",
+      "en_US": "Mach Speed Level 2",
+      "ja_JP": "マッハスピード Lv2",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_MACH_LV2_DESC": {
+      "zh_CN": "显著延长极速连击的火焰附魔时间，同时提升残影追击数量。",
+      "en_US": "Extends Mach Speed flame ignition duration and boosts afterimage strikes.",
+      "ja_JP": "マッハスピードの炎まとい時間と残影追撃の回数が大幅に向上する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_MACH_LV3_NAME": {
+      "zh_CN": "Mach Speed 强化 Lv3",
+      "en_US": "Mach Speed Level 3",
+      "ja_JP": "マッハスピード Lv3",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_MACH_LV3_DESC": {
+      "zh_CN": "极速冲刺可瞬间点燃周围敌人，残影自动追踪视野内的目标。",
+      "en_US": "Mach Speed dashes ignite nearby foes while afterimages home onto targets.",
+      "ja_JP": "高速突進で周囲の敵に引火させ、残影が自動的に敵を追尾する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_ZOOM_KICK_NAME": {
+      "zh_CN": "红侠旋风踢",
+      "en_US": "Red Hot Kick",
+      "ja_JP": "レッドホットキック",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_ZOOM_KICK_DESC": {
+      "zh_CN": "空中特写下发动烈焰回旋踢，高速俯冲并贯穿直线上的敌人。",
+      "en_US": "Dive through enemies with a blazing corkscrew kick during midair Zoom In.",
+      "ja_JP": "空中ズームインから炎の回転蹴りで敵の群れを一気に貫く。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_UPPER_NAME": {
+      "zh_CN": "特写升龙拳",
+      "en_US": "Zoom Uppercut",
+      "ja_JP": "ズームアッパー",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_UPPER_DESC": {
+      "zh_CN": "特写状态下打出强力上勾拳，可将重型敌人也高高挑飞至空中。",
+      "en_US": "An amplified uppercut in Zoom In capable of launching even heavy brutes.",
+      "ja_JP": "ズームイン中の強力なアッパーで、重量級の敵すら宙へ打ち上げる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_DODGE_UP_NAME": {
+      "zh_CN": "高位闪避强化",
+      "en_US": "High Dodge Mastery",
+      "ja_JP": "ハイ回避マスタリー",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_DODGE_UP_DESC": {
+      "zh_CN": "完美闪避上段攻击时额外回复少量 VFX 能量并延长敌人眩晕。",
+      "en_US": "Perfectly dodging high strikes restores a sliver of VFX and extends stun.",
+      "ja_JP": "上段攻撃のジャスト回避でVFXゲージが微回復し気絶時間も延びる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_DODGE_LO_NAME": {
+      "zh_CN": "低位闪避强化",
+      "en_US": "Low Dodge Mastery",
+      "ja_JP": "ロー回避マスタリー",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_DODGE_LO_DESC": {
+      "zh_CN": "完美闪避下段扫击时自动触发小幅慢动作窗口，方便立即反击。",
+      "en_US": "Perfectly dodging low sweeps grants a brief counter window to punish foes.",
+      "ja_JP": "下段攻撃のジャスト回避で反撃しやすい短いスロー猶予が発生する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_AIR_RHOH_NAME": {
+      "zh_CN": "空中百烈连踢",
+      "en_US": "Aerial Rapid Flurry",
+      "ja_JP": "空中連続ラッシュ",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_AIR_RHOH_DESC": {
+      "zh_CN": "将 Air Joe 与特写结合，在空中持续压制大型飞行载具与 Boss。",
+      "en_US": "Blend Air Joe with Zoom In to shred airborne gunships and hovering bosses.",
+      "ja_JP": "エアジョーとズームインを融合し、飛行兵器やボスを空中で圧倒する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_DEFLECT_NAME": {
+      "zh_CN": "弹幕反击专家",
+      "en_US": "Projectile Deflect Pro",
+      "ja_JP": "弾丸打ち返し極意",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_DEFLECT_DESC": {
+      "zh_CN": "慢动作下反击导弹与子弹的精准判定放宽，反射伤害显著提高。",
+      "en_US": "Widens Slow deflection timing on bullets and missiles with higher return damage.",
+      "ja_JP": "スロー中の弾丸・ミサイル打ち返し判定が緩和され反射威力も上昇。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_LIFEUP_NAME": {
+      "zh_CN": "生命上限提升",
+      "en_US": "Life Up",
+      "ja_JP": "ライフアップ",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_LIFEUP_DESC": {
+      "zh_CN": "永久增加一格最大红心生命值并立即回满当前体力。",
+      "en_US": "Permanently adds one heart to maximum health and fully restores vitality.",
+      "ja_JP": "最大ライフハートが1つ増え、現在の体力も全回復する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_TURBO_NAME": {
+      "zh_CN": "VFX 涡轮充能器",
+      "en_US": "VFX Turbo Charger",
+      "ja_JP": "VFXターボチャージャー",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_TURBO_DESC": {
+      "zh_CN": "大幅加快 VFX 能量槽的自然恢复速度，显著缩短过载冷却时间。",
+      "en_US": "Greatly accelerates VFX gauge recharge and shortens Burnout recovery.",
+      "ja_JP": "VFXゲージの自然回復速度が大幅に上昇し、過負荷からの復帰も早まる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_TAKE2_NAME": {
+      "zh_CN": "Take 2",
+      "en_US": "Take 2",
+      "ja_JP": "テイク2",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_TAKE2_DESC": {
+      "zh_CN": "体力归零时原地满血复活一次，仿佛导演喊了重拍一样！",
+      "en_US": "Instantly revives you with full health upon KO—just like a director's retake!",
+      "ja_JP": "体力がゼロになってもその場で全回復復活！まさに監督のテイク2！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_TAKE2_TIP": {
+      "zh_CN": "挑战第六话五连战与蓝王前，务必随身备好至少一次 Take 2！",
+      "en_US": "Always carry at least one Take 2 before Episode 6's gauntlet and King Blue!",
+      "ja_JP": "第6話の5連戦やキング・ブルー戦の前にはテイク2を必ず持参しよう！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_SPINK_NAME": {
+      "zh_CN": "粉红冲击炸弹",
+      "en_US": "Shocking Pink",
+      "ja_JP": "ショッキングピンク",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_SPINK_DESC": {
+      "zh_CN": "投掷延时粉红炸弹；在慢动作中引爆将化作巨型冲击波！",
+      "en_US": "Toss a timed pink bomb; detonate it in Slow for a gigantic blast radius!",
+      "ja_JP": "時限式のピンク爆弾を投げる。スロー中に起爆すると爆発範囲が巨大化！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_SPINK_TIP": {
+      "zh_CN": "把粉红冲击炸弹扔到敌人脚下，再用慢动作踢飞可精准炸毁掩体！",
+      "en_US": "Drop Shocking Pink and kick it in Slow to demolish distant armor and barriers!",
+      "ja_JP": "爆弾を置いてスローで蹴り飛ばせば、遠くの装甲や障害物も狙い撃ちできる！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_VOOM_NAME": {
+      "zh_CN": "回旋镖（Voomerang）",
+      "en_US": "Voomerang",
+      "ja_JP": "ブーメラン",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_VOOM_DESC": {
+      "zh_CN": "投掷带电 V 字回旋镖，可切断远程机关并连续牵制空中敌人。",
+      "en_US": "Hurl a V-shaped boomerang to hit distant switches and stun airborne foes.",
+      "ja_JP": "V字ブーメランを投げて遠距離スイッチを起動し、空中の敵を足止めする。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_VOOM_TIP": {
+      "zh_CN": "在特写状态下投出 Voomerang 可同时发射多枚，覆盖整片银幕！",
+      "en_US": "Throw Voomerang during Zoom In to fan out multiple blades across the screen!",
+      "ja_JP": "ズームイン中にブーメランを投げると複数同時発射で画面全体を制圧！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_CHEESEBURGER": {
+      "zh_CN": "特大芝士汉堡",
+      "en_US": "Deluxe Cheeseburger",
+      "ja_JP": "特製チーズバーガー",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_BURGER_DESC": {
+      "zh_CN": "立刻恢复三格生命值，是红侠乔最爱的片场能量补给！",
+      "en_US": "Restores three hearts immediately—Viewtiful Joe's favorite on-set snack!",
+      "ja_JP": "ライフを3ハート即座に回復する、ジョーお気に入りの撮影現場メシ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_VFILM_MAG": {
+      "zh_CN": "V-Film 磁吸光环",
+      "en_US": "V-Film Magnet",
+      "ja_JP": "Vフィルムマグネット",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_VFILM_MAG_DESC": {
+      "zh_CN": "自动吸附附近掉落的 V-Film 胶片与金币，轻松凑齐收集目标。",
+      "en_US": "Pulls nearby V-Film reels and V-Coins toward you for effortless collecting.",
+      "ja_JP": "周囲のVフィルムやコインを自動吸引し、収集目標を楽々達成できる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_REFILL_ALL": {
+      "zh_CN": "道具全数补满",
+      "en_US": "Refill All Supplies",
+      "ja_JP": "全アイテム補給",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_REFILL_DESC": {
+      "zh_CN": "一键补满粉红冲击炸弹与回旋镖携带上限。",
+      "en_US": "Tops up both Shocking Pink bombs and Voomerangs to maximum capacity.",
+      "ja_JP": "ショッキングピンクとブーメランの所持数を最大まで一括補充する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_SILVIA_REPLAY": {
+      "zh_CN": "希尔维娅专属：Replay 重播",
+      "en_US": "Silvia Exclusive: Replay",
+      "ja_JP": "シルヴィア専用：リプレイ",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_SILVIA_DESC": {
+      "zh_CN": "希尔维娅可将单次攻击重播三次，让单发伤害瞬间翻三倍！",
+      "en_US": "Silvia replays a single hit three times in a row for triple burst damage!",
+      "ja_JP": "シルヴィアは1回の攻撃を3回リプレイし、瞬間火力を3倍に引き上げる！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_ALASTOR_VORTEX": {
+      "zh_CN": "阿拉斯托尔专属：雷霆剑气",
+      "en_US": "Alastor Exclusive: Thunder Vortex",
+      "ja_JP": "アラストル専用：雷撃剣気",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_BLUE_STORM": {
+      "zh_CN": "蓝队长专属：苍蓝雷暴",
+      "en_US": "Captain Blue Exclusive: Azure Storm",
+      "ja_JP": "キャプテン・ブルー専用：蒼雷嵐",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_COL_VFILM_01": {
+      "zh_CN": "胶片收集进度：每收集 50 枚 V-Film 可扩展一格 VFX 能量上限！",
+      "en_US": "V-Film Progress: Collect 50 V-Films to expand your maximum VFX gauge!",
+      "ja_JP": "Vフィルム収集：50枚集めるごとにVFXゲージの最大値が1段階アップ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_COL_VFILM_02": {
+      "zh_CN": "隐藏胶片常位于高台上方或可破坏木箱后方，多用二段跳探索吧！",
+      "en_US": "Hidden V-Films often sit on high ledges or behind crates—explore every nook!",
+      "ja_JP": "隠しVフィルムは高台や壊せる箱の裏に多い。2段ジャンプで隅々まで探そう！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_COL_GALLERY": {
+      "zh_CN": "已解锁的剧场海报与角色立绘可在通关特典画廊中随时欣赏。",
+      "en_US": "Unlocked theater posters and hero art can be viewed anytime in the Gallery.",
+      "ja_JP": "解放した劇場ポスターや設定画はクリア特典ギャラリーでいつでも閲覧可能。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_COL_MOVIES": {
+      "zh_CN": "剧情影院模式允许重温任意已通关话数的经典过场动画。",
+      "en_US": "Movie Viewer lets you rewatch classic cutscenes from any cleared episode.",
+      "ja_JP": "ムービーシアターではクリア済みエピソードの名場面をいつでも再鑑賞できる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_HINT_COMBO_01": {
+      "zh_CN": "连招秘诀：慢动作击飞眩晕敌人撞击 4 名同伴即可触发惊人倍率！",
+      "en_US": "Combo Secret: Bowling a dizzied foe into 4 pals triggers huge multipliers!",
+      "ja_JP": "コンボ秘訣：気絶した敵を4人の仲間へ連続衝突させれば高倍率ボーナス！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_HINT_COMBO_02": {
+      "zh_CN": "连招秘诀：在慢动作与特写双开状态下收尾，可额外获得双倍 V 点数！",
+      "en_US": "Combo Secret: Finish a chain with Slow plus Zoom In for double V-Points!",
+      "ja_JP": "コンボ秘訣：スロー＋ズームインでトドメを刺すとVポイントがさらに倍増！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_HINT_COMBO_03": {
+      "zh_CN": "连招秘诀：避免在连击中断前耗尽 VFX，留一丝能量即可快速恢复。",
+      "en_US": "Combo Secret: Never drain VFX to zero—leaving a sliver avoids Burnout delay.",
+      "ja_JP": "コンボ秘訣：VFXを使い切らず少し残せばバーンアウト硬直を防げるぞ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_HINT_COMBO_04": {
+      "zh_CN": "连招秘诀：Mach Speed 下击打多个敌人可同时触发多处火焰引爆！",
+      "en_US": "Combo Secret: Rapid Mach Speed hits ignite multiple foes simultaneously!",
+      "ja_JP": "コンボ秘訣：マッハスピードの連打で複数の敵に同時引火させられる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_HINT_COMBO_05": {
+      "zh_CN": "连招秘诀：空中按下慢动作可减缓下落速度，精准调整落地反击位置。",
+      "en_US": "Combo Secret: Hold Slow midair to control descent and line up landing strikes.",
+      "ja_JP": "コンボ秘訣：空中でスローを使えば落下速度を抑え着地位置を自在に調整できる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_HINT_RANK_01": {
+      "zh_CN": "评价指南：时间评价取决于过关耗时，善用 Mach Speed 赶路可大幅提速。",
+      "en_US": "Rank Guide: Time Rank rewards pace—dash between arenas with Mach Speed.",
+      "ja_JP": "評価ガイド：タイム評価はクリア時間次第。移動はマッハスピードで短縮しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_HINT_RANK_02": {
+      "zh_CN": "评价指南：防御评价取决于受伤次数，无伤通关必定获得防御 V 评价！",
+      "en_US": "Rank Guide: Defense Rank tracks hits taken—no-damage runs guarantee V!",
+      "ja_JP": "評価ガイド：ディフェンス評価は被弾数で決まる。ノーダメージなら確実にV評価！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_HINT_RANK_03": {
+      "zh_CN": "评价指南：V 点数评价鼓励高倍率连锁，多利用闪避眩晕与特写收割！",
+      "en_US": "Rank Guide: V-Points Rank rewards stylish chains—use dizzy bowling and Zoom In!",
+      "ja_JP": "評価ガイド：Vポイント評価は高倍率コンボが鍵。回避気絶とズームインを活用しよう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_HINT_RANK_04": {
+      "zh_CN": "评价指南：全话达成 Rainbow-V 评价是真正动作大师的至高荣誉！",
+      "en_US": "Rank Guide: Achieving Rainbow-V across all episodes is the mark of a true master!",
+      "ja_JP": "評価ガイド：全話レインボーV達成こそ真のアクションマスターの証だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_HINT_BOSS_01": {
+      "zh_CN": "Boss 战术：所有 Boss 都有明显破防窗口，切忌在霸体阶段贪刀。",
+      "en_US": "Boss Tactics: Every boss exposes a clear punish window—never overcommit.",
+      "ja_JP": "ボス戦術：全てのボスに必ず反撃の隙がある。スーパーアーマー中は無理攻め禁物。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_HINT_BOSS_02": {
+      "zh_CN": "Boss 战术：查尔斯三世与浩克·戴维森都非常惧怕慢动作下的强力重击。",
+      "en_US": "Boss Tactics: Charles III and Hulk Davidson take heavy stun from Slow strikes.",
+      "ja_JP": "ボス戦術：チャールズ3世とハルク・デビッドソンはスロー重撃に弱いぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_HINT_BOSS_03": {
+      "zh_CN": "Boss 战术：对抗格兰·布鲁斯时，提前将漂浮水雷推向他的冲刺路线。",
+      "en_US": "Boss Tactics: Against Gran Bruce, nudge sea mines straight into his lunge lane.",
+      "ja_JP": "ボス戦術：グラン・ブルース戦では機雷を突進ルート上へ押し出しておこう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_HINT_BOSS_04": {
+      "zh_CN": "Boss 战术：面对另一位乔时，保持中距离诱导其先手后再精准闪避。",
+      "en_US": "Boss Tactics: Against Another Joe, bait his opener at mid-range then dodge.",
+      "ja_JP": "ボス戦術：アナザージョー相手には中距離で攻撃を誘ってから回避反撃だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_HINT_BOSS_05": {
+      "zh_CN": "Boss 战术：烈焰狮子王的烈焰护盾需靠连续闪避破除，切勿硬吃火焰。",
+      "en_US": "Boss Tactics: Extinguish Fire Leo's flame aura with consecutive dodges first.",
+      "ja_JP": "ボス戦術：ファイヤーレオの炎の盾は連続回避で消してから攻め込もう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_HINT_BOSS_06": {
+      "zh_CN": "Boss 战术：蓝王释放雷球时优先击碎雷球，可阻止他发动全屏雷暴。",
+      "en_US": "Boss Tactics: Destroy King Blue's thunder orbs quickly to stop full-screen storms.",
+      "ja_JP": "ボス戦術：キング・ブルーの雷球を素早く破壊して全体雷撃を阻止しろ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_HINT_DIFF_01": {
+      "zh_CN": "难度说明：Sweet Mode 为日版 Revival 专属轻松模式，适合初次体验剧情。",
+      "en_US": "Difficulty: Sweet Mode is the GVFJ08 Revival relaxed tier for story runs.",
+      "ja_JP": "難易度説明：Sweet Modeは復活版専用の快適モード。物語を気軽に楽しめる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_HINT_DIFF_02": {
+      "zh_CN": "难度说明：Kids 难度提供更充裕的体力与温和的敌人进攻频率。",
+      "en_US": "Difficulty: Kids mode provides extra vitality and gentler enemy pacing.",
+      "ja_JP": "難易度説明：Kidsは体力に余裕があり、敵の攻撃頻度も控えめな入門向け。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_HINT_DIFF_03": {
+      "zh_CN": "难度说明：Adult 难度为原汁原味的街机动作标准挑战。",
+      "en_US": "Difficulty: Adult mode delivers the classic arcade action standard.",
+      "ja_JP": "難易度説明：Adultは歯ごたえ抜群の王道アーケードアクション標準難易度。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_HINT_DIFF_04": {
+      "zh_CN": "难度说明：V-Rated 难度敌人火力大幅强化，考验完美闪避与资源管理。",
+      "en_US": "Difficulty: V-Rated cranks up enemy aggression and tests dodge mastery.",
+      "ja_JP": "難易度説明：V-Ratedは敵の攻撃力が大幅上昇。回避とゲージ管理が試される。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_HINT_DIFF_05": {
+      "zh_CN": "难度说明：Ultra V-Rated 隐藏所有骷髅预警，是硬核玩家的终极试炼！",
+      "en_US": "Difficulty: Ultra V-Rated hides all skull warnings—the ultimate hardcore trial!",
+      "ja_JP": "難易度説明：Ultra V-Ratedはドクロ予告非表示。上級者向けの究極試練だ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_SHOP_HINT_HERO_01": {
+      "zh_CN": "角色特性：红侠乔攻防均衡，拥有最全面的慢动作、极速与特写组合。",
+      "en_US": "Hero Trait: Viewtiful Joe is balanced with the full Slow, Mach Speed, and Zoom kit.",
+      "ja_JP": "キャラ特性：ジョーは攻守のバランスに優れ、3大VFXを自在に使いこなす。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_HINT_HERO_02": {
+      "zh_CN": "角色特性：希尔维娅擅长远程连射与 Replay 重播，但防御力偏低。",
+      "en_US": "Hero Trait: Silvia excels at ranged fire and Replay bursts with lower defense.",
+      "ja_JP": "キャラ特性：シルヴィアは遠距離連射とリプレイが得意だが防御力は低め。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_HINT_HERO_03": {
+      "zh_CN": "角色特性：魔剑阿拉斯托尔攻击范围广且自带高伤雷霆剑气。",
+      "en_US": "Hero Trait: Alastor boasts wide blade reach and high-voltage thunder waves.",
+      "ja_JP": "キャラ特性：アラストルは広い攻撃範囲と高威力の雷撃剣気を持つ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_HINT_HERO_04": {
+      "zh_CN": "角色特性：蓝队长可空中滑翔并召唤落雷，机动方式独树一帜。",
+      "en_US": "Hero Trait: Captain Blue can hover midair and rain down azure lightning.",
+      "ja_JP": "キャラ特性：キャプテン・ブルーは空中ホバリングと落雷攻撃が強力だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_HINT_MULTIPAGE": {
+      "zh_CN": "善用 V-Watch 商店强化技能。<04>在每一话中打出最帅气的 Rainbow-V 评价吧！",
+      "en_US": "Upgrade your moves at the V-Watch Shop.<04>Aim for a stylish Rainbow-V in every episode!",
+      "ja_JP": "Vウォッチショップで技を強化しよう。<04>全エピソードで華麗なレインボーVを目指せ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_SHOP_FOOTER_MOTTO": {
+      "zh_CN": "动作越帅气，V 点数越丰厚——Henshin-a-Go-Go, Baby！",
+      "en_US": "The sleeker the style, the richer the V-Points—Henshin-a-Go-Go, Baby!",
+      "ja_JP": "カッコいいほどVポイントが弾むぜ！ヘンシン・ア・ゴー・ゴー、ベイビー！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    }
+  }
+}

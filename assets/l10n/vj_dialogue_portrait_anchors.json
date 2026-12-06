@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "asset_id": "vj_w5_dialogue_portrait_anchors_v1",
+  "game_id": "GVFJ08",
+  "logical_canvas_height": 480.0,
+  "aspect_safe_bounds": {
+    "4:3": {
+      "canvas_w": 640.0,
+      "canvas_h": 480.0,
+      "x": 24.0,
+      "y": 32.0,
+      "width": 592.0,
+      "height": 412.0,
+      "margin_left": 24.0,
+      "margin_right": 24.0,
+      "margin_top": 32.0,
+      "margin_bottom": 36.0
+    },
+    "16:9": {
+      "canvas_w": 854.0,
+      "canvas_h": 480.0,
+      "x": 42.0,
+      "y": 32.0,
+      "width": 770.0,
+      "height": 412.0,
+      "margin_left": 42.0,
+      "margin_right": 42.0,
+      "margin_top": 32.0,
+      "margin_bottom": 36.0
+    },
+    "21:9": {
+      "canvas_w": 1120.0,
+      "canvas_h": 480.0,
+      "x": 96.0,
+      "y": 32.0,
+      "width": 928.0,
+      "height": 412.0,
+      "margin_left": 96.0,
+      "margin_right": 96.0,
+      "margin_top": 32.0,
+      "margin_bottom": 36.0
+    }
+  },
+  "speaker_count": 9,
+  "speakers": {
+    "joe": {
+      "display_name_en": "Viewtiful Joe",
+      "display_name_zh": "红侠乔",
+      "display_name_ja": "ビューティフル ジョー",
+      "default_side": "Left",
+      "palette": "HeroRed",
+      "anchors": {
+        "4:3": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 24.0, "y": 296.0, "width": 124.0, "height": 148.0 }, "padding_px": 12.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 492.0, "y": 296.0, "width": 124.0, "height": 148.0 }, "padding_px": 12.0 },
+          "speech_box_when_left": { "x": 164.0, "y": 312.0, "width": 452.0, "height": 124.0 },
+          "speech_box_when_right": { "x": 24.0, "y": 312.0, "width": 452.0, "height": 124.0 }
+        },
+        "16:9": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 42.0, "y": 292.0, "width": 136.0, "height": 152.0 }, "padding_px": 14.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 676.0, "y": 292.0, "width": 136.0, "height": 152.0 }, "padding_px": 14.0 },
+          "speech_box_when_left": { "x": 196.0, "y": 310.0, "width": 616.0, "height": 126.0 },
+          "speech_box_when_right": { "x": 42.0, "y": 310.0, "width": 616.0, "height": 126.0 }
+        },
+        "21:9": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 96.0, "y": 292.0, "width": 144.0, "height": 152.0 }, "padding_px": 16.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 880.0, "y": 292.0, "width": 144.0, "height": 152.0 }, "padding_px": 16.0 },
+          "speech_box_when_left": { "x": 260.0, "y": 310.0, "width": 764.0, "height": 126.0 },
+          "speech_box_when_right": { "x": 96.0, "y": 310.0, "width": 764.0, "height": 126.0 }
+        }
+      }
+    },
+    "silvia": {
+      "display_name_en": "Silvia",
+      "display_name_zh": "希尔维娅",
+      "display_name_ja": "シルヴィア",
+      "default_side": "Left",
+      "palette": "HeroRed",
+      "anchors": {
+        "4:3": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 24.0, "y": 300.0, "width": 120.0, "height": 144.0 }, "padding_px": 12.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 496.0, "y": 300.0, "width": 120.0, "height": 144.0 }, "padding_px": 12.0 },
+          "speech_box_when_left": { "x": 160.0, "y": 314.0, "width": 456.0, "height": 122.0 },
+          "speech_box_when_right": { "x": 24.0, "y": 314.0, "width": 456.0, "height": 122.0 }
+        },
+        "16:9": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 42.0, "y": 296.0, "width": 132.0, "height": 148.0 }, "padding_px": 14.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 680.0, "y": 296.0, "width": 132.0, "height": 148.0 }, "padding_px": 14.0 },
+          "speech_box_when_left": { "x": 192.0, "y": 312.0, "width": 620.0, "height": 124.0 },
+          "speech_box_when_right": { "x": 42.0, "y": 312.0, "width": 620.0, "height": 124.0 }
+        },
+        "21:9": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 96.0, "y": 296.0, "width": 140.0, "height": 148.0 }, "padding_px": 16.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 884.0, "y": 296.0, "width": 140.0, "height": 148.0 }, "padding_px": 16.0 },
+          "speech_box_when_left": { "x": 256.0, "y": 312.0, "width": 768.0, "height": 124.0 },
+          "speech_box_when_right": { "x": 96.0, "y": 312.0, "width": 768.0, "height": 124.0 }
+        }
+      }
+    },
+    "captain_blue": {
+      "display_name_en": "Captain Blue",
+      "display_name_zh": "蓝队长",
+      "display_name_ja": "キャプテン・ブルー",
+      "default_side": "Left",
+      "palette": "SystemCyan",
+      "anchors": {
+        "4:3": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 24.0, "y": 288.0, "width": 132.0, "height": 156.0 }, "padding_px": 12.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 484.0, "y": 288.0, "width": 132.0, "height": 156.0 }, "padding_px": 12.0 },
+          "speech_box_when_left": { "x": 172.0, "y": 312.0, "width": 444.0, "height": 124.0 },
+          "speech_box_when_right": { "x": 24.0, "y": 312.0, "width": 444.0, "height": 124.0 }
+        },
+        "16:9": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 42.0, "y": 284.0, "width": 144.0, "height": 160.0 }, "padding_px": 14.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 668.0, "y": 284.0, "width": 144.0, "height": 160.0 }, "padding_px": 14.0 },
+          "speech_box_when_left": { "x": 204.0, "y": 310.0, "width": 608.0, "height": 126.0 },
+          "speech_box_when_right": { "x": 42.0, "y": 310.0, "width": 608.0, "height": 126.0 }
+        },
+        "21:9": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 96.0, "y": 284.0, "width": 152.0, "height": 160.0 }, "padding_px": 16.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 872.0, "y": 284.0, "width": 152.0, "height": 160.0 }, "padding_px": 16.0 },
+          "speech_box_when_left": { "x": 268.0, "y": 310.0, "width": 756.0, "height": 126.0 },
+          "speech_box_when_right": { "x": 96.0, "y": 310.0, "width": 756.0, "height": 126.0 }
+        }
+      }
+    },
+    "charles_iii": {
+      "display_name_en": "Charles III",
+      "display_name_zh": "查尔斯三世",
+      "display_name_ja": "チャールズ3世",
+      "default_side": "Right",
+      "palette": "AlertYellow",
+      "anchors": {
+        "4:3": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 24.0, "y": 292.0, "width": 134.0, "height": 152.0 }, "padding_px": 12.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 482.0, "y": 292.0, "width": 134.0, "height": 152.0 }, "padding_px": 12.0 },
+          "speech_box_when_left": { "x": 174.0, "y": 312.0, "width": 442.0, "height": 124.0 },
+          "speech_box_when_right": { "x": 24.0, "y": 312.0, "width": 442.0, "height": 124.0 }
+        },
+        "16:9": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 42.0, "y": 288.0, "width": 146.0, "height": 156.0 }, "padding_px": 14.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 666.0, "y": 288.0, "width": 146.0, "height": 156.0 }, "padding_px": 14.0 },
+          "speech_box_when_left": { "x": 206.0, "y": 310.0, "width": 606.0, "height": 126.0 },
+          "speech_box_when_right": { "x": 42.0, "y": 310.0, "width": 606.0, "height": 126.0 }
+        },
+        "21:9": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 96.0, "y": 288.0, "width": 156.0, "height": 156.0 }, "padding_px": 16.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 868.0, "y": 288.0, "width": 156.0, "height": 156.0 }, "padding_px": 16.0 },
+          "speech_box_when_left": { "x": 272.0, "y": 310.0, "width": 752.0, "height": 126.0 },
+          "speech_box_when_right": { "x": 96.0, "y": 310.0, "width": 752.0, "height": 126.0 }
+        }
+      }
+    },
+    "hulk_davidson": {
+      "display_name_en": "Hulk Davidson",
+      "display_name_zh": "浩克·戴维森",
+      "display_name_ja": "ハルク・デビッドソン",
+      "default_side": "Right",
+      "palette": "HeroRed",
+      "anchors": {
+        "4:3": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 24.0, "y": 280.0, "width": 144.0, "height": 164.0 }, "padding_px": 12.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 472.0, "y": 280.0, "width": 144.0, "height": 164.0 }, "padding_px": 12.0 },
+          "speech_box_when_left": { "x": 184.0, "y": 312.0, "width": 432.0, "height": 124.0 },
+          "speech_box_when_right": { "x": 24.0, "y": 312.0, "width": 432.0, "height": 124.0 }
+        },
+        "16:9": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 42.0, "y": 276.0, "width": 156.0, "height": 168.0 }, "padding_px": 14.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 656.0, "y": 276.0, "width": 156.0, "height": 168.0 }, "padding_px": 14.0 },
+          "speech_box_when_left": { "x": 216.0, "y": 310.0, "width": 596.0, "height": 126.0 },
+          "speech_box_when_right": { "x": 42.0, "y": 310.0, "width": 596.0, "height": 126.0 }
+        },
+        "21:9": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 96.0, "y": 276.0, "width": 168.0, "height": 168.0 }, "padding_px": 16.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 856.0, "y": 276.0, "width": 168.0, "height": 168.0 }, "padding_px": 16.0 },
+          "speech_box_when_left": { "x": 284.0, "y": 310.0, "width": 740.0, "height": 126.0 },
+          "speech_box_when_right": { "x": 96.0, "y": 310.0, "width": 740.0, "height": 126.0 }
+        }
+      }
+    },
+    "gran_bruce": {
+      "display_name_en": "Gran Bruce",
+      "display_name_zh": "格兰·布鲁斯",
+      "display_name_ja": "グラン・ブルース",
+      "default_side": "Right",
+      "palette": "SystemCyan",
+      "anchors": {
+        "4:3": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 24.0, "y": 284.0, "width": 142.0, "height": 160.0 }, "padding_px": 12.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 474.0, "y": 284.0, "width": 142.0, "height": 160.0 }, "padding_px": 12.0 },
+          "speech_box_when_left": { "x": 182.0, "y": 312.0, "width": 434.0, "height": 124.0 },
+          "speech_box_when_right": { "x": 24.0, "y": 312.0, "width": 434.0, "height": 124.0 }
+        },
+        "16:9": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 42.0, "y": 280.0, "width": 154.0, "height": 164.0 }, "padding_px": 14.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 658.0, "y": 280.0, "width": 154.0, "height": 164.0 }, "padding_px": 14.0 },
+          "speech_box_when_left": { "x": 214.0, "y": 310.0, "width": 598.0, "height": 126.0 },
+          "speech_box_when_right": { "x": 42.0, "y": 310.0, "width": 598.0, "height": 126.0 }
+        },
+        "21:9": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 96.0, "y": 280.0, "width": 164.0, "height": 164.0 }, "padding_px": 16.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 860.0, "y": 280.0, "width": 164.0, "height": 164.0 }, "padding_px": 16.0 },
+          "speech_box_when_left": { "x": 280.0, "y": 310.0, "width": 744.0, "height": 126.0 },
+          "speech_box_when_right": { "x": 96.0, "y": 310.0, "width": 744.0, "height": 126.0 }
+        }
+      }
+    },
+    "another_joe": {
+      "display_name_en": "Another Joe",
+      "display_name_zh": "另一位乔",
+      "display_name_ja": "アナザージョー",
+      "default_side": "Right",
+      "palette": "VfxGold",
+      "anchors": {
+        "4:3": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 24.0, "y": 296.0, "width": 124.0, "height": 148.0 }, "padding_px": 12.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 492.0, "y": 296.0, "width": 124.0, "height": 148.0 }, "padding_px": 12.0 },
+          "speech_box_when_left": { "x": 164.0, "y": 312.0, "width": 452.0, "height": 124.0 },
+          "speech_box_when_right": { "x": 24.0, "y": 312.0, "width": 452.0, "height": 124.0 }
+        },
+        "16:9": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 42.0, "y": 292.0, "width": 136.0, "height": 152.0 }, "padding_px": 14.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 676.0, "y": 292.0, "width": 136.0, "height": 152.0 }, "padding_px": 14.0 },
+          "speech_box_when_left": { "x": 196.0, "y": 310.0, "width": 616.0, "height": 126.0 },
+          "speech_box_when_right": { "x": 42.0, "y": 310.0, "width": 616.0, "height": 126.0 }
+        },
+        "21:9": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 96.0, "y": 292.0, "width": 144.0, "height": 152.0 }, "padding_px": 16.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 880.0, "y": 292.0, "width": 144.0, "height": 152.0 }, "padding_px": 16.0 },
+          "speech_box_when_left": { "x": 260.0, "y": 310.0, "width": 764.0, "height": 126.0 },
+          "speech_box_when_right": { "x": 96.0, "y": 310.0, "width": 764.0, "height": 126.0 }
+        }
+      }
+    },
+    "fire_leo": {
+      "display_name_en": "Fire Leo",
+      "display_name_zh": "烈焰狮子王",
+      "display_name_ja": "ファイヤーレオ",
+      "default_side": "Right",
+      "palette": "HeroRed",
+      "anchors": {
+        "4:3": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 24.0, "y": 278.0, "width": 148.0, "height": 166.0 }, "padding_px": 12.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 468.0, "y": 278.0, "width": 148.0, "height": 166.0 }, "padding_px": 12.0 },
+          "speech_box_when_left": { "x": 188.0, "y": 312.0, "width": 428.0, "height": 124.0 },
+          "speech_box_when_right": { "x": 24.0, "y": 312.0, "width": 428.0, "height": 124.0 }
+        },
+        "16:9": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 42.0, "y": 274.0, "width": 160.0, "height": 170.0 }, "padding_px": 14.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 652.0, "y": 274.0, "width": 160.0, "height": 170.0 }, "padding_px": 14.0 },
+          "speech_box_when_left": { "x": 220.0, "y": 310.0, "width": 592.0, "height": 126.0 },
+          "speech_box_when_right": { "x": 42.0, "y": 310.0, "width": 592.0, "height": 126.0 }
+        },
+        "21:9": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 96.0, "y": 274.0, "width": 172.0, "height": 170.0 }, "padding_px": 16.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 852.0, "y": 274.0, "width": 172.0, "height": 170.0 }, "padding_px": 16.0 },
+          "speech_box_when_left": { "x": 288.0, "y": 310.0, "width": 736.0, "height": 126.0 },
+          "speech_box_when_right": { "x": 96.0, "y": 310.0, "width": 736.0, "height": 126.0 }
+        }
+      }
+    },
+    "king_blue": {
+      "display_name_en": "King Blue",
+      "display_name_zh": "蓝王",
+      "display_name_ja": "キング・ブルー",
+      "default_side": "Right",
+      "palette": "VfxGold",
+      "anchors": {
+        "4:3": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 24.0, "y": 274.0, "width": 152.0, "height": 170.0 }, "padding_px": 12.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 464.0, "y": 274.0, "width": 152.0, "height": 170.0 }, "padding_px": 12.0 },
+          "speech_box_when_left": { "x": 192.0, "y": 312.0, "width": 424.0, "height": 124.0 },
+          "speech_box_when_right": { "x": 24.0, "y": 312.0, "width": 424.0, "height": 124.0 }
+        },
+        "16:9": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 42.0, "y": 270.0, "width": 164.0, "height": 174.0 }, "padding_px": 14.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 648.0, "y": 270.0, "width": 164.0, "height": 174.0 }, "padding_px": 14.0 },
+          "speech_box_when_left": { "x": 224.0, "y": 310.0, "width": 588.0, "height": 126.0 },
+          "speech_box_when_right": { "x": 42.0, "y": 310.0, "width": 588.0, "height": 126.0 }
+        },
+        "21:9": {
+          "left_portrait_exclusion": { "side": "Left", "rect": { "x": 96.0, "y": 270.0, "width": 176.0, "height": 174.0 }, "padding_px": 16.0 },
+          "right_portrait_exclusion": { "side": "Right", "rect": { "x": 848.0, "y": 270.0, "width": 176.0, "height": 174.0 }, "padding_px": 16.0 },
+          "speech_box_when_left": { "x": 292.0, "y": 310.0, "width": 732.0, "height": 126.0 },
+          "speech_box_when_right": { "x": 96.0, "y": 310.0, "width": 732.0, "height": 126.0 }
+        }
+      }
+    }
+  }
+}

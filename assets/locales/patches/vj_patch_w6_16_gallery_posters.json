@@ -1,0 +1,903 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_patch_w6_16_gallery_posters",
+  "game_id": "GVFJ08",
+  "entries": {
+    "W6_GALY_ART_01_JOE_HENSHIN_CARD": {
+      "zh_CN": "【红侠乔变身设定稿】展示红侠乔披风动态与 V 字护目镜早期比例草图，凸显经典美漫厚涂轮廓。",
+      "en_US": "[Viewtiful Joe Henshin Concept] Early scarf flow and V-visor silhouette studies highlighting bold comic ink lines.",
+      "ja_JP": "【ジョー変身設定画】ジョーのマフラーとVゴーグルの初期設定画。力強いアメコミ調の主線が特徴だ。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_ART_01_JOE_HENSHIN_NOTE": {
+      "zh_CN": "【红侠乔变身设定稿·鉴赏说明】解锁条件：在对应章节取得 V 评价或收集隐藏胶片即可于画廊鉴赏高清设定稿。",
+      "en_US": "[Viewtiful Joe Henshin Concept - Curator Note] Unlock Note: Earn V-Rank or collect hidden film reels in the stage to view this art.",
+      "ja_JP": "【ジョー変身設定画・鑑賞メモ】解放条件：該当チャプターでV評価または隠しフィルムを集めるとギャラリーで閲覧可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_ART_02_SILVIA_SUIT_CARD": {
+      "zh_CN": "【希尔维娅特摄战衣稿】希尔维娅的粉红战衣与绒球头盔多角度草稿，兼具复古特摄与灵动气质。",
+      "en_US": "[Silvia Heroine Design] Multi-angle turnaround of Silvia's pink suit and pom-pom helmet design.",
+      "ja_JP": "【シルヴィア設定画】シルヴィアのピンクスーツとヘルメットの三面図。レトロ特撮の魅力が詰まっている。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_ART_02_SILVIA_SUIT_NOTE": {
+      "zh_CN": "【希尔维娅特摄战衣稿·鉴赏说明】解锁条件：在对应章节取得 V 评价或收集隐藏胶片即可于画廊鉴赏高清设定稿。",
+      "en_US": "[Silvia Heroine Design - Curator Note] Unlock Note: Earn V-Rank or collect hidden film reels in the stage to view this art.",
+      "ja_JP": "【シルヴィア設定画・鑑賞メモ】解放条件：該当チャプターでV評価または隠しフィルムを集めるとギャラリーで閲覧可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_ART_03_CAPTAIN_BLUE_CARD": {
+      "zh_CN": "【蓝队长经典银幕造型】银幕偶像蓝队长的披风剪影与雷霆特效分镜，奠定全作超级英雄基调。",
+      "en_US": "[Captain Blue Classic Sheet] Silver-screen idol Captain Blue's cape silhouettes and thunder aura studies.",
+      "ja_JP": "【キャプテン・ブルー設定画】銀幕のヒーロー、キャプテン・ブルーのシルエットと雷撃エフェクト設定。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_ART_03_CAPTAIN_BLUE_NOTE": {
+      "zh_CN": "【蓝队长经典银幕造型·鉴赏说明】解锁条件：在对应章节取得 V 评价或收集隐藏胶片即可于画廊鉴赏高清设定稿。",
+      "en_US": "[Captain Blue Classic Sheet - Curator Note] Unlock Note: Earn V-Rank or collect hidden film reels in the stage to view this art.",
+      "ja_JP": "【キャプテン・ブルー設定画・鑑賞メモ】解放条件：該当チャプターでV評価または隠しフィルムを集めるとギャラリーで閲覧可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_ART_04_ALASTOR_CARD": {
+      "zh_CN": "【魔剑阿拉斯托尔概念图】融合紫雷剑气与哥特披风的魔剑阿拉斯托尔原画，展现凌厉反派美学。",
+      "en_US": "[Alastor Midnight Blade Art] Concept sheet uniting violet lightning arcs and gothic cape motifs for Alastor.",
+      "ja_JP": "【アラストル設定画】紫電の剣気とゴシック調マントが融合したアラストルの美麗な設定画。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_ART_04_ALASTOR_NOTE": {
+      "zh_CN": "【魔剑阿拉斯托尔概念图·鉴赏说明】解锁条件：在对应章节取得 V 评价或收集隐藏胶片即可于画廊鉴赏高清设定稿。",
+      "en_US": "[Alastor Midnight Blade Art - Curator Note] Unlock Note: Earn V-Rank or collect hidden film reels in the stage to view this art.",
+      "ja_JP": "【アラストル設定画・鑑賞メモ】解放条件：該当チャプターでV評価または隠しフィルムを集めるとギャラリーで閲覧可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_ART_05_SIX_MAJIN_LINEUP_CARD": {
+      "zh_CN": "【Six Majin 集结比例图】对比查尔斯三世、浩克·戴维森至烈焰狮子王的体型比例与配色识别度。",
+      "en_US": "[Six Majin Scale Lineup] Height and color-key lineup comparing Charles III through Fire Leo.",
+      "ja_JP": "【Six Majin 対比図】チャールズ3世からファイヤーレオまでの体格差と配色を対比した資料。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_ART_05_SIX_MAJIN_LINEUP_NOTE": {
+      "zh_CN": "【Six Majin 集结比例图·鉴赏说明】解锁条件：在对应章节取得 V 评价或收集隐藏胶片即可于画廊鉴赏高清设定稿。",
+      "en_US": "[Six Majin Scale Lineup - Curator Note] Unlock Note: Earn V-Rank or collect hidden film reels in the stage to view this art.",
+      "ja_JP": "【Six Majin 対比図・鑑賞メモ】解放条件：該当チャプターでV評価または隠しフィルムを集めるとギャラリーで閲覧可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_ART_06_MOVIELAND_SET_CARD": {
+      "zh_CN": "【电影世界片场全景】描绘片场摄影棚、巨型胶片卷轴与霓虹影院街道的色彩脚本原画。",
+      "en_US": "[Movieland Studio Panorama] Color script panorama of soundstages, giant film reels, and neon cinema streets.",
+      "ja_JP": "【ムービーランド全景画】撮影スタジオや巨大フィルムリール、ネオン街を描いたカラースクリプト。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_ART_06_MOVIELAND_SET_NOTE": {
+      "zh_CN": "【电影世界片场全景·鉴赏说明】解锁条件：在对应章节取得 V 评价或收集隐藏胶片即可于画廊鉴赏高清设定稿。",
+      "en_US": "[Movieland Studio Panorama - Curator Note] Unlock Note: Earn V-Rank or collect hidden film reels in the stage to view this art.",
+      "ja_JP": "【ムービーランド全景画・鑑賞メモ】解放条件：該当チャプターでV評価または隠しフィルムを集めるとギャラリーで閲覧可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_ART_07_CHARLES_CAVERN_CARD": {
+      "zh_CN": "【钟乳石影棚概念稿】第一幕与第二幕衔接的蝙蝠洞穴布景设计，融合舞台灯光与漫画网点阴影。",
+      "en_US": "[Stalactite Stage Concept] Cavern soundstage blending theatrical spotlights with halftone comic shadows.",
+      "ja_JP": "【鍾乳洞セット設定画】舞台照明とコミック調の網点影を融合させた鍾乳洞スタジオの背景美術。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_ART_07_CHARLES_CAVERN_NOTE": {
+      "zh_CN": "【钟乳石影棚概念稿·鉴赏说明】解锁条件：在对应章节取得 V 评价或收集隐藏胶片即可于画廊鉴赏高清设定稿。",
+      "en_US": "[Stalactite Stage Concept - Curator Note] Unlock Note: Earn V-Rank or collect hidden film reels in the stage to view this art.",
+      "ja_JP": "【鍾乳洞セット設定画・鑑賞メモ】解放条件：該当チャプターでV評価または隠しフィルムを集めるとギャラリーで閲覧可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_ART_08_SUBMARINE_BASE_CARD": {
+      "zh_CN": "【深海潜艇基地原画】格兰·布鲁斯镇守的深海基地透视图，重点刻画舱壁铆钉与水下折射光。",
+      "en_US": "[Submarine Base Concept] Perspective blueprint of Gran Bruce's aquatic base with riveted bulkheads.",
+      "ja_JP": "【潜水艦基地設定画】グラン・ブルースの海中基地透視図。重厚な隔壁と水中光の演出が見どころ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_ART_08_SUBMARINE_BASE_NOTE": {
+      "zh_CN": "【深海潜艇基地原画·鉴赏说明】解锁条件：在对应章节取得 V 评价或收集隐藏胶片即可于画廊鉴赏高清设定稿。",
+      "en_US": "[Submarine Base Concept - Curator Note] Unlock Note: Earn V-Rank or collect hidden film reels in the stage to view this art.",
+      "ja_JP": "【潜水艦基地設定画・鑑賞メモ】解放条件：該当チャプターでV評価または隠しフィルムを集めるとギャラリーで閲覧可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_ART_09_MAGMA_ARENA_CARD": {
+      "zh_CN": "【烈焰竞技场概念图】烈焰狮子王决战舞台的熔岩构图与高温色温测试稿。",
+      "en_US": "[Magma Arena Concept] Lava composition and heat-palette tests for Fire Leo's climactic arena.",
+      "ja_JP": "【マグマ闘技場設定画】ファイヤーレオ決戦舞台の溶岩構図と色彩設計テスト原画。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_ART_09_MAGMA_ARENA_NOTE": {
+      "zh_CN": "【烈焰竞技场概念图·鉴赏说明】解锁条件：在对应章节取得 V 评价或收集隐藏胶片即可于画廊鉴赏高清设定稿。",
+      "en_US": "[Magma Arena Concept - Curator Note] Unlock Note: Earn V-Rank or collect hidden film reels in the stage to view this art.",
+      "ja_JP": "【マグマ闘技場設定画・鑑賞メモ】解放条件：該当チャプターでV評価または隠しフィルムを集めるとギャラリーで閲覧可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_ART_10_VFX_HUD_UI_CARD": {
+      "zh_CN": "【V-Watch 界面演进稿】记录电影胶片血条、VFX 卷轴刻度与评分徽章的早期界面迭代过程。",
+      "en_US": "[V-Watch HUD Evolution] Early UI mockups tracing filmstrip health bars, VFX reels, and rank stamps.",
+      "ja_JP": "【VウォッチUI変遷】フィルム型体力ゲージやVFXリール、評価スタンプの初期UIデザイン案。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_ART_10_VFX_HUD_UI_NOTE": {
+      "zh_CN": "【V-Watch 界面演进稿·鉴赏说明】解锁条件：在对应章节取得 V 评价或收集隐藏胶片即可于画廊鉴赏高清设定稿。",
+      "en_US": "[V-Watch HUD Evolution - Curator Note] Unlock Note: Earn V-Rank or collect hidden film reels in the stage to view this art.",
+      "ja_JP": "【VウォッチUI変遷・鑑賞メモ】解放条件：該当チャプターでV評価または隠しフィルムを集めるとギャラリーで閲覧可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_ART_11_ENEMY_BIANKY_CARD": {
+      "zh_CN": "【比安奇小队涂装稿】收录普通比安奇、黑衣精英与爆弹兵的头盔徽记与搞笑表情差分。",
+      "en_US": "[Bianky Squad Paint Sheet] Helmet decals and comic expression sheets for Bianky troopers and bombers.",
+      "ja_JP": "【ビアンキー塗装設定】ビアンキー小隊のヘルメット意匠とコミカルな表情差分を収録した設定画。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_ART_11_ENEMY_BIANKY_NOTE": {
+      "zh_CN": "【比安奇小队涂装稿·鉴赏说明】解锁条件：在对应章节取得 V 评价或收集隐藏胶片即可于画廊鉴赏高清设定稿。",
+      "en_US": "[Bianky Squad Paint Sheet - Curator Note] Unlock Note: Earn V-Rank or collect hidden film reels in the stage to view this art.",
+      "ja_JP": "【ビアンキー塗装設定・鑑賞メモ】解放条件：該当チャプターでV評価または隠しフィルムを集めるとギャラリーで閲覧可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_ART_12_CROMARTY_ARMOR_CARD": {
+      "zh_CN": "【重甲克罗马蒂结构图】拆解重甲克罗马蒂肩甲受击脱落机制与黄金涂装反光层次。",
+      "en_US": "[Armored Cromarty Anatomy] Breakdown of Armored Cromarty's detachable plates and golden sheen layers.",
+      "ja_JP": "【クロマティ装甲構造図】クロマティの装甲剥離ギミックとゴールド塗装の質感設計図。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_ART_12_CROMARTY_ARMOR_NOTE": {
+      "zh_CN": "【重甲克罗马蒂结构图·鉴赏说明】解锁条件：在对应章节取得 V 评价或收集隐藏胶片即可于画廊鉴赏高清设定稿。",
+      "en_US": "[Armored Cromarty Anatomy - Curator Note] Unlock Note: Earn V-Rank or collect hidden film reels in the stage to view this art.",
+      "ja_JP": "【クロマティ装甲構造図・鑑賞メモ】解放条件：該当チャプターでV評価または隠しフィルムを集めるとギャラリーで閲覧可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_ART_13_ROSETTA_HELI_CARD": {
+      "zh_CN": "【罗塞塔武装机甲稿】第一幕街道战武装直升机的旋翼比例与导弹挂架分镜图。",
+      "en_US": "[Rosetta Gunship Design] Rotor proportions and missile pod storyboards for the Episode 1 gunship.",
+      "ja_JP": "【ロゼッタ機体設定】第1話市街戦の武装ヘリのローター構造とミサイルポッド設定画。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_ART_13_ROSETTA_HELI_NOTE": {
+      "zh_CN": "【罗塞塔武装机甲稿·鉴赏说明】解锁条件：在对应章节取得 V 评价或收集隐藏胶片即可于画廊鉴赏高清设定稿。",
+      "en_US": "[Rosetta Gunship Design - Curator Note] Unlock Note: Earn V-Rank or collect hidden film reels in the stage to view this art.",
+      "ja_JP": "【ロゼッタ機体設定・鑑賞メモ】解放条件：該当チャプターでV評価または隠しフィルムを集めるとギャラリーで閲覧可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_ART_14_V_JET_MECH_CARD": {
+      "zh_CN": "【Six Machine 变形机甲】展示红侠乔座驾在地面战车、喷射机与巨型机甲形态间的变形连动。",
+      "en_US": "[Six Machine Transformation] Mechanical linkage sheets showing Six Machine shifting between jet and mech.",
+      "ja_JP": "【シックスマシン変形図】戦車・ジェット・巨大ロボへと変形するシックスマシンの機構設定図。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_ART_14_V_JET_MECH_NOTE": {
+      "zh_CN": "【Six Machine 变形机甲·鉴赏说明】解锁条件：在对应章节取得 V 评价或收集隐藏胶片即可于画廊鉴赏高清设定稿。",
+      "en_US": "[Six Machine Transformation - Curator Note] Unlock Note: Earn V-Rank or collect hidden film reels in the stage to view this art.",
+      "ja_JP": "【シックスマシン変形図・鑑賞メモ】解放条件：該当チャプターでV評価または隠しフィルムを集めるとギャラリーで閲覧可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_ART_15_COMIC_SFX_CARD": {
+      "zh_CN": "【漫画拟声词字效集】整理全作美漫风格拟声词描边厚度与色块配色规范，保留原汁原味视觉冲击。",
+      "en_US": "[Comic SFX Typography] Catalog of comic-book onomatopoeia strokes and punchy color fills.",
+      "ja_JP": "【コミック擬音デザイン】アメコミ風オノマトペの縁取りと配色ルールをまとめたデザイン集。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_ART_15_COMIC_SFX_NOTE": {
+      "zh_CN": "【漫画拟声词字效集·鉴赏说明】解锁条件：在对应章节取得 V 评价或收集隐藏胶片即可于画廊鉴赏高清设定稿。",
+      "en_US": "[Comic SFX Typography - Curator Note] Unlock Note: Earn V-Rank or collect hidden film reels in the stage to view this art.",
+      "ja_JP": "【コミック擬音デザイン・鑑賞メモ】解放条件：該当チャプターでV評価または隠しフィルムを集めるとギャラリーで閲覧可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_ART_16_FINALE_SKY_CARD": {
+      "zh_CN": "【终幕蓝天片尾插画】红侠乔与希尔维娅并肩迎接片尾字幕的纪念彩图，洋溢欢快电影气息。",
+      "en_US": "[Finale Blue Sky Artwork] Celebratory finale illustration of Viewtiful Joe and Silvia under bright skies.",
+      "ja_JP": "【終幕エンディング原画】ジョーとシルヴィアが笑顔でフィナーレを迎える記念カラーイラスト。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_ART_16_FINALE_SKY_NOTE": {
+      "zh_CN": "【终幕蓝天片尾插画·鉴赏说明】解锁条件：在对应章节取得 V 评价或收集隐藏胶片即可于画廊鉴赏高清设定稿。",
+      "en_US": "[Finale Blue Sky Artwork - Curator Note] Unlock Note: Earn V-Rank or collect hidden film reels in the stage to view this art.",
+      "ja_JP": "【終幕エンディング原画・鑑賞メモ】解放条件：該当チャプターでV評価または隠しフィルムを集めるとギャラリーで閲覧可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_POSTER_01_EP1_CARD": {
+      "zh_CN": "【第一幕海报：红侠诞生】红侠乔首次戴上 V-Watch 跃入银幕的热血首映海报，标语醒目张扬。",
+      "en_US": "[Poster Ep.1: Joe the Hero] Premiere poster of Viewtiful Joe donning the V-Watch for his silver-screen debut.",
+      "ja_JP": "【第1話ポスター：ヒーロー誕生】Vウォッチを手にしたジョーの鮮烈なデビューを飾る第1話劇場ポスター。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_POSTER_01_EP1_NOTE": {
+      "zh_CN": "【第一幕海报：红侠诞生·鉴赏说明】展映提示：通关对应幕布后可在画廊海报墙全屏浏览该剧场版主视觉。",
+      "en_US": "[Poster Ep.1: Joe the Hero - Curator Note] Display Note: Clear the corresponding episode to hang this poster in the Gallery.",
+      "ja_JP": "【第1話ポスター：ヒーロー誕生・鑑賞メモ】展示案内：対応エピソードをクリアするとギャラリーのポスター壁に飾られる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_POSTER_02_EP2_CARD": {
+      "zh_CN": "【第二幕海报：午夜巨蝠】以查尔斯三世的暗夜蝠翼为背景，致敬经典黑色电影构图。",
+      "en_US": "[Poster Ep.2: Some Like It Red] Classic noir-inspired poster framed by Charles III's midnight bat wings.",
+      "ja_JP": "【第2話ポスター：真紅の激闘】チャールズ3世の翼を背景にクラシック映画へ敬意を表したポスター。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_POSTER_02_EP2_NOTE": {
+      "zh_CN": "【第二幕海报：午夜巨蝠·鉴赏说明】展映提示：通关对应幕布后可在画廊海报墙全屏浏览该剧场版主视觉。",
+      "en_US": "[Poster Ep.2: Some Like It Red - Curator Note] Display Note: Clear the corresponding episode to hang this poster in the Gallery.",
+      "ja_JP": "【第2話ポスター：真紅の激闘・鑑賞メモ】展示案内：対応エピソードをクリアするとギャラリーのポスター壁に飾られる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_POSTER_03_EP3_CARD": {
+      "zh_CN": "【第三幕海报：炽焰暴走】浩克·戴维森挥舞烈焰战斧冲破胶片边框的动感动作片海报。",
+      "en_US": "[Poster Ep.3: 2,000,000 Leagues] Explosive action poster with Hulk Davidson's flaming axe smashing the frame.",
+      "ja_JP": "【第3話ポスター：爆炎の激突】ハルク・デビッドソンの炎の斧がフィルム枠を突き破る迫力の一枚。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_POSTER_03_EP3_NOTE": {
+      "zh_CN": "【第三幕海报：炽焰暴走·鉴赏说明】展映提示：通关对应幕布后可在画廊海报墙全屏浏览该剧场版主视觉。",
+      "en_US": "[Poster Ep.3: 2,000,000 Leagues - Curator Note] Display Note: Clear the corresponding episode to hang this poster in the Gallery.",
+      "ja_JP": "【第3話ポスター：爆炎の激突・鑑賞メモ】展示案内：対応エピソードをクリアするとギャラリーのポスター壁に飾られる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_POSTER_04_EP4_CARD": {
+      "zh_CN": "【第四幕海报：深海危机】深蓝海沟光影映衬格兰·布鲁斯巨影的悬疑怪兽片风格海报。",
+      "en_US": "[Poster Ep.4: Submarine Blues] Deep-sea thriller poster spotlighting Gran Bruce beneath sonar beams.",
+      "ja_JP": "【第4話ポスター：深海の激戦】ソナー光の中にグラン・ブルースの巨体が浮かぶ怪獣映画風ポスター。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_POSTER_04_EP4_NOTE": {
+      "zh_CN": "【第四幕海报：深海危机·鉴赏说明】展映提示：通关对应幕布后可在画廊海报墙全屏浏览该剧场版主视觉。",
+      "en_US": "[Poster Ep.4: Submarine Blues - Curator Note] Display Note: Clear the corresponding episode to hang this poster in the Gallery.",
+      "ja_JP": "【第4話ポスター：深海の激戦・鑑賞メモ】展示案内：対応エピソードをクリアするとギャラリーのポスター壁に飾られる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_POSTER_05_EP5_CARD": {
+      "zh_CN": "【第五幕海报：暗影对决】另一位乔与魔剑阿拉斯托尔双雄并立，紫金雷电划破夜空。",
+      "en_US": "[Poster Ep.5: The Midnight Thunderboy] Rival showdown poster pairing Another Joe and Alastor under violet lightning.",
+      "ja_JP": "【第5話ポスター：真夜中の稲妻】アナザージョーとアラストルが紫電の夜空に並び立つ宿命のポスター。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_POSTER_05_EP5_NOTE": {
+      "zh_CN": "【第五幕海报：暗影对决·鉴赏说明】展映提示：通关对应幕布后可在画廊海报墙全屏浏览该剧场版主视觉。",
+      "en_US": "[Poster Ep.5: The Midnight Thunderboy - Curator Note] Display Note: Clear the corresponding episode to hang this poster in the Gallery.",
+      "ja_JP": "【第5話ポスター：真夜中の稲妻・鑑賞メモ】展示案内：対応エピソードをクリアするとギャラリーのポスター壁に飾られる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_POSTER_06_EP6_CARD": {
+      "zh_CN": "【第六幕海报：六魔连战】再现经典西部片五人组构图，预告首领车轮战的极限试炼。",
+      "en_US": "[Poster Ep.6: The Magnificent Five] Homage to classic ensemble posters teasing the climactic boss gauntlet.",
+      "ja_JP": "【第6話ポスター：五人の刺客】往年の名作群像劇を彷彿とさせるボス連戦クライマックスの告知ポスター。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_POSTER_06_EP6_NOTE": {
+      "zh_CN": "【第六幕海报：六魔连战·鉴赏说明】展映提示：通关对应幕布后可在画廊海报墙全屏浏览该剧场版主视觉。",
+      "en_US": "[Poster Ep.6: The Magnificent Five - Curator Note] Display Note: Clear the corresponding episode to hang this poster in the Gallery.",
+      "ja_JP": "【第6話ポスター：五人の刺客・鑑賞メモ】展示案内：対応エピソードをクリアするとギャラリーのポスター壁に飾られる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_POSTER_07_EP7_CARD": {
+      "zh_CN": "【第七幕海报：蓝王降临】雷霆王座与红蓝宿命对决交织的最终章巨幅剧场版海报。",
+      "en_US": "[Poster Ep.7: The Great Blue] Final episode theatrical key art pitting crimson hero against thunder sovereign.",
+      "ja_JP": "【第7話ポスター：蒼き王者】紅のヒーローと蒼き雷王の最終決戦を描いた劇場版特大ポスター。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_POSTER_07_EP7_NOTE": {
+      "zh_CN": "【第七幕海报：蓝王降临·鉴赏说明】展映提示：通关对应幕布后可在画廊海报墙全屏浏览该剧场版主视觉。",
+      "en_US": "[Poster Ep.7: The Great Blue - Curator Note] Display Note: Clear the corresponding episode to hang this poster in the Gallery.",
+      "ja_JP": "【第7話ポスター：蒼き王者・鑑賞メモ】展示案内：対応エピソードをクリアするとギャラリーのポスター壁に飾られる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_POSTER_08_REVIVAL_CARD": {
+      "zh_CN": "【复活版纪念海报】庆祝 GVFJ08 复活版收录 Sweet Mode 与新要素的纪念主视觉。",
+      "en_US": "[Revival Edition Key Art] Commemorative key art celebrating the GVFJ08 Revival release and Sweet Mode.",
+      "ja_JP": "【リバイバル版記念ポスター】Sweet Mode収録を記念して描き下ろされたGVFJ08リバイバル版キービジュアル。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_POSTER_08_REVIVAL_NOTE": {
+      "zh_CN": "【复活版纪念海报·鉴赏说明】展映提示：通关对应幕布后可在画廊海报墙全屏浏览该剧场版主视觉。",
+      "en_US": "[Revival Edition Key Art - Curator Note] Display Note: Clear the corresponding episode to hang this poster in the Gallery.",
+      "ja_JP": "【リバイバル版記念ポスター・鑑賞メモ】展示案内：対応エピソードをクリアするとギャラリーのポスター壁に飾られる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_POSTER_09_SILVIA_SP_CARD": {
+      "zh_CN": "【希尔维娅特别主演海报】解锁希尔维娅可操作模式后点亮的复古歌舞动作片风格海报。",
+      "en_US": "[Silvia Special Feature Poster] Retro musical-action feature poster unlocked alongside playable Silvia.",
+      "ja_JP": "【シルヴィア特別主演ポスター】シルヴィア参戦解放と同時に飾られるレトロアクション映画風ポスター。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_POSTER_09_SILVIA_SP_NOTE": {
+      "zh_CN": "【希尔维娅特别主演海报·鉴赏说明】展映提示：通关对应幕布后可在画廊海报墙全屏浏览该剧场版主视觉。",
+      "en_US": "[Silvia Special Feature Poster - Curator Note] Display Note: Clear the corresponding episode to hang this poster in the Gallery.",
+      "ja_JP": "【シルヴィア特別主演ポスター・鑑賞メモ】展示案内：対応エピソードをクリアするとギャラリーのポスター壁に飾られる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_POSTER_10_ALASTOR_SP_CARD": {
+      "zh_CN": "【魔剑特别番外海报】以哥特金属字体书写的魔剑阿拉斯托尔特别篇海报。",
+      "en_US": "[Alastor Midnight Cut Poster] Gothic-styled director's cut poster celebrating playable Alastor.",
+      "ja_JP": "【アラストル番外編ポスター】ゴシック調ロゴが際立つアラストル特別編のディレクターズカットポスター。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_POSTER_10_ALASTOR_SP_NOTE": {
+      "zh_CN": "【魔剑特别番外海报·鉴赏说明】展映提示：通关对应幕布后可在画廊海报墙全屏浏览该剧场版主视觉。",
+      "en_US": "[Alastor Midnight Cut Poster - Curator Note] Display Note: Clear the corresponding episode to hang this poster in the Gallery.",
+      "ja_JP": "【アラストル番外編ポスター・鑑賞メモ】展示案内：対応エピソードをクリアするとギャラリーのポスター壁に飾られる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_POSTER_11_BLUE_SP_CARD": {
+      "zh_CN": "【蓝队长传奇回顾海报】致敬昭和与黄金时代特摄英雄的蓝队长经典胶片复古海报。",
+      "en_US": "[Captain Blue Legacy Poster] Golden-age tokusatsu tribute poster honoring Captain Blue's filmography.",
+      "ja_JP": "【キャプテン・ブルー伝説ポスター】黄金時代の特撮ヒーローへ捧げるキャプテン・ブルーのレトロポスター。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_POSTER_11_BLUE_SP_NOTE": {
+      "zh_CN": "【蓝队长传奇回顾海报·鉴赏说明】展映提示：通关对应幕布后可在画廊海报墙全屏浏览该剧场版主视觉。",
+      "en_US": "[Captain Blue Legacy Poster - Curator Note] Display Note: Clear the corresponding episode to hang this poster in the Gallery.",
+      "ja_JP": "【キャプテン・ブルー伝説ポスター・鑑賞メモ】展示案内：対応エピソードをクリアするとギャラリーのポスター壁に飾られる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_POSTER_12_RAINBOW_CARD": {
+      "zh_CN": "【全彩虹 V 殿堂海报】象征七幕全 Rainbow-V 制霸的烫金典藏版殿堂海报。",
+      "en_US": "[All Rainbow-V Hall Poster] Gold-foil hall-of-fame poster awarded for sweeping all seven Rainbow-V ranks.",
+      "ja_JP": "【全レインボーV殿堂ポスター】全7話レインボーV制覇の栄誉を讃える箔押し仕様の殿堂ポスター。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_POSTER_12_RAINBOW_NOTE": {
+      "zh_CN": "【全彩虹 V 殿堂海报·鉴赏说明】展映提示：通关对应幕布后可在画廊海报墙全屏浏览该剧场版主视觉。",
+      "en_US": "[All Rainbow-V Hall Poster - Curator Note] Display Note: Clear the corresponding episode to hang this poster in the Gallery.",
+      "ja_JP": "【全レインボーV殿堂ポスター・鑑賞メモ】展示案内：対応エピソードをクリアするとギャラリーのポスター壁に飾られる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_BGM_01_BRIGHTER_SIDE_CARD": {
+      "zh_CN": "【点唱机：Viewtiful World】充满铜管与放克律动的主旋律，一响起便让人热血沸腾。",
+      "en_US": "[Jukebox: Viewtiful World] Upbeat brass-and-funk main anthem that defines Viewtiful Joe's heroic swagger.",
+      "ja_JP": "【ジュークボックス：Viewtiful World】ブラスとファンクの疾走感が心地よい、紅のヒーローを象徴するメインテーマ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_BGM_01_BRIGHTER_SIDE_NOTE": {
+      "zh_CN": "【点唱机：Viewtiful World·鉴赏说明】试听提示：可在画廊点唱机随时切换原速、慢动作与 Mach Speed 三种编曲听感。",
+      "en_US": "[Jukebox: Viewtiful World - Curator Note] Jukebox Note: Audition original tempo alongside Slow and Mach Speed playback feels.",
+      "ja_JP": "【ジュークボックス：Viewtiful World・鑑賞メモ】試聴案内：ジュークボックスで通常・スロー・マッハスピードの聴き比べが可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_BGM_02_JOE_THEME_CARD": {
+      "zh_CN": "【点唱机：红侠乔出场曲】轻快电吉他切分音搭配呼喊采样，完美契合第一幕街头首战。",
+      "en_US": "[Jukebox: Joe the Hero Theme] Punchy electric guitar riffs and vocal shouts tailor-made for Episode 1 brawls.",
+      "ja_JP": "【ジュークボックス：ジョーのテーマ】歯切れ良いギターリフと掛け声が第1話の市街戦を最高に盛り上げる。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_BGM_02_JOE_THEME_NOTE": {
+      "zh_CN": "【点唱机：红侠乔出场曲·鉴赏说明】试听提示：可在画廊点唱机随时切换原速、慢动作与 Mach Speed 三种编曲听感。",
+      "en_US": "[Jukebox: Joe the Hero Theme - Curator Note] Jukebox Note: Audition original tempo alongside Slow and Mach Speed playback feels.",
+      "ja_JP": "【ジュークボックス：ジョーのテーマ・鑑賞メモ】試聴案内：ジュークボックスで通常・スロー・マッハスピードの聴き比べが可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_BGM_03_SLOW_REMIX_CARD": {
+      "zh_CN": "【点唱机：慢动作低通变奏】展示慢动作状态下音高降低与低通滤波营造出的深沉电影感律动。",
+      "en_US": "[Jukebox: Slow Motion Groove] Demonstrates how Slow VFX pitch dilation and low-pass filtering reshape grooves.",
+      "ja_JP": "【ジュークボックス：スロー変奏】スロー発動時のピッチ低下とローパス効果が醸す重厚な映画的グルーヴ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_BGM_03_SLOW_REMIX_NOTE": {
+      "zh_CN": "【点唱机：慢动作低通变奏·鉴赏说明】试听提示：可在画廊点唱机随时切换原速、慢动作与 Mach Speed 三种编曲听感。",
+      "en_US": "[Jukebox: Slow Motion Groove - Curator Note] Jukebox Note: Audition original tempo alongside Slow and Mach Speed playback feels.",
+      "ja_JP": "【ジュークボックス：スロー変奏・鑑賞メモ】試聴案内：ジュークボックスで通常・スロー・マッハスピードの聴き比べが可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_BGM_04_MACH_REMIX_CARD": {
+      "zh_CN": "【点唱机：Mach Speed 疾走曲】高节奏鼓点随 Mach Speed 加速推进，令人瞬间进入连击狂潮。",
+      "en_US": "[Jukebox: Mach Speed Overdrive] High-tempo percussion that surges alongside Mach Speed flame combos.",
+      "ja_JP": "【ジュークボックス：マッハ疾走曲】マッハスピードの加速に合わせて鼓動が高鳴るハイテンポな戦闘曲。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_BGM_04_MACH_REMIX_NOTE": {
+      "zh_CN": "【点唱机：Mach Speed 疾走曲·鉴赏说明】试听提示：可在画廊点唱机随时切换原速、慢动作与 Mach Speed 三种编曲听感。",
+      "en_US": "[Jukebox: Mach Speed Overdrive - Curator Note] Jukebox Note: Audition original tempo alongside Slow and Mach Speed playback feels.",
+      "ja_JP": "【ジュークボックス：マッハ疾走曲・鑑賞メモ】試聴案内：ジュークボックスで通常・スロー・マッハスピードの聴き比べが可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_BGM_05_SIX_MAJIN_CARD": {
+      "zh_CN": "【点唱机：Six Majin 压迫曲】低沉铜管与工业节拍勾勒出六魔人登场的强敌压迫感。",
+      "en_US": "[Jukebox: March of the Six Majin] Heavy brass and industrial percussion underscoring the Six Majin threat.",
+      "ja_JP": "【ジュークボックス：Six Majinの行進】重厚なブラスとビートがSix Majinの圧倒的な存在感を演出する。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_BGM_05_SIX_MAJIN_NOTE": {
+      "zh_CN": "【点唱机：Six Majin 压迫曲·鉴赏说明】试听提示：可在画廊点唱机随时切换原速、慢动作与 Mach Speed 三种编曲听感。",
+      "en_US": "[Jukebox: March of the Six Majin - Curator Note] Jukebox Note: Audition original tempo alongside Slow and Mach Speed playback feels.",
+      "ja_JP": "【ジュークボックス：Six Majinの行進・鑑賞メモ】試聴案内：ジュークボックスで通常・スロー・マッハスピードの聴き比べが可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_BGM_06_FIRE_LEO_CARD": {
+      "zh_CN": "【点唱机：烈焰狮子王决战曲】狂野贝斯线与炙热吉他独奏交错，伴随火山舞台将气氛推向顶点。",
+      "en_US": "[Jukebox: Magma Roar (Fire Leo)] Ferocious basslines and blistering guitar solos matching Fire Leo's arena.",
+      "ja_JP": "【ジュークボックス：烈火の咆哮】荒々しいベースと灼熱のギターソロが火山闘技場の激戦を彩る。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_BGM_06_FIRE_LEO_NOTE": {
+      "zh_CN": "【点唱机：烈焰狮子王决战曲·鉴赏说明】试听提示：可在画廊点唱机随时切换原速、慢动作与 Mach Speed 三种编曲听感。",
+      "en_US": "[Jukebox: Magma Roar (Fire Leo) - Curator Note] Jukebox Note: Audition original tempo alongside Slow and Mach Speed playback feels.",
+      "ja_JP": "【ジュークボックス：烈火の咆哮・鑑賞メモ】試聴案内：ジュークボックスで通常・スロー・マッハスピードの聴き比べが可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_BGM_07_KING_BLUE_CARD": {
+      "zh_CN": "【点唱机：蓝王雷霆交响】宏大合成器弦乐与电音节拍共鸣，烘托最终决战的史诗张力。",
+      "en_US": "[Jukebox: Sovereign of Thunder] Sweeping synth strings and electric pulses elevating the King Blue finale.",
+      "ja_JP": "【ジュークボックス：蒼き雷王】壮大なシンセストリングスと電撃ビートが最終決戦の緊張感を高める。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_BGM_07_KING_BLUE_NOTE": {
+      "zh_CN": "【点唱机：蓝王雷霆交响·鉴赏说明】试听提示：可在画廊点唱机随时切换原速、慢动作与 Mach Speed 三种编曲听感。",
+      "en_US": "[Jukebox: Sovereign of Thunder - Curator Note] Jukebox Note: Audition original tempo alongside Slow and Mach Speed playback feels.",
+      "ja_JP": "【ジュークボックス：蒼き雷王・鑑賞メモ】試聴案内：ジュークボックスで通常・スロー・マッハスピードの聴き比べが可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_BGM_08_ANOTHER_JOE_CARD": {
+      "zh_CN": "【点唱机：暗影宿敌旋律】冷峻萨克斯与疾速碎拍交织，尽显另一位乔的神秘锋芒。",
+      "en_US": "[Jukebox: Midnight Rival] Cool saxophone phrases over breakbeats capturing Another Joe's sleek menace.",
+      "ja_JP": "【ジュークボックス：真夜中の宿敵】クールなサックスとブレイクビーツがアナザージョーの鋭さを際立たせる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_BGM_08_ANOTHER_JOE_NOTE": {
+      "zh_CN": "【点唱机：暗影宿敌旋律·鉴赏说明】试听提示：可在画廊点唱机随时切换原速、慢动作与 Mach Speed 三种编曲听感。",
+      "en_US": "[Jukebox: Midnight Rival - Curator Note] Jukebox Note: Audition original tempo alongside Slow and Mach Speed playback feels.",
+      "ja_JP": "【ジュークボックス：真夜中の宿敵・鑑賞メモ】試聴案内：ジュークボックスで通常・スロー・マッハスピードの聴き比べが可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_BGM_09_VWATCH_SHOP_CARD": {
+      "zh_CN": "【点唱机：V-Watch 商店轻爵士】幕间休整时的复古灵魂乐小调，让玩家在选购招式时放松心情。",
+      "en_US": "[Jukebox: V-Watch Lounge] Laid-back retro lounge groove accompanying inter-episode V-Watch Shop visits.",
+      "ja_JP": "【ジュークボックス：Vウォッチショップ】幕間のVウォッチショップで一息つけるお洒落なレトロラウンジ曲。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_BGM_09_VWATCH_SHOP_NOTE": {
+      "zh_CN": "【点唱机：V-Watch 商店轻爵士·鉴赏说明】试听提示：可在画廊点唱机随时切换原速、慢动作与 Mach Speed 三种编曲听感。",
+      "en_US": "[Jukebox: V-Watch Lounge - Curator Note] Jukebox Note: Audition original tempo alongside Slow and Mach Speed playback feels.",
+      "ja_JP": "【ジュークボックス：Vウォッチショップ・鑑賞メモ】試聴案内：ジュークボックスで通常・スロー・マッハスピードの聴き比べが可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_BGM_10_SUBMARINE_CARD": {
+      "zh_CN": "【点唱机：深海潜航节拍】声呐回声与神秘电子音色交融，再现潜艇基地的深海氛围。",
+      "en_US": "[Jukebox: Deep Sea Sonar] Sonar echoes and atmospheric synths evoking the underwater submarine base.",
+      "ja_JP": "【ジュークボックス：深海ソナー】ソナー音と幻想的なシンセが潜水艦基地の深海空間を表現する。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_BGM_10_SUBMARINE_NOTE": {
+      "zh_CN": "【点唱机：深海潜航节拍·鉴赏说明】试听提示：可在画廊点唱机随时切换原速、慢动作与 Mach Speed 三种编曲听感。",
+      "en_US": "[Jukebox: Deep Sea Sonar - Curator Note] Jukebox Note: Audition original tempo alongside Slow and Mach Speed playback feels.",
+      "ja_JP": "【ジュークボックス：深海ソナー・鑑賞メモ】試聴案内：ジュークボックスで通常・スロー・マッハスピードの聴き比べが可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_BGM_11_RESULTS_CARD": {
+      "zh_CN": "【点唱机：幕间结算欢呼曲】欢快拍手节奏配合胶片卷动音效，庆祝每一场华丽的 V 级通关。",
+      "en_US": "[Jukebox: Rainbow-V Curtain Call] Jubilant claps and reel clicks celebrating every hard-earned V-Rank clear.",
+      "ja_JP": "【ジュークボックス：幕間リザルト】軽快なハンドクラップとフィルム音がV評価クリアの喜びを盛り上げる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_BGM_11_RESULTS_NOTE": {
+      "zh_CN": "【点唱机：幕间结算欢呼曲·鉴赏说明】试听提示：可在画廊点唱机随时切换原速、慢动作与 Mach Speed 三种编曲听感。",
+      "en_US": "[Jukebox: Rainbow-V Curtain Call - Curator Note] Jukebox Note: Audition original tempo alongside Slow and Mach Speed playback feels.",
+      "ja_JP": "【ジュークボックス：幕間リザルト・鑑賞メモ】試聴案内：ジュークボックスで通常・スロー・マッハスピードの聴き比べが可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_BGM_12_CREDITS_CARD": {
+      "zh_CN": "【点唱机：片尾演职员表】温暖而充满活力的闭幕组曲，向每一位坚持到底的电影英雄致敬。",
+      "en_US": "[Jukebox: Standing Ovation] Warm, energetic curtain-call medley saluting every player who beat the film.",
+      "ja_JP": "【ジュークボックス：スタンディングオベーション】最後まで走り抜けたヒーローへ贈る温かく華やかなエンディングメドレー。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_BGM_12_CREDITS_NOTE": {
+      "zh_CN": "【点唱机：片尾演职员表·鉴赏说明】试听提示：可在画廊点唱机随时切换原速、慢动作与 Mach Speed 三种编曲听感。",
+      "en_US": "[Jukebox: Standing Ovation - Curator Note] Jukebox Note: Audition original tempo alongside Slow and Mach Speed playback feels.",
+      "ja_JP": "【ジュークボックス：スタンディングオベーション・鑑賞メモ】試聴案内：ジュークボックスで通常・スロー・マッハスピードの聴き比べが可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_TRIVIA_01_CEL_INK_CARD": {
+      "zh_CN": "【开发逸闻：手绘漫画描边】美术团队为角色外轮廓定制了动态粗细墨线，令 3D 模型如美漫分镜般跃然屏上。",
+      "en_US": "[Clover Trivia: Comic Ink Outlines] Artists tuned dynamic ink outlines so 3D characters pop like hand-inked comic panels.",
+      "ja_JP": "【開発秘話：コミック調の主線】3Dモデルがアメコミのコマのように映えるよう、動的な主線太さを調整した。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_TRIVIA_01_CEL_INK_NOTE": {
+      "zh_CN": "【开发逸闻：手绘漫画描边·鉴赏说明】档案备注：本条幕后花絮收录于红侠乔典藏资料卡，通关周目后逐步开放阅读。",
+      "en_US": "[Clover Trivia: Comic Ink Outlines - Curator Note] Archive Note: Part of the Viewtiful Joe collector trivia deck unlocked across clears.",
+      "ja_JP": "【開発秘話：コミック調の主線・鑑賞メモ】資料メモ：周回プレイで順次解放されるビューティフル ジョー開発アーカイブ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_TRIVIA_02_VFX_BIRTH_CARD": {
+      "zh_CN": "【开发逸闻：VFX 三法则诞生】慢动作、Mach Speed 与特写镜头源于电影剪辑师控制胶片转速与焦距的灵感。",
+      "en_US": "[Clover Trivia: Birth of the VFX Trio] Slow, Mach Speed, and Zoom In were inspired by film editors manipulating reel speed.",
+      "ja_JP": "【開発秘話：VFX三要素の誕生】スロー・マッハ・ズームの3能力は映画編集のコマ送りや焦点演出から生まれた。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_TRIVIA_02_VFX_BIRTH_NOTE": {
+      "zh_CN": "【开发逸闻：VFX 三法则诞生·鉴赏说明】档案备注：本条幕后花絮收录于红侠乔典藏资料卡，通关周目后逐步开放阅读。",
+      "en_US": "[Clover Trivia: Birth of the VFX Trio - Curator Note] Archive Note: Part of the Viewtiful Joe collector trivia deck unlocked across clears.",
+      "ja_JP": "【開発秘話：VFX三要素の誕生・鑑賞メモ】資料メモ：周回プレイで順次解放されるビューティフル ジョー開発アーカイブ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_TRIVIA_03_2D_SPIRIT_CARD": {
+      "zh_CN": "【开发逸闻：2D 清版动作灵魂】虽采用全 3D 渲染，本作仍严格锁死横版判定轴，确保街机级干脆手感。",
+      "en_US": "[Clover Trivia: 2D Brawler Heart] Despite full 3D rendering, gameplay locks strictly to a 2D plane for crisp brawler feel.",
+      "ja_JP": "【開発秘話：2Dアクションの魂】フル3D描画ながら当たり判定を横軸へ厳密に固定し、極上の手触りを実現した。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_TRIVIA_03_2D_SPIRIT_NOTE": {
+      "zh_CN": "【开发逸闻：2D 清版动作灵魂·鉴赏说明】档案备注：本条幕后花絮收录于红侠乔典藏资料卡，通关周目后逐步开放阅读。",
+      "en_US": "[Clover Trivia: 2D Brawler Heart - Curator Note] Archive Note: Part of the Viewtiful Joe collector trivia deck unlocked across clears.",
+      "ja_JP": "【開発秘話：2Dアクションの魂・鑑賞メモ】資料メモ：周回プレイで順次解放されるビューティフル ジョー開発アーカイブ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_TRIVIA_04_SFX_FILTER_CARD": {
+      "zh_CN": "【开发逸闻：音效随时间伸缩】开启慢动作时背景乐与人声实时变调滤波，让听觉与画面同步进入胶片慢镜。",
+      "en_US": "[Clover Trivia: Time-Dilated Audio] Slow VFX pitches down music and voices in real time so audio matches film slow-motion.",
+      "ja_JP": "【開発秘話：時間伸縮オーディオ】スロー発動中はBGMやボイスもリアルタイムに低速化し、映像と完全に同期する。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_TRIVIA_04_SFX_FILTER_NOTE": {
+      "zh_CN": "【开发逸闻：音效随时间伸缩·鉴赏说明】档案备注：本条幕后花絮收录于红侠乔典藏资料卡，通关周目后逐步开放阅读。",
+      "en_US": "[Clover Trivia: Time-Dilated Audio - Curator Note] Archive Note: Part of the Viewtiful Joe collector trivia deck unlocked across clears.",
+      "ja_JP": "【開発秘話：時間伸縮オーディオ・鑑賞メモ】資料メモ：周回プレイで順次解放されるビューティフル ジョー開発アーカイブ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_TRIVIA_05_DPLII_CARD": {
+      "zh_CN": "【开发逸闻：Dolby Pro Logic II 环绕】原版针对 Dolby Pro Logic II 精心调校声场，拳脚爆音与观众欢呼层次分明。",
+      "en_US": "[Clover Trivia: Dolby Pro Logic II] Audio mixes were tuned for Dolby Pro Logic II so punches and crowd cheers surround you.",
+      "ja_JP": "【開発秘話：ドルビープロロジックII】ドルビープロロジックII向けに音場を最適化し、打撃音と歓声の臨場感を高めた。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_TRIVIA_05_DPLII_NOTE": {
+      "zh_CN": "【开发逸闻：Dolby Pro Logic II 环绕·鉴赏说明】档案备注：本条幕后花絮收录于红侠乔典藏资料卡，通关周目后逐步开放阅读。",
+      "en_US": "[Clover Trivia: Dolby Pro Logic II - Curator Note] Archive Note: Part of the Viewtiful Joe collector trivia deck unlocked across clears.",
+      "ja_JP": "【開発秘話：ドルビープロロジックII・鑑賞メモ】資料メモ：周回プレイで順次解放されるビューティフル ジョー開発アーカイブ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_TRIVIA_06_SKULL_UI_CARD": {
+      "zh_CN": "【开发逸闻：骷髅提示的巧思】高低段骷髅图标让玩家无须背诵复杂指令，一眼就能打出电影级闪避反击。",
+      "en_US": "[Clover Trivia: Skull Dodge Icons] High and low skull icons let players pull off cinematic counters on pure visual reflex.",
+      "ja_JP": "【開発秘話：ドクロ表示の工夫】上下段ドクロ表示により、複雑なコマンド無しで直感的な映画風回避が可能になった。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_TRIVIA_06_SKULL_UI_NOTE": {
+      "zh_CN": "【开发逸闻：骷髅提示的巧思·鉴赏说明】档案备注：本条幕后花絮收录于红侠乔典藏资料卡，通关周目后逐步开放阅读。",
+      "en_US": "[Clover Trivia: Skull Dodge Icons - Curator Note] Archive Note: Part of the Viewtiful Joe collector trivia deck unlocked across clears.",
+      "ja_JP": "【開発秘話：ドクロ表示の工夫・鑑賞メモ】資料メモ：周回プレイで順次解放されるビューティフル ジョー開発アーカイブ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_TRIVIA_07_REVIVAL_CARD": {
+      "zh_CN": "【开发逸闻：GVFJ08 复活版进化】复活版新增 Sweet Mode 并优化部分关卡镜头节奏，让更多玩家感受红侠魅力。",
+      "en_US": "[Clover Trivia: GVFJ08 Revival Edition] The Revival release added Sweet Mode and refined pacing for broader accessibility.",
+      "ja_JP": "【開発秘話：GVFJ08リバイバル版】リバイバル版ではSweet Mode追加と一部テンポ調整が行われ、遊びやすさが向上した。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_TRIVIA_07_REVIVAL_NOTE": {
+      "zh_CN": "【开发逸闻：GVFJ08 复活版进化·鉴赏说明】档案备注：本条幕后花絮收录于红侠乔典藏资料卡，通关周目后逐步开放阅读。",
+      "en_US": "[Clover Trivia: GVFJ08 Revival Edition - Curator Note] Archive Note: Part of the Viewtiful Joe collector trivia deck unlocked across clears.",
+      "ja_JP": "【開発秘話：GVFJ08リバイバル版・鑑賞メモ】資料メモ：周回プレイで順次解放されるビューティフル ジョー開発アーカイブ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_TRIVIA_08_CATCHPHRASE_CARD": {
+      "zh_CN": "【开发逸闻：经典台词的诞生】那句响彻片场的 Henshin-a-Go-Go, Baby！融合了日式特摄变身与美式复古摇滚。",
+      "en_US": "[Clover Trivia: Iconic Catchphrase] Henshin-a-Go-Go, Baby! fuses Japanese tokusatsu transformation with retro rock flair.",
+      "ja_JP": "【開発秘話：名ゼリフの誕生】ヘンシン・ア・ゴー・ゴー、ベイビー！は日本の特撮と洋楽ロックの融合だ。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_TRIVIA_08_CATCHPHRASE_NOTE": {
+      "zh_CN": "【开发逸闻：经典台词的诞生·鉴赏说明】档案备注：本条幕后花絮收录于红侠乔典藏资料卡，通关周目后逐步开放阅读。",
+      "en_US": "[Clover Trivia: Iconic Catchphrase - Curator Note] Archive Note: Part of the Viewtiful Joe collector trivia deck unlocked across clears.",
+      "ja_JP": "【開発秘話：名ゼリフの誕生・鑑賞メモ】資料メモ：周回プレイで順次解放されるビューティフル ジョー開発アーカイブ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_TRIVIA_09_60FPS_CARD": {
+      "zh_CN": "【开发逸闻：流畅 60 帧坚持】开发组将稳定 60 帧视为动作响应底线，确保闪避与受身帧窗口始终精准如一。",
+      "en_US": "[Clover Trivia: 60 FPS Commitment] Locking a steady 60 FPS ensured dodge and Ukemi timing windows always feel razor sharp.",
+      "ja_JP": "【開発秘話：滑らかな60FPSへの拘り】回避やウケミの入力精度を保つため、安定した60FPS動作を最優先で貫いた。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_TRIVIA_09_60FPS_NOTE": {
+      "zh_CN": "【开发逸闻：流畅 60 帧坚持·鉴赏说明】档案备注：本条幕后花絮收录于红侠乔典藏资料卡，通关周目后逐步开放阅读。",
+      "en_US": "[Clover Trivia: 60 FPS Commitment - Curator Note] Archive Note: Part of the Viewtiful Joe collector trivia deck unlocked across clears.",
+      "ja_JP": "【開発秘話：滑らかな60FPSへの拘り・鑑賞メモ】資料メモ：周回プレイで順次解放されるビューティフル ジョー開発アーカイブ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_TRIVIA_10_BOSS_RUSH_CARD": {
+      "zh_CN": "【开发逸闻：第六幕连战致敬】第六幕连续迎战五位强敌的结构，正是向经典街机动作游戏终盘高潮致敬。",
+      "en_US": "[Clover Trivia: Episode 6 Boss Gauntlet] Episode 6's five-boss gauntlet salutes classic arcade action finales.",
+      "ja_JP": "【開発秘話：第6話ボス連戦のオマージュ】第6話の5連続ボス戦は、往年のアーケードアクション終盤への熱いオマージュだ。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_TRIVIA_10_BOSS_RUSH_NOTE": {
+      "zh_CN": "【开发逸闻：第六幕连战致敬·鉴赏说明】档案备注：本条幕后花絮收录于红侠乔典藏资料卡，通关周目后逐步开放阅读。",
+      "en_US": "[Clover Trivia: Episode 6 Boss Gauntlet - Curator Note] Archive Note: Part of the Viewtiful Joe collector trivia deck unlocked across clears.",
+      "ja_JP": "【開発秘話：第6話ボス連戦のオマージュ・鑑賞メモ】資料メモ：周回プレイで順次解放されるビューティフル ジョー開発アーカイブ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_TRIVIA_11_ZOOM_POSE_CARD": {
+      "zh_CN": "【开发逸闻：特写摆姿设计】特写镜头不仅强化攻击威力，更会在定格瞬间打出漫画聚光灯特效。",
+      "en_US": "[Clover Trivia: Zoom In Hero Poses] Zoom In not only boosts power but also frames Joe in a dramatic comic spotlight.",
+      "ja_JP": "【開発秘話：ズームインの決めポーズ】ズームインは火力強化だけでなく、漫画風のスポットライト演出でヒーローを際立たせる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_TRIVIA_11_ZOOM_POSE_NOTE": {
+      "zh_CN": "【开发逸闻：特写摆姿设计·鉴赏说明】档案备注：本条幕后花絮收录于红侠乔典藏资料卡，通关周目后逐步开放阅读。",
+      "en_US": "[Clover Trivia: Zoom In Hero Poses - Curator Note] Archive Note: Part of the Viewtiful Joe collector trivia deck unlocked across clears.",
+      "ja_JP": "【開発秘話：ズームインの決めポーズ・鑑賞メモ】資料メモ：周回プレイで順次解放されるビューティフル ジョー開発アーカイブ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_TRIVIA_12_WINPORT_HD_CARD": {
+      "zh_CN": "【开发逸闻：高清宽屏复刻致敬】在保持 4:3 过场原貌与 16:9 宽屏战斗视野之间取得平衡，延续经典动作魂。",
+      "en_US": "[Clover Trivia: HD Widescreen Tribute] Balancing 4:3 FMV preservation with 16:9 combat vision keeps the classic spirit alive.",
+      "ja_JP": "【開発秘話：HDワイド復刻への想い】4:3ムービーの原画保存と16:9ワイド戦闘視界の両立で名作の魂を現代へ繋ぐ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_GALY_TRIVIA_12_WINPORT_HD_NOTE": {
+      "zh_CN": "【开发逸闻：高清宽屏复刻致敬·鉴赏说明】档案备注：本条幕后花絮收录于红侠乔典藏资料卡，通关周目后逐步开放阅读。",
+      "en_US": "[Clover Trivia: HD Widescreen Tribute - Curator Note] Archive Note: Part of the Viewtiful Joe collector trivia deck unlocked across clears.",
+      "ja_JP": "【開発秘話：HDワイド復刻への想い・鑑賞メモ】資料メモ：周回プレイで順次解放されるビューティフル ジョー開発アーカイブ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_UI_01_TAB_ART": {
+      "zh_CN": "画廊分页：概念设定稿集",
+      "en_US": "Gallery Tab: Concept Art Archive",
+      "ja_JP": "ギャラリー：設定画アーカイブ",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_UI_02_TAB_POSTER": {
+      "zh_CN": "画廊分页：剧场版电影海报墙",
+      "en_US": "Gallery Tab: Theatrical Movie Posters",
+      "ja_JP": "ギャラリー：劇場版ポスター",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_UI_03_TAB_JUKEBOX": {
+      "zh_CN": "画廊分页：原声点唱机",
+      "en_US": "Gallery Tab: Soundtrack Jukebox",
+      "ja_JP": "ギャラリー：サウンドジュークボックス",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_UI_04_TAB_TRIVIA": {
+      "zh_CN": "画廊分页：幕后开发档案卡",
+      "en_US": "Gallery Tab: Clover Trivia Cards",
+      "ja_JP": "ギャラリー：開発トリビアカード",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_UI_05_LOCKED_HINT": {
+      "zh_CN": "尚未解锁：继续推进剧情或提升关卡评价以收集此项珍藏。",
+      "en_US": "Locked: Advance the campaign or raise stage ranks to unlock this collectible.",
+      "ja_JP": "未解放：ストーリー進行や評価アップでこのコレクションを解放しよう。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_GALY_UI_06_ZOOM_VIEW": {
+      "zh_CN": "鉴赏操作：使用特写缩放细看漫画网点与墨线笔触细节。",
+      "en_US": "Viewer Control: Zoom in to inspect halftone dots and hand-inked line art.",
+      "ja_JP": "鑑賞操作：ズーム機能で網点や手描き主線のディテールをじっくり確認できる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_GALY_UI_07_COMPLETE_100": {
+      "zh_CN": "全画廊制霸：恭喜集齐全部概念稿、电影海报、点唱机曲目与开发档案！",
+      "en_US": "100 percent Gallery Complete: Every concept art, poster, track, and trivia unlocked!",
+      "ja_JP": "ギャラリー100パーセント達成：全ての設定画・ポスター・楽曲・秘話を制覇！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_GALY_UI_08_SAVE_SYNC": {
+      "zh_CN": "画廊解锁进度已同步写入记忆卡插槽 A，换周目后依然永久保留。",
+      "en_US": "Gallery unlock progress is saved to Memory Card Slot A across all playthroughs.",
+      "ja_JP": "ギャラリー解放状況はメモリーカード スロットAへ永久保存される。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    }
+  }
+}

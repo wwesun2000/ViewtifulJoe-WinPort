@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "ngc-debug": {
+      "command": "python",
+      "args": [
+        "tools/ngc_debug_mcp.py"
+      ]
+    }
+  }
+}

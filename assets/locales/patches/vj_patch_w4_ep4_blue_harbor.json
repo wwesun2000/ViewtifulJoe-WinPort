@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w4_ep4_blue_harbor_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 96,
+  "entries": {
+    "W4_EP4_PRISON_01": {
+      "zh_CN": "第 4 幕：逃离蓝港监狱！<04>探照灯在漆黑海港上空来回扫射。",
+      "en_US": "Episode 4: The Escape from Blue Harbor!<04>Searchlights sweep the dark dockyard.",
+      "ja_JP": "第4話：ブルーハーバー脱獄！<04>漆黒の港をサーチライトが切り裂く。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_PRISON_02": {
+      "zh_CN": "红侠乔：这里就是 Jadow 的海上要塞监狱？连海鸥都不敢靠近呢！",
+      "en_US": "Viewtiful Joe: So this is Jadow's sea fortress prison? Even seagulls steer clear!",
+      "ja_JP": "ビューティフル ジョー：ここがジャドーの海上監獄か？カモメも近寄らねえな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_PRISON_03": {
+      "zh_CN": "警报拉响！红灯疯狂闪烁，蓝港外围的激光防线全面启动！",
+      "en_US": "Alarms blare! Crimson strobes flash as Blue Harbor's laser grid powers up!",
+      "ja_JP": "警報発令！赤色灯が激しく点滅し、ブルーハーバーのレーザー網が起動した！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_PRISON_04": {
+      "zh_CN": "提示：激光栅栏每隔数秒短暂关闭，开启慢动作即可在安全窗口冲过！",
+      "en_US": "Tip: Laser gates blink off briefly—activate Slow to dash safely through the window!",
+      "ja_JP": "ヒント：レーザー柵は数秒ごとに一瞬消える。スローを使って安全に駆け抜けろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_PRISON_05": {
+      "zh_CN": "看守小队全副武装冲出岗亭，带头的是手持电击盾牌的罗司基！",
+      "en_US": "Prison guards storm out of the booth, led by shock-shield Rosky bruisers!",
+      "ja_JP": "警備隊が詰所から飛び出した！先頭は電撃盾を構えたロスキーだ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_PRISON_06": {
+      "zh_CN": "希尔维娅从监控广播里喊道：乔！我就在港口最高处的灯塔牢房！",
+      "en_US": "Silvia calls over the yard PA: Joe! They are holding me in the lighthouse cell!",
+      "ja_JP": "監視放送からシルヴィアの声が届く：ジョー！私、港の一番高い灯台の独房よ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_PRISON_07": {
+      "zh_CN": "红侠乔：坚持住，希尔维娅！等我拆掉这座监狱的大门就去接你！",
+      "en_US": "Viewtiful Joe: Hang tight, Silvia! I am tearing down these prison gates right now!",
+      "ja_JP": "ビューティフル ジョー：待ってろシルヴィア！この監獄の門をぶち破って助けに行くぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_PRISON_08": {
+      "zh_CN": "监控摄像头正在扫描走廊，一旦被红光扫中就会召来炮艇支援！",
+      "en_US": "Security cameras scan the corridor—getting caught in the red beam summons gunboats!",
+      "ja_JP": "監視カメラが通路を走査中だ。赤い光に捉まると砲艇の増援が呼ばれるぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_PRISON_09": {
+      "zh_CN": "用回旋镖（Voomerang）提前击毁摄像头，就能悄无声息潜入监狱内院！",
+      "en_US": "Snipe the cameras early with Voomerang to slip quietly into the inner yard!",
+      "ja_JP": "ブーメランで監視カメラを先に壊せば、気づかれずに中庭へ潜入できるぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_PRISON_10": {
+      "zh_CN": "监狱铁窗后传出诡异笑声，墙上的通缉令赫然印着红侠乔的头像！",
+      "en_US": "Eerie laughter rings behind the bars—wanted posters plaster Viewtiful Joe's face!",
+      "ja_JP": "鉄格子の奥から不気味な笑い声。壁の手配書にはジョーの顔が大写しになっている！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_PRISON_11": {
+      "zh_CN": "红侠乔：哇，这张通缉令拍得还挺帅！等打完记得留一张作纪念！",
+      "en_US": "Viewtiful Joe: Hey, they got my good angle! I am keeping one as a souvenir!",
+      "ja_JP": "ビューティフル ジョー：おっ、この手配書なかなか男前に撮れてるな！後で一枚もらっとくか！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_PRISON_12": {
+      "zh_CN": "牢房区总闸被锁在二楼控制室，先清除一楼操场的巡逻队拿到钥匙卡！",
+      "en_US": "The cellblock breaker sits on floor two—defeat the yard patrol for the keycard!",
+      "ja_JP": "監房の主電源は2階制御室だ。まずは1階中庭の巡回部隊を倒してキーカードを奪え！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_PRISON_13": {
+      "zh_CN": "获得蓝色安全钥匙卡！通往控制室的电动铁门已解锁。",
+      "en_US": "Blue Security Keycard acquired! The motorized door to Control is now unlocked.",
+      "ja_JP": "ブルーセキュリティカード入手！制御室への電動ゲートが開放された。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP4_PRISON_14": {
+      "zh_CN": "控制室警报已解除，所有封锁铁闸同时升起！",
+      "en_US": "Control room lockdown disabled—every security bulkhead rises at once!",
+      "ja_JP": "制御室のロックダウンを解除！すべての封鎖ゲートが一斉に開放された！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_PRISON_15": {
+      "zh_CN": "蓝队长通讯：小心码头吊车区，Jadow 在集装箱之间设了重重埋伏！",
+      "en_US": "Captain Blue on comms: Watch the crane dock—Jadow set ambushes between containers!",
+      "ja_JP": "キャプテン・ブルー通信：クレーン埠頭に気をつけろ。コンテナの間に伏兵が潜んでいるぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_PRISON_16": {
+      "zh_CN": "巨型龙门吊钩正左右摆动，抓准慢动作时机跳上集装箱顶部！",
+      "en_US": "The giant gantry hook swings across—time Slow to leap onto the top container!",
+      "ja_JP": "巨大クレーンのフックが揺れている。スローでタイミングを測りコンテナの上へ飛び乗れ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_PRISON_17": {
+      "zh_CN": "空中悬浮兵格尔哈特从海雾中现身，用空中连击（Air Joe）迎击！",
+      "en_US": "Aerial Gelhart troopers emerge from the sea fog—meet them with Air Joe!",
+      "ja_JP": "海霧の中から飛行兵ゲルハルトが出現！エアジョーで空中戦を制しろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_PRISON_18": {
+      "zh_CN": "击碎码头红色油桶，连环爆炸一口气清空了整条栈桥的敌军！",
+      "en_US": "One punch to the red fuel drum sends a chain blast down the whole pier!",
+      "ja_JP": "埠頭の赤いドラム缶を叩くと、連鎖爆発で桟橋の敵が一掃された！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_PRISON_19": {
+      "zh_CN": "栈桥尽头的升降桥突然断电停摆，找到岸边的应急手摇发电机！",
+      "en_US": "The drawbridge loses power mid-lift—locate the emergency crank generator nearby!",
+      "ja_JP": "桟橋の跳ね橋が停電で止まった！岸辺の非常用発電機を見つけ出せ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_PRISON_20": {
+      "zh_CN": "开启 Mach Speed 狂打发电机曲柄，火花四溅间升降桥轰然接通！",
+      "en_US": "Spin the crank with Mach Speed—sparks fly as the drawbridge locks into place!",
+      "ja_JP": "マッハスピードでクランクを猛連打！火花が散り、跳ね橋が轟音とともに繋がった！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_PRISON_21": {
+      "zh_CN": "码头仓库里藏着隐藏补给箱，内含芝士汉堡与大量红色 V 胶片。",
+      "en_US": "A secret supply crate inside the dock warehouse holds burgers and red V-Films.",
+      "ja_JP": "埠頭倉庫の隠し補給箱からチーズバーガーと赤いVフィルムを大量に発見した。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP4_PRISON_22": {
+      "zh_CN": "海港自毁警报突然拉响！距离码头沉没倒计时还剩三分钟！",
+      "en_US": "Harbor self-destruct alarm sounds! Three minutes until the pier goes under!",
+      "ja_JP": "港湾の自爆警報が鳴り響く！埠頭水没まで残り3分のカウントダウン開始だ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_PRISON_23": {
+      "zh_CN": "倒计时阶段：保持 Mach Speed 疾驰冲过坍塌栈桥，别被落石拖住脚步！",
+      "en_US": "Countdown sprint: Hold Mach Speed across the crumbling pier and dodge falling debris!",
+      "ja_JP": "カウントダウン疾走：崩壊する桟橋をマッハスピードで駆け抜け、落石を回避しろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_PRISON_24": {
+      "zh_CN": "千钧一发！红侠乔跃过断裂的海堤，稳稳落在灯塔广场正中央！",
+      "en_US": "Just in time! Viewtiful Joe vaults the broken seawall onto the Lighthouse Plaza!",
+      "ja_JP": "危機一髪！ジョーは崩れた防波堤を飛び越え、灯台広場の中央へ華麗に着地した！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_PRISON_25": {
+      "zh_CN": "灯塔广场检查点已激活，海风呼啸，一场宿命对决近在眼前！",
+      "en_US": "Lighthouse Plaza checkpoint active—sea winds howl before a fated showdown!",
+      "ja_JP": "灯台広場のチェックポイント起動！海風が唸る中、宿命の対決が迫る！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP4_PRISON_26": {
+      "zh_CN": "一道紫黑闪电劈落广场中央，身披暗红战衣的身影缓缓转身！",
+      "en_US": "Violet lightning strikes the plaza as a dark-crimson figure slowly turns around!",
+      "ja_JP": "紫黒の稲妻が広場に落ち、暗紅のスーツを纏った影がゆっくりと振り返る！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_PRISON_27": {
+      "zh_CN": "另一位乔：真慢啊，冒牌货。我还以为你早就沉进蓝港海底了呢。",
+      "en_US": "Another Joe: Took you long enough, amateur. I figured Blue Harbor swallowed you whole.",
+      "ja_JP": "アナザージョー：遅かったな、素人め。ブルーハーバーの底に沈んだかと思ったぜ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_PRISON_28": {
+      "zh_CN": "红侠乔：你这家伙到底是谁？为什么连战衣和 V-Watch 都跟我一模一样？！",
+      "en_US": "Viewtiful Joe: Who even are you?! Why do you have my suit and a V-Watch too?!",
+      "ja_JP": "ビューティフル ジョー：お前はいったい何者だ！？なぜ俺と同じスーツとVウォッチを！？",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_01": {
+      "zh_CN": "Six Majin 暗影劲敌——另一位乔，炫目登场！",
+      "en_US": "Shadow rival of the Six Majin—Another Joe steals the frame!",
+      "ja_JP": "Six Majin（六魔人）の影のライバル——アナザージョー、鮮烈に登場！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_02": {
+      "zh_CN": "另一位乔：我才是这部电影真正的主角！你不过是多余的替身演员！",
+      "en_US": "Another Joe: I am the true star of this film! You are nothing but an extra stunt double!",
+      "ja_JP": "アナザージョー：この映画の真の主役は俺だ！お前は余計なスタントマンに過ぎねえ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_03": {
+      "zh_CN": "红侠乔：少往自己脸上贴金！主角光环和希尔维娅都只属于红侠乔！",
+      "en_US": "Viewtiful Joe: Dream on! Both the spotlight and Silvia belong to Viewtiful Joe!",
+      "ja_JP": "ビューティフル ジョー：寝言は寝て言え！主役の座もシルヴィアも俺のものだ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_04": {
+      "zh_CN": "另一位乔：废话少说——Henshin-a-Go-Go, Baby！让你见识真正的速度！",
+      "en_US": "Another Joe: Enough talk—Henshin-a-Go-Go, Baby! Witness real speed!",
+      "ja_JP": "アナザージョー：御託は終わりだ——ヘンシン・ア・ゴー・ゴー、ベイビー！本物の速さを見せてやる！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_05": {
+      "zh_CN": "Boss 战术：另一位乔会制造四道暗影分身，仔细观察发招前的微弱闪光分辨真身！",
+      "en_US": "Boss Tip: Another Joe spawns four shadow clones—spot the subtle glint to find the real one!",
+      "ja_JP": "ボス戦術：アナザージョーは4体の影分身を出す。攻撃前の微かな光で本物を見抜け！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_RIVAL_06": {
+      "zh_CN": "警告：击中虚假分身只会扑空并被反手偷袭，先开启慢动作观察站位！",
+      "en_US": "Warning: Hitting a decoy whiffs and invites a counter—trigger Slow to read his stance!",
+      "ja_JP": "警告：偽の分身を殴ると反撃を食らうぞ。スローで本物の動きを見極めろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_RIVAL_07": {
+      "zh_CN": "找到了！三号位分身在挥拳前闪出紫光，那就是另一位乔的真身！",
+      "en_US": "Found him! Slot three flashes violet before striking—that is the real Another Joe!",
+      "ja_JP": "見つけた！攻撃前に紫の光を放ったのが本物のアナザージョーだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_08": {
+      "zh_CN": "漂亮看破！精准闪避真身连击后，另一位乔瞬间陷入晕眩硬直！",
+      "en_US": "Clean read! Dodging the real strike leaves Another Joe reeling in a dizzy stun!",
+      "ja_JP": "見事に見切った！本物の連撃を回避し、アナザージョーが完全に隙を晒したぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_09": {
+      "zh_CN": "另一位乔：切……居然能看穿我的分身幻影？看来你还不算太蠢！",
+      "en_US": "Another Joe: Tch... you actually saw through my shadow decoys? Not bad, kid!",
+      "ja_JP": "アナザージョー：チッ……俺の影分身を見破るとはな。少しはやるじゃねえか！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_10": {
+      "zh_CN": "红侠乔：那是当然！真货怎么可能会被廉价盗版给糊弄过去！",
+      "en_US": "Viewtiful Joe: You bet! The real deal never falls for a cheap knockoff!",
+      "ja_JP": "ビューティフル ジョー：当たり前だ！本物が安物のコピーに騙されるわけねえだろ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_11": {
+      "zh_CN": "警报！另一位乔召唤了巨型浮空六连炮“Six Cannon”锁定整个广场！",
+      "en_US": "Alert! Another Joe summons the hovering Six Cannon array to lock onto the plaza!",
+      "ja_JP": "警告！アナザージョーが空中戦艦シックスキャノンを呼び出し広場をロックオンした！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_12": {
+      "zh_CN": "Boss 战术：当六连炮准星变红开火时，用慢动作把光束炮弹反弹回去炸毁炮台！",
+      "en_US": "Boss Tip: When Six Cannon locks red and fires, punch the plasma bolts back in Slow!",
+      "ja_JP": "ボス戦術：シックスキャノンの照準が赤くなったら、スローで砲弾を殴り返して破壊しろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_RIVAL_13": {
+      "zh_CN": "轰隆！反弹光束直击六连炮核心，连带着把另一位乔震落地面！",
+      "en_US": "Boom! The deflected blast wrecks Six Cannon's core and knocks Another Joe down!",
+      "ja_JP": "ドォン！跳ね返した砲弾がコアに直撃し、アナザージョーごと地面へ叩き落とした！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_14": {
+      "zh_CN": "另一位乔：可恶！竟然把我的豪华空中支援炮给打下来了！",
+      "en_US": "Another Joe: Damn it! You shot down my deluxe aerial cannon support!",
+      "ja_JP": "アナザージョー：クソッ！俺の豪華な空中支援砲を撃ち落としやがったな！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_15": {
+      "zh_CN": "小心！另一位乔启动了敌方 Mach Speed，化作漫天暗影残像高速突袭！",
+      "en_US": "Watch out! Another Joe triggers rival Mach Speed, blitzing in a blur of dark afterimages!",
+      "ja_JP": "気をつけろ！アナザージョーがマッハスピードを発動し、残像を纏って猛攻してくる！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_16": {
+      "zh_CN": "提示：面对高速残像突袭，开启慢动作抵消速度差并抓住最后一段破绽！",
+      "en_US": "Tip: Counter his speed blitz with Slow to level the pace and punish the final lunge!",
+      "ja_JP": "ヒント：超高速の残像ラッシュにはスローで対抗し、最後の突きを回避して反撃しろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_RIVAL_17": {
+      "zh_CN": "双雄对拳！慢动作特写下，红与暗红的冲击波震碎广场石砖！",
+      "en_US": "Rival clash! In Slow Zoom, crimson and dark-red shockwaves shatter the plaza tiles!",
+      "ja_JP": "宿命のクロスカウンター！スロー＆ズームの衝撃波が広場の石畳を砕く！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_18": {
+      "zh_CN": "红侠乔：够劲！你出拳的力道确实有两下子，不过还是差我一点火候！",
+      "en_US": "Viewtiful Joe: Nice punch! You pack a wallop, but you are still one step behind me!",
+      "ja_JP": "ビューティフル ジョー：いい拳だ！なかなかやるが、俺にはまだ一歩及ばねえな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_19": {
+      "zh_CN": "另一位乔：哼，别得意太早！接招吧——暗影回旋镖加粉红炸弹连击！",
+      "en_US": "Another Joe: Do not celebrate yet! Take my Shadow Voomerang and Shocking Pink combo!",
+      "ja_JP": "アナザージョー：調子に乗るな！影ブーメランとショッキングピンクの連続攻撃だ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_20": {
+      "zh_CN": "在炸弹引爆前用慢动作将其踢回另一位乔脚边，触发完美反杀爆炸！",
+      "en_US": "Kick the bomb back to Another Joe in Slow before it blows for a textbook reversal!",
+      "ja_JP": "爆発前にスローで爆弾を蹴り返し、アナザージョーの足元で起爆させてやれ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_RIVAL_21": {
+      "zh_CN": "另一位乔：哇啊！自己的粉红冲击炸弹居然在怀里炸开了！",
+      "en_US": "Another Joe: Whoa! My own Shocking Pink just went off right in my face!",
+      "ja_JP": "アナザージョー：うわっ！自分のショッキングピンクが目の前で爆発しやがった！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_22": {
+      "zh_CN": "另一位乔体力跌破一半，广场灯塔的探照灯全部聚焦到两人身上！",
+      "en_US": "Another Joe drops below half health as every lighthouse beam locks onto the duel!",
+      "ja_JP": "アナザージョーの体力が半分を切った！灯台のサーチライトが一騎打ちを照らし出す！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_23": {
+      "zh_CN": "最终阶段：另一位乔同时召唤分身与六连炮齐射，注意优先击碎分身！",
+      "en_US": "Final phase: Clones and Six Cannon fire together—shatter the decoys first!",
+      "ja_JP": "最終フェーズ：影分身とシックスキャノンの同時攻撃だ！まずは分身を見極めて崩せ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_RIVAL_24": {
+      "zh_CN": "发动永恒红侠（Viewtiful Forever）多重锁定，将全部残影与真身一网打尽！",
+      "en_US": "Unleash Viewtiful Forever multi-lock to sweep both decoys and the real rival!",
+      "ja_JP": "ビューティフルフォーエバーの多重ロックで、分身ごと本物を一気に薙ぎ払え！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_RIVAL_25": {
+      "zh_CN": "红侠乔：这就是正牌英雄的绝对实力——VIEWTIFUL!",
+      "en_US": "Viewtiful Joe: That is the real hero's true power—VIEWTIFUL!",
+      "ja_JP": "ビューティフル ジョー：これが本物のヒーローの底力だ——VIEWTIFUL!",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_26": {
+      "zh_CN": "另一位乔单膝跪地，面罩裂开一道缝隙，露出惊愕的眼神！",
+      "en_US": "Another Joe drops to one knee as a crack splits his visor in disbelief!",
+      "ja_JP": "アナザージョーが片膝をつき、割れたバイザーの奥から驚愕の視線が覗く！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_27": {
+      "zh_CN": "K.O.! 红侠乔赢得宿命对决，蓝港灯塔的封锁结界随之瓦解！",
+      "en_US": "K.O.! Viewtiful Joe wins the rivalry duel and shatters the lighthouse seal!",
+      "ja_JP": "K.O.! ジョーが宿命の一騎打ちを制し、灯台の封鎖結界が砕け散った！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_28": {
+      "zh_CN": "另一位乔：呼……呼……看来蓝队长挑中你确实有点眼光……",
+      "en_US": "Another Joe: Hah... guess Captain Blue really did have an eye for talent...",
+      "ja_JP": "アナザージョー：はぁ……キャプテン・ブルーがお前を選んだのも伊達じゃねえか……",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_29": {
+      "zh_CN": "另一位乔：记住，烈焰狮子王还在前方等着你，别在下一幕就退场了！",
+      "en_US": "Another Joe: Remember, Fire Leo waits ahead—do not drop out before the next reel!",
+      "ja_JP": "アナザージョー：覚えておけ、先にはファイヤーレオが待ってるぜ。次の話でくたばるなよ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_30": {
+      "zh_CN": "话音刚落，另一位乔化作一道暗影残像跃入夜空消失无踪。",
+      "en_US": "With a smirk, Another Joe leaps into the night sky in a flash of dark afterimages.",
+      "ja_JP": "言い残すと、アナザージョーは暗紅の残像を残して夜空の彼方へ消え去った。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_31": {
+      "zh_CN": "红侠乔冲上灯塔牢房，却发现牢门已开，只留下一张金色的电影票根。",
+      "en_US": "Viewtiful Joe races up to the lighthouse cell—empty save for a golden ticket stub.",
+      "ja_JP": "灯台の独房へ駆け上がるが、扉は開いており金の映画チケットだけが残されていた。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_32": {
+      "zh_CN": "票根背面写着希尔维娅的字迹：他们把我转移去了午夜雷霆之塔！",
+      "en_US": "Silvia's note on the back reads: They moved me to the Midnight Thunder Tower!",
+      "ja_JP": "チケットの裏にシルヴィアの文字：私、ミッドナイト・サンダーの塔へ移されたわ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_33": {
+      "zh_CN": "红侠乔握紧票根：不论转移去哪座片场，我都会追到最后一帧！",
+      "en_US": "Viewtiful Joe grips the stub: Whatever set they pick, I will chase to the final frame!",
+      "ja_JP": "ジョーはチケットを握りしめる：どのセットだろうと、最後の1フレームまで追いかけてやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_34": {
+      "zh_CN": "蓝队长通讯：太精彩了，乔！连另一位乔都败在你手下，你已是独当一面的英雄！",
+      "en_US": "Captain Blue on comms: Outstanding, Joe! Beating Another Joe proves you are a true star!",
+      "ja_JP": "キャプテン・ブルー通信：見事だ、ジョー！アナザージョーを下した君は立派な主役だ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_RIVAL_35": {
+      "zh_CN": "第 4 幕“逃离蓝港监狱”完美杀青！正在结算你的本幕战绩。",
+      "en_US": "Episode 4 'The Escape from Blue Harbor' wrapped! Tallying your Clear Rank.",
+      "ja_JP": "第4話「ブルーハーバー脱獄」クランクアップ！リザルトを集計します。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP4_RIVAL_36": {
+      "zh_CN": "按确认键查看评价并进入 V-Watch 商店，准备迎战火焰猛兽烈焰狮子王！",
+      "en_US": "Press Confirm for rank tally and the V-Watch Shop—Fire Leo awaits next!",
+      "ja_JP": "決定ボタンで評価確認とVウォッチショップへ。次はファイヤーレオとの激闘だ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_CLEAR_01": {
+      "zh_CN": "本幕逃生倒计时剩余时间已折算为额外时间加分！",
+      "en_US": "Remaining harbor escape countdown converted into bonus Time score!",
+      "ja_JP": "脱出カウントダウンの残り時間が追加タイムボーナスへ換算された！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP4_CLEAR_02": {
+      "zh_CN": "另一位乔分身全看破奖励达成，获得大量额外 V 点数！",
+      "en_US": "All Another Joe decoys read cleanly—huge V-Points bonus earned!",
+      "ja_JP": "アナザージョーの影分身を完全看破！大量のボーナスVポイント獲得！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_CLEAR_03": {
+      "zh_CN": "V-Watch 商店新上架：“炽热百烈拳”与“永恒红侠”高阶招式已开放！",
+      "en_US": "New in V-Watch Shop: Red Hot One Hundred and Viewtiful Forever unlocked!",
+      "ja_JP": "Vウォッチショップ新入荷：「レッドホットワンハンドレッド」と「ビューティフルフォーエバー」解放！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP4_CLEAR_04": {
+      "zh_CN": "提示：炽热百烈拳在慢动作加特写下可瞬间打出极高连击数，破盾利器！",
+      "en_US": "Tip: Red Hot One Hundred under Slow and Zoom racks up massive hits to melt shields!",
+      "ja_JP": "ヒント：スロー＆ズーム中のレッドホットワンハンドレッドはシールド破壊の切り札だ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_CLEAR_05": {
+      "zh_CN": "是否将第 4 幕通关档案保存至记忆卡插槽 A？",
+      "en_US": "Save your Episode 4 clear data to Memory Card Slot A?",
+      "ja_JP": "第4話のクリアデータをメモリーカード スロットAに保存しますか？",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP4_CLEAR_06": {
+      "zh_CN": "存档写入成功！可在标题界面随时回放已通关幕次。",
+      "en_US": "Save written cleanly! Replay any cleared episode from the menu anytime.",
+      "ja_JP": "セーブ完了！クリア済みのエピソードはいつでも再プレイ可能だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP4_CLEAR_07": {
+      "zh_CN": "下集预告：第 5 幕“午夜雷霆”！",
+      "en_US": "Next Episode Preview: Episode 5 'The Midnight Thunderboy'!",
+      "ja_JP": "次回予告：第5話「真夜中のサンダーボーイ」！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_CLEAR_08": {
+      "zh_CN": "雷云密布的高压塔顶，Six Majin 最狂野的战士烈焰狮子王正咆哮待战！",
+      "en_US": "Atop a storm-lashed tower, Fire Leo of the Six Majin roars for battle!",
+      "ja_JP": "雷雲渦巻く高圧塔の頂で、Six Majin（六魔人）屈指の猛獣ファイヤーレオが吠える！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_CLEAR_09": {
+      "zh_CN": "警告：烈焰狮子王身披五重烈焰护盾，盲目近身会被炽热火环灼伤！",
+      "en_US": "Warning: Fire Leo wears five flame rings—rushing in blindly triggers heavy burns!",
+      "ja_JP": "警告：ファイヤーレオは5重の炎の輪を纏っている。無策に近づくと火傷するぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_CLEAR_10": {
+      "zh_CN": "蓝队长通讯：想要熄灭烈焰狮子王的护盾，必须精准把握慢动作闪避反击！",
+      "en_US": "Captain Blue on comms: Extinguish Fire Leo's flame armor with Slow dodge counters!",
+      "ja_JP": "キャプテン・ブルー通信：炎の鎧を剥がすには、スロー回避カウンターが不可欠だ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_CLEAR_11": {
+      "zh_CN": "此外，高压雷霆塔中布满导电轨道与雷暴机关，善用 Mach Speed 冲刺通过。",
+      "en_US": "Conductive rails and storm traps line the tower—use Mach Speed to clear gaps.",
+      "ja_JP": "高圧サンダー塔には帯電レールや雷撃罠が多い。マッハスピードで突破しろ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_CLEAR_12": {
+      "zh_CN": "红侠乔：雷电也好火焰也好，全都当成我大片里的免费特效吧！",
+      "en_US": "Viewtiful Joe: Lightning or fire, I will turn it all into free special effects!",
+      "ja_JP": "ビューティフル ジョー：雷だろうと炎だろうと、俺の映画の無料特効にしてやるぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_CLEAR_13": {
+      "zh_CN": "已解锁隐藏资料：另一位乔的人物小传已录入片场图鉴。",
+      "en_US": "Bonus profile unlocked: Another Joe's bio has been added to the Gallery.",
+      "ja_JP": "隠し資料解放：アナザージョーのキャラクター紹介がギャラリーに追加された。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP4_CLEAR_14": {
+      "zh_CN": "已解锁隐藏资料：蓝港监狱设计草图与 Six Cannon 设定集可供浏览。",
+      "en_US": "Bonus art unlocked: Blue Harbor blueprints and Six Cannon concept sheets available.",
+      "ja_JP": "隠し資料解放：ブルーハーバー設計図とシックスキャノン設定資料が閲覧可能になった。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP4_CLEAR_15": {
+      "zh_CN": "小贴士：遇到强力 Boss 前，可在 V-Watch 商店把生命上限与 VFX 槽升满。",
+      "en_US": "Tip: Max out Life Up and VFX gauge upgrades at the shop before major boss duels.",
+      "ja_JP": "豆知識：強敵ボス戦の前に、ショップで体力上限とVFXゲージを強化しておくと安心だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_CLEAR_16": {
+      "zh_CN": "小贴士：在 Adult 与更高难度下，保持连击不断可触发 200 percent 额外 V 点数倍率。",
+      "en_US": "Tip: Keep combos alive on Adult and higher for a 200 percent V-Points multiplier.",
+      "ja_JP": "豆知識：Adult以上ではコンボを繋ぎ続けることでVポイント倍率が大きく跳ね上がる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_CLEAR_17": {
+      "zh_CN": "港湾灯塔的雾笛渐渐远去，远方雷云中隐约浮现出高耸的哥特尖塔。",
+      "en_US": "The harbor foghorn fades as a towering spire emerges through distant storm clouds.",
+      "ja_JP": "港の霧笛が遠ざかり、雷雲の彼方にそびえる巨大な尖塔が浮かび上がる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_CLEAR_18": {
+      "zh_CN": "希尔维娅的信号清晰稳定，看来她就藏身在雷霆之塔的顶层放映室。",
+      "en_US": "Silvia's signal holds steady—she must be locked in the top projection room.",
+      "ja_JP": "シルヴィアの信号は安定している。おそらくサンダー塔の最上階映写室だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_CLEAR_19": {
+      "zh_CN": "Jadow 广播频道突然切入：所有单位注意，红侠乔正逼近第五片场！",
+      "en_US": "Jadow comms interrupt: All units alert, Viewtiful Joe is approaching Studio Five!",
+      "ja_JP": "ジャドー通信が割り込む：全隊に告ぐ、ビューティフル ジョーが第5スタジオに接近中！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_CLEAR_20": {
+      "zh_CN": "红侠乔吹了声口哨：看来我的票房号召力已经传遍整个 Movieland 啦！",
+      "en_US": "Viewtiful Joe whistles: Looks like my box-office buzz is spreading across Movieland!",
+      "ja_JP": "ビューティフル ジョーは口笛を吹く：俺の人気もムービーランド中に広まったようだな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_CLEAR_21": {
+      "zh_CN": "已记录第 4 幕全部 V 胶片与秘密区域探索进度。",
+      "en_US": "All Episode 4 V-Films and secret alcove records have been logged.",
+      "ja_JP": "第4話のVフィルムおよび隠しエリア探索記録をすべて保存しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP4_CLEAR_22": {
+      "zh_CN": "若想冲击 Rainbow-V（彩虹 V），可随时从章节选择菜单重玩蓝港逃亡。",
+      "en_US": "Aiming for Rainbow-V? Replay Blue Harbor anytime from the Episode Select menu.",
+      "ja_JP": "レインボーVを狙うなら、エピソード選択からいつでもブルーハーバーに再挑戦できる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_CLEAR_23": {
+      "zh_CN": "提醒：另一位乔可在通关解锁后作为可操作隐藏角色体验专属路线！",
+      "en_US": "Note: Another Joe becomes a playable unlockable hero after clearing the campaign!",
+      "ja_JP": "豆知識：本編クリア条件を満たすと、アナザージョーを操作キャラとして解放できるぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_CLEAR_24": {
+      "zh_CN": "另一位乔的专属招式同样支持慢动作、Mach Speed 与特写镜头！",
+      "en_US": "Another Joe's moveset also wields Slow, Mach Speed, and Zoom In powers!",
+      "ja_JP": "アナザージョーもスロー・マッハスピード・ズームインの全VFX能力を使いこなせる！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_CLEAR_25": {
+      "zh_CN": "准备完毕了吗？一场电闪雷鸣的高空动作大戏正等待红侠乔登场！",
+      "en_US": "Ready to roll? A thunder-charged sky-high action reel awaits Viewtiful Joe!",
+      "ja_JP": "準備はいいか？稲妻轟く高空アクション超大作がジョーの出番を待っている！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_CLEAR_26": {
+      "zh_CN": "检查你的手柄或键盘映射，确认慢动作与闪避键位顺手无误。",
+      "en_US": "Double-check your controller or keyboard bindings so Slow and Dodge feel effortless.",
+      "ja_JP": "コントローラーやキーボード設定を確認し、スローと回避が自在に出せるようにしておこう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_CLEAR_27": {
+      "zh_CN": "已同步当前音频混音与 16:9 宽屏画幅设置至下一幕场景。",
+      "en_US": "Current audio mix and 16:9 widescreen framing synced for the next episode.",
+      "ja_JP": "現在のオーディオ設定と16:9ワイド画面設定を次話へ引き継ぎました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP4_CLEAR_28": {
+      "zh_CN": "按确认键立刻奔赴第 5 幕午夜雷霆之塔。",
+      "en_US": "Press Confirm to charge straight into Episode 5: Midnight Thunder Tower.",
+      "ja_JP": "決定ボタンで第5話・ミッドナイトサンダー塔へ突入します。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_CLEAR_29": {
+      "zh_CN": "按取消键返回 V-Watch 商店继续强化技能与补给道具。",
+      "en_US": "Press Cancel to return to the V-Watch Shop for more upgrades and items.",
+      "ja_JP": "キャンセルでVウォッチショップへ戻り、技の強化やアイテム補充を行います。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP4_CLEAR_30": {
+      "zh_CN": "闪电划破 Movieland 夜空，胶片放映机切换至第五卷！",
+      "en_US": "Lightning splits the Movieland sky as the projector loads Reel Five!",
+      "ja_JP": "稲妻がムービーランドの夜空を裂き、映写機が第5巻へと切り替わる！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_CLEAR_31": {
+      "zh_CN": "蓝队长：记住，面对真正的强敌时，冷静的判断比蛮力更重要！",
+      "en_US": "Captain Blue: Remember, against fierce rivals, cool judgment beats brute force!",
+      "ja_JP": "キャプテン・ブルー：強敵を前にした時こそ、力押しより冷静な判断が勝敗を分けるぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP4_CLEAR_32": {
+      "zh_CN": "第 4 幕全剧终！敬请期待第 5 幕“午夜雷霆”！",
+      "en_US": "End of Episode 4! Stay tuned for Episode 5: The Midnight Thunderboy!",
+      "ja_JP": "第4話完！第5話「真夜中のサンダーボーイ」へ続く！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

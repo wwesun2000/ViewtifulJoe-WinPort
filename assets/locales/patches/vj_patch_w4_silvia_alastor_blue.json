@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w4_silvia_alastor_blue_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 96,
+  "entries": {
+    "W4_HERO_SILVIA_01": {
+      "zh_CN": "希尔维娅：这回换我当动作大片的女主角啦——Henshin-a-Go-Go, Baby！",
+      "en_US": "Silvia: My turn to headline this action feature—Henshin-a-Go-Go, Baby!",
+      "ja_JP": "シルヴィア：今度は私がアクション映画の主役よ——ヘンシン・ア・ゴー・ゴー、ベイビー！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_SILVIA_02": {
+      "zh_CN": "粉红英雄战衣在聚光灯下闪耀！希尔维娅摆出优雅又俏皮的开场姿势！",
+      "en_US": "Pink hero armor gleams in the spotlight as Silvia strikes a dashing pose!",
+      "ja_JP": "ピンクのヒーロースーツがスポットライトに輝き、シルヴィアが華麗にポーズを決める！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_SILVIA_03": {
+      "zh_CN": "希尔维娅：乔老是冲在最前面，今天就让他见识一下什么叫精准火力压制！",
+      "en_US": "Silvia: Joe always charges headfirst—watch how clean precision firepower works!",
+      "ja_JP": "シルヴィア：ジョーはいつも突っ込むばかり。今日は精密射撃のお手本を見せてあげるわ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_SILVIA_04": {
+      "zh_CN": "特性说明：希尔维娅的粉红手枪可远距离牵制 Jadow 杂兵，并无缝衔接近身踢击。",
+      "en_US": "Trait: Silvia's pink blaster suppresses Jadow grunts at range and chains into kicks.",
+      "ja_JP": "特徴：シルヴィアの銃撃は遠距離からジャドーを牽制し、そのまま蹴り連撃へ繋がる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HERO_SILVIA_05": {
+      "zh_CN": "特性说明：希尔维娅的专属技能“Replay（重放）”会让刚打出的重击连环重演三次！",
+      "en_US": "Trait: Silvia's signature Replay power repeats your heavy strike three times in a row!",
+      "ja_JP": "特徴：シルヴィア専用技「リプレイ」は、直前の強撃を3回連続で再現するぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HERO_SILVIA_06": {
+      "zh_CN": "希尔维娅：好镜头值得连放三遍——Replay 慢动作特写！",
+      "en_US": "Silvia: A shot that good deserves an instant triple—Replay Slow Zoom!",
+      "ja_JP": "シルヴィア：最高のカットは3回リピートよ——リプレイ・スローズーム！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_SILVIA_07": {
+      "zh_CN": "注意：希尔维娅防御力略低于红侠乔，善用远程点射与上下段闪避保持无伤！",
+      "en_US": "Note: Silvia takes slightly higher damage than Viewtiful Joe—rely on spacing and dodges!",
+      "ja_JP": "注意：シルヴィアはジョーより防御がやや低い。距離管理と回避でノーダメージを保て！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HERO_SILVIA_08": {
+      "zh_CN": "希尔维娅对查尔斯三世：吸血鬼先生，你的银色披风配我的粉红激光正合适呢！",
+      "en_US": "Silvia to Charles III: Count, your silver cape pairs nicely with my pink blaster!",
+      "ja_JP": "シルヴィア対チャールズ3世：伯爵さん、銀のマントにピンクの光線がよく似合うわよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_SILVIA_09": {
+      "zh_CN": "查尔斯三世：哦呀，居然是希尔维娅小姐亲自登台？那我更不能失礼了！",
+      "en_US": "Charles III: Oh my, Lady Silvia takes the stage herself? I must mind my manners!",
+      "ja_JP": "チャールズ3世：おや、シルヴィア嬢自らのお出ましか？ならば礼を尽くさねばな！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_SILVIA_10": {
+      "zh_CN": "希尔维娅对浩克·戴维森：大犀牛，离我的新发型远一点，别把火苗喷过来！",
+      "en_US": "Silvia to Hulk Davidson: Back off, rhino—do not singe my new hairstyle!",
+      "ja_JP": "シルヴィア対ハルク：ちょっとデカブツ、その炎で私の髪を焦がさないでちょうだい！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_SILVIA_11": {
+      "zh_CN": "浩克·戴维森：小姑娘也敢拿玩具枪指着俺？尝尝烈焰重斧的厉害！",
+      "en_US": "Hulk Davidson: Pointing a toy blaster at me? Taste my blazing greataxe!",
+      "ja_JP": "ハルク・デビッドソン：小娘がおもちゃの銃で俺に挑むだと？大斧を食らいな！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_SILVIA_12": {
+      "zh_CN": "希尔维娅对格兰·布鲁斯：大白鲨，你的墨镜款式已经过季啦！",
+      "en_US": "Silvia to Gran Bruce: Sorry shark, those shades went out of style last season!",
+      "ja_JP": "シルヴィア対グラン・ブルース：そのサングラス、もう流行遅れよ大ザメさん！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_SILVIA_13": {
+      "zh_CN": "希尔维娅对另一位乔：冒牌货！真正的乔可比你温柔体贴一百倍！",
+      "en_US": "Silvia to Another Joe: Copycat! The real Joe is a hundred times sweeter than you!",
+      "ja_JP": "シルヴィア対アナザージョー：偽物ね！本物のジョーはあなたより百倍優しいんだから！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_SILVIA_14": {
+      "zh_CN": "另一位乔：切，连红衣小子的女朋友都穿上战衣来抢戏了吗！",
+      "en_US": "Another Joe: Tch, now even the red kid's girlfriend is stealing my scenes!",
+      "ja_JP": "アナザージョー：チッ、赤い小僧の彼女までスーツを着て出番を奪いに来やがったか！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_SILVIA_15": {
+      "zh_CN": "希尔维娅对烈焰狮子王：毛茸茸的大狮子，今天让你见识少女的优雅连招！",
+      "en_US": "Silvia to Fire Leo: Fluffy big lion, witness a leading lady's graceful combo!",
+      "ja_JP": "シルヴィア対ファイヤーレオ：モフモフのライオンさん、ヒロインの華麗な連撃を見て！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_SILVIA_16": {
+      "zh_CN": "希尔维娅对蓝王：蓝队长，您也是我尊敬的前辈——请把乔和 Movieland 还给我们！",
+      "en_US": "Silvia to King Blue: Captain Blue, I respect you—give Joe and Movieland back!",
+      "ja_JP": "シルヴィア対キング・ブルー：ブルーさん、尊敬してるからこそ——目を覚ましてください！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_SILVIA_17": {
+      "zh_CN": "希尔维娅挑衅台词 01：镜头正对着我呢，你们连群演都算不上哦！",
+      "en_US": "Silvia Taunt 01: The spotlight is all mine—you guys barely count as extras!",
+      "ja_JP": "シルヴィア挑発01：カメラは私に釘付けよ、あなた達はエキストラ以下ね！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_SILVIA_18": {
+      "zh_CN": "希尔维娅挑衅台词 02：太慢啦！再不认真点我可要直接杀青收工咯！",
+      "en_US": "Silvia Taunt 02: Too slow! Pick up the pace or I am calling wrap right now!",
+      "ja_JP": "シルヴィア挑発02：遅いわよ！本気を出さないとこのままクランクアップしちゃうわ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_SILVIA_19": {
+      "zh_CN": "希尔维娅 VFX 语音：慢动作时间——每个动作都要优雅满分！",
+      "en_US": "Silvia VFX Line: Slow time—every frame deserves top-notch grace!",
+      "ja_JP": "シルヴィアVFX：スロータイム——どの瞬間もエレガントに決めるわ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_SILVIA_20": {
+      "zh_CN": "希尔维娅 VFX 语音：Mach Speed 全开！粉红流星闪耀全场！",
+      "en_US": "Silvia VFX Line: Mach Speed full blast! Pink comet streaking across the set!",
+      "ja_JP": "シルヴィアVFX：マッハスピード全開！ピンクの流星がセットを駆けるわ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_SILVIA_21": {
+      "zh_CN": "希尔维娅 VFX 语音：特写镜头锁定！看清女主角的招牌微笑吧！",
+      "en_US": "Silvia VFX Line: Zoom In locked! Catch the leading lady's signature smile!",
+      "ja_JP": "シルヴィアVFX：ズームインロック！ヒロインのとびきりスマイルを受け取って！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_SILVIA_22": {
+      "zh_CN": "希尔维娅能量过载语音：哎呀，VFX 用过头了，稍微喘口气补补妆！",
+      "en_US": "Silvia Burnout Line: Oops, overdid the VFX—give me a quick breather!",
+      "ja_JP": "シルヴィア過負荷：あら、VFXを使いすぎちゃった！ちょっと一休みね！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_SILVIA_23": {
+      "zh_CN": "希尔维娅胜利语音：完美一条过！女主角的票房号召力可不输红侠乔！",
+      "en_US": "Silvia Victory Line: One-take perfection! My box office rivals Viewtiful Joe!",
+      "ja_JP": "シルヴィア勝利：一発OK！ヒロインの興行収入もジョーに負けないわよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_SILVIA_24": {
+      "zh_CN": "希尔维娅路线专属过场：乔被抓走反串人质，希尔维娅毅然戴上粉红 V-Watch！",
+      "en_US": "Silvia Alternate Intro: With Joe captured, Silvia clips on her pink V-Watch!",
+      "ja_JP": "シルヴィア編導入：さらわれたジョーを救うため、シルヴィアがピンクのVウォッチを装着！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_SILVIA_25": {
+      "zh_CN": "希尔维娅：真是的，乔，平时总是你英雄救美，这次就乖乖等我来救你吧！",
+      "en_US": "Silvia: Honestly, Joe, you usually play rescuer—sit tight while I save you!",
+      "ja_JP": "シルヴィア：もうジョーったら、いつも助けてばかりだから今回は私が助けてあげるわ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_SILVIA_26": {
+      "zh_CN": "战术提示：希尔维娅的远程连射可轻松引爆远处水雷与机关油桶！",
+      "en_US": "Tactical Tip: Silvia's ranged shots detonate distant sea mines and barrels safely!",
+      "ja_JP": "戦術ヒント：シルヴィアの遠距離射撃なら、遠くの機雷や爆発樽も安全に起爆できるぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HERO_SILVIA_27": {
+      "zh_CN": "战术提示：对晕眩 Boss 发动慢动作加 Replay，可在单次硬直内打出爆炸总伤！",
+      "en_US": "Tactical Tip: Pair Slow and Replay on stunned bosses for massive burst damage!",
+      "ja_JP": "戦術ヒント：気絶したボスにスロー＆リプレイを重ねれば、一撃で莫大なダメージを叩き出せる！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HERO_SILVIA_28": {
+      "zh_CN": "希尔维娅终局过场：救出乔的那一刻，双人比出对称的红色与粉红 V 手势！",
+      "en_US": "Silvia Finale: Rescuing Joe, the pair flash matching crimson and pink V-signs!",
+      "ja_JP": "シルヴィア最終幕：ジョーを救出し、二人揃って真紅とピンクのVサインを掲げる！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_SILVIA_29": {
+      "zh_CN": "乔：哇，希尔维娅你刚才那套枪斗术简直帅呆了！",
+      "en_US": "Joe: Whoa, Silvia, that gun-fu combo of yours was seriously viewtiful!",
+      "ja_JP": "ジョー：うわっ、シルヴィアのガンアクション最高にカッコよかったぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_SILVIA_30": {
+      "zh_CN": "希尔维娅路线通关！已解锁希尔维娅专属画廊原画与语音鉴赏！",
+      "en_US": "Silvia Route Cleared! Silvia Gallery artwork and voice lines unlocked!",
+      "ja_JP": "シルヴィア編クリア！専用ギャラリー原画とボイス集が解放された！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HERO_SILVIA_31": {
+      "zh_CN": "希尔维娅评分结算：优雅、精准、势不可挡——VIEWTIFUL!",
+      "en_US": "Silvia Clear Rank: Graceful, precise, unstoppable—VIEWTIFUL!",
+      "ja_JP": "シルヴィア評価：優雅・精密・無敵——VIEWTIFUL!",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HERO_SILVIA_32": {
+      "zh_CN": "希尔维娅：谢谢大家的捧场！下次银幕再会哦！",
+      "en_US": "Silvia: Thanks for watching, everyone! See you on the next silver screen!",
+      "ja_JP": "シルヴィア：ご声援ありがとう！また次のスクリーンで会いましょう！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_ALASTOR_01": {
+      "zh_CN": "魔剑阿拉斯托尔：雷霆回应召唤——今夜的片场，由本座亲自执剑主演！",
+      "en_US": "Alastor: Thunder answers the call—tonight's stage belongs to my blade!",
+      "ja_JP": "アラストル：雷鳴は応えたり——今宵の舞台、俺が自ら剣を振るって主役を務めよう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_ALASTOR_02": {
+      "zh_CN": "苍蓝闪电劈开暗影剧场，魔剑阿拉斯托尔冷峻踏入 Movieland！",
+      "en_US": "Azure lightning splits the theater as Alastor steps coolly into Movieland!",
+      "ja_JP": "蒼い稲妻が劇場を裂き、魔剣アラストルが悠然とムービーランドへ降り立つ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_ALASTOR_03": {
+      "zh_CN": "魔剑阿拉斯托尔：Six Majin？哼，正好拿你们来试试雷霆大剑的锋芒！",
+      "en_US": "Alastor: The Six Majin? Hmph, convenient whetstones to test my thunder blade!",
+      "ja_JP": "アラストル：Six Majin（六魔人）だと？ふん、俺の雷剣の試し斬りにはちょうどいい！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_ALASTOR_04": {
+      "zh_CN": "特性说明：魔剑阿拉斯托尔攻击范围广、攻速凌厉，擅长空中滑翔与雷电突刺。",
+      "en_US": "Trait: Alastor boasts wide blade reach, swift combos, air glide, and thunder lunges.",
+      "ja_JP": "特徴：アラストルは広い斬撃範囲と鋭い連撃、空中滑空と雷撃突進に優れる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HERO_ALASTOR_05": {
+      "zh_CN": "特性说明：开启特写或 Mach Speed 时，魔剑阿拉斯托尔可召唤苍雷剑气追踪敌人！",
+      "en_US": "Trait: Under Zoom In or Mach Speed, Alastor unleashes homing azure thunder blades!",
+      "ja_JP": "特徴：ズームインやマッハスピード中、アラストルは誘導する蒼雷剣波を放つぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HERO_ALASTOR_06": {
+      "zh_CN": "魔剑阿拉斯托尔：雷霆魔人觉醒！感受贯穿银幕的苍蓝风暴吧！",
+      "en_US": "Alastor: Thunder Devil unleashed! Feel the azure tempest split the screen!",
+      "ja_JP": "アラストル：雷魔人覚醒！スクリーンを貫く蒼き嵐を味わうがいい！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_ALASTOR_07": {
+      "zh_CN": "魔剑阿拉斯托尔对查尔斯三世：区区夜行蝙蝠，也敢在雷霆之剑面前卖弄优雅？",
+      "en_US": "Alastor to Charles III: A mere nocturnal bat boasting grace before the Thunder Blade?",
+      "ja_JP": "アラストル対チャールズ3世：たかが夜行の蝙蝠が、雷の刃の前で気取るな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_ALASTOR_08": {
+      "zh_CN": "查尔斯三世：唔……这位黑衣剑客散发出的压迫感，比那红衣小子还要可怕！",
+      "en_US": "Charles III: Urk... this dark swordsman radiates an aura fiercer than the red boy!",
+      "ja_JP": "チャールズ3世：むう……この黒衣の剣士、赤い小僧以上の凄まじい威圧感だ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_ALASTOR_09": {
+      "zh_CN": "魔剑阿拉斯托尔对浩克·戴维森：粗鲁的巨斧只配化作雷光下的焦铁！",
+      "en_US": "Alastor to Hulk Davidson: Your clumsy axe belongs melted to slag beneath my thunder!",
+      "ja_JP": "アラストル対ハルク：無骨な大斧など、俺の雷光で焼き鉄にしてくれる！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_ALASTOR_10": {
+      "zh_CN": "魔剑阿拉斯托尔对格兰·布鲁斯：水与雷电相遇的结果，你应该比我更清楚吧？",
+      "en_US": "Alastor to Gran Bruce: You know well what happens when ocean water meets lightning!",
+      "ja_JP": "アラストル対グラン・ブルース：水と雷が出会えばどうなるか、貴様が一番よく知っていよう！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_ALASTOR_11": {
+      "zh_CN": "格兰·布鲁斯：糟了！带电的剑客跳进水池里这还怎么打啊？！",
+      "en_US": "Gran Bruce: Uh-oh! Fighting a lightning swordsman in a flooded pool is unfair!",
+      "ja_JP": "グラン・ブルース：まずい！雷を纏った剣士と水中戦だなんて反則じゃねえか！？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_ALASTOR_12": {
+      "zh_CN": "魔剑阿拉斯托尔对另一位乔：影子的剑舞略显稚嫩，让我教你何谓真正的迅捷！",
+      "en_US": "Alastor to Another Joe: Your shadow dance is amateur—witness true velocity!",
+      "ja_JP": "アラストル対アナザージョー：影の舞は未熟だな。真の疾風を見せてやろう！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_ALASTOR_13": {
+      "zh_CN": "魔剑阿拉斯托尔对烈焰狮子王：炎之猛兽，就让苍雷与烈焰在此一较高下！",
+      "en_US": "Alastor to Fire Leo: Beast of flame, let azure thunder clash with your inferno!",
+      "ja_JP": "アラストル対ファイヤーレオ：炎の猛獣よ、蒼雷と業火のどちらが上か決着をつけよう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_ALASTOR_14": {
+      "zh_CN": "烈焰狮子王：吼哈哈！雷电剑士，你的气魄深得本王赏识！放马过来吧！",
+      "en_US": "Fire Leo: Rahaha! Thunder swordsman, your spirit pleases me! Come at me!",
+      "ja_JP": "ファイヤーレオ：ガハハ！雷の剣士よ、その気迫気に入ったぞ！全力で来い！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_ALASTOR_15": {
+      "zh_CN": "魔剑阿拉斯托尔对蓝王：昔日英雄沦为权力俘虏，就由本座的雷刃斩断你的执念！",
+      "en_US": "Alastor to King Blue: A fallen legend bound by pride—my blade will sever your illusion!",
+      "ja_JP": "アラストル対キング・ブルー：栄光に囚われた英雄よ、その迷いを俺の雷刃で断ち切ってやる！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_ALASTOR_16": {
+      "zh_CN": "蓝王：魔剑阿拉斯托尔……连异界的雷霆之灵也要阻拦我的银幕宏图吗！",
+      "en_US": "King Blue: Alastor... even a thunder spirit from beyond stands against my vision!",
+      "ja_JP": "キング・ブルー：アラストル……異界の雷霊まで俺の理想を阻むというのか！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_ALASTOR_17": {
+      "zh_CN": "魔剑阿拉斯托尔挑衅台词 01：太弱了，连让我认真拔剑的资格都没有。",
+      "en_US": "Alastor Taunt 01: Too weak—you barely warrant drawing my blade in earnest.",
+      "ja_JP": "アラストル挑発01：弱すぎるな。本気で剣を抜く価値すらないぞ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_ALASTOR_18": {
+      "zh_CN": "魔剑阿拉斯托尔挑衅台词 02：颤抖吧！在苍雷面前，你们毫无胜算。",
+      "en_US": "Alastor Taunt 02: Tremble! Before azure lightning, you stand zero chance.",
+      "ja_JP": "アラストル挑発02：震えるがいい！蒼雷の前に貴様らに勝機はない。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_ALASTOR_19": {
+      "zh_CN": "魔剑阿拉斯托尔 VFX 语音：慢动作领域展开——万物皆在剑尖停滞！",
+      "en_US": "Alastor VFX Line: Slow domain—all motion halts at the tip of my blade!",
+      "ja_JP": "アラストルVFX：スロー領域展開——万象は我が剣先に静止する！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_ALASTOR_20": {
+      "zh_CN": "魔剑阿拉斯托尔 VFX 语音：Mach Speed 雷迅闪！化作撕裂夜空的蓝电！",
+      "en_US": "Alastor VFX Line: Mach Speed Thunder Flash! Become the bolt that splits the night!",
+      "ja_JP": "アラストルVFX：マッハスピード雷迅閃！夜空を裂く蒼き稲妻となれ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_ALASTOR_21": {
+      "zh_CN": "魔剑阿拉斯托尔 VFX 语音：特写雷鸣斩！见证魔剑的至高美学！",
+      "en_US": "Alastor VFX Line: Zoom Thunder Slash! Behold the supreme craft of the Thunder Blade!",
+      "ja_JP": "アラストルVFX：ズーム雷鳴斬！魔剣の至高の切れ味を刻み込め！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_ALASTOR_22": {
+      "zh_CN": "魔剑阿拉斯托尔能量过载语音：哼，大意了……暂且收敛雷势，片刻后再斩！",
+      "en_US": "Alastor Burnout Line: Hmph, careless... I shall temper my storm for a moment.",
+      "ja_JP": "アラストル過負荷：ふん、油断したか……しばし雷気を収め、再び斬り伏せる！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_ALASTOR_23": {
+      "zh_CN": "魔剑阿拉斯托尔胜利语音：无趣的闹剧结束了。还有哪位强者敢于一战？",
+      "en_US": "Alastor Victory Line: This farce is over. Does any stronger challenger remain?",
+      "ja_JP": "アラストル勝利：退屈な茶番は終わりだ。他に俺を楽しませる強者はおらぬか？",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_ALASTOR_24": {
+      "zh_CN": "战术提示：在空中长按跳跃键可触发魔剑阿拉斯托尔的雷翼滑翔，轻松跨越深渊！",
+      "en_US": "Tactical Tip: Hold Jump in midair for Alastor's thunder glide across wide chasms!",
+      "ja_JP": "戦術ヒント：空中でジャンプ長押しすれば雷翼滑空が可能！広い谷も楽々越えられるぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HERO_ALASTOR_25": {
+      "zh_CN": "战术提示：旋回飞剑配合慢动作可在远处连续削减 Boss 护盾，安全又高效。",
+      "en_US": "Tactical Tip: Vortex blades in Slow chip boss armor safely from across the arena.",
+      "ja_JP": "戦術ヒント：旋回飛剣とスローの連携なら、安全な遠距離からボスの装甲を削り切れる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HERO_ALASTOR_26": {
+      "zh_CN": "魔剑阿拉斯托尔终局过场：斩灭暗黑胶片后，魔剑将英雄的桂冠留给了红侠乔。",
+      "en_US": "Alastor Finale: Having cleaved the dark reel, Alastor leaves the hero's laurel to Joe.",
+      "ja_JP": "アラストル最終幕：暗黒フィルムを両断し、魔剣は主役の栄冠をジョーへ譲り渡す。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_ALASTOR_27": {
+      "zh_CN": "魔剑阿拉斯托尔：痛快的一场电影旅程。红侠乔，期待与你下次交锋。",
+      "en_US": "Alastor: An exhilarating reel indeed. Viewtiful Joe, until our blades cross again.",
+      "ja_JP": "アラストル：悪くない映画の旅だった。ビューティフル ジョー、また剣を交える日までな。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_ALASTOR_28": {
+      "zh_CN": "魔剑阿拉斯托尔路线通关！苍雷剑契最高荣誉徽章已永久点亮！",
+      "en_US": "Alastor Route Cleared! Azure Thunder Pact master emblem permanently lit!",
+      "ja_JP": "アラストル編クリア！蒼雷剣契の最高名誉エンブレムが永久点灯した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HERO_ALASTOR_29": {
+      "zh_CN": "魔剑阿拉斯托尔评分结算：冷峻、迅疾、无懈可击——VIEWTIFUL!",
+      "en_US": "Alastor Clear Rank: Cool, swift, untouchable—VIEWTIFUL!",
+      "ja_JP": "アラストル評価：冷徹・迅雷・無双——VIEWTIFUL!",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HERO_ALASTOR_30": {
+      "zh_CN": "已解锁魔剑阿拉斯托尔专属概念设定图与雷电形态特效鉴赏。",
+      "en_US": "Alastor concept artwork and Thunder Devil form viewer unlocked in Gallery.",
+      "ja_JP": "ギャラリーにアラストル設定画と雷魔人形態ビューワーが追加された。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HERO_ALASTOR_31": {
+      "zh_CN": "小贴士：魔剑阿拉斯托尔的空中下劈可迅速击碎地面机关开关与重装敌阵。",
+      "en_US": "Tip: Alastor's aerial helm-breaker crushes floor switches and armored packs fast.",
+      "ja_JP": "豆知識：アラストルの空中兜割りは床スイッチ起動や重装部隊の突破に極めて有効だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HERO_ALASTOR_32": {
+      "zh_CN": "雷鸣远去，苍蓝披风消失在 Movieland 的午夜钟声之中。",
+      "en_US": "Thunder fades as the dark cloak vanishes into Movieland's midnight chimes.",
+      "ja_JP": "雷鳴が遠ざかり、漆黒のマントはムービーランドの真夜中の鐘へ溶けていった。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_BLUE_01": {
+      "zh_CN": "蓝队长：哈哈哈哈！老将重披战袍，让 Movieland 重温传奇英雄的威严吧！",
+      "en_US": "Captain Blue: Hahaha! The veteran dons his cape once more—feel the legend return!",
+      "ja_JP": "キャプテン・ブルー：ハハハハ！伝説のヒーロー復活だ、往年の底力を見せてやろう！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_BLUE_02": {
+      "zh_CN": "深蓝披风在聚光灯下威风展开，蓝队长迎着掌声步入第一片场！",
+      "en_US": "His royal-blue cape billows beneath the spotlights as Captain Blue steps on set!",
+      "ja_JP": "蒼いマントがスポットライトに翻り、キャプテン・ブルーが拍手の中へ歩み出る！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_BLUE_03": {
+      "zh_CN": "蓝队长：乔那小子干得不错，但姜还是老的辣——看我亲自示范大师级 VFX！",
+      "en_US": "Captain Blue: Joe did great, yet experience counts—watch a masterclass in VFX!",
+      "ja_JP": "キャプテン・ブルー：ジョーもよくやったが、貫禄が違う！師匠直伝のVFXを見せてやろう！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_BLUE_04": {
+      "zh_CN": "特性说明：蓝队长无需普通二段跳，长按跳跃即可展开英雄披风在空中自由滑翔！",
+      "en_US": "Trait: Hold Jump with Captain Blue to spread his heroic cape and glide freely!",
+      "ja_JP": "特徴：キャプテン・ブルーはジャンプ長押しでマントを広げ、空中を自在に滑空できるぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HERO_BLUE_05": {
+      "zh_CN": "特性说明：蓝队长的重击自带雷电风暴特效，对成群敌人拥有极强的范围压制力！",
+      "en_US": "Trait: Captain Blue's heavy strikes summon thunder storms with wide crowd control!",
+      "ja_JP": "特徴：キャプテン・ブルーの強撃は雷撃嵐を伴い、集団戦において圧倒的な制圧力を誇る！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HERO_BLUE_06": {
+      "zh_CN": "蓝队长：传奇永不落幕——苍穹雷霆降临！",
+      "en_US": "Captain Blue: Legends never fade—Skyfall Thunder Storm!",
+      "ja_JP": "キャプテン・ブルー：伝説は色褪せぬ——スカイフォール・サンダーストーム！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_BLUE_07": {
+      "zh_CN": "蓝队长对查尔斯三世：查尔斯，连我当年手下败将都敢在古堡耀武扬威了吗？",
+      "en_US": "Captain Blue to Charles III: Charles, still strutting around since I beat you years ago?",
+      "ja_JP": "キャプテン・ブルー対チャールズ3世：チャールズ、昔俺に負けたのを忘れたのかね？",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_BLUE_08": {
+      "zh_CN": "查尔斯三世：蓝、蓝队长？！您怎么亲自下场演主角了，这剧本不对啊！",
+      "en_US": "Charles III: C-Captain Blue?! Why are you starring in person—this is not in the script!",
+      "ja_JP": "チャールズ3世：キ、キャプテン・ブルー！？自ら主役で登場とは台本にないぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_BLUE_09": {
+      "zh_CN": "蓝队长对浩克·戴维森：浩克，你的莽撞脾气十年来一点没长进啊！",
+      "en_US": "Captain Blue to Hulk Davidson: Hulk, that hot temper has not matured in ten years!",
+      "ja_JP": "キャプテン・ブルー対ハルク：ハルク、その猪突猛進ぶりは10年前から変わらんな！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_BLUE_10": {
+      "zh_CN": "蓝队长对格兰·布鲁斯：大鲨鱼，老老实实回水族馆呆着，别挡着英雄的路！",
+      "en_US": "Captain Blue to Gran Bruce: Back to the aquarium, shark—clear the hero's lane!",
+      "ja_JP": "キャプテン・ブルー対グラン・ブルース：おとなしく水槽へ戻れ、ヒーローの邪魔をするな！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_BLUE_11": {
+      "zh_CN": "蓝队长对另一位乔：年轻人，光靠模仿外形可成不了真正的动作巨星！",
+      "en_US": "Captain Blue to Another Joe: Kid, copying a silhouette never makes a true star!",
+      "ja_JP": "キャプテン・ブルー対アナザージョー：若者よ、形を真似ただけでは本物のスターになれんぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_BLUE_12": {
+      "zh_CN": "蓝队长对烈焰狮子王：老朋友，你的火焰依然炽热——就让雷霆来检验你的力量吧！",
+      "en_US": "Captain Blue to Fire Leo: Old rival, your flames burn bright—let thunder test them!",
+      "ja_JP": "キャプテン・ブルー対ファイヤーレオ：旧友よ、その炎は健在だな！雷霆で確かめてやろう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_BLUE_13": {
+      "zh_CN": "烈焰狮子王：吼哈哈！能再次与全盛时期的蓝队长交手，此生无憾！",
+      "en_US": "Fire Leo: Rahaha! Facing Captain Blue in his prime once more—what an honor!",
+      "ja_JP": "ファイヤーレオ：ガハハ！全盛期のキャプテン・ブルーと再び戦えるとは光栄だ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_BLUE_14": {
+      "zh_CN": "蓝队长面对镜中蓝王：想要超越过去的执念，就必须亲手击碎自己的心魔！",
+      "en_US": "Captain Blue facing King Blue: To outgrow past regrets, I must shatter my own shadow!",
+      "ja_JP": "キャプテン・ブルー対キング・ブルー：過去の執着を越えるには、己の影を討つしかない！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_BLUE_15": {
+      "zh_CN": "蓝队长挑衅台词 01：哈哈哈哈！这就是黄金时代超级英雄的压场气势！",
+      "en_US": "Captain Blue Taunt 01: Hahaha! Feel the presence of a Golden Age superhero!",
+      "ja_JP": "キャプテン・ブルー挑発01：ハハハハ！これぞ黄金時代ヒーローの貫禄だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_BLUE_16": {
+      "zh_CN": "蓝队长挑衅台词 02：站稳脚跟，小反派们！大前辈要认真出手咯！",
+      "en_US": "Captain Blue Taunt 02: Brace yourselves, villains! The senior star gets serious now!",
+      "ja_JP": "キャプテン・ブルー挑発02：踏ん張れ悪党ども！大先輩が本気を出すぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_BLUE_17": {
+      "zh_CN": "蓝队长 VFX 语音：慢动作开启——仔细看清大师的每一个发力细节！",
+      "en_US": "Captain Blue VFX Line: Slow engaged—study every detail of a master's form!",
+      "ja_JP": "キャプテン・ブルーVFX：スロー発動——達人の一挙手一投足を目に焼き付けろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_BLUE_18": {
+      "zh_CN": "蓝队长 VFX 语音：Mach Speed 疾风披风！蓝色闪电席卷片场！",
+      "en_US": "Captain Blue VFX Line: Mach Speed Gale Cape! Blue lightning sweeps the studio!",
+      "ja_JP": "キャプテン・ブルーVFX：マッハスピード疾風マント！蒼き稲妻がセットを駆ける！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_BLUE_19": {
+      "zh_CN": "蓝队长 VFX 语音：特写镜头！给传奇英雄来一张完美海报特写！",
+      "en_US": "Captain Blue VFX Line: Zoom In! Frame the legend for a classic movie poster!",
+      "ja_JP": "キャプテン・ブルーVFX：ズームイン！伝説のヒーローに極上のポスターカットを！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_BLUE_20": {
+      "zh_CN": "蓝队长能量过载语音：哎呀，年纪大了稍微闪了点腰，让我歇两秒！",
+      "en_US": "Captain Blue Burnout Line: Whoa, pulled a muscle there—give an old pro a breather!",
+      "ja_JP": "キャプテン・ブルー過負荷：おっと、少し腰にきたな……ベテランに一息つかせてくれ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_BLUE_21": {
+      "zh_CN": "蓝队长胜利语音：完美谢幕！果然还是亲自站在镜头前最过瘾啊！",
+      "en_US": "Captain Blue Victory Line: Standing ovation! Nothing beats starring live on camera!",
+      "ja_JP": "キャプテン・ブルー勝利：完璧な幕引きだ！やはり自らカメラの前に立つのが一番だな！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_BLUE_22": {
+      "zh_CN": "战术提示：利用披风滑翔配合空中雷击，可轻松越过尖刺陷阱与熔岩喷泉！",
+      "en_US": "Tactical Tip: Pair cape gliding with aerial thunder to clear spikes and lava jets!",
+      "ja_JP": "戦術ヒント：マント滑空と空中雷撃を組み合わせれば、トゲ罠や溶岩噴泉も余裕で越えられる！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HERO_BLUE_23": {
+      "zh_CN": "战术提示：蓝队长的蓄力闪电球在慢动作下可同时击晕多名围攻敌人。",
+      "en_US": "Tactical Tip: Captain Blue's charged lightning orb stuns packed squads during Slow.",
+      "ja_JP": "戦術ヒント：チャージ雷球にスローを重ねれば、囲んできた敵集団を一気に気絶させられるぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HERO_BLUE_24": {
+      "zh_CN": "蓝队长终局过场：守护了 Movieland 之后，蓝队长笑着把导演椅与披风交给了新一代。",
+      "en_US": "Captain Blue Finale: Having saved Movieland, he passes the torch to the next generation.",
+      "ja_JP": "キャプテン・ブルー最終幕：平和を守り抜き、笑顔で次世代へバトンを託す。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_BLUE_25": {
+      "zh_CN": "蓝队长：干得漂亮，红侠乔、希尔维娅——Movieland 的未来就交给你们了！",
+      "en_US": "Captain Blue: Well done, Viewtiful Joe and Silvia—Movieland's future is in good hands!",
+      "ja_JP": "キャプテン・ブルー：よくやったジョー、シルヴィア——ムービーランドの未来は君達のものだ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_BLUE_26": {
+      "zh_CN": "红侠乔敬礼：放心吧，蓝队长！我们一定会把这部英雄系列一直拍下去！",
+      "en_US": "Viewtiful Joe salutes: Count on it, Captain Blue! We will keep this series rolling!",
+      "ja_JP": "ジョーが敬礼する：任せてくれキャプテン・ブルー！このヒーローシリーズを永遠に続けるぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_HERO_BLUE_27": {
+      "zh_CN": "蓝队长路线通关！黄金时代传奇巨星勋章已永久点亮！",
+      "en_US": "Captain Blue Route Cleared! Golden Age Legend Medal permanently lit!",
+      "ja_JP": "キャプテン・ブルー編クリア！黄金時代の伝説スター勲章が点灯した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HERO_BLUE_28": {
+      "zh_CN": "蓝队长评分结算：威严、豪迈、传奇不朽——VIEWTIFUL!",
+      "en_US": "Captain Blue Clear Rank: Majestic, bold, timeless—VIEWTIFUL!",
+      "ja_JP": "キャプテン・ブルー評価：威厳・豪快・不朽の伝説——VIEWTIFUL!",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HERO_BLUE_29": {
+      "zh_CN": "全四位可操作英雄（红侠乔、希尔维娅、魔剑阿拉斯托尔、蓝队长）路线均已收录！",
+      "en_US": "All four playable hero routes (Viewtiful Joe, Silvia, Alastor, Captain Blue) logged!",
+      "ja_JP": "全4人の操作キャラ（ジョー・シルヴィア・アラストル・ブルー）の全ルートを記録！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HERO_BLUE_30": {
+      "zh_CN": "小贴士：解锁“超级红侠乔”后，可在所有难度下畅享无限 VFX 能量爽快连击！",
+      "en_US": "Tip: Unlocking Super Viewtiful Joe grants unlimited VFX energy across every mode!",
+      "ja_JP": "豆知識：スーパービューティフル ジョー解放後は全難易度でVFX無限の爽快プレイが可能！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_HERO_BLUE_31": {
+      "zh_CN": "画廊已追加蓝队长经典老电影海报与幕后花絮图文集。",
+      "en_US": "Classic Captain Blue movie posters and backstage notes added to Gallery.",
+      "ja_JP": "ギャラリーにキャプテン・ブルーの旧作映画ポスターと舞台裏資料を追加しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_HERO_BLUE_32": {
+      "zh_CN": "蓝队长挥动披风致意：各位影迷朋友，祝你们永远充满英雄气概！",
+      "en_US": "Captain Blue flourishes his cape: Stay heroic, cinema fans everywhere!",
+      "ja_JP": "キャプテン・ブルーがマントを翻す：世界中の映画ファンよ、いつまでもヒーローであれ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

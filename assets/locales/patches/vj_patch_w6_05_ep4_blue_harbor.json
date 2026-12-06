@@ -1,0 +1,903 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_patch_w6_05_ep4_blue_harbor",
+  "game_id": "GVFJ08",
+  "entries": {
+    "W6_EP4A_PROP_001": {
+      "zh_CN": "四号摄影棚厚重的隔音铁门拉开，红灯标牌亮起『正在拍摄，请保持肃静』。",
+      "en_US": "Soundstage Four's heavy acoustic door slides open under a glowing 'Quiet on Set' lamp.",
+      "ja_JP": "第四スタジオの防音扉が開き、『撮影中・静粛に』の赤ランプが点灯した。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_PROP_002": {
+      "zh_CN": "红侠乔：哇塞！整条西部小镇街道居然全是用木板撑起来的假墙布景！",
+      "en_US": "Joe: Whoa! This entire Western town street is held up by wooden prop flats!",
+      "ja_JP": "ジョー：うわっ！西部劇の街並みが全部木枠の書き割りセットじゃないか！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_PROP_003": {
+      "zh_CN": "道具提示：击倒摇晃的木板假墙，可搭出通往二楼灯光走道的临时斜坡！",
+      "en_US": "Prop Tip: Knock over the wobbling wooden flat to build a ramp up to the lighting catwalk!",
+      "ja_JP": "小道具ヒント：揺れる書き割り壁を倒せば、二階の照明キャットウォークへの坂道になるぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP4A_PROP_004": {
+      "zh_CN": "希尔维娅：小心那些悬在头顶的沙袋配重！砍断绳索会砸晕下方的敌人！",
+      "en_US": "Silvia: Watch those overhead sandbags! Snapping the ropes will flatten enemies below!",
+      "ja_JP": "シルヴィア：頭上の砂袋に気をつけて！ロープを切れば下の敵をまとめて潰せるわ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_PROP_005": {
+      "zh_CN": "蓝队长：利用片场风机制造强风，再用慢动作跃起即可乘风飞越宽阔布景沟！",
+      "en_US": "Captain Blue: Fire up the studio wind fan, then leap in Slow to glide across the wide gap!",
+      "ja_JP": "キャプテン・ブルー：撮影用送風機を回し、スローで跳べば広いセットの谷を一気に渡れる！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_PROP_006": {
+      "zh_CN": "场务杂兵甲：别碰那台百年古董轨道车！导演说那是本片最贵的道具！",
+      "en_US": "Grip Bianky A: Hands off that antique dolly cart! Director says it is our priciest prop!",
+      "ja_JP": "大道具雑兵A：その年代物のドリー車に触るな！監督が一番高い小道具だと言ってたぞ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_PROP_007": {
+      "zh_CN": "红侠乔：放心，我只是借它滑行两百米顺便撞飞你们这排路障！",
+      "en_US": "Joe: Relax! Just borrowing it for a two-hundred-meter glide through your barricade!",
+      "ja_JP": "ジョー：安心しろ、二百メートル滑走してバリケードを吹き飛ばすのに借りるだけだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_PROP_008": {
+      "zh_CN": "轨道摄像车沿铁轨疾驰，伴随慢动作火花撞碎了拦路的胶合板门墙！",
+      "en_US": "The dolly cart rockets down the rails, smashing the plywood barrier in Slow sparks!",
+      "ja_JP": "カメラドリーがレールを疾走し、スローの火花とともに合板の壁を突き破った！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_PROP_009": {
+      "zh_CN": "聚光灯道具台提示：旋转三盏聚光灯聚焦于银幕中央，即可解锁后台暗门！",
+      "en_US": "Spotlight Rig Tip: Aim all three spotlights at center screen to unlock the backstage door!",
+      "ja_JP": "スポットライトヒント：三基のライトをスクリーン中央へ集めれば楽屋裏の扉が開くぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP4A_PROP_010": {
+      "zh_CN": "希尔维娅：三束彩色光柱交汇成耀眼白光，后台幕布正缓缓拉开！",
+      "en_US": "Silvia: All three beams merge into bright white light as the backstage curtain parts!",
+      "ja_JP": "シルヴィア：三色の光が眩い白光に重なって、楽屋裏の幕がゆっくり開くわ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_PROP_011": {
+      "zh_CN": "片场音效台：按下红色按键播放经典雷鸣声效，把躲在幕后的杂兵吓了出来！",
+      "en_US": "Foley Console: Pressing the red thunder button startles hiding Bianky out from behind the curtain!",
+      "ja_JP": "効果音卓：赤い雷鳴ボタンを押すと、幕裏に隠れていた雑兵が驚いて飛び出した！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_PROP_012": {
+      "zh_CN": "红侠乔：连配音特效都能拿来当战术武器，影城片场简直是我的主场！",
+      "en_US": "Joe: Even foley sound effects double as battle gadgets! This soundstage is pure home turf!",
+      "ja_JP": "ジョー：効果音まで戦術兵器になるとは、スタジオは完全に俺のホームグラウンドだぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_PROP_013": {
+      "zh_CN": "化妆间镜台留字：『致后来的红衣小子，替身演员从不抢主角的镜头。』",
+      "en_US": "Dressing Mirror Note: 'To the crimson rookie, a stunt double never steals the star's shot.'",
+      "ja_JP": "楽屋鏡の書き置き：『新米の赤タイツへ。スタントマンが主役のカットを奪うなよ。』",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_PROP_014": {
+      "zh_CN": "希尔维娅：字迹锋利又嚣张，肯定是那个神秘的另一位乔留下的挑战书！",
+      "en_US": "Silvia: Sharp, cocky handwriting! That has to be a challenge from Another Joe!",
+      "ja_JP": "シルヴィア：鋭くて強気な筆跡ね。きっとあの謎のアナザージョーからの挑戦状よ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_PROP_015": {
+      "zh_CN": "摄影棚道具仓库发现一箱备用 V 胶片与复古场记板收藏品！",
+      "en_US": "Found a spare V-Film crate and vintage clapperboard collectible in the prop vault!",
+      "ja_JP": "小道具倉庫で予備のVフィルム箱とレトロなカチンコを発見した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_PROP_016": {
+      "zh_CN": "蓝队长：走出这间道具间就是码头大型吊车区，稳住步伐继续推进！",
+      "en_US": "Captain Blue: Beyond the prop room lies the harbor crane yard. Keep steady and press on!",
+      "ja_JP": "キャプテン・ブルー：この小道具室を出れば港湾の大型クレーン区域だ。油断せず進め！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_CRANE_001": {
+      "zh_CN": "蓝港码头耸立着三座钢铁龙门吊，巨大集装箱在海风中微微摇晃。",
+      "en_US": "Three steel gantry cranes tower over Blue Harbor, swaying giant containers in the sea breeze.",
+      "ja_JP": "ブルーハーバー埠頭に三基のガントリークレーンが聳え、巨大コンテナが潮風に揺れる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_CRANE_002": {
+      "zh_CN": "吊车开关提示：用极速连击启动红色拉杆，可让龙门吊横向移动集装箱！",
+      "en_US": "Crane Switch Tip: Rapidly hit the red lever in Mach Speed to shift the gantry container!",
+      "ja_JP": "クレーン制御ヒント：赤いレバーをマッハスピード連打するとコンテナが横移動するぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP4A_CRANE_003": {
+      "zh_CN": "红侠乔：抓准时机跳上移动中的集装箱，咱们免费坐一趟高空观光缆车！",
+      "en_US": "Joe: Hop onto the moving container at the right beat for a free sky-high tram ride!",
+      "ja_JP": "ジョー：動くコンテナにタイミングよく飛び乗って、無料の空中ゴンドラ見物だぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_CRANE_004": {
+      "zh_CN": "二号吊车警报：钢缆超载警报响起，请勿在悬吊货箱上长时间滞留！",
+      "en_US": "Crane Two Alert: Cable overload warning! Do not linger long on the suspended crate!",
+      "ja_JP": "二番クレーン警報：ワイヤー過負荷警告！吊り下げコンテナに長居するな！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP4A_CRANE_005": {
+      "zh_CN": "希尔维娅：左侧吊车控制箱被铁链锁住了，试试把旁边炸弹桶踢过去！",
+      "en_US": "Silvia: The left crane control box is chained shut. Kick that explosive drum over!",
+      "ja_JP": "シルヴィア：左のクレーン制御盤が鎖で封じられているわ。隣の爆弾ドラムを蹴り込んで！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_CRANE_006": {
+      "zh_CN": "炸弹桶精准命中锁链，二号吊车恢复供电并降下通往灯塔的钢桥！",
+      "en_US": "The drum blasts the chain apart, powering Crane Two to lower the steel bridge to the pier!",
+      "ja_JP": "爆弾ドラムが鎖を粉砕！二番クレーンが通電し、灯台への鉄橋が降りてきた！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_CRANE_007": {
+      "zh_CN": "吊车操作台语音：安全钩解锁，集装箱已精准落位至 B 区装卸轨道。",
+      "en_US": "Crane Audio: Safety hook released. Container seated cleanly onto Zone B loading rail.",
+      "ja_JP": "クレーン音声案内：安全フック解除。コンテナがB区画レールへ正確に着地しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP4A_CRANE_008": {
+      "zh_CN": "红侠乔：这吊车操作手感跟抓娃娃机似的，可惜抓起来的全是杂兵！",
+      "en_US": "Joe: Handles just like a claw machine, except all I am grabbing are Bianky grunts!",
+      "ja_JP": "ジョー：クレーンゲームみたいな操作感だな、掴めるのが雑兵ばかりなのが残念だが！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_CRANE_009": {
+      "zh_CN": "码头巡逻兵：启动三号电磁吊抓！把那个红衣服家伙吸到半空中去！",
+      "en_US": "Harbor Patrol: Engage Magnet Crane Three! Hoist that crimson pest straight into the sky!",
+      "ja_JP": "埠頭巡回兵：三番電磁クレーン起動！あの赤い奴を空高く吸い上げてしまえ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_CRANE_010": {
+      "zh_CN": "蓝队长：电磁吸盘启动时会发出蓝色脉冲，提前滑铲脱离吸附范围！",
+      "en_US": "Captain Blue: The magnet emits blue pulses before pulling. Use Sliding to escape the zone!",
+      "ja_JP": "キャプテン・ブルー：電磁吸着前に青いパルスが光る。スライディングで範囲外へ抜けろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_CRANE_011": {
+      "zh_CN": "红侠乔：反手一记慢动作重拳把铁箱砸向电磁盘，直接让它短路冒烟！",
+      "en_US": "Joe: Batting a steel crate into the magnet in Slow shorts it out in a puff of smoke!",
+      "ja_JP": "ジョー：スロー強打で鉄箱を電磁盤へ叩き込めば、一発でショートして黒煙だぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_CRANE_012": {
+      "zh_CN": "三号吊车电磁线圈短路停机，港口通往主摄影棚的高架步道彻底安全！",
+      "en_US": "Crane Three's coil shorts out, securing the elevated walkway to the main soundstage!",
+      "ja_JP": "三番クレーンの電磁コイルが停止し、主撮影スタジオへの高架歩道が安全になった！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_CRANE_013": {
+      "zh_CN": "高空集装箱顶发现一枚隐藏黄金 V 胶片，随海风反射着温暖夕阳。",
+      "en_US": "A hidden golden V-Film glints in the sunset atop the highest harbor container.",
+      "ja_JP": "最上段のコンテナ上で隠し黄金Vフィルムが夕陽を反射して輝いている。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_CRANE_014": {
+      "zh_CN": "希尔维娅：吊车轨道尽头就是环形镜面广场，红侠乔，做好准备！",
+      "en_US": "Silvia: The circular mirror plaza lies right past the crane rails. Get ready, Joe!",
+      "ja_JP": "シルヴィア：クレーン軌道の先に円形の鏡面広場があるわ。心の準備をしてジョー！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_CRANE_015": {
+      "zh_CN": "吊车区清场提示：全部三座龙门吊机关均已解锁，无须折返。",
+      "en_US": "Crane Yard Clear: All three gantry mechanisms unlocked. No backtracking needed.",
+      "ja_JP": "クレーン区域制圧：三基すべてのガントリー仕掛けを解除済み。後戻りは不要だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP4A_CRANE_016": {
+      "zh_CN": "夕阳余晖将蓝港水面染成金色，一道酷似红侠乔的剪影悄然落在广场中央！",
+      "en_US": "Sunset turns Blue Harbor gold as a silhouette mirroring Joe drops into the center plaza!",
+      "ja_JP": "夕陽がブルーハーバーを黄金に染め、ジョーに瓜二つの影が広場中央へ舞い降りた！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_AJ_001": {
+      "zh_CN": "另一位乔：慢着，冒牌货。这片银幕只容得下一位红侠，那就是我另一位乔！",
+      "en_US": "Another Joe: Hold it, copycat. This screen fits only one hero, and that is Another Joe!",
+      "ja_JP": "アナザージョー：待てよ偽物。この銀幕にヒーローは一人でいい、このアナザージョーだ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_AJ_002": {
+      "zh_CN": "红侠乔：哈？连台词节奏都学我？到底是谁在照镜子偷师啊！",
+      "en_US": "Joe: Huh? Even copying my cadence? Who is the one stealing moves from the mirror here?",
+      "ja_JP": "ジョー：はぁ？台詞のテンポまで真似しやがって！鏡を見て盗んだのはどっちだよ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_AJ_003": {
+      "zh_CN": "另一位乔：看好了！慢动作、极速、特写，你会的每一招我都能打得更华丽！",
+      "en_US": "Another Joe: Watch closely! Slow, Mach Speed, Zoom In — I run every power flashier!",
+      "ja_JP": "アナザージョー：よく見ろ！スロー、マッハスピード、ズームイン、全部俺の方が華麗だぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_AJ_004": {
+      "zh_CN": "头目提示：另一位乔会制造两个幻影分身，只有真身头顶会出现金色反光！",
+      "en_US": "Boss Tip: Another Joe summons two decoys. Only the real rival flashes a golden glint!",
+      "ja_JP": "ボスヒント：アナザージョーは二体の分身を出す。本物だけは頭上に金の閃きが走るぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP4A_AJ_005": {
+      "zh_CN": "另一位乔：猜猜哪一个才是真身？猜错了可是要吃全套极速连击的！",
+      "en_US": "Another Joe: Guess which one is real! Pick wrong and eat a full Mach Speed combo!",
+      "ja_JP": "アナザージョー：さあどれが本物だ？外したらマッハスピード連撃のお仕置きだぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_AJ_006": {
+      "zh_CN": "红侠乔：真身出招前总会下意识扶一下头盔，这种小习惯骗不过我！",
+      "en_US": "Joe: The real one always nudges his helmet before striking! That tell never fools me!",
+      "ja_JP": "ジョー：本物は攻撃前に無意識にヘルメットを直すクセがある！その癖は誤魔化せないぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_AJ_007": {
+      "zh_CN": "另一位乔：切！居然被你看穿分身破绽了？那就接我这招六号机空中轰炸！",
+      "en_US": "Another Joe: Tch! Spotted the decoy tell? Then catch this Six Machine air strike!",
+      "ja_JP": "アナザージョー：チッ！分身の隙を見抜いたか？ならシックスマシン空爆を食らいな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_AJ_008": {
+      "zh_CN": "希尔维娅：快开启慢动作！趁机把掉落的迷你炸弹踢回另一位乔脸上！",
+      "en_US": "Silvia: Trigger Slow now! Kick those mini-bombs right back into Another Joe's face!",
+      "ja_JP": "シルヴィア：今すぐスローよ！落ちてきたミニ爆弾をアナザージョーへ蹴り返して！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_AJ_009": {
+      "zh_CN": "另一位乔：呜哇！自己的炸弹糊了一脸……这剧本谁写的，我要重拍！",
+      "en_US": "Another Joe: Gah! My own bomb right to the visor... Who wrote this script? Retake!",
+      "ja_JP": "アナザージョー：うわっ！自分の爆弾が顔面に直撃……誰だこの脚本、撮り直しだ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_AJ_010": {
+      "zh_CN": "红侠乔：别喊重拍啦！本尊亲自上阵，当然是一镜到底完美收尾！",
+      "en_US": "Joe: No retakes! When the real star rolls, it is one continuous perfect take!",
+      "ja_JP": "ジョー：撮り直しは無しだ！本物が演じるんだ、ワンカット一発OKで決めるぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_AJ_011": {
+      "zh_CN": "蓝队长：注意他开启粉红冲击炸弹的前摇！及时跳开或反踢回击！",
+      "en_US": "Captain Blue: Watch his Shocking Pink wind-up! Vault clear or kick it right back!",
+      "ja_JP": "キャプテン・ブルー：ショッキングピンクの構えを見ろ！跳び退くか蹴り返せ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_AJ_012": {
+      "zh_CN": "另一位乔：可恶，你的 VFX 连击节奏比我想象的还要快上一拍！",
+      "en_US": "Another Joe: Blast! Your VFX combo rhythm runs a full beat faster than I calculated!",
+      "ja_JP": "アナザージョー：くそっ、お前のVFXコンボのリズムは計算より一拍速いじゃないか！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_AJ_013": {
+      "zh_CN": "红侠乔：因为我的每一拳都带着拯救希尔维娅和蓝队长的热血，你模仿不来！",
+      "en_US": "Joe: Because every punch carries my fire to save Silvia and Captain Blue! No copy can fake that!",
+      "ja_JP": "ジョー：俺の拳にはシルヴィアとブルーを救う熱い魂が籠ってる。真似できるもんか！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_AJ_014": {
+      "zh_CN": "另一位乔：哈……输给真正的红侠乔也不算丢人……前面熔岩快车等着你呢。",
+      "en_US": "Another Joe: Heh... Losing to the real Joe is no shame... The magma express awaits ahead.",
+      "ja_JP": "アナザージョー：ハッ……本物のジョーに負けるなら悪くない……先で溶岩特急が待ってるぜ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_AJ_015": {
+      "zh_CN": "另一位乔帅气甩动围巾后化作胶片光影退场，镜面广场响起雷鸣掌声！",
+      "en_US": "Another Joe flicks his scarf and fades into film light as thunderous applause fills the plaza!",
+      "ja_JP": "アナザージョーはマフラーを翻してフィルムの光へ消え、広場に拍手が鳴り響いた！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_AJ_016": {
+      "zh_CN": "红侠乔：还真是个难缠又够劲的对手！下次有机会咱们再好好切磋一镜！",
+      "en_US": "Joe: Tough, stylish rival! Next time let us spar another take fair and square!",
+      "ja_JP": "ジョー：手強くてイカしたライバルだったな！次があればまた正々堂々一戦交えようぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_LIGHT_001": {
+      "zh_CN": "灯光控制桥横跨棚顶，十几盏巨型电影探照灯正待校准角度。",
+      "en_US": "The lighting catwalk spans the rafters, lined with giant studio lamps awaiting aim.",
+      "ja_JP": "照明キャットウォークが天井を横断し、十数基の巨大ライトが角度調整を待っている。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_LIGHT_002": {
+      "zh_CN": "灯光谜题提示：熄灭多余红灯仅保留中心金光，即可解除暗影墙壁封印！",
+      "en_US": "Lighting Tip: Extinguish extra red lamps leaving only center gold to dispel the shadow wall!",
+      "ja_JP": "照明謎解きヒント：余分な赤灯を消して中央の金光だけ残せば影の壁が解けるぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP4A_LIGHT_003": {
+      "zh_CN": "红侠乔：我既是主演又是灯光师，片场全能打工人非我莫属！",
+      "en_US": "Joe: Lead actor and gaffer in one! Most versatile hero on the studio lot!",
+      "ja_JP": "ジョー：主演兼照明スタッフか！撮影所一の万能ヒーローは俺で決まりだな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_LIGHT_004": {
+      "zh_CN": "摄像机摇臂提示：站上摇臂末端并开启慢动作，可利用配重将你缓缓抬升！",
+      "en_US": "Boom Arm Tip: Stand on the camera boom in Slow so the counterweight lifts you smoothly!",
+      "ja_JP": "カメラブームヒント：クレーン先端でスローを使えばカウンターウェイトでゆっくり上昇する！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP4A_LIGHT_005": {
+      "zh_CN": "希尔维娅：摇臂升到三层高台了！那里藏着开启主电闸的备用保险丝！",
+      "en_US": "Silvia: The boom reached the third tier! The spare fuse for the main breaker is up there!",
+      "ja_JP": "シルヴィア：ブームが三階足場に届いたわ！主ブレーカーの予備ヒューズがそこにあるわよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_LIGHT_006": {
+      "zh_CN": "备用保险丝顺利插入配电箱，整座蓝港摄影棚瞬间恢复百分之百照明！",
+      "en_US": "Spare fuse snapped into place! Blue Harbor Studio lights blaze back to one hundred percent!",
+      "ja_JP": "予備ヒューズを装着完了！ブルーハーバー撮影所の照明が百パーセント復旧した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP4A_LIGHT_007": {
+      "zh_CN": "蓝队长：强光照散了走廊尽头的隐形杂兵，现在可以一眼看清全部敌人！",
+      "en_US": "Captain Blue: Bright lights exposed the cloaked Bianky down the hall. Every foe is visible!",
+      "ja_JP": "キャプテン・ブルー：強光で廊下の透明雑兵が姿を現したぞ。全員丸見えだ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_LIGHT_008": {
+      "zh_CN": "隐形杂兵：糟糕！隐身特效在强聚光灯下失效了，快撤退！",
+      "en_US": "Cloaked Bianky: Uh oh! Our stealth effect fizzled under the spotlights! Fall back!",
+      "ja_JP": "透明雑兵：まずい！強いスポットライトで透明化が解けた、撤退だ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_LIGHT_009": {
+      "zh_CN": "红侠乔：藏在暗处偷袭可不叫演技，站到聚光灯下堂堂正正接招吧！",
+      "en_US": "Joe: Sneaking in shadows is not acting! Step under the lights and fight fair!",
+      "ja_JP": "ジョー：暗がりの不意打ちは演技じゃねえ！スポットライトの下で堂々と勝負しろ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_LIGHT_010": {
+      "zh_CN": "音效同步提示：击打节拍器开关至绿色区域，可让机械舞台地板停止抖动。",
+      "en_US": "Sync Tip: Strike the metronome switch in the green zone to steady the shaking stage floor.",
+      "ja_JP": "同期ヒント：メトロノームのスイッチを緑の帯で叩けば揺れる舞台床が安定するぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP4A_LIGHT_011": {
+      "zh_CN": "机械舞台平稳锁定，通往水景摄影池的木质浮桥随之展开！",
+      "en_US": "The mechanical stage locks level, extending the wooden pontoon bridge over the water tank!",
+      "ja_JP": "機械舞台が水平に固定され、水上撮影プールへ渡る木製浮橋が展開した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_LIGHT_012": {
+      "zh_CN": "希尔维娅：水景池里的造浪机正在运转，跳浮桥时当心浪峰把你掀偏！",
+      "en_US": "Silvia: The tank's wave machine is running. Watch the crests while crossing the pontoons!",
+      "ja_JP": "シルヴィア：プールの造波機が動いているわ。波頭で足を取られないよう気をつけて！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_LIGHT_013": {
+      "zh_CN": "红侠乔：造浪机配慢动作，刚好让我秀一段踏浪轻功！",
+      "en_US": "Joe: Wave machine plus Slow gives me the perfect chance to show off wave-walking!",
+      "ja_JP": "ジョー：造波機とスローの組み合わせ、波の上を歩く軽業を披露する絶好の機会だぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_LIGHT_014": {
+      "zh_CN": "幕布滑轮下方藏着成排闪亮 V 点数，等待眼尖的英雄顺路收割。",
+      "en_US": "Gleaming rows of V-Points glint beneath the curtain pulleys for sharp-eyed heroes.",
+      "ja_JP": "幕の滑車の下に輝くVポイントがずらり。目ざといヒーローの回収を待っている。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_LIGHT_015": {
+      "zh_CN": "灯光组检查点激活：当前拍摄进度已记录，随时可续战。",
+      "en_US": "Lighting Checkpoint Active: Current filming progress saved for quick retry.",
+      "ja_JP": "照明班チェックポイント起動：現在の撮影進行を記録しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP4A_LIGHT_016": {
+      "zh_CN": "聚光灯缓缓聚焦于港湾尽头的红色列车站台，新的旅途近在咫尺。",
+      "en_US": "Spotlights sweep toward the crimson rail platform at harbor's end, signaling the next leg.",
+      "ja_JP": "スポットライトが港の果ての赤い駅ホームを照らし、次なる旅路を告げる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_DOCK_001": {
+      "zh_CN": "港湾木栈道突发围攻，大批持盾与持炮杂兵封锁了全部退路！",
+      "en_US": "Ambush on the wooden dock! Shielded and bazooka Bianky seal every exit!",
+      "ja_JP": "埠頭の木製桟橋で急襲発生！盾兵とバズーカ雑兵が退路を塞いだ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_DOCK_002": {
+      "zh_CN": "红侠乔：火箭筒齐射？来得正好，今天我要刷新空中连击最高纪录！",
+      "en_US": "Joe: Bazooka volley? Bring it on! Today I break the record for mid-air combos!",
+      "ja_JP": "ジョー：バズーカ斉射か？望むところだ、今日こそ空中コンボ記録を塗り替えてやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_DOCK_003": {
+      "zh_CN": "战术提示：在炮弹飞至面前瞬间闪避并开启慢动作，可将其反踢引爆杂兵群！",
+      "en_US": "Tactical Tip: Dodge rockets at close range in Slow and kick them back into the squad!",
+      "ja_JP": "戦術ヒント：砲弾を間近で回避しスローで蹴り返せば雑兵群を一網打尽にできる！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP4A_DOCK_004": {
+      "zh_CN": "希尔维娅：连击数飙升到三十连了！观众席的欢呼条已经彻底爆表！",
+      "en_US": "Silvia: Combo counter past thirty! The crowd hype meter just went off the charts!",
+      "ja_JP": "シルヴィア：コンボが三十を超えたわ！観客の盛り上がりメーターが振り切れてる！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_DOCK_005": {
+      "zh_CN": "码头杂兵炮手：怎么可能！他把咱们的炮弹当足球踢来踢去！",
+      "en_US": "Bazooka Bianky: No way! He is juggling our rockets like soccer balls!",
+      "ja_JP": "バズーカ雑兵：嘘だろ！俺たちの砲弾をサッカーボールみたいに蹴り回してるぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_DOCK_006": {
+      "zh_CN": "蓝队长：注意栈桥边缘没有护栏，被击退时切记用二段跳稳住落点。",
+      "en_US": "Captain Blue: No guardrails on the pier edge. Use double jump to recover if knocked back.",
+      "ja_JP": "キャプテン・ブルー：桟橋の端に柵はない。吹き飛ばされたら二段ジャンプで体勢を戻せ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_DOCK_007": {
+      "zh_CN": "特技竞技场开启：在六十秒内清扫全部码头敌兵即可赢得黄金 V 宝箱！",
+      "en_US": "Stunt Arena Open: Clear all dockside foes within sixty seconds to win a golden V-Chest!",
+      "ja_JP": "スタント闘技場開放：六十秒以内に埠頭の敵を全滅させれば黄金V宝箱を獲得！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP4A_DOCK_008": {
+      "zh_CN": "红侠乔：六十秒？给我二十秒就够收工喝汽水了！",
+      "en_US": "Joe: Sixty seconds? Give me twenty and I will still have time for a soda!",
+      "ja_JP": "ジョー：六十秒？二十秒あれば片付けてソーダを飲む時間まで余るぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_DOCK_009": {
+      "zh_CN": "特技竞技场完美制霸！黄金 V 宝箱应声弹开，洒落漫天金币光辉！",
+      "en_US": "Stunt Arena Mastered! The golden V-Chest pops open in a shower of gleaming coins!",
+      "ja_JP": "スタント闘技場完全制覇！黄金V宝箱が弾け開き、眩いコインが降り注いだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_DOCK_010": {
+      "zh_CN": "港湾灯塔探照灯缓慢扫过海面，照出隐藏在礁石后的秘密跳板。",
+      "en_US": "The lighthouse beam sweeps the bay, exposing a secret springboard behind the reef.",
+      "ja_JP": "灯台のサーチライトが海面を撫で、岩礁裏の隠しジャンプ台を照らし出した。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_DOCK_011": {
+      "zh_CN": "红侠乔：礁石后面藏跳板，这种老派动作片彩蛋我最喜欢了！",
+      "en_US": "Joe: A springboard behind the reef! Gotta love classic action-movie secrets!",
+      "ja_JP": "ジョー：岩礁の裏にジャンプ台か！こういう古典アクション映画の隠し要素大好きだぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_DOCK_012": {
+      "zh_CN": "希尔维娅：借着跳板飞上灯塔顶层，就能把整座蓝港的风光尽收眼底！",
+      "en_US": "Silvia: Ride the springboard to the lighthouse top for a sweeping view of Blue Harbor!",
+      "ja_JP": "シルヴィア：ジャンプ台で灯台頂上へ跳べば、ブルーハーバー全体が一望できるわ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_DOCK_013": {
+      "zh_CN": "码头仓库铁闸升起，通往夜间蒸汽列车总站的轨道清晰浮现。",
+      "en_US": "Warehouse shutters rise, revealing tracks leading straight to the night steam terminal.",
+      "ja_JP": "埠頭倉庫のシャッターが上がり、夜行蒸気列車ターミナルへの線路が現れた。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_DOCK_014": {
+      "zh_CN": "蓝队长：那列午夜雷霆快车正是通往火山熔岩核心的唯一专线。",
+      "en_US": "Captain Blue: That Midnight Thunderboy express is the sole line into the volcano core.",
+      "ja_JP": "キャプテン・ブルー：あの真夜中のサンダーボーイこそ火山溶岩炉へ通じる唯一の路線だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_DOCK_015": {
+      "zh_CN": "码头激战全胜奖励：精准反弹五发以上炮弹，荣获『银幕反击王』称号！",
+      "en_US": "Dock Brawl Bonus: Deflected five or more rockets! Earned 'Silver Screen Counter King'!",
+      "ja_JP": "埠頭決戦ボーナス：砲弾を五発以上打ち返し『銀幕のカウンター王』称号を獲得！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP4A_DOCK_016": {
+      "zh_CN": "红侠乔：蓝港的演出圆满谢幕，下一站——午夜雷霆快车发车站！",
+      "en_US": "Joe: Blue Harbor takes its bow! Next stop — Midnight Thunderboy departure platform!",
+      "ja_JP": "ジョー：ブルーハーバーの幕は下りた！次の駅は真夜中のサンダーボーイ発着ホームだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_BACK_001": {
+      "zh_CN": "后台布告栏贴着排班表：『午夜十二点整，烈焰狮子王压轴登台试拍。』",
+      "en_US": "Backstage Call Sheet: 'Midnight sharp, Fire Leo headlines the climactic test shoot.'",
+      "ja_JP": "楽屋掲示板の香盤表：『午前零時ちょうど、ファイヤーレオがクライマックス試写に登壇。』",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_BACK_002": {
+      "zh_CN": "希尔维娅：烈焰狮子王可是 Six Majin 里最狂暴的火属性强敌，千万不能掉以轻心！",
+      "en_US": "Silvia: Fire Leo is the fiercest flame powerhouse in the Six Majin. Stay sharp!",
+      "ja_JP": "シルヴィア：ファイヤーレオはSix Majinで最も獰猛な炎の猛者よ。絶対に油断しないで！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_BACK_003": {
+      "zh_CN": "红侠乔：怕火还当什么红侠？等我上去把他的火焰鬃毛吹熄再说！",
+      "en_US": "Joe: Scared of fire? Not this red hero! Wait till I blow out his flaming mane!",
+      "ja_JP": "ジョー：炎を怖がってレッドヒーローが務まるか！燃える鬣を吹き消してやるぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_BACK_004": {
+      "zh_CN": "场记室备忘：胶片剪辑台旁留有一盘未公开的蓝队长访谈花絮。",
+      "en_US": "Script Room Memo: An unreleased Captain Blue interview reel sits beside the splicer.",
+      "ja_JP": "記録室メモ：フィルム編集台の脇に未公開のキャプテン・ブルー対談リールが残っている。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_BACK_005": {
+      "zh_CN": "蓝队长访谈录音：『真正的英雄从不畏惧慢镜头里的每一处伤痕。』",
+      "en_US": "Captain Blue Tape: 'A true hero never fears the scars caught in slow motion.'",
+      "ja_JP": "ブルー対談音声：『真のヒーローはスローモーションに映る傷跡すら恐れぬものだ。』",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_BACK_006": {
+      "zh_CN": "道具清单提示：火属性头目战前，建议在 V-Watch 商店备足体力与 Take 2。",
+      "en_US": "Prop Checklist: Stock up on Life Up and Take 2 at the V-Watch Shop before flame duels.",
+      "ja_JP": "準備リストヒント：炎系ボス戦の前にVウォッチショップで体力とテイク2を整えておこう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP4A_BACK_007": {
+      "zh_CN": "剪辑室暗门机关：将胶片放映速度调至慢动作，即可显露墙上的密码图案！",
+      "en_US": "Editing Room Secret: Switch the projector to Slow to reveal the hidden wall code!",
+      "ja_JP": "編集室の隠し扉：映写機をスロー再生にすると壁の暗号模様が浮かび上がるぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP4A_BACK_008": {
+      "zh_CN": "红侠乔：隐藏图案里画着大大的 V 字，看来这是前辈留给我的私房奖励！",
+      "en_US": "Joe: A giant V hidden in the frames! Must be a secret stash left by the veterans!",
+      "ja_JP": "ジョー：コマの中に巨大なVマーク！先輩が残してくれた隠しご褒美に違いないぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_BACK_009": {
+      "zh_CN": "剪辑室保险柜弹开，里面静静躺着一枚闪烁虹光的顶级 V 徽章。",
+      "en_US": "The editing safe clicks open, revealing an iridescent top-tier V-Emblem inside.",
+      "ja_JP": "編集室の金庫が開き、虹色に輝く最高級のVエンブレムが静かに収められていた。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_BACK_010": {
+      "zh_CN": "后台音响室提示：切换 Dolby Pro Logic II 环绕声可更清晰辨别空中敌袭方位。",
+      "en_US": "Audio Room Tip: Dolby Pro Logic II surround helps pinpoint aerial attacks clearly.",
+      "ja_JP": "音響室ヒント：ドルビープロロジックIIを有効にすると空中奇襲の方向が掴みやすいぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP4A_BACK_011": {
+      "zh_CN": "希尔维娅：远处车站传来沉重的蒸汽鸣笛声，午夜雷霆快车快要发车了！",
+      "en_US": "Silvia: Deep steam whistles echo from the depot! Midnight Thunderboy departs soon!",
+      "ja_JP": "シルヴィア：遠くの駅から重い汽笛が聞こえるわ！真夜中のサンダーボーイが発車する！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_BACK_012": {
+      "zh_CN": "红侠乔：别急别急，主角永远在车门关上前最后一秒帅气跃上车厢！",
+      "en_US": "Joe: No rush! The star always leaps aboard in the final second before doors shut!",
+      "ja_JP": "ジョー：焦るな焦るな、主役は扉が閉まる最後の一秒で華麗に飛び乗るもんだぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_BACK_013": {
+      "zh_CN": "蓝港月台指示牌：第五话专线列车即将启程，目的地——火山熔岩密室。",
+      "en_US": "Harbor Platform Sign: Episode 5 Express boarding now. Destination — Volcano Magma Chamber.",
+      "ja_JP": "港湾ホーム案内板：第五話専用列車まもなく発車。行き先——火山溶岩チェンバー。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP4A_BACK_014": {
+      "zh_CN": "蓝队长：这一战之后，离揭开 Jadow 幕后黑手的真相就只剩一步之遥了！",
+      "en_US": "Captain Blue: Beyond this battle lies only one step to exposing Jadow's true mastermind!",
+      "ja_JP": "キャプテン・ブルー：この戦いを越えれば、ジャドー黒幕の真相まであと一歩だ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_BACK_015": {
+      "zh_CN": "后台探索全数达成，所有隐藏花絮与道具均已收录完毕。",
+      "en_US": "Backstage sweep complete. All hidden reels and props are logged.",
+      "ja_JP": "楽屋裏の探索完了。すべての隠しフィルムと小道具を回収済み。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_BACK_016": {
+      "zh_CN": "红侠乔冲出摄影棚大门，迎着呼啸蒸汽纵身跃向驰骋而来的钢铁快车！",
+      "en_US": "Joe bursts out the studio doors and leaps through roaring steam onto the racing train!",
+      "ja_JP": "ジョーはスタジオの扉を飛び出し、轟く蒸気の中を疾走する鋼鉄特急へ跳び乗った！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_OUTRO_001": {
+      "zh_CN": "第四话蓝港摄影棚圆满杀青，海面霓虹倒影在夜风中闪烁不已！",
+      "en_US": "Episode 4 Blue Harbor Studio wraps cleanly as harbor neon shimmers in the night breeze!",
+      "ja_JP": "第四話ブルーハーバー撮影所クランクアップ！夜の海面にネオンが美しく揺らめく！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_OUTRO_002": {
+      "zh_CN": "红侠乔：打赢另一位乔真是痛快淋漓，现在我全身热血都沸腾起来了！",
+      "en_US": "Joe: Beating Another Joe felt electric! My fighting spirit is boiling over right now!",
+      "ja_JP": "ジョー：アナザージョーとの勝負は最高に熱かったぜ！全身の血が滾ってる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_OUTRO_003": {
+      "zh_CN": "希尔维娅：这列火车速度太快了，车顶风压大得几乎站不稳，小心脚下！",
+      "en_US": "Silvia: This express is flying! Rooftop wind is fierce, so watch your footing!",
+      "ja_JP": "シルヴィア：この列車すごく速いわ！屋根の風圧が強烈だから足元に気をつけて！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_OUTRO_004": {
+      "zh_CN": "红侠乔：风越大，我的红披风飘得越帅！火车顶上拍打戏可是影史经典！",
+      "en_US": "Joe: Stronger the wind, cooler my scarf flies! Rooftop train fights are cinema gold!",
+      "ja_JP": "ジョー：風が強いほど赤いマフラーが映えるんだぜ！列車屋根の格闘は映画史の王道だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_OUTRO_005": {
+      "zh_CN": "蓝队长通讯：列车正在驶入地下电梯井，前方还有多波头目连战等着你！",
+      "en_US": "Captain Blue Comms: Train entering the underground elevator shaft! Multiple boss waves ahead!",
+      "ja_JP": "キャプテン・ブルー通信：列車が地下エレベーター縦坑へ入るぞ！この先はボス連戦だ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_OUTRO_006": {
+      "zh_CN": "第四话结算完成：吊车谜题与另一位乔镜面对决成绩已写入战绩栏。",
+      "en_US": "Episode 4 tally complete. Crane puzzles and Another Joe mirror duel stats saved.",
+      "ja_JP": "第四話リザルト集計完了。クレーン謎解きとアナザージョー戦の記録を保存しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP4A_OUTRO_007": {
+      "zh_CN": "V-Watch 商店提醒：第五话硬仗连场，强烈建议补齐生命上限与炸弹库存！",
+      "en_US": "V-Watch Shop Reminder: Episode 5 is a gauntlet. Stock Life Up and bombs now!",
+      "ja_JP": "Vウォッチショップ案内：第五話は連戦の難関だ。ライフアップと爆弾を十分に補充せよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP4A_OUTRO_008": {
+      "zh_CN": "预告字幕：下一话《午夜雷霆快车》——电梯连战、熔岩密室与烈焰狮子王决战！",
+      "en_US": "Next Episode Preview: Midnight Thunderboy! Elevator bosses, lava chamber, and Fire Leo!",
+      "ja_JP": "次回予告：第五話『真夜中のサンダーボーイ』——エレベーター連戦とファイヤーレオ決戦！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_OUTRO_009": {
+      "zh_CN": "解锁奖励：另一位乔角色档案与蓝港摄影棚原画集现已开放阅览！",
+      "en_US": "Unlock Reward: Another Joe profile and Blue Harbor Studio gallery unlocked!",
+      "ja_JP": "解放報酬：アナザージョー資料とブルーハーバー撮影所ギャラリーが解放されました！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP4A_OUTRO_010": {
+      "zh_CN": "钢铁车轮与轨道擦出耀眼火星，列车呼啸冲入火山深处的黑暗隧道！",
+      "en_US": "Steel wheels throw bright sparks as the express roars into the dark volcano tunnel!",
+      "ja_JP": "鋼鉄の車輪が眩い火花を散らし、列車は火山奥の暗いトンネルへ突入した！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_OUTRO_011": {
+      "zh_CN": "希尔维娅：车厢温度在急剧上升，前方一定就是熔岩密室的入口了！",
+      "en_US": "Silvia: Cabin heat is spiking fast! The magma chamber entrance must be right ahead!",
+      "ja_JP": "シルヴィア：車内の温度が急上昇しているわ！すぐ先が溶岩チェンバーの入口よ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_OUTRO_012": {
+      "zh_CN": "红侠乔：越热越带劲！让烈焰狮子王见识什么叫真正的炽热百烈拳！",
+      "en_US": "Joe: Bring on the heat! Let Fire Leo taste a real Red Hot One Hundred!",
+      "ja_JP": "ジョー：熱いほど燃えるぜ！ファイヤーレオに本物のレッドホット百烈拳を見せてやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_OUTRO_013": {
+      "zh_CN": "蓝队长：记住，在熔岩地带保持冷静，绝不要在火球面前耗尽 VFX 能量！",
+      "en_US": "Captain Blue: Stay cool in the lava zone. Never burn out your VFX gauge facing fireballs!",
+      "ja_JP": "キャプテン・ブルー：溶岩地帯では冷静さを保て。火球の前でVFXを枯渇させるなよ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_OUTRO_014": {
+      "zh_CN": "红侠乔：Henshin-a-Go-Go, Baby！午夜雷霆快车全速冲锋！",
+      "en_US": "Joe: Henshin-a-Go-Go, Baby! Midnight Thunderboy charging at full throttle!",
+      "ja_JP": "ジョー：ヘンシン・ア・ゴー・ゴー、ベイビー！真夜中のサンダーボーイ全速前進！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP4A_OUTRO_015": {
+      "zh_CN": "第四话存档已安全写入记忆卡插槽 A，随时可无缝进入第五话。",
+      "en_US": "Episode 4 progress saved safely to Memory Card Slot A for seamless Episode 5 start.",
+      "ja_JP": "第四話の進行データをメモリーカード スロットAへ安全に保存しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP4A_OUTRO_016": {
+      "zh_CN": "第四话完结！按下确认键开启第五话午夜雷霆快车！",
+      "en_US": "Episode 4 Complete! Press Confirm to launch Episode 5 Midnight Thunderboy!",
+      "ja_JP": "第四話クリア！決定ボタンで第五話・真夜中のサンダーボーイへ進もう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    }
+  }
+}

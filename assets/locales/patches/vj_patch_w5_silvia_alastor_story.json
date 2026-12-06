@@ -1,0 +1,904 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w5_silvia_alastor_story_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 112,
+  "entries": {
+    "W5_HERO2_SILV_OPEN_01": {
+      "zh_CN": "希尔维娅：这一回可不是等待救援的女主角，轮到我亲自担任主角啦！",
+      "en_US": "Silvia: No damsel in distress this time! It is my turn to headline the movie!",
+      "ja_JP": "シルヴィア：今回は助けを待つヒロインじゃないわ！私が主役を務める番よ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_02": {
+      "zh_CN": "红侠乔：哇哦，希尔维娅！你戴上这枚粉色 V-Watch 简直酷毙了！",
+      "en_US": "Viewtiful Joe: Whoa, Silvia! That pink V-Watch looks totally awesome on you!",
+      "ja_JP": "ビューティフル ジョー：おおっ、シルヴィア！ピンクのVウォッチ、最高に似合ってるぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_03": {
+      "zh_CN": "希尔维娅：那是当然！既然你被吸进了大银幕，就由我把你和爸爸一起救出来！",
+      "en_US": "Silvia: Of course! Since you got pulled into the screen, I am rescuing you and Dad!",
+      "ja_JP": "シルヴィア：当たり前よ！あなたが銀幕に吸い込まれたなら、私がパパごと救い出すわ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_04": {
+      "zh_CN": "希尔维娅：变身口号准备——Henshin-a-Go-Go, Baby！",
+      "en_US": "Silvia: Transformation cue ready — Henshin-a-Go-Go, Baby!",
+      "ja_JP": "シルヴィア：変身コール準備完了――ヘンシン・ア・ゴー・ゴー、ベイビー！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_05": {
+      "zh_CN": "系统提示：希尔维娅篇已开始！她的招牌远程枪击与 Replay 能力现已就绪。",
+      "en_US": "System Notice: Silvia's campaign begins! Her signature blaster and Replay are ready.",
+      "ja_JP": "システム通知：シルヴィア編開始！専用ショットとリプレイ能力が使用可能だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_HERO2_SILV_OPEN_06": {
+      "zh_CN": "希尔维娅：Jadow 的杂兵们听好了，本小姐的绒球与双枪可不会手下留情！",
+      "en_US": "Silvia: Listen up, Jadow grunts! My pom-poms and blaster show zero mercy!",
+      "ja_JP": "シルヴィア：ジャドーの雑魚ども、私のポンポンとショットは容赦しないわよ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_07": {
+      "zh_CN": "查尔斯三世：哦？今天换了一位优雅的女士登台？让我为你献上蝙蝠圆舞曲！",
+      "en_US": "Charles III: Oh? A graceful lady steps on stage today? Allow me a bat waltz!",
+      "ja_JP": "チャールズ3世：ほう、本日は麗しき淑女が相手か？コウモリの円舞曲を贈ろう！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_08": {
+      "zh_CN": "希尔维娅：少装绅士了，查尔斯三世！吃我一记 Replay 三连重踢！",
+      "en_US": "Silvia: Drop the gentleman act, Charles III! Taste my triple Replay kick!",
+      "ja_JP": "シルヴィア：紳士ぶるのはやめて、チャールズ3世！リプレイ三連キックを食らいなさい！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_09": {
+      "zh_CN": "浩克·戴维森：哼，一个小姑娘也敢挡在老子前面？快回家看爱情片吧！",
+      "en_US": "Hulk Davidson: Hmph, a girl blocking my road? Go home and watch a romance flick!",
+      "ja_JP": "ハルク・デビッドソン：フン、小娘が俺様の前に立つか？家で恋愛映画でも観てな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_10": {
+      "zh_CN": "希尔维娅：太小看女生可是要吃大亏的，浩克·戴维森！看招！",
+      "en_US": "Silvia: Underestimating girls is a huge mistake, Hulk Davidson! Watch this!",
+      "ja_JP": "シルヴィア：女の子を甘く見ると痛い目を見るわよ、ハルク・デビッドソン！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_11": {
+      "zh_CN": "格兰·布鲁斯：哇哈哈，今天换成了更精致的点心？本鲨鱼就不客气啦！",
+      "en_US": "Gran Bruce: Wahaha, a fancier snack on the menu today? This shark digs right in!",
+      "ja_JP": "グラン・ブルース：ガハハ、今日はお洒落なデザートか？遠慮なくいただくぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_12": {
+      "zh_CN": "希尔维娅：讨厌，弄湿我的战服可是重罪！用慢动作把水雷全送回你嘴里！",
+      "en_US": "Silvia: Ugh, splashing my suit is a crime! Enjoy your sea mines back in Slow!",
+      "ja_JP": "シルヴィア：スーツを濡らすなんて重罪よ！スローで機雷をお返ししてあげる！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_13": {
+      "zh_CN": "另一位乔：有趣……连希尔维娅也觉醒了 VFX 力量？那就让我见识一下吧！",
+      "en_US": "Another Joe: Fascinating... Even Silvia awakened VFX power? Show me what you got!",
+      "ja_JP": "アナザージョー：面白い……シルヴィアまでVFXに目覚めたか？お手並み拝見だ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_14": {
+      "zh_CN": "希尔维娅：模仿乔的招式算什么本事，看我用 Replay 拆穿你的全部幻影！",
+      "en_US": "Silvia: Copying Joe's moves is nothing! My Replay will shatter every decoy!",
+      "ja_JP": "シルヴィア：ジョーの真似事なんて関係ないわ！リプレイで分身ごと暴いてみせる！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_15": {
+      "zh_CN": "烈焰狮子王：勇敢的少女，你的眼眸里燃烧着不输红侠乔的烈火！",
+      "en_US": "Fire Leo: Brave maiden, your eyes burn with fire matching Viewtiful Joe himself!",
+      "ja_JP": "ファイヤーレオ：勇敢なる乙女よ、その瞳にはジョーに劣らぬ烈火が宿っているな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_16": {
+      "zh_CN": "希尔维娅：为了救出爸爸和乔，再炙热的岩浆我也绝不退缩！",
+      "en_US": "Silvia: To save Dad and Joe, not even scorching lava can make me back down!",
+      "ja_JP": "シルヴィア：パパとジョーを救うためなら、どんな溶岩にも退かないわ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_17": {
+      "zh_CN": "蓝王：希尔维娅……你竟然亲自穿着英雄战服站在了我面前！",
+      "en_US": "King Blue: Silvia... You actually stand before me wearing a hero suit yourself!",
+      "ja_JP": "キング・ブルー：シルヴィア……自らヒーロースーツを纏って私の前に立つとはな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_18": {
+      "zh_CN": "希尔维娅：爸爸，别再沉迷于虚幻的银幕了！让我用行动证明现实同样精彩！",
+      "en_US": "Silvia: Dad, let go of this illusion! I will prove reality shines just as bright!",
+      "ja_JP": "シルヴィア：パパ、偽りの銀幕から目を覚まして！現実の輝きを私が見せてあげる！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_19": {
+      "zh_CN": "蓝队长：哈哈……看来我的女儿早已长大，甚至比我当年更加耀眼！",
+      "en_US": "Captain Blue: Haha... My daughter has truly grown, shining brighter than I ever did!",
+      "ja_JP": "キャプテン・ブルー：はは……娘はいつの間にか私以上に眩しい英雄へ成長したな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_20": {
+      "zh_CN": "希尔维娅结局一：轨道要塞崩塌之际，希尔维娅驾驭 Six Machine 帅气冲出宇宙！",
+      "en_US": "Silvia Ending 1: As the fortress falls, Silvia pilots Six Machine cleanly home!",
+      "ja_JP": "シルヴィア結末1：要塞崩壊の中、シルヴィアはシックスマシンで華麗に宇宙を脱出！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_21": {
+      "zh_CN": "希尔维娅结局二：回到影院，乔激动地鼓掌称赞她是全宇宙最棒的女主角！",
+      "en_US": "Silvia Ending 2: Back at the cinema, Joe cheers her as the greatest leading lady!",
+      "ja_JP": "シルヴィア結末2：劇場へ戻り、ジョーは宇宙一のヒロインだと拍手喝采を送った！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_22": {
+      "zh_CN": "希尔维娅结局三：以后拍续集时，记得把我的名字排在海报第一行哦，乔！",
+      "en_US": "Silvia Ending 3: Put my name first on the sequel poster next time, Joe!",
+      "ja_JP": "シルヴィア結末3：次の続編ポスターでは私の名前を一番上に載せてね、ジョー！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_23": {
+      "zh_CN": "希尔维娅结局四：蓝队长微笑着为女儿颁发了金光闪闪的最佳女主角奖杯。",
+      "en_US": "Silvia Ending 4: Captain Blue smiles and hands his daughter the Best Actress trophy.",
+      "ja_JP": "シルヴィア結末4：キャプテン・ブルーは笑顔で娘へ最優秀主演女優賞のトロフィーを贈った。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_24": {
+      "zh_CN": "希尔维娅特性：基础连击附带远程能量弹，中距离牵制能力冠绝全场。",
+      "en_US": "Silvia Trait: Basic combos fire energy shots, giving unmatched mid-range pressure.",
+      "ja_JP": "シルヴィア特性：通常連撃に遠距離ショットが組み込まれ、中距離の制圧力が抜群。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_25": {
+      "zh_CN": "希尔维娅特性：无法使用 Mach Speed，但取而代之的 Replay 爆发力无与伦比。",
+      "en_US": "Silvia Trait: Trades Mach Speed for Replay, unlocking unrivaled triple-hit bursts.",
+      "ja_JP": "シルヴィア特性：マッハスピードの代わりにリプレイを装備し、無類の三倍爆発力を誇る。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_26": {
+      "zh_CN": "希尔维娅提示：善用跳跃射击保持安全距离，等敌人晕眩再贴身发动 Replay。",
+      "en_US": "Silvia Tip: Poke safely with jump shots, then rush in with Replay on dizzy foes.",
+      "ja_JP": "シルヴィアヒント：ジャンプ射撃で牽制し、敵がピヨったら密着リプレイで決めよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_27": {
+      "zh_CN": "希尔维娅提示：开启 Replay 时切记规避攻击，因为自己承受的伤害也会翻倍重复！",
+      "en_US": "Silvia Tip: Guard carefully during Replay, as incoming enemy hits repeat on you too!",
+      "ja_JP": "シルヴィアヒント：リプレイ発動中は自分の被弾も連続発生するため回避を最優先に！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_SILV_OPEN_28": {
+      "zh_CN": "希尔维娅篇通关：恭喜见证粉红闪电的传奇首映！",
+      "en_US": "Silvia Campaign Cleared: Congrats on the premiere of the pink lightning legend!",
+      "ja_JP": "シルヴィア編クリア：ピンクの閃光が飾る伝説のプレミア上映、見事完走！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_HERO2_ALAS_OPEN_01": {
+      "zh_CN": "魔剑阿拉斯托尔：呵，红侠乔的剧本看腻了。这座电影世界，就由本魔剑接管吧！",
+      "en_US": "Alastor: Heh, tired of Joe's script. This movie world belongs to the blade now!",
+      "ja_JP": "アラストル：フッ、ジョーの脚本は見飽きた。この映画世界は我が魔剣が主役を奪う！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_02": {
+      "zh_CN": "魔剑阿拉斯托尔：蓝色的雷霆在剑身咆哮……Jadow 的杂鱼们，准备化作焦炭吧！",
+      "en_US": "Alastor: Blue lightning howls along my edge... Jadow fodder, prepare to burn!",
+      "ja_JP": "アラストル：蒼き雷鳴が刃に唸る……ジャドーの雑魚ども、黒焦げになる覚悟はよいか！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_03": {
+      "zh_CN": "魔剑阿拉斯托尔：不需要什么英雄披风，魔剑之魂便是世间最华丽的特效！",
+      "en_US": "Alastor: Who needs a hero cape? A demon blade's soul is the finest VFX alive!",
+      "ja_JP": "アラストル：ヒーローのマントなど不要。魔剣の魂こそ至高のVFXだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_04": {
+      "zh_CN": "魔剑阿拉斯托尔：觉醒吧，魔人之力——Henshin-a-Go-Go, Baby！",
+      "en_US": "Alastor: Awaken, thunderous soul — Henshin-a-Go-Go, Baby!",
+      "ja_JP": "アラストル：目覚めよ、雷鳴の魂――ヘンシン・ア・ゴー・ゴー、ベイビー！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_05": {
+      "zh_CN": "系统提示：魔剑阿拉斯托尔篇已开始！专属 Vortex 雷霆冲刺与飞剑连段已解锁。",
+      "en_US": "System Notice: Alastor's campaign begins! Exclusive Vortex rush and blade combos ready.",
+      "ja_JP": "システム通知：アラストル編開始！専用ヴォルテックスと魔剣コンボが解放された。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_HERO2_ALAS_OPEN_06": {
+      "zh_CN": "魔剑阿拉斯托尔：想要在银幕上留下名字，光靠耍宝可不够，得有撕裂雷云的锋芒！",
+      "en_US": "Alastor: Comedy will not carve your name on screen; you need an edge that splits clouds!",
+      "ja_JP": "アラストル：おどけるだけでは銀幕に名は残せぬ。雷雲を裂く刃こそが必要なのだ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_07": {
+      "zh_CN": "查尔斯三世：你不是红侠乔！这股令人战栗的魔剑杀气究竟是怎么回事？！",
+      "en_US": "Charles III: You are not Viewtiful Joe! What is this chilling demon-blade aura?!",
+      "ja_JP": "チャールズ3世：貴様、ジョーではないな！この背筋が凍る魔剣の殺気は何だ！？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_08": {
+      "zh_CN": "魔剑阿拉斯托尔：蝙蝠绅士？正好拿你的斗篷来试试我新磨的雷霆剑气！",
+      "en_US": "Alastor: A bat gentleman? Your cape makes a fine test target for my thunder edge!",
+      "ja_JP": "アラストル：コウモリ紳士だと？貴様のマントで我が雷撃の切れ味を試してやろう！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_09": {
+      "zh_CN": "浩克·戴维森：管你是谁！只要挡在老子斧头前面，通通劈成两半！",
+      "en_US": "Hulk Davidson: Who cares who you are! Anyone in front of my axe gets split in two!",
+      "ja_JP": "ハルク・デビッドソン：誰だろうが関係ねえ！斧の前に立つ奴は全員真っ二つだ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_10": {
+      "zh_CN": "魔剑阿拉斯托尔：笨重的铁斧也敢与魔剑争锋？用 Vortex 让你连影子都摸不到！",
+      "en_US": "Alastor: A clumsy axe challenging a demon blade? Vortex will leave you swinging at air!",
+      "ja_JP": "アラストル：鈍重な斧で魔剣に挑むか？ヴォルテックスで影すら踏ませぬわ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_11": {
+      "zh_CN": "格兰·布鲁斯：呜哇，这身带电的盔甲看着就扎嘴，我还是先撤吧？",
+      "en_US": "Gran Bruce: Whoa, that electrified armor looks way too shocking to chew!",
+      "ja_JP": "グラン・ブルース：うわっ、電気バチバチの鎧なんて噛んだら痺れるぜ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_12": {
+      "zh_CN": "魔剑阿拉斯托尔：水与雷乃绝配，大白鲨，准备好尝尝高压电击的滋味了吗？",
+      "en_US": "Alastor: Water and lightning pair wonderfully! Ready for high voltage, shark?",
+      "ja_JP": "アラストル：水と雷は最高の相性だ。大鮫よ、高圧電撃を味わうがいい！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_13": {
+      "zh_CN": "另一位乔：魔剑阿拉斯托尔？你走错片场了吧，这里可不是恶魔猎人的舞台！",
+      "en_US": "Another Joe: Alastor? Wrong soundstage! This is not a devil hunter's set!",
+      "ja_JP": "アナザージョー：アラストルだと？撮影スタジオを間違えたんじゃないのか！？",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_14": {
+      "zh_CN": "魔剑阿拉斯托尔：哪里有强者，哪里就是我的片场！拔出你的招式吧，影子！",
+      "en_US": "Alastor: Wherever strong foes gather is my stage! Bring out your best, shadow!",
+      "ja_JP": "アラストル：強者のいる場所こそ我が舞台！全力でかかってこい、影の戦士よ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_15": {
+      "zh_CN": "烈焰狮子王：好惊人的雷霆威压！看来今天将是一场冰火与雷电的巅峰厮杀！",
+      "en_US": "Fire Leo: What immense thunder pressure! Today shall see flames clash with lightning!",
+      "ja_JP": "ファイヤーレオ：凄まじい雷の覇気だ！炎と雷が激突する頂上決戦になりそうだな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_16": {
+      "zh_CN": "魔剑阿拉斯托尔：正合我意！让你的熔岩见识一下何为真正的紫色闪电！",
+      "en_US": "Alastor: My sentiments exactly! Let your lava taste true violet lightning!",
+      "ja_JP": "アラストル：望むところだ！貴様の溶岩に真の紫電を叩き込んでやろう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_17": {
+      "zh_CN": "蓝王：什么？！执掌雷霆的魔剑竟然一路杀到了宇宙要塞？！",
+      "en_US": "King Blue: What?! The thunder-wielding demon blade fought all the way to orbit?!",
+      "ja_JP": "キング・ブルー：なにっ！？雷を操る魔剣が宇宙要塞まで斬り込んできたというのか！？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_18": {
+      "zh_CN": "魔剑阿拉斯托尔：同为雷电驾驭者，今天就来决出谁才是唯一的雷霆之王！",
+      "en_US": "Alastor: Two masters of thunder! Today we settle who truly rules the storm!",
+      "ja_JP": "アラストル：同じく雷を操る者同士、真の雷王はどちらか今ここで決めようぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_19": {
+      "zh_CN": "蓝队长：不可思议……竟能以纯粹的剑意击溃我的雷网，你确实配得上宿敌之名。",
+      "en_US": "Captain Blue: Remarkable... Shattering my thunder net with pure blade mastery.",
+      "ja_JP": "キャプテン・ブルー：驚嘆に値する……純粋な剣技で我が雷網を破るとは見事だ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_20": {
+      "zh_CN": "魔剑结局一：要塞崩解的火光中，魔剑阿拉斯托尔化作一道黑雷划破宇宙归返。",
+      "en_US": "Alastor Ending 1: Amidst the collapsing fortress, Alastor streaks home as black lightning.",
+      "ja_JP": "アラストル結末1：崩壊する要塞の閃光の中、アラストルは黒き稲妻となり帰還した。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_21": {
+      "zh_CN": "魔剑结局二：影院屋顶的雷雨夜里，魔剑静静俯瞰着红侠乔与希尔维娅远去的背影。",
+      "en_US": "Alastor Ending 2: On a stormy cinema roof, Alastor watches Joe and Silvia head home.",
+      "ja_JP": "アラストル結末2：雷雨の劇場屋上から、魔剣はジョーとシルヴィアの背中を見送った。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_22": {
+      "zh_CN": "魔剑结局三：哼，这部电影的票房归我了，红侠乔。下次再战时别让我失望！",
+      "en_US": "Alastor Ending 3: Heh, this box office is mine, Joe. Do not disappoint me next time!",
+      "ja_JP": "アラストル結末3：フッ、今回の興行は俺の勝ちだジョー。次の対決も期待しているぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_23": {
+      "zh_CN": "魔剑结局四：随着一声霹雳，魔剑化为紫电消散在银幕深处，等待下一场豪战。",
+      "en_US": "Alastor Ending 4: With a thunderclap, Alastor fades into violet light awaiting the next duel.",
+      "ja_JP": "アラストル結末4：雷鳴と共に紫電へ溶け、次なる強敵を求めて銀幕の奥へと消えた。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_24": {
+      "zh_CN": "魔剑特性：普通攻击自带剑气判定，攻击距离与硬直削减显著优于赤手空拳。",
+      "en_US": "Alastor Trait: Blade normals extend reach and shred guard faster than bare fists.",
+      "ja_JP": "アラストル特性：通常技に剣気が宿り、リーチとガード削り性能が極めて高い。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_25": {
+      "zh_CN": "魔剑特性：Vortex 冲刺可在空中与地面化作雷霆龙卷，兼顾位移与高频伤害。",
+      "en_US": "Alastor Trait: Vortex transforms you into a lightning tornado on ground or midair.",
+      "ja_JP": "アラストル特性：ヴォルテックスは地上・空中問わず雷竜巻となり移動と火力を両立。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_26": {
+      "zh_CN": "魔剑提示：空中悬停配合飞剑齐射，可无伤压制地面大批比安基与重兵。",
+      "en_US": "Alastor Tip: Hover midair with orbiting blade volleys to dominate ground packs safely.",
+      "ja_JP": "アラストルヒント：空中ホバリングからの飛剣連射で地上の敵を安全に制圧できる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_27": {
+      "zh_CN": "魔剑提示：开启魔人雷暴形态时 VFX 消耗较快，建议优先在商店升级涡轮充能器。",
+      "en_US": "Alastor Tip: Thunder form drains VFX rapidly; prioritize VFX Turbo Charger in shop.",
+      "ja_JP": "アラストルヒント：雷撃形態はVFX消費が速いため、ターボチャージャー強化が必須。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_ALAS_OPEN_28": {
+      "zh_CN": "魔剑阿拉斯托尔篇通关：黑色雷霆已铭刻于电影世界传奇殿堂！",
+      "en_US": "Alastor Campaign Cleared: Black lightning is etched into Movieland's Hall of Fame!",
+      "ja_JP": "アラストル編クリア：黒き稲妻の伝説がムービーランドの殿堂に刻まれた！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_HERO2_RPLY_01": {
+      "zh_CN": "REPLAY! 三重镜头回放启动，准备迎接三倍连击冲击！",
+      "en_US": "REPLAY! Triple camera playback active — brace for triple-hit impact!",
+      "ja_JP": "REPLAY! 三重カメラ再生発動！三倍ヒットの衝撃を味わいなさい！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_HERO2_RPLY_02": {
+      "zh_CN": "希尔维娅：精彩镜头当然要连放三遍才过瘾——Replay！",
+      "en_US": "Silvia: A great shot deserves three encores — Replay!",
+      "ja_JP": "シルヴィア：最高のカットは三回繰り返さなきゃね――リプレイ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_RPLY_03": {
+      "zh_CN": "希尔维娅：一击、两击、三击！V 点数像爆米花一样炸出来啦！",
+      "en_US": "Silvia: One, two, three hits! V-Points are popping like fresh popcorn!",
+      "ja_JP": "シルヴィア：一発、二発、三発！Vポイントがポップコーンみたいに弾けるわ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_RPLY_04": {
+      "zh_CN": "Replay 提示：在 Replay 激活瞬间命中晕眩头目，可一次打出三段爆发伤害！",
+      "en_US": "Replay Tip: Strike a dizzy boss during Replay to triple your burst damage!",
+      "ja_JP": "リプレイヒント：ピヨり中のボスへリプレイ攻撃を当てると三倍の瞬間火力が出る！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_RPLY_05": {
+      "zh_CN": "Replay 提示：配合粉红冲击炸弹使用 Replay，单颗炸弹可触发三连爆破！",
+      "en_US": "Replay Tip: Pair Replay with Shocking Pink to trigger triple bomb blasts!",
+      "ja_JP": "リプレイヒント：ショッキングピンクとリプレイを合わせれば三連続爆発が発生！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_RPLY_06": {
+      "zh_CN": "希尔维娅：糟糕，刚才没躲开，Replay 让我连续挨了三下！",
+      "en_US": "Silvia: Ouch! Missed the dodge and Replay hit me three times in a row!",
+      "ja_JP": "シルヴィア：しまった、避け損ねてリプレイで三連続ダメージを受けちゃった！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_RPLY_07": {
+      "zh_CN": "Replay 警告：高风险高回报！敌方攻击落身前请立即松开 Replay 按键！",
+      "en_US": "Replay Alert: High risk, high reward! Release Replay before enemy blows land!",
+      "ja_JP": "リプレイ警告：ハイリスク・ハイリターン！被弾直前は即座にリプレイを解除せよ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_HERO2_RPLY_08": {
+      "zh_CN": "希尔维娅：看我的绒球旋风连踢，镜头给我拉近一点！",
+      "en_US": "Silvia: Watch my pom-pom cyclone kick! Zoom that camera in closer!",
+      "ja_JP": "シルヴィア：私のポンポン旋風脚を見て！カメラ、もっとアップにして！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_RPLY_09": {
+      "zh_CN": "希尔维娅：双枪精准点射——休想靠近我一步！",
+      "en_US": "Silvia: Precision blaster fire! Do not even think about stepping closer!",
+      "ja_JP": "シルヴィア：精密ショット連射――一歩たりとも近づかせないわ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_RPLY_10": {
+      "zh_CN": "希尔维娅：完美闪避！比乔还要轻盈优雅，对吧？",
+      "en_US": "Silvia: Perfect dodge! Even lighter and more graceful than Joe, right?",
+      "ja_JP": "シルヴィア：完璧な回避！ジョーよりもずっと軽やかで華麗でしょ？",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_RPLY_11": {
+      "zh_CN": "希尔维娅：空中射击接特写下踢——这就是女主角的华丽连招！",
+      "en_US": "Silvia: Air shot into Zoom In dive kick! That is a leading lady's combo!",
+      "ja_JP": "シルヴィア：空中射撃からズームイン急降下！これぞヒロインの華麗なコンボよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_RPLY_12": {
+      "zh_CN": "希尔维娅：能量过载啦！快让我喘口气重新补妆变身！",
+      "en_US": "Silvia: Burnout! Give me a second to catch my breath and transform back!",
+      "ja_JP": "シルヴィア：バーンアウトしちゃった！一息ついてすぐ変身し直すわ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_RPLY_13": {
+      "zh_CN": "Replay 连击：三重回放击破达成！华丽度瞬间爆表！",
+      "en_US": "Replay Chain: Triple playback KO achieved! Style gauge maxed out!",
+      "ja_JP": "リプレイ連撃：三重再生撃破を達成！華麗度が一気にカンスト！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_HERO2_RPLY_14": {
+      "zh_CN": "希尔维娅：三倍慢动作回放，连子弹轨迹都像慢舞一样清晰！",
+      "en_US": "Silvia: Slow plus Replay makes every bullet arc look like a slow dance!",
+      "ja_JP": "シルヴィア：スローとリプレイを重ねれば弾道すら優雅なダンスに見えるわ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_RPLY_15": {
+      "zh_CN": "希尔维娅：哼，敢抢走我的爆米花桶，就让你尝尝三倍怒火！",
+      "en_US": "Silvia: Steal my popcorn bucket and you face triple the fury!",
+      "ja_JP": "シルヴィア：私のポップコーンを奪った罪は重いわよ、三倍のお仕置きね！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_RPLY_16": {
+      "zh_CN": "希尔维娅：VIEWTIFUL! 这一条一次过，导演直接收工吧！",
+      "en_US": "Silvia: VIEWTIFUL! Nailed it in one take, Director!",
+      "ja_JP": "シルヴィア：VIEWTIFUL! 一発OKね、監督さん！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_RPLY_17": {
+      "zh_CN": "希尔维娅：AWESOME! 观众席的尖叫声我已经听到啦！",
+      "en_US": "Silvia: AWESOME! I can already hear the theater crowd cheering!",
+      "ja_JP": "シルヴィア：AWESOME! 客席の大歓声がここまで聞こえるわ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_RPLY_18": {
+      "zh_CN": "希尔维娅：回旋镖配合 Replay，一次就能把远处的机关全敲响！",
+      "en_US": "Silvia: Voomerang plus Replay triggers distant switches in one toss!",
+      "ja_JP": "シルヴィア：ブーメランとリプレイなら遠くのスイッチも一投で連続起動できるわ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_RPLY_19": {
+      "zh_CN": "希尔维娅：这身粉色战服可是特制防尘款，打完架照样闪闪发光！",
+      "en_US": "Silvia: This pink suit is custom-made — still sparkling after a brawl!",
+      "ja_JP": "シルヴィア：特注のピンクスーツは戦いの後でもピカピカのままよ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_RPLY_20": {
+      "zh_CN": "希尔维娅：蓝队长教的步法果然好用，连重装甲都碰不到我衣角！",
+      "en_US": "Silvia: Captain Blue's footwork really works! Heavy armor cannot touch me!",
+      "ja_JP": "シルヴィア：キャプテン・ブルー直伝のステップよ、重装甲もかすりもしないわ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_RPLY_21": {
+      "zh_CN": "希尔维娅：滑铲钻过激光网，再反手一枪解决炮台！",
+      "en_US": "Silvia: Slide under the laser grid and pop the turret with one clean shot!",
+      "ja_JP": "シルヴィア：レーザー網をスライディングで潜って、振り向きざまに砲台を撃破！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_RPLY_22": {
+      "zh_CN": "希尔维娅：受身成功！本小姐才不会狼狈摔在红毯上呢！",
+      "en_US": "Silvia: Clean Ukemi! A star never tumbles awkwardly on the red carpet!",
+      "ja_JP": "シルヴィア：ウケミ成功！スターはレッドカーペットで無様に転んだりしないわ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_RPLY_23": {
+      "zh_CN": "希尔维娅：再来一次特写定格——完美收尾！",
+      "en_US": "Silvia: One more Zoom In freeze-frame — flawless finale!",
+      "ja_JP": "シルヴィア：もう一回ズームインで決めポーズ――完璧なフィニッシュ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_RPLY_24": {
+      "zh_CN": "希尔维娅：乔，你可要抓紧练习了，不然主角宝座真要归我咯！",
+      "en_US": "Silvia: Better keep practicing, Joe, or the lead role is officially mine!",
+      "ja_JP": "シルヴィア：しっかり練習しないと、本当に主役の座を奪っちゃうわよ、ジョー！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_RPLY_25": {
+      "zh_CN": "Replay 教学：按住特写并触发 Replay，可将近身踢击化作粉色星光连爆。",
+      "en_US": "Replay Guide: Combine Zoom In with Replay to turn kicks into pink star bursts.",
+      "ja_JP": "リプレイ解説：ズームインとリプレイの併用で蹴りがピンクの星光連爆へ変化。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_RPLY_26": {
+      "zh_CN": "Replay 教学：双枪射击不受 Replay 自伤影响，中距离压制极其稳健。",
+      "en_US": "Replay Guide: Ranged blaster shots avoid close-up risk for steady Replay pressure.",
+      "ja_JP": "リプレイ解説：遠距離ショットは反撃リスクが低く、安定したリプレイ火力を出せる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_RPLY_27": {
+      "zh_CN": "希尔维娅：全敌清除！下一幕的聚光灯已经亮起来了！",
+      "en_US": "Silvia: All clear! The spotlights for the next scene are already shining!",
+      "ja_JP": "シルヴィア：全員片付いたわ！次のシーンのスポットライトがもう点いているわよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_RPLY_28": {
+      "zh_CN": "希尔维娅：保持微笑，保持酷炫——这就是希尔维娅流动作美学！",
+      "en_US": "Silvia: Keep smiling, stay cool — that is Silvia's action cinema style!",
+      "ja_JP": "シルヴィア：笑顔を絶やさずクールに決める――それがシルヴィア流アクションよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_01": {
+      "zh_CN": "VORTEX! 雷霆漩涡全开，将挡路之敌尽数卷入风暴！",
+      "en_US": "VORTEX! Thunder cyclone unleashed — drag every foe into the storm!",
+      "ja_JP": "VORTEX! 雷霆の渦を解き放て、立ち塞がる敵を嵐へ飲み込め！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_HERO2_VRTX_02": {
+      "zh_CN": "魔剑阿拉斯托尔：化作紫色疾风吧——Vortex 突袭！",
+      "en_US": "Alastor: Become a violet tempest — Vortex strike!",
+      "ja_JP": "アラストル：紫電の疾風となれ――ヴォルテックス突撃！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_03": {
+      "zh_CN": "魔剑阿拉斯托尔：雷鸣剑气三连斩，连空气都为之战栗！",
+      "en_US": "Alastor: Triple thunder-edge slash! Even the air trembles!",
+      "ja_JP": "アラストル：雷鳴剣気三連斬、大気すら震え上がるぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_04": {
+      "zh_CN": "Vortex 提示：空中发动 Vortex 可快速穿越激光陷阱与宽阔深渊。",
+      "en_US": "Vortex Tip: Activate aerial Vortex to dash cleanly across laser traps and chasms.",
+      "ja_JP": "ヴォルテックスヒント：空中ヴォルテックスでレーザー罠や広い谷を一気に突破可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_05": {
+      "zh_CN": "Vortex 提示：在慢动作下释放 Vortex 雷击，单发电流伤害大幅攀升。",
+      "en_US": "Vortex Tip: Pair Slow with Vortex lightning to dramatically amplify shock damage.",
+      "ja_JP": "ヴォルテックスヒント：スロー中にヴォルテックス雷撃を放つと一撃の威力が大幅増。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_06": {
+      "zh_CN": "魔剑阿拉斯托尔：区区杂兵也想包围我？飞剑护阵，全数贯穿！",
+      "en_US": "Alastor: Grunts trying to surround me? Orbiting blades, pierce them all!",
+      "ja_JP": "アラストル：雑魚どもが包囲する気か？飛剣陣よ、残らず貫け！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_07": {
+      "zh_CN": "魔剑阿拉斯托尔：慢动作里看清了你的破绽——一剑断魂！",
+      "en_US": "Alastor: I see your opening clear as day in Slow — decisive strike!",
+      "ja_JP": "アラストル：スローの中で隙は丸見えだ――一閃にて断つ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_08": {
+      "zh_CN": "魔剑阿拉斯托尔：特写镜头？哼，正好记录下魔剑劈裂大地的瞬间！",
+      "en_US": "Alastor: A Zoom In close-up? Fitting to capture my blade splitting the earth!",
+      "ja_JP": "アラストル：ズームインか？魔剣が大地を裂く瞬間を刻むには丁度いいな！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_09": {
+      "zh_CN": "魔剑阿拉斯托尔：Mach Speed 雷步！在电光熄灭前胜负已分！",
+      "en_US": "Alastor: Mach Speed thunder step! Decided before the lightning fades!",
+      "ja_JP": "アラストル：マッハスピード雷歩！閃光が消える前に決着をつけてやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_10": {
+      "zh_CN": "魔剑阿拉斯托尔：弹反成功！你那软弱的攻击连给我磨剑都不够格！",
+      "en_US": "Alastor: Clean parry! That weak blow is unfit even to sharpen my blade!",
+      "ja_JP": "アラストル：弾き返し成功！その程度の鈍撃、我が刃の砥石にもならぬわ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_11": {
+      "zh_CN": "魔剑阿拉斯托尔：受身落地！这点冲击休想让我单膝跪地！",
+      "en_US": "Alastor: Ukemi landing! No mere shockwave will force me to one knee!",
+      "ja_JP": "アラストル：ウケミ着地！この程度の衝撃で膝をつく俺ではないぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_12": {
+      "zh_CN": "魔剑阿拉斯托尔：啧，能量过载了吗……暂且收敛雷霆，静待下一轮爆发。",
+      "en_US": "Alastor: Tch, Burnout already? Sheathe the thunder briefly until it surges again.",
+      "ja_JP": "アラストル：チッ、バーンアウトか……しばし雷を収め、次の閃きを待つとしよう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_13": {
+      "zh_CN": "Vortex 连击：雷霆龙卷连续贯穿五名目标，连锁电弧触发！",
+      "en_US": "Vortex Chain: Thunder cyclone pierced five foes! Chain lightning active!",
+      "ja_JP": "ヴォルテックス連撃：雷竜巻が五体を貫通！連鎖電撃が発動した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_HERO2_VRTX_14": {
+      "zh_CN": "魔剑阿拉斯托尔：把这颗粉红冲击炸弹用剑尖送回去，享受绚烂的雷火吧！",
+      "en_US": "Alastor: Flick that Shocking Pink right back with my blade tip — enjoy the fireworks!",
+      "ja_JP": "アラストル：ショッキングピンクを剣先で弾き返してやる、雷火の花火を楽しめ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_15": {
+      "zh_CN": "魔剑阿拉斯托尔：回旋镖？我更偏爱旋转飞剑，但多一份锋利也无妨。",
+      "en_US": "Alastor: A Voomerang? I prefer orbiting swords, yet extra steel never hurts.",
+      "ja_JP": "アラストル：ブーメランか？飛剣の方が好みだが、鋭い刃が増えて困ることもない。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_16": {
+      "zh_CN": "魔剑阿拉斯托尔：COOL! 这种程度的热身总算有点意思了！",
+      "en_US": "Alastor: COOL! This warm-up is finally getting interesting!",
+      "ja_JP": "アラストル：COOL! この程度の肩慣らし、ようやく面白くなってきたぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_17": {
+      "zh_CN": "魔剑阿拉斯托尔：AMAZING! 雷鸣与刀光交织，这才是真正的战栗美学！",
+      "en_US": "Alastor: AMAZING! Thunder and steel intertwined — pure thrilling artistry!",
+      "ja_JP": "アラストル：AMAZING! 雷鳴と刃が織り成す戦慄の美学、見事なものだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_18": {
+      "zh_CN": "魔剑阿拉斯托尔：空中悬停剑雨！地面上的爬虫们无处可逃！",
+      "en_US": "Alastor: Hovering blade rain! Nowhere to hide down there!",
+      "ja_JP": "アラストル：空中ホバリング剣雨！地上の敵どもに逃げ場はないぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_19": {
+      "zh_CN": "魔剑阿拉斯托尔：滑铲斩击接上挑——把重甲撕开一道闪电裂口！",
+      "en_US": "Alastor: Sliding slash into launcher — carve a lightning rift through heavy plate!",
+      "ja_JP": "アラストル：スライディング斬りから打ち上げ――重装甲に雷の裂け目を刻む！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_20": {
+      "zh_CN": "魔剑阿拉斯托尔：永恒红侠？不，由我施展的乃是终极雷霆审判！",
+      "en_US": "Alastor: Viewtiful Forever? In my hands, it becomes Ultimate Thunder Judgment!",
+      "ja_JP": "アラストル：ビューティフルフォーエバー？我が手にかかれば究極の雷撃審判だ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_21": {
+      "zh_CN": "魔剑阿拉斯托尔：炽热百烈斩！在一秒内刻下百道雷光剑痕！",
+      "en_US": "Alastor: Blazing hundred-slash! Carve a hundred lightning strokes in one second!",
+      "ja_JP": "アラストル：紅蓮の百烈斬！一秒のうちに百条の雷光を刻み込む！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_22": {
+      "zh_CN": "魔剑阿拉斯托尔：哼，连希尔维娅都在进步，本魔剑怎能停下锋芒？",
+      "en_US": "Alastor: Hmph, even Silvia grows stronger; this blade must never dull!",
+      "ja_JP": "アラストル：フン、シルヴィアまで腕を上げているのだ、我が刃も鈍らせるわけにはいかぬ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_23": {
+      "zh_CN": "魔剑阿拉斯托尔：红侠乔，等我刷破你的全关 Rainbow-V 记录，看你还能否淡定！",
+      "en_US": "Alastor: Viewtiful Joe, wait until I beat every one of your Rainbow-V records!",
+      "ja_JP": "アラストル：ジョーよ、お前の全ステージ・レインボーV記録を塗り替えてやろう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_24": {
+      "zh_CN": "魔剑阿拉斯托尔：高空俯冲雷枪——轰碎整个片场地板！",
+      "en_US": "Alastor: High-altitude thunder dive — shatter the entire soundstage floor!",
+      "ja_JP": "アラストル：高空急降下雷槍――スタジオの床ごと粉砕してくれる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_25": {
+      "zh_CN": "Vortex 教学：Vortex 冲击结束瞬间可立即衔接空中连击，无缝压制高空头目。",
+      "en_US": "Vortex Guide: Cancel Vortex end frames directly into Air Joe to pressure flying bosses.",
+      "ja_JP": "ヴォルテックス解説：ヴォルテックス終了直後にエアジョーへ繋ぎ飛行ボスを逃さず追撃。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_26": {
+      "zh_CN": "Vortex 教学：面对密集弹幕时，以 Vortex 无敌切入敌阵反守为攻。",
+      "en_US": "Vortex Guide: Cut through dense bullet curtains with Vortex to flip defense to offense.",
+      "ja_JP": "ヴォルテックス解説：厚い弾幕はヴォルテックスで切り裂き、一気に攻勢へ転じよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_27": {
+      "zh_CN": "魔剑阿拉斯托尔：全场肃清。下一场战斗最好能带来更像样的对手。",
+      "en_US": "Alastor: Stage cleared. The next scene had better bring worthier foes.",
+      "ja_JP": "アラストル：一掃完了だ。次のシーンではもう少し手応えのある強敵を用意しろ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_HERO2_VRTX_28": {
+      "zh_CN": "魔剑阿拉斯托尔：雷霆永不熄灭，片场永不落幕！",
+      "en_US": "Alastor: Thunder never dies, and the curtain never falls!",
+      "ja_JP": "アラストル：雷鳴は永遠に鳴り止まず、戦いの幕も決して降りぬ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

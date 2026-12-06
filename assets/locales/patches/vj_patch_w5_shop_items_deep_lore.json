@@ -1,0 +1,904 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w5_shop_items_deep_lore_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 112,
+  "entries": {
+    "W5_SLORE_SLIDE_01": {
+      "zh_CN": "滑铲背景：源自特摄英雄标志性的低姿突进动作，专为钻过敌方高段火网设计。",
+      "en_US": "Sliding Lore: Inspired by classic tokusatsu low dashes built to slip under high fire.",
+      "ja_JP": "スライディング解説：特撮ヒーロー伝統の低姿勢突進。上段弾幕を潜るために考案。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_SLIDE_02": {
+      "zh_CN": "滑铲帧数：起手仅 4 帧即可进入低身无敌判定，收招可通过跳跃立即取消。",
+      "en_US": "Sliding Frames: Enters low profile on frame 4; recovery can be jump-canceled instantly.",
+      "ja_JP": "スライディング性能：発生4フレームで低姿勢へ移行。硬直はジャンプで即キャンセル可。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_SLIDE_03": {
+      "zh_CN": "滑铲进阶：配合慢动作滑铲可把成排比安基直接铲飞，是起手连击的高效手段。",
+      "en_US": "Sliding Advice: Slow Sliding scoops entire Bianky rows for effortless combo starters.",
+      "ja_JP": "スライディング応用：スロー併用でビアンキー列を一気に浮かせ、コンボ始動に最適。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_SLIDE_04": {
+      "zh_CN": "滑铲进阶：面对克罗马蒂重兵持盾状态时，滑铲踢击下盘可迫使其暴露破绽。",
+      "en_US": "Sliding Advice: Aim Sliding at Cromarty's unarmored feet to pry open their shield.",
+      "ja_JP": "スライディング応用：盾持ちクロマティの足元を払えばガードの隙をこじ開けられる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_SLIDE_05": {
+      "zh_CN": "滑铲技巧：滑铲命中晕眩敌人后立刻接特写上勾拳，可无缝衔接空中连段。",
+      "en_US": "Sliding Combo: Cancel a dizzy Sliding hit into Zoom In uppercut for air follow-ups.",
+      "ja_JP": "スライディング連携：ピヨり敵へ当てたら即ズームインアッパーで空中コンボへ繋げよう。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_SLIDE_06": {
+      "zh_CN": "滑铲注意：切勿在熔岩或尖刺边缘盲目滑铲，收招惯性可能让你滑出平台。",
+      "en_US": "Sliding Note: Avoid blind Sliding near lava edges; slide momentum can carry you off.",
+      "ja_JP": "スライディング注意：溶岩やトゲの端では慣性で落下しやすいため距離感に注意。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_SLIDE_07": {
+      "zh_CN": "滑铲评分：在 Mach Speed 下滑铲穿敌会自动附带火焰判定，大幅拉高 V 点数。",
+      "en_US": "Sliding Score: Sliding under Mach Speed ignites foes for rapid V-Points growth.",
+      "ja_JP": "スライディング評価：マッハスピード中のスライディングは炎上判定付きで高得点。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_AIRJOE_01": {
+      "zh_CN": "空中连击背景：蓝队长亲自设计的滞空格斗术，让红侠乔在银幕上宛如飞燕。",
+      "en_US": "Air Joe Lore: Aerial combat art crafted by Captain Blue to keep Joe airborne on film.",
+      "ja_JP": "エアジョー解説：キャプテン・ブルー考案の空中格闘術。銀幕を舞う燕の如き連撃。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_AIRJOE_02": {
+      "zh_CN": "空中连击帧数：空中连踢每段间隔 6 帧，命中后可微幅刷新滞空高度。",
+      "en_US": "Air Joe Frames: Each midair kick lands every 6 frames and slightly lifts your altitude.",
+      "ja_JP": "エアジョー性能：空中蹴りは6フレーム間隔で発生し、命中ごとに高度をわずかに維持。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_AIRJOE_03": {
+      "zh_CN": "空中连击进阶：对付飞行比安基与直升机炮台时，空中连击是不可或缺的制空武器。",
+      "en_US": "Air Joe Advice: Essential anti-air tool against Wing Bianky squads and gunships.",
+      "ja_JP": "エアジョー応用：ウイングビアンキーやヘリ砲台を落とすための必須対空テクニック。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_AIRJOE_04": {
+      "zh_CN": "空中连击技巧：在慢动作与特写双开状态下施展空中连击，可触发火焰旋风终结。",
+      "en_US": "Air Joe Combo: Combine Slow and Zoom In during Air Joe to spark a fiery cyclone.",
+      "ja_JP": "エアジョー連携：スローとズームイン併用で炎の竜巻フィニッシュへ派生可能。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_AIRJOE_05": {
+      "zh_CN": "空中连击进阶：最后一段落地前可衔接下踢俯冲，快速回到地面躲避地波。",
+      "en_US": "Air Joe Advice: Cancel the final air kick into a dive kick to dodge ground waves.",
+      "ja_JP": "エアジョー応用：最終段の前に急降下キックへ繋げば着地後の反撃も回避しやすい。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_AIRJOE_06": {
+      "zh_CN": "空中连击注意：长时间滞空会持续消耗 VFX 槽，留意落地前保留安全余量。",
+      "en_US": "Air Joe Note: Extended aerial VFX drains your gauge; leave a buffer before landing.",
+      "ja_JP": "エアジョー注意：長時間の空中VFXは消費が大きい。着地分のゲージを残しておこう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_AIRJOE_07": {
+      "zh_CN": "空中连击评分：全程不落地连续击破三名空中目标，可直接拉满本场华丽评分。",
+      "en_US": "Air Joe Score: Defeating three air foes without landing maxes out your style meter.",
+      "ja_JP": "エアジョー評価：着地せずに空中敵を三体連続撃破すると華麗度が一気に跳ね上がる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_RHOH_01": {
+      "zh_CN": "炽热百烈拳背景：将 Mach Speed 的极限拳速凝聚于一点，打出燃爆胶片的乱舞。",
+      "en_US": "Red Hot One Hundred Lore: Channels peak Mach Speed punches into a scorching barrage.",
+      "ja_JP": "レッドホットワンハンドレッド解説：マッハスピードの極限拳速を一点に叩き込む乱舞技。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_RHOH_02": {
+      "zh_CN": "炽热百烈拳帧数：启动 5 帧后进入高速多段判定，每 3 帧触发一次火焰灼烧。",
+      "en_US": "Red Hot One Hundred Frames: Active on frame 5, scoring flame hits every 3 frames.",
+      "ja_JP": "レッドホットワンハンドレッド性能：発生5フレームから3フレーム毎に炎多段ヒット。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_RHOH_03": {
+      "zh_CN": "炽热百烈拳进阶：在特写状态下发动会令拳影扩大，一次笼罩身前多名敌人。",
+      "en_US": "Red Hot One Hundred Advice: Pairing with Zoom In widens the flurry to hit groups.",
+      "ja_JP": "レッドホットワンハンドレッド応用：ズームイン併用で攻撃範囲が拡大し複数体を巻き込む。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_RHOH_04": {
+      "zh_CN": "炽热百烈拳技巧：敌人晕眩时贴身释放炽热百烈拳，是头目战爆发输出的核心。",
+      "en_US": "Red Hot One Hundred Combo: Unleash on stunned bosses for peak burst damage.",
+      "ja_JP": "レッドホットワンハンドレッド連携：ボスの気絶中に密着発動するのが最大火力の要。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_RHOH_05": {
+      "zh_CN": "炽热百烈拳进阶：连打结束后会附带强力吹飞，可将残血敌人撞向远处的炸药桶。",
+      "en_US": "Red Hot One Hundred Advice: Final blow launches foes straight into distant barrels.",
+      "ja_JP": "レッドホットワンハンドレッド応用：最終段の吹き飛ばしで遠くの爆弾樽へ敵を叩き込める。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_RHOH_06": {
+      "zh_CN": "炽热百烈拳注意：出招期间无法移动，请确保身后没有偷袭的小丑兵或导弹。",
+      "en_US": "Red Hot One Hundred Note: You are rooted during the flurry; clear rear threats first.",
+      "ja_JP": "レッドホットワンハンドレッド注意：連打中は移動不可。背後のジョーカーや弾に警戒。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_RHOH_07": {
+      "zh_CN": "炽热百烈拳评分：高段数命中能迅速叠高连击倍率，配合收尾特写收益惊人。",
+      "en_US": "Red Hot One Hundred Score: Rapid hit counts skyrocket combo multipliers fast.",
+      "ja_JP": "レッドホットワンハンドレッド評価：怒涛のヒット数でコンボ倍率を一気に伸ばせる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VFORE_01": {
+      "zh_CN": "永恒红侠背景：集合慢动作与特写的究极必杀技，定格全片场最耀眼的英雄瞬间。",
+      "en_US": "Viewtiful Forever Lore: Ultimate art uniting Slow and Zoom In to freeze the spotlight.",
+      "ja_JP": "ビューティフルフォーエバー解説：スローとズームインを融合させた究極の決め技。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VFORE_02": {
+      "zh_CN": "永恒红侠帧数：蓄力摆姿期间附带短暂无敌帧，爆发冲击波覆盖全屏范围。",
+      "en_US": "Viewtiful Forever Frames: Pose startup grants brief invulnerability before a full blast.",
+      "ja_JP": "ビューティフルフォーエバー性能：ポーズ発動時に無敵フレームあり、画面全体へ衝撃波。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VFORE_03": {
+      "zh_CN": "永恒红侠进阶：在敌人集体进入晕眩瞬间释放，可一举清空整波增援部队。",
+      "en_US": "Viewtiful Forever Advice: Trigger when a squad turns dizzy to wipe the entire wave.",
+      "ja_JP": "ビューティフルフォーエバー応用：敵集団がピヨった瞬間に放てば増援ごと一掃可能。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VFORE_04": {
+      "zh_CN": "永恒红侠技巧：施放前先用普通攻击把杂兵聚拢，可最大化范围爆炸的 V 点数。",
+      "en_US": "Viewtiful Forever Combo: Herd enemies together first to maximize V-Points payout.",
+      "ja_JP": "ビューティフルフォーエバー連携：先に敵を一箇所へ集めてから放つとVポイント倍増。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VFORE_05": {
+      "zh_CN": "永恒红侠注意：每次释放消耗大量 VFX 能量，切忌在能量不足时强行触发。",
+      "en_US": "Viewtiful Forever Note: Consumes heavy VFX gauge; avoid firing on a near-empty bar.",
+      "ja_JP": "ビューティフルフォーエバー注意：VFX消費が極めて大きい。残量不足での暴発に注意。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VFORE_06": {
+      "zh_CN": "永恒红侠进阶：面对烈焰狮子王或蓝王破防瞬间，用永恒红侠可打出决定性伤害。",
+      "en_US": "Viewtiful Forever Advice: Ideal punisher the instant Fire Leo or King Blue breaks.",
+      "ja_JP": "ビューティフルフォーエバー応用：ファイヤーレオやキング・ブルーの装甲破壊時に絶大。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VFORE_07": {
+      "zh_CN": "永恒红侠评分：用永恒红侠完成关卡最后一击，镜头特写与评分加成双丰收。",
+      "en_US": "Viewtiful Forever Score: Finishing a battle with it maximizes cinematic style bonus.",
+      "ja_JP": "ビューティフルフォーエバー評価：トドメに決めれば演出とスコアの両方で最高評価。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_UKEMI_01": {
+      "zh_CN": "受身背景：特技替身演员的保命绝活，在被击飞落地前瞬间借力翻滚起身。",
+      "en_US": "Ukemi Lore: Classic stunt-performer breakfall to roll cleanly out of knockbacks.",
+      "ja_JP": "ウケミ解説：スタントマン必須の受け身技術。吹き飛ばされた瞬間に体勢を立て直す。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_UKEMI_02": {
+      "zh_CN": "受身帧数：受击浮空后 12 帧窗口内按下跳跃键，即可无伤落地并立刻行动。",
+      "en_US": "Ukemi Frames: Press Jump within a 12-frame window after impact to recover cleanly.",
+      "ja_JP": "ウケミ性能：被弾吹き飛び後12フレーム以内にジャンプ入力で無傷復帰できる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_UKEMI_03": {
+      "zh_CN": "受身进阶：成功触发受身不仅免去额外摔落伤害，还能保住一半的受击护盾节奏。",
+      "en_US": "Ukemi Advice: Clean Ukemi prevents knockdown damage and keeps your defensive rhythm.",
+      "ja_JP": "ウケミ応用：ダウン追撃を防ぎ、即座に反撃へ転じるテンポを維持できる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_UKEMI_04": {
+      "zh_CN": "受身技巧：高难 V-Rated 模式下受身几乎是必修课，可大幅降低失误代价。",
+      "en_US": "Ukemi Combo: Mandatory habit on V-Rated to cut recovery time after stray hits.",
+      "ja_JP": "ウケミ連携：高難度V-Ratedでは被弾時の被害を最小限に抑える必須スキルだ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_UKEMI_05": {
+      "zh_CN": "受身进阶：空中受身后可立即开启慢动作观察敌方下一招，避免落地再中招。",
+      "en_US": "Ukemi Advice: Activate Slow right after an air Ukemi to read follow-up attacks.",
+      "ja_JP": "ウケミ応用：空中ウケミ直後にスローを入れれば着地狩りを確実に防げる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_UKEMI_06": {
+      "zh_CN": "受身注意：在能量过载状态下仍可使用受身，是脱离绝境的关键保命手段。",
+      "en_US": "Ukemi Note: Ukemi remains usable even during Burnout, making it a vital lifeline.",
+      "ja_JP": "ウケミ注意：バーンアウト中でも発動可能。ピンチ脱出の切り札として覚えておこう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_UKEMI_07": {
+      "zh_CN": "受身评分：减少倒地硬直意味着更快通关，有助于稳拿时间项 V 级评价。",
+      "en_US": "Ukemi Score: Skipping knockdown delays shaves seconds off your Time V Rank goal.",
+      "ja_JP": "ウケミ評価：ダウン硬直を省くことでタイム評価Vランクの達成がぐっと近づく。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_TAKE2_01": {
+      "zh_CN": "Take 2 背景：电影拍摄中的“再来一条”，允许主角在失手倒下后立刻重拍。",
+      "en_US": "Take 2 Lore: The cinema second take, letting a fallen hero jump right back on set.",
+      "ja_JP": "テイク2解説：撮影現場の「もうワンテイク」。倒れてもその場で復帰できる保険だ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_TAKE2_02": {
+      "zh_CN": "Take 2 机制：购买后立即增加一条额外生命上限，在连续头目战中尤为安心。",
+      "en_US": "Take 2 Spec: Grants an extra life reserve, invaluable during multi-boss gauntlets.",
+      "ja_JP": "テイク2性能：残機を一つ増やす。連続ボス戦の切り札として心強い。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_TAKE2_03": {
+      "zh_CN": "Take 2 进阶：第六集连续挑战 Six Majin 前，强烈建议在商店补满 Take 2。",
+      "en_US": "Take 2 Advice: Stock up on Take 2 before Episode 6's Six Majin boss rush.",
+      "ja_JP": "テイク2応用：エピソード6のSix Majin連戦前に必ず確保しておきたい。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_TAKE2_04": {
+      "zh_CN": "Take 2 技巧：若立志冲击无伤 Rainbow-V，可优先把 V 点数投入输出招式。",
+      "en_US": "Take 2 Strategy: For no-hit Rainbow-V runs, invest V-Points in offense skills first.",
+      "ja_JP": "テイク2戦略：ノーダメージでレインボーVを狙うなら攻撃技への投資を優先しよう。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_TAKE2_05": {
+      "zh_CN": "Take 2 价格：每次购买后商店标价会小幅递增，请合理规划每集预算。",
+      "en_US": "Take 2 Cost: Shop price scales slightly per purchase; plan your episode budget.",
+      "ja_JP": "テイク2価格：購入するたびに必要Vポイントが上昇するため計画的に使おう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_TAKE2_06": {
+      "zh_CN": "Take 2 注意：在 Ultra V-Rated 模式下敌人伤害极高，多备一条命容错倍增。",
+      "en_US": "Take 2 Note: Enemy damage spikes on Ultra V-Rated, making extra lives priceless.",
+      "ja_JP": "テイク2注意：Ultra V-Ratedは一撃が極めて重い。残機の余裕が勝敗を分ける。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_TAKE2_07": {
+      "zh_CN": "Take 2 贴士：复活瞬间拥有短暂无敌时间，趁机拉开距离重整 VFX 槽吧。",
+      "en_US": "Take 2 Tip: Respawning grants brief invulnerability; reposition and recharge VFX.",
+      "ja_JP": "テイク2ヒント：復活直後の無敵時間を活かして距離を取り、VFXを立て直そう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_LIFE_01": {
+      "zh_CN": "生命上限提升背景：特制超级英雄维他命，让你的红心槽足以硬抗重炮轰击。",
+      "en_US": "Life Up Lore: Hero-grade vitality tonic expanding your heart bar for heavy battles.",
+      "ja_JP": "ライフアップ解説：ヒーロー特製の活力剤。ハート上限を増やし長期戦に耐える。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_LIFE_02": {
+      "zh_CN": "生命上限提升机制：每颗新增红心都能提升单场容错率，并在购买时回满生命。",
+      "en_US": "Life Up Spec: Each added heart raises survivability and refills current health.",
+      "ja_JP": "ライフアップ性能：最大ハートが1増え、購入時に現在体力も全回復する。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_LIFE_03": {
+      "zh_CN": "生命上限提升进阶：新手在前期优先买满三颗红心，能显著降低初次攻关压力。",
+      "en_US": "Life Up Advice: Buying three hearts early eases first-time story progression.",
+      "ja_JP": "ライフアップ応用：初見プレイでは序盤にハートを3つ増やすと攻略が安定する。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_LIFE_04": {
+      "zh_CN": "生命上限提升技巧：希尔维娅基础血量偏少，操作她时生命上限提升收益更高。",
+      "en_US": "Life Up Strategy: Silvia starts with fewer hearts, making Life Up extra valuable.",
+      "ja_JP": "ライフアップ戦略：初期体力が低めのシルヴィアで遊ぶ際は特に優先度が高い。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_LIFE_05": {
+      "zh_CN": "生命上限提升注意：血量上限越高，单次汉堡回血的性价比也越容易发挥。",
+      "en_US": "Life Up Note: Higher max health lets full-heal burgers deliver maximum value.",
+      "ja_JP": "ライフアップ注意：最大値が増えるほどハンバーガーの全回復恩恵も大きくなる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_LIFE_06": {
+      "zh_CN": "生命上限提升评分：防守项评价看的是受击次数而非剩余血量，仍要勤加闪避。",
+      "en_US": "Life Up Score: Defense rank tracks hits taken, not remaining hearts, so keep dodging.",
+      "ja_JP": "ライフアップ評価：ディフェンス評価は被弾数で決まるため過信せず回避を徹底しよう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_LIFE_07": {
+      "zh_CN": "生命上限提升贴士：二周目继承已购买的全部红心上限，开局即可全盛出击。",
+      "en_US": "Life Up Tip: All purchased heart upgrades carry over into subsequent playthroughs.",
+      "ja_JP": "ライフアップヒント：購入したライフ上限は周回プレイにもすべて引き継がれる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_TURBO_01": {
+      "zh_CN": "VFX 涡轮充能器背景：蓝队长暗中研发的加速核心，大幅缩短胶片回卷冷却。",
+      "en_US": "VFX Turbo Charger Lore: Secret booster core by Captain Blue to speed gauge recharge.",
+      "ja_JP": "VFXターボチャージャー解説：キャプテン・ブルー開発の加速コア。ゲージ回復を大幅短縮。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_TURBO_02": {
+      "zh_CN": "VFX 涡轮充能器机制：提升非使用状态下的 VFX 回复速率，令连段衔接更紧凑。",
+      "en_US": "VFX Turbo Charger Spec: Accelerates passive VFX recovery for tighter combo loops.",
+      "ja_JP": "VFXターボチャージャー性能：待機時のVFX回復速度が向上し、連続技の回転率が上がる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_TURBO_03": {
+      "zh_CN": "VFX 涡轮充能器进阶：在能量过载后同样缩短恢复时间，降低变回常态的危险。",
+      "en_US": "VFX Turbo Charger Advice: Cuts Burnout recovery downtime, reducing human-form risk.",
+      "ja_JP": "VFXターボチャージャー応用：バーンアウトからの復帰も早まり、変身解除の危険を軽減。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_TURBO_04": {
+      "zh_CN": "VFX 涡轮充能器技巧：高手最优先购入的核心装备，直接决定全场慢动作覆盖率。",
+      "en_US": "VFX Turbo Charger Strategy: Top veteran priority for maximizing Slow uptime.",
+      "ja_JP": "VFXターボチャージャー戦略：上級者が最優先で買う装備。スロー稼働率が劇的に変わる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_TURBO_05": {
+      "zh_CN": "VFX 涡轮充能器进阶：配合拾取胶片罐快速扩充上限，可实现近乎不间断的特写连打。",
+      "en_US": "VFX Turbo Charger Advice: Pair with film canisters for near-endless Zoom In chains.",
+      "ja_JP": "VFXターボチャージャー応用：フィルム回収で上限を伸ばせば常時ズームイン連撃も可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_TURBO_06": {
+      "zh_CN": "VFX 涡轮充能器注意：多级升级效果可叠加，尽早升至满级收益最高。",
+      "en_US": "VFX Turbo Charger Note: Upgrade tiers stack; maxing it early pays off all game.",
+      "ja_JP": "VFXターボチャージャー注意：段階強化は重複適用されるため早めの最大強化が得策。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_TURBO_07": {
+      "zh_CN": "VFX 涡轮充能器贴士：操作魔剑阿拉斯托尔时配合涡轮充能器，雷霆爆发极其恐怖。",
+      "en_US": "VFX Turbo Charger Tip: On Alastor, Turbo Charger fuels relentless thunder bursts.",
+      "ja_JP": "VFXターボチャージャーヒント：アラストル装備時は雷撃連発の回転率が跳ね上がる。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_SPINK_01": {
+      "zh_CN": "粉红冲击炸弹背景：外表可爱却威力惊人的定时炸弹，爆炸时会绽放粉红心形烟雾。",
+      "en_US": "Shocking Pink Lore: Cute timed bomb that erupts in a massive pink heart blast.",
+      "ja_JP": "ショッキングピンク解説：可愛い見た目に反し高威力の時限爆弾。ピンクの爆風が広がる。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_SPINK_02": {
+      "zh_CN": "粉红冲击炸弹帧数：投掷起手 8 帧，定时引爆约 90 帧，受慢动作影响可放大爆炸。",
+      "en_US": "Shocking Pink Frames: 8-frame toss, 90-frame fuse; Slow magnifies blast radius.",
+      "ja_JP": "ショッキングピンク性能：投擲発生8フレーム、約90フレーム起爆。スローで爆風拡大。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_SPINK_03": {
+      "zh_CN": "粉红冲击炸弹进阶：引爆瞬间开启慢动作，爆炸威力与冲击波范围将翻倍提升！",
+      "en_US": "Shocking Pink Advice: Activate Slow at detonation to double blast damage and radius!",
+      "ja_JP": "ショッキングピンク応用：起爆の瞬間にスローを発動すると威力と範囲が倍増する！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_SPINK_04": {
+      "zh_CN": "粉红冲击炸弹技巧：面对机关开关或重装甲群敌时，粉红冲击炸弹是破局利器。",
+      "en_US": "Shocking Pink Combo: Ideal opener against heavy armor packs and timed switches.",
+      "ja_JP": "ショッキングピンク連携：重装甲の群れや遠隔スイッチ解除に絶大な効果を発揮。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_SPINK_05": {
+      "zh_CN": "粉红冲击炸弹注意：千万别在自己脚边引爆慢动作炸弹，爆炸同样会伤及主角！",
+      "en_US": "Shocking Pink Note: Do not stand inside your own Slow blast; self-damage hurts!",
+      "ja_JP": "ショッキングピンク注意：至近距離でのスロー起爆は自分も巻き込まれるため距離を取ろう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_SPINK_06": {
+      "zh_CN": "粉红冲击炸弹进阶：希尔维娅配合 Replay 能力，可让单颗炸弹连续引爆三次！",
+      "en_US": "Shocking Pink Advice: Silvia's Replay triggers triple detonations from a single bomb!",
+      "ja_JP": "ショッキングピンク応用：シルヴィアのリプレイを使えば爆弾1個で三連続爆発が可能！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_SPINK_07": {
+      "zh_CN": "粉红冲击炸弹评分：用慢动作粉红冲击炸弹一口气击破多敌，V 点数奖励丰厚。",
+      "en_US": "Shocking Pink Score: Multi-kills with Slow blasts grant massive V-Points payouts.",
+      "ja_JP": "ショッキングピンク評価：スロー爆風で複数撃破すれば大量のVポイントを獲得できる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VOOM_01": {
+      "zh_CN": "回旋镖背景：印有醒目 V 字徽记的合金飞镖，脱手后会自动划出弧线飞回手中。",
+      "en_US": "Voomerang Lore: Alloy V-emblem boomerang that arcs cleanly back to the hero's hand.",
+      "ja_JP": "ブーメラン解説：Vの紋章を刻んだ合金製ブーメラン。弧を描いて手元へ戻ってくる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VOOM_02": {
+      "zh_CN": "回旋镖帧数：起手 7 帧即可投出，往返两段均具切割判定，可打断远程蓄力。",
+      "en_US": "Voomerang Frames: Launches on frame 7 with two-way hitboxes that cancel ranged foes.",
+      "ja_JP": "ブーメラン性能：発生7フレームで往復2ヒット判定。遠距離敵の詠唱阻止にも有効。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VOOM_03": {
+      "zh_CN": "回旋镖进阶：空中投掷回旋镖可安全清理高处炮台与飞行小兵，零风险攒连击。",
+      "en_US": "Voomerang Advice: Air Voomerangs safely clear high turrets and keep combos alive.",
+      "ja_JP": "ブーメラン応用：空中投げで高所の砲台や飛行敵を安全に処理しコンボを維持できる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VOOM_04": {
+      "zh_CN": "回旋镖技巧：搭配慢动作投掷会令回旋镖剧烈旋转，命中重兵时可连续削血。",
+      "en_US": "Voomerang Combo: Slow Voomerangs spin harder, grinding multi-hits on heavy armor.",
+      "ja_JP": "ブーメラン連携：スロー中に投げると回転力が増し、重装甲へ多段ヒットを刻む。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VOOM_05": {
+      "zh_CN": "回旋镖进阶：在 Mach Speed 下连续投掷多枚回旋镖，可瞬间布下火属性弹幕。",
+      "en_US": "Voomerang Advice: Throw multiple Voomerangs in Mach Speed for blazing projectiles.",
+      "ja_JP": "ブーメラン応用：マッハスピード連投で炎を纏った弾幕を一気に展開できる。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VOOM_06": {
+      "zh_CN": "回旋镖注意：属于消耗品道具，记得在商店保持充足库存应对高空解谜关卡。",
+      "en_US": "Voomerang Note: Consumable item; keep plenty stocked for aerial switch puzzles.",
+      "ja_JP": "ブーメラン注意：消耗品のため、高所ギミックが多いステージ前に補充しておこう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VOOM_07": {
+      "zh_CN": "回旋镖评分：利用回旋镖远距离续上即将断掉的连击计时器，是冲 V 级神技。",
+      "en_US": "Voomerang Score: Lifesaver for extending fading combo timers from across the room.",
+      "ja_JP": "ブーメラン評価：途切れそうなコンボタイマーを遠距離から繋ぐVランク狙いの神技。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_FRAME_01": {
+      "zh_CN": "帧数笔记一：普通轻拳起手 5 帧，命中后可取消为重踢、跳跃或 VFX 切换。",
+      "en_US": "Frame Note 1: Light punch starts on frame 5 and cancels into kick, jump, or VFX.",
+      "ja_JP": "フレームノート1：弱パンチ発生5F。命中時はキック・ジャンプ・VFXへキャンセル可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_FRAME_02": {
+      "zh_CN": "帧数笔记二：重踢起手 9 帧但击退力极强，适合把晕眩敌人当作炮弹撞击敌群。",
+      "en_US": "Frame Note 2: Heavy kick starts on frame 9 with high launch force for dizzy bowling.",
+      "ja_JP": "フレームノート2：強キック発生9F。ピヨり敵を弾丸のように吹き飛ばすのに最適。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_FRAME_03": {
+      "zh_CN": "帧数笔记三：上段闪避与下段闪避均具备 18 帧判定窗口，时机精准即触发慢镜头。",
+      "en_US": "Frame Note 3: High and low dodges offer an 18-frame window; crisp timing triggers flash.",
+      "ja_JP": "フレームノート3：上下回避は18Fの受付幅があり、的確な回避でピヨり反撃が可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_FRAME_04": {
+      "zh_CN": "帧数笔记四：开启特写瞬间自带 6 帧震荡判定，可令贴身杂兵直接进入踉跄状态。",
+      "en_US": "Frame Note 4: Zoom In activation emits a 6-frame shockwave staggering nearby grunts.",
+      "ja_JP": "フレームノート4：ズームイン発動直後の6F衝撃波で密着した敵を怯ませられる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_FRAME_05": {
+      "zh_CN": "帧数笔记五：在特写状态下使出回旋踢，收招硬直可通过解除特写提前 5 帧取消。",
+      "en_US": "Frame Note 5: Release Zoom In early after a spin kick to shave 5 frames of recovery.",
+      "ja_JP": "フレームノート5：ズームイン回し蹴り後、ズーム解除で硬直を5F短縮できる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_FRAME_06": {
+      "zh_CN": "帧数笔记六：慢动作下重拳蓄力满帧会产生火焰特效，伤害与晕眩值大幅跃升。",
+      "en_US": "Frame Note 6: Full-charge Slow punch ignites with massive damage and stun buildup.",
+      "ja_JP": "フレームノート6：スロー最大溜めパンチは炎エフェクト付きで威力と気絶値が激増。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_FRAME_07": {
+      "zh_CN": "帧数笔记七：Mach Speed 连续命中第 5 拳后角色全身起火，所有攻击附带点燃效果。",
+      "en_US": "Frame Note 7: After 5 consecutive Mach Speed hits, your body ignites for fire strikes.",
+      "ja_JP": "フレームノート7：マッハスピード5連撃目で全身が発火し、全攻撃に炎上属性が付与。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_FRAME_08": {
+      "zh_CN": "帧数笔记八：Mach Speed 分身会在击打敌人后飞向远处目标，实现跨屏连击续航。",
+      "en_US": "Frame Note 8: Mach Speed afterimages dash to distant foes to keep combos running.",
+      "ja_JP": "フレームノート8：マッハスピードの残像が遠方の敵へ飛び、画面端までコンボを繋ぐ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_FRAME_09": {
+      "zh_CN": "帧数笔记九：空中下踢命中敌人头部会自动弹起，可连续踩踏三次保持滞空安全。",
+      "en_US": "Frame Note 9: Air dive kicks bounce off enemy heads, allowing triple aerial stomps.",
+      "ja_JP": "フレームノート9：空中急降下キックは敵の頭で跳ね返り、最大三連続踏みが狙える。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_FRAME_10": {
+      "zh_CN": "帧数笔记十：弹反敌方子弹时务必先开慢动作，否则高速弹丸可能判定为受击。",
+      "en_US": "Frame Note 10: Always engage Slow before deflecting bullets to guarantee clean parries.",
+      "ja_JP": "フレームノート10：銃弾の弾き返しは必ずスローを先行させ、被弾判定を防ごう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_FRAME_11": {
+      "zh_CN": "帧数笔记十一：对导弹进行慢动作击打需把握击退方向，朝向头目即可打出巨额反伤。",
+      "en_US": "Frame Note 11: Aim Slow missile counters toward bosses for massive reflected damage.",
+      "ja_JP": "フレームノート11：ミサイルのスロー打ち返しはボス方向へ狙えば特大ダメージ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_FRAME_12": {
+      "zh_CN": "帧数笔记十二：取消 VFX 的瞬间有 2 帧惯性缓冲，善用节奏开关可极大节省能量槽。",
+      "en_US": "Frame Note 12: Toggling VFX off leaves a 2-frame buffer; tap-cycling saves huge gauge.",
+      "ja_JP": "フレームノート12：VFXの細かなオンオフ切り替えを徹底するとゲージ効率が倍増する。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_FRAME_13": {
+      "zh_CN": "帧数笔记十三：变回普通形态后无法闪避骷髅攻击，能量过载时请优先跳跃拉开距离。",
+      "en_US": "Frame Note 13: Human form cannot dodge skull attacks; jump away during Burnout.",
+      "ja_JP": "フレームノート13：変身解除中はドクロ回避不可。バーンアウト時はジャンプで離脱せよ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_FRAME_14": {
+      "zh_CN": "帧数笔记十四：能量过载期间拾取蓝色回复胶囊可瞬间恢复部分 VFX 能量。",
+      "en_US": "Frame Note 14: Grabbing blue capsules during Burnout restores VFX gauge immediately.",
+      "ja_JP": "フレームノート14：バーンアウト中でも青い回復カプセルを取れば即座に再変身できる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_FRAME_15": {
+      "zh_CN": "帧数笔记十五：商店购买新招式后可在暂停菜单随时查阅出招指令与帧数提示。",
+      "en_US": "Frame Note 15: Check the Pause Menu anytime for move inputs and frame notes.",
+      "ja_JP": "フレームノート15：購入した技のコマンドはポーズメニューからいつでも確認できる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_FRAME_16": {
+      "zh_CN": "帧数笔记十六：慢动作配合特写双开消耗加倍，仅在头目硬直爆发窗口短时开启。",
+      "en_US": "Frame Note 16: Slow plus Zoom In doubles drain; reserve it for boss stun bursts.",
+      "ja_JP": "フレームノート16：スローとズームイン同時発動は消費倍増。ボスの気絶時のみ使おう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_FRAME_17": {
+      "zh_CN": "帧数笔记十七：受击瞬间的无敌闪光持续 45 帧，切勿在无敌结束时站立不动。",
+      "en_US": "Frame Note 17: Post-hit invulnerability lasts 45 frames; reposition before it fades.",
+      "ja_JP": "フレームノート17：被弾後の無敵点滅は45F持続。切れる前に安全な位置へ移動しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_FRAME_18": {
+      "zh_CN": "帧数笔记十八：地面轻拳两段接后跳可安全试探带电盖尔哈特的护盾状态。",
+      "en_US": "Frame Note 18: Two light jabs into back-jump safely poke charged Gelhart shields.",
+      "ja_JP": "フレームノート18：弱パンチ二段からバックジャンプで電撃ゲルハルトを安全に牽制。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_FRAME_19": {
+      "zh_CN": "帧数笔记十九：连击结算窗口约 120 帧，计时条闪烁前打出任意命中即可续命。",
+      "en_US": "Frame Note 19: Combo decay window is 120 frames; any hit before flash resets it.",
+      "ja_JP": "フレームノート19：コンボ維持時間は約120F。点滅前に一発当てれば継続できる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_FRAME_20": {
+      "zh_CN": "帧数笔记二十：全段完美闪避不耗 VFX 能量，是 Ultra V-Rated 通关的根本基石。",
+      "en_US": "Frame Note 20: Clean dodges cost zero VFX gauge, forming the bedrock of Ultra V-Rated.",
+      "ja_JP": "フレームノート20：素の回避はVFXを消費しない。Ultra V-Rated攻略の絶対基盤だ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_FRAME_21": {
+      "zh_CN": "帧数笔记二十一：按住特写键同时轻点慢动作，可实现电影级定格连击演出。",
+      "en_US": "Frame Note 21: Hold Zoom In and pulse Slow for cinematic freeze-frame combo bursts.",
+      "ja_JP": "フレームノート21：ズームイン長押し中にスローを小刻みに入れると最高効率の連撃に。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VET_01": {
+      "zh_CN": "老兵心得一：先用普通闪避把三名杂兵打晕，再一记慢动作重拳串烧，轻松拿百倍连击。",
+      "en_US": "Veteran Tip 1: Dizzy three grunts via dodges, then bowl them with one Slow punch.",
+      "ja_JP": "熟練者指南1：三体を回避でピヨらせ、スロー強パンチで串刺しにすれば一気に高倍率。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VET_02": {
+      "zh_CN": "老兵心得二：V 点数评分看重单次大结算，尽量把整波敌人都纳入同一串连击。",
+      "en_US": "Veteran Tip 2: V-Points reward single mega-chains; link the whole wave in one combo.",
+      "ja_JP": "熟練者指南2：Vポイントは一撃のまとめ精算が肝。敵の群れを一連のコンボへ繋げよう。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VET_03": {
+      "zh_CN": "老兵心得三：冲刺 Rainbow-V 时，时间、防守、V 点数三项必须同时拿到 V 级。",
+      "en_US": "Veteran Tip 3: Rainbow-V requires V Rank across Time, Defense, and V-Points together.",
+      "ja_JP": "熟練者指南3：レインボーVにはタイム・ディフェンス・Vポイント全てのV評価が必要。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VET_04": {
+      "zh_CN": "老兵心得四：遇到无法打断的护盾敌兵，果断切换 Mach Speed 触发点燃破防。",
+      "en_US": "Veteran Tip 4: Against stubborn guard units, ignite them rapidly with Mach Speed.",
+      "ja_JP": "熟練者指南4：ガードの堅い敵は迷わずマッハスピードの発火攻撃で崩そう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VET_05": {
+      "zh_CN": "老兵心得五：每张地图隐藏的胶片罐都会加长 VFX 上限，全收集能让后期如虎添翼。",
+      "en_US": "Veteran Tip 5: Hidden film canisters extend max VFX; collect them all for late stages.",
+      "ja_JP": "熟練者指南5：隠しフィルムを全て集めるとVFX上限が伸び、終盤戦が圧倒的に楽になる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VET_06": {
+      "zh_CN": "老兵心得六：解谜时开启慢动作可让急速下落的水滴或齿轮变得极易把控。",
+      "en_US": "Veteran Tip 6: Use Slow during puzzles to control falling droplets and spinning gears.",
+      "ja_JP": "熟練者指南6：ギミック攻略ではスローで水滴や歯車を減速させると簡単に突破できる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VET_07": {
+      "zh_CN": "老兵心得七：用 Mach Speed 拍打散热风扇或发电机，可迅速启动隐藏机关。",
+      "en_US": "Veteran Tip 7: Rapid Mach Speed punches spin up fans and generators to open secrets.",
+      "ja_JP": "熟練者指南7：ファンや発電機はマッハスピード連打で一気に稼働させられる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VET_08": {
+      "zh_CN": "老兵心得八：特写不仅增伤，还能把原本打不到的贴地敌人卷入空中连击。",
+      "en_US": "Veteran Tip 8: Zoom In boosts damage and scoops low-lying enemies into air combos.",
+      "ja_JP": "熟練者指南8：ズームインは威力上昇だけでなく低い位置の敵も空中へ巻き上げられる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VET_09": {
+      "zh_CN": "老兵心得九：Sweet Mode 下敌方攻势温和且回复充裕，适合用来练习闪避节奏。",
+      "en_US": "Veteran Tip 9: Sweet Mode offers forgiving pace and extra heals for dodge practice.",
+      "ja_JP": "熟練者指南9：Sweet Modeは回復が豊富で、回避タイミングの練習台として最適だ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VET_10": {
+      "zh_CN": "老兵心得十：在 Ultra V-Rated 中无骷髅提示，请牢记每位头目的起手音效与动作。",
+      "en_US": "Veteran Tip 10: Without skulls on Ultra V-Rated, learn each boss's audio and stance cues.",
+      "ja_JP": "熟練者指南10：Ultra V-Ratedはドクロ非表示。ボスの予備動作と効果音で上下を見極めろ。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VET_11": {
+      "zh_CN": "老兵心得十一：面对小丑兵双枪齐射，站定开启慢动作轻拳即可把整串子弹弹回。",
+      "en_US": "Veteran Tip 11: Stand firm in Slow and jab to bounce Joker's entire bullet burst back.",
+      "ja_JP": "熟練者指南11：ジョーカーの連射はスロー中に立ち弱パンチ連打で全弾跳ね返せる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VET_12": {
+      "zh_CN": "老兵心得十二：如果连击快要中断，朝空中扔一枚回旋镖往往能救回整段高分。",
+      "en_US": "Veteran Tip 12: Toss a quick Voomerang whenever your combo bar is about to expire.",
+      "ja_JP": "熟練者指南12：コンボが切れそうな時はブーメランを一本投げるだけで繋がることが多い。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VET_13": {
+      "zh_CN": "老兵心得十三：第六集头目连战间歇会掉落补给箱，务必用慢动作检查里面道具。",
+      "en_US": "Veteran Tip 13: Check supply crates between Episode 6 bosses for crucial health items.",
+      "ja_JP": "熟練者指南13：エピソード6の連戦間にある補給箱は必ず壊して回復を確保しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VET_14": {
+      "zh_CN": "老兵心得十四：希尔维娅的 Replay 能令单次重击连续命中三次，但需提防自身受击。",
+      "en_US": "Veteran Tip 14: Silvia's Replay triples hit impact, though incoming hits triple too!",
+      "ja_JP": "熟練者指南14：シルヴィアのリプレイは三倍撃になる反面、被弾も三倍になるため要注意。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VET_15": {
+      "zh_CN": "老兵心得十五：魔剑阿拉斯托尔的 Vortex 在空中施展可快速横穿整个战场。",
+      "en_US": "Veteran Tip 15: Alastor's aerial Vortex zips cleanly across the entire combat arena.",
+      "ja_JP": "熟練者指南15：アラストルの空中ヴォルテックスは戦場を一瞬で横断できる。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VET_16": {
+      "zh_CN": "老兵心得十六：商店界面可随时查看当前角色已解锁的全部招式与强化等级。",
+      "en_US": "Veteran Tip 16: Review your unlocked moves and upgrade tiers anytime at V-Watch Shop.",
+      "ja_JP": "熟練者指南16：Vウォッチショップでは現在の強化段階と習得技を一覧確認できる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VET_17": {
+      "zh_CN": "老兵心得十七：善用墙角弹墙机制，把敌人踢向墙壁反弹后接特写上勾拳。",
+      "en_US": "Veteran Tip 17: Kick enemies into walls for clean wall-bounces into Zoom In uppercuts.",
+      "ja_JP": "熟練者指南17：壁バウンドを活かし、跳ね返った敵へズームインアッパーを合わせよう。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VET_18": {
+      "zh_CN": "老兵心得十八：每集片尾结算都会把富余 V 点数带入下一集商店，放心积攒大招。",
+      "en_US": "Veteran Tip 18: Unspent V-Points carry forward to the next V-Watch Shop automatically.",
+      "ja_JP": "熟練者指南18：余ったVポイントは次のVウォッチショップへそのまま持ち越せる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VET_19": {
+      "zh_CN": "老兵心得十九：多周目尝试不同角色可解锁专属对话与隐藏结局胶片。",
+      "en_US": "Veteran Tip 19: Replay with bonus heroes to witness unique dialogues and ending reels.",
+      "ja_JP": "熟練者指南19：追加キャラで周回すると専用セリフや隠しエンディングが楽しめる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VET_20": {
+      "zh_CN": "老兵心得二十：真正的高手不仅追求速通，更要让每一帧战斗都帅气得像大片。",
+      "en_US": "Veteran Tip 20: True masters chase speed and make every single combat frame look epic.",
+      "ja_JP": "熟練者指南20：真の達人は速さだけでなく、全フレームを映画のように美しく魅せる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_SLORE_VET_21": {
+      "zh_CN": "商店结语：装备已就绪，灯光摄影准备——Henshin-a-Go-Go, Baby！",
+      "en_US": "Shop Sign-Off: Gear ready, lights and camera rolling — Henshin-a-Go-Go, Baby!",
+      "ja_JP": "ショップ結び：装備完了、ライト・カメラ用意――ヘンシン・ア・ゴー・ゴー、ベイビー！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    }
+  }
+}

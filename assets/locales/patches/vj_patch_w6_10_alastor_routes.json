@@ -1,0 +1,903 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_patch_w6_10_alastor_routes",
+  "game_id": "GVFJ08",
+  "entries": {
+    "W6_ALAS_CAMPAIGN_TITLE": {
+      "zh_CN": "魔剑阿拉斯托尔篇：紫电雷刃的独幕狂想",
+      "en_US": "Alastor Route: Violet Blade's Solo Rhapsody",
+      "ja_JP": "アラストル編：紫電雷刃の独演狂想曲",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_CAMPAIGN_SUBTITLE": {
+      "zh_CN": "拒绝充当配角，雷电魔剑亲自篡夺头号银幕席位！",
+      "en_US": "Refusing a supporting role, the thunder blade claims top billing!",
+      "ja_JP": "脇役など御免だ、雷の魔剣が自ら筆頭主役の座を奪い取る！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_01": {
+      "zh_CN": "红侠乔那小子风头出够了，这盘胶片的主角位置该换人坐了。",
+      "en_US": "Viewtiful Joe hogged the lens long enough. My turn at center stage.",
+      "ja_JP": "ビューティフル ジョーは目立ちすぎた。このフィルムの主役は俺が頂く。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_02": {
+      "zh_CN": "所谓英雄剧本，若少了雷霆与利刃的锋芒，未免太过平淡。",
+      "en_US": "A hero script without thunder and cold steel is far too dull.",
+      "ja_JP": "雷鳴と刃の冴えを欠いたヒーロー脚本など退屈極まりない。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_03": {
+      "zh_CN": "哼，电影城的放映机正在嗡鸣，仿佛在期待魔剑阿拉斯托尔的剑舞。",
+      "en_US": "Hmph, Movieland's projector hums as if eager for Alastor's blade.",
+      "ja_JP": "フン、ムービーランドの映写機がアラストルの剣舞を待ちわびているな。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_04": {
+      "zh_CN": "不要跟我提什么拯救世界，我只在乎这场演出够不够华丽。",
+      "en_US": "Spare me speeches about saving the world. Style is all that counts.",
+      "ja_JP": "世界を救うなど知ったことか、俺が求めるのは華麗な演出のみだ。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_05": {
+      "zh_CN": "紫电缠身，黑袍翻飞，这才配得上全银幕的特写镜头！",
+      "en_US": "Violet bolts crackling, dark cloak flaring. Worthy of a close-up!",
+      "ja_JP": "紫電を纏い黒衣を翻す、これこそ全画面ズームインに相応しい！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_06": {
+      "zh_CN": "Jadow 那群乌合之众也敢挡在我的镜头前？一剑清空！",
+      "en_US": "Jadow's rabble dares crowd my shot? One slash clears the frame!",
+      "ja_JP": "ジャドーの雑兵どもが俺の画角を遮る気か？一閃で掃除してやろう！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_07": {
+      "zh_CN": "剧院的红毯已被雷鸣踏碎，开场戏就由我亲手执导。",
+      "en_US": "Thunder shakes the theater carpet. I direct this opening scene.",
+      "ja_JP": "劇場の赤絨毯は雷鳴に震える。幕開けの演出は俺が仕切るぞ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_08": {
+      "zh_CN": "别指望我会像红侠乔那样喊幼稚口号……不过偶尔秀一把也无妨。",
+      "en_US": "Do not expect cheesy hero catchphrases... though a flourish fits.",
+      "ja_JP": "ジョーのような青い決め台詞は言わん……だが華を添えるのも悪くない。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_09": {
+      "zh_CN": "连火焰街头都在我的紫雷之下黯然失色，真是痛快。",
+      "en_US": "Even the blazing boulevard pales beside my violet lightning.",
+      "ja_JP": "燃え盛る大通りすら我が紫電の前では色褪せる、実に痛快だ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_10": {
+      "zh_CN": "深海潜艇？导电的海水正好替魔剑阿拉斯托尔放大雷击威力！",
+      "en_US": "An undersea base? Conductive water only amplifies Alastor's volts!",
+      "ja_JP": "深海基地だと？電気を通す海水はアラストルの雷撃に好都合だな！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_11": {
+      "zh_CN": "探照灯尽管照过来吧，孤高的剑客从不躲在阴影里出招。",
+      "en_US": "Sweep the searchlights right here. A proud swordsman hides from none.",
+      "ja_JP": "サーチライトを向けろ、孤高の剣士は影に隠れて刃を振るわぬ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_12": {
+      "zh_CN": "午夜电厂的高压电弧，听起来就像为我谱写的交响前奏曲。",
+      "en_US": "High-voltage arcs in the midnight plant sound like my overture.",
+      "ja_JP": "真夜中の発電所の高圧アーク、俺への序曲に聞こえるぜ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_13": {
+      "zh_CN": "豪勇五杰的连战走廊？不过是替我试剑的五块磨刀石罢了。",
+      "en_US": "The Magnificent Five gauntlet? Merely five whetstones for my blade.",
+      "ja_JP": "荒野の五人連戦？我が魔剣を研ぐ五つの砥石に過ぎんな。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_14": {
+      "zh_CN": "登上轨道电梯俯瞰电影城，唯有雷霆主宰才配站在最高处。",
+      "en_US": "Atop the orbital lift above Movieland, thunder alone rules the peak.",
+      "ja_JP": "軌道エレベーターから見下ろすムービーランド、頂に立つは雷の覇者だ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_15": {
+      "zh_CN": "就算面对六魔神机，魔剑的锋刃也能劈开钢铁苍穹！",
+      "en_US": "Even against a giant mecha, my demon blade cleaves steel skies!",
+      "ja_JP": "巨大機神が相手でも、魔剣の刃は鋼鉄の蒼穹を切り裂く！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_16": {
+      "zh_CN": "蓝王，你执导的旧时代已经落幕，现在由雷之魔剑接管片场！",
+      "en_US": "King Blue, your old era has wrapped. The thunder blade takes over!",
+      "ja_JP": "キング・ブルー、貴様の旧時代は終幕だ。これより雷の魔剣が支配する！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_17": {
+      "zh_CN": "胜负已分！把演职员表第一行刻上魔剑阿拉斯托尔的大名吧！",
+      "en_US": "The duel is settled! Carve Alastor's name at the top of the credits!",
+      "ja_JP": "決着だ！スタッフロール筆頭にアラストルの名を刻むがよい！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_18": {
+      "zh_CN": "哼，虽然嘴上不承认，和红侠乔同台飙戏确实让人热血沸腾。",
+      "en_US": "Hmph, I will not admit it aloud, yet trading scenes with Joe thrills.",
+      "ja_JP": "フン、口には出さんが、ジョーとの共演は確かに血が騒ぐな。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_19": {
+      "zh_CN": "下一部续集开拍时，记得把最华丽的雷电特效留给我。",
+      "en_US": "When the sequel rolls, reserve the grandest lightning VFX for me.",
+      "ja_JP": "続編の撮影では、最も派手な雷VFXを俺のために空けておけよ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_20": {
+      "zh_CN": "剑入鞘，雷声息。这场独角戏的票房注定刷新纪录。",
+      "en_US": "Blade sheathed, thunder hushed. This solo feature breaks records.",
+      "ja_JP": "納刀、雷鳴止む。この独演作の興行収入は記録を塗り替えるぞ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_21": {
+      "zh_CN": "片场灯光熄灭前，再来一记旋风斩为观众献上谢幕礼！",
+      "en_US": "Before stage lights dim, one final vortex slash for the curtain call!",
+      "ja_JP": "照明が落ちる前に、最後の一閃で観客へ閉幕の礼を贈ろう！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_22": {
+      "zh_CN": "希尔维娅的应援声吵得耳朵发痒，不过……节奏倒也不赖。",
+      "en_US": "Silvia's cheers ring loud in my ears, yet... the tempo is not bad.",
+      "ja_JP": "シルヴィアの応援は耳に煩いが……まあ、リズム自体は悪くない。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_23": {
+      "zh_CN": "蓝队长，你留下的特摄遗产，就由我用更锐利的剑风延续吧。",
+      "en_US": "Captain Blue, I shall carry your tokusatsu legacy with a sharper edge.",
+      "ja_JP": "キャプテン・ブルー、貴様の特撮遺産は俺の鋭い剣風で継いでやる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_24": {
+      "zh_CN": "能量过载？区区 VFX 槽岂能束缚雷电魔剑的狂气！",
+      "en_US": "Burnout? A mere VFX gauge cannot chain the fury of Alastor!",
+      "ja_JP": "バーンアウトだと？VFXゲージごときで雷の魔剣は縛れん！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_25": {
+      "zh_CN": "慢动作凝滞空气，每一道雷弧都清晰得如同漫画分镜。",
+      "en_US": "Slow freezes the air so every lightning arc reads like an ink panel.",
+      "ja_JP": "スローが大気を凍らせ、すべての雷弧が漫画のコマのように刻まれる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_26": {
+      "zh_CN": "Mach Speed 疾驰而过，片场只余紫电残影与焦灼剑痕。",
+      "en_US": "Mach Speed streaks past, leaving violet trails and scorched cuts.",
+      "ja_JP": "マッハスピードで駆け抜ければ、残るは紫電の残像と焦げた斬痕のみ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_27": {
+      "zh_CN": "特写镜头锁定！让所有观众看清这把魔剑的寒光！",
+      "en_US": "Zoom In locked! Let every viewer witness the cold gleam of steel!",
+      "ja_JP": "ズームイン完了！全観客にこの魔剣の冷徹な輝きを焼き付けろ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_28": {
+      "zh_CN": "我的连击从不拖泥带水，三秒之内分出高下！",
+      "en_US": "My combos never drag on. Three seconds is plenty to decide it!",
+      "ja_JP": "俺の連撃に無駄はない、三秒以内に決着をつけてやる！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_29": {
+      "zh_CN": "这把剑见证过无数魔界决斗，区区电影怪兽根本不够塞牙缝。",
+      "en_US": "This blade has seen countless demon duels. Mere movie beasts bore me.",
+      "ja_JP": "数多の魔界決闘を潜ったこの剣に、映画の怪人など前座にもならん。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_30": {
+      "zh_CN": "想看我落败的 NG 镜头？下辈子再等放映吧！",
+      "en_US": "Hoping for a blooper reel of my defeat? Wait for the next century!",
+      "ja_JP": "俺のNGシーンを見たいだと？百年待っても上映されんぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_31": {
+      "zh_CN": "记忆卡插槽 A 存档就绪，铭刻魔剑全胜的辉煌胶片。",
+      "en_US": "Memory Card Slot A ready to engrave Alastor's undefeated reel.",
+      "ja_JP": "メモリーカード スロットA準備完了、無敗の魔剣フィルムを刻め。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_ALAS_MONO_32": {
+      "zh_CN": "哪怕在 Ultra V-Rated 的死境，雷刃依然游刃有余！",
+      "en_US": "Even in the crucible of Ultra V-Rated, the thunder blade thrives!",
+      "ja_JP": "Ultra V-Ratedの死地であっても、雷刃は余裕で舞い切る！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_33": {
+      "zh_CN": "魔剑阿拉斯托尔路线提示：初始自带高爆发雷电剑技，攻势极强。",
+      "en_US": "Alastor Route Tip: Starts with high-burst thunder sword arts.",
+      "ja_JP": "アラストル編ヒント：初期から高火力の雷剣技を備え攻勢が極めて強い。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_ALAS_MONO_34": {
+      "zh_CN": "全集通关！雷电魔剑的传说在电影城夜空久久回荡。",
+      "en_US": "Campaign Complete! The thunder blade's legend echoes across Movieland.",
+      "ja_JP": "全話クリア！雷の魔剣の伝説がムービーランドの夜空に響き渡る。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_ALAS_MONO_35": {
+      "zh_CN": "下一次决斗，红侠乔，记得把你的拳头磨得再锋利些！",
+      "en_US": "Next duel, Viewtiful Joe, bring fists sharp enough to match steel!",
+      "ja_JP": "次の決闘までに、その拳を鋼並みに研ぎ澄ませておけよ、ジョー！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_MONO_36": {
+      "zh_CN": "幕落！魔剑阿拉斯托尔孤身立于雷光之中，拒绝谢幕。",
+      "en_US": "Curtain falls! Alastor stands alone in thunderlight, bowing to none.",
+      "ja_JP": "閉幕！アラストルは雷光の中に孤高に立ち、誰にも頭を下げぬ。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_JOE_01": {
+      "zh_CN": "红侠乔，你那套街头拳脚虽然热闹，可惜破绽百出啊！",
+      "en_US": "Viewtiful Joe, your street brawling is lively yet full of openings!",
+      "ja_JP": "ビューティフル ジョー、その喧嘩拳法は賑やかだが隙だらけだぞ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_JOE_02": {
+      "zh_CN": "别急着瞪眼，乔，把头号主角让给我一集又不会少块肉。",
+      "en_US": "Do not glare, Joe. Lending me top billing for one reel will not hurt.",
+      "ja_JP": "そう睨むなジョー、一話くらい筆頭主役を譲っても罰は当たらん。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_JOE_03": {
+      "zh_CN": "哼，你的炽热百烈拳确实有几分火候，勉强配接我三剑。",
+      "en_US": "Hmph, your Red Hot One Hundred has heat. Worthy of three slashes.",
+      "ja_JP": "フン、レッドホット百烈拳は悪くない。三太刀ほど相手をしてやろう。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_JOE_04": {
+      "zh_CN": "看好了，乔，这才是真正的极速剑影——绝不输给你的 Mach Speed！",
+      "en_US": "Watch closely, Joe! True lightning cuts rivaling your Mach Speed!",
+      "ja_JP": "よく見ろジョー、貴様のマッハスピードに劣らぬ真の電光剣影だ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_SILV_01": {
+      "zh_CN": "希尔维娅，你的拉拉球攻势虽然轻巧，可别不小心被剑气刮到。",
+      "en_US": "Silvia, your pom-poms are nimble, yet mind the stray sword arcs.",
+      "ja_JP": "シルヴィア、軽快なポンポンだが俺の剣気にかすらないよう気をつけろ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_SILV_02": {
+      "zh_CN": "重播三次？有意思，让我看看你能否跟上我的分身雷击。",
+      "en_US": "Triple Replay? Intriguing. Let us see it keep up with my thunder clone.",
+      "ja_JP": "三連リプレイか？面白い、俺の雷分身に追いつけるか試してみよう。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_BLUE_01": {
+      "zh_CN": "蓝队长，你总是偏心红侠乔，今天该见识一下真正剑客的演出！",
+      "en_US": "Captain Blue, you always favor Joe. Witness a true swordsman's cut!",
+      "ja_JP": "キャプテン・ブルー、ジョーばかり贔屓するな。真の剣士の芝居を見ろ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_BLUE_02": {
+      "zh_CN": "同样操控雷电，蓝王的雷霆太沉重，而我的紫雷专为疾斩而生！",
+      "en_US": "Both wield thunder, yet King Blue's is heavy while mine strikes swift!",
+      "ja_JP": "同じ雷でもキング・ブルーは重い、俺の紫電は疾風斬撃のためある！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_CHARLES_01": {
+      "zh_CN": "查尔斯三世，收起你那套过时的蝙蝠礼节，剑锋下众生平等！",
+      "en_US": "Charles III, drop the dusty bat manners. Steel treats all equally!",
+      "ja_JP": "チャールズ3世、古臭い礼儀作法はしまえ。刃の前では皆平等だ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_CHARLES_02": {
+      "zh_CN": "空中俯冲？正合我意，让空中雷击把你的披风钉在天花板上！",
+      "en_US": "Aerial dive? Splendid. Air Raid pins your cape to the rafters!",
+      "ja_JP": "急降下だと？好都合だ、空中雷撃でマントごと天井に縫い付けてやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_HULK_01": {
+      "zh_CN": "浩克·戴维森，你挥舞重斧的破绽大得连慢动作都用不着开！",
+      "en_US": "Hulk Davidson, your axe swings are so wide I barely need Slow!",
+      "ja_JP": "ハルク・デビッドソン、その大斧の隙はスローすら不要なほど大きいぞ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_HULK_02": {
+      "zh_CN": "烈焰导弹？用剑背轻轻一挑就能原路奉还给你！",
+      "en_US": "Flame missiles? One flick of the flat sends them right back!",
+      "ja_JP": "火炎ミサイル？峰打ち一発でお前の顔面へ送り返してやろう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_BRUCE_01": {
+      "zh_CN": "格兰·布鲁斯，在满是水雷的池子里招惹雷电魔剑，真是失策。",
+      "en_US": "Gran Bruce, provoking a thunder blade in a water tank is unwise.",
+      "ja_JP": "グラン・ブルース、水槽の中で雷の魔剣を怒らせるとは愚かだな。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_BRUCE_02": {
+      "zh_CN": "你的铁颚再硬，也咬不断魔剑阿拉斯托尔的紫电剑身！",
+      "en_US": "Hard as those jaws are, they will never dent Alastor's violet steel!",
+      "ja_JP": "どれほど硬い顎でも、アラストルの紫電刃は噛み砕けぬぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_AJOE_01": {
+      "zh_CN": "另一位乔？连本尊都得让我三分，影子货色更别想抢镜！",
+      "en_US": "Another Joe? Even the original respects my edge. Shadows step aside!",
+      "ja_JP": "アナザージョーだと？本物すら一目置く俺に影が敵うと思うな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_AJOE_02": {
+      "zh_CN": "要比分身术吗？看看谁的雷电幻影更具压迫感！",
+      "en_US": "A contest of decoys? Let us see whose thunder phantom dominates!",
+      "ja_JP": "分身比べか？どちらの雷幻影が銀幕を支配するか見せてやろう！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_FLEO_01": {
+      "zh_CN": "烈焰狮子王，你的炎盾很耀眼，正好试一试雷风能否将其吹熄！",
+      "en_US": "Fire Leo, bright flame shield. Let thunder winds blow it clean out!",
+      "ja_JP": "ファイヤーレオ、眩い炎の盾だな。雷風で吹き消してやろう！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_FLEO_02": {
+      "zh_CN": "唯有像你这样的纯粹猛者，才配让我拔出全力紫电之剑！",
+      "en_US": "Only a pure warrior like you earns my full violet thunder edge!",
+      "ja_JP": "貴様のような純粋な猛者こそ、全力の紫電刃を抜く価値がある！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_KBLUE_01": {
+      "zh_CN": "蓝王，别以为戴上王冠就能凌驾于雷电之上！",
+      "en_US": "King Blue, wearing a crown does not put you above true lightning!",
+      "ja_JP": "キング・ブルー、王冠を被った程度で雷の頂に立った気か！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_KBLUE_02": {
+      "zh_CN": "接下这记魔人漩涡！让我亲手斩断你执念的旧胶片！",
+      "en_US": "Take this Devil Vortex! I will cleave your nostalgic old reel in two!",
+      "ja_JP": "デビルボルテックスを食らえ！貴様の執着フィルムを両断してやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_GOON_01": {
+      "zh_CN": "杂兵们排好队，省得我挥第二剑浪费胶片长度。",
+      "en_US": "Line up, minions, so I do not waste film length on a second swing.",
+      "ja_JP": "雑兵どもは並べ、二太刀目でフィルムを無駄にしたくないのだ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_GOON_02": {
+      "zh_CN": "连骷髅预警都看不懂的新手反派，还是早点领盒饭退场吧。",
+      "en_US": "Rookie goons who cannot read their own cues belong off set.",
+      "ja_JP": "合図も読めぬ新人悪役はさっさと楽屋へ引き下がるがいい。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_GOON_03": {
+      "zh_CN": "盾牌？在特写雷斩面前就像纸板道具一样脆弱！",
+      "en_US": "A shield? Fragile as cardboard props before a Zoom thunder slash!",
+      "ja_JP": "盾だと？ズームイン雷斬の前では段ボール小道具同然だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_GOON_04": {
+      "zh_CN": "飞在天上就以为安全了？空中雷枪会教你们什么叫坠机！",
+      "en_US": "Feel safe up in the air? Air Raid lances will bring you down!",
+      "ja_JP": "空に逃げれば安全とでも？空中雷槍で撃墜してやろう！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_BANTER_01": {
+      "zh_CN": "哈哈！就这点围攻阵势，连热身都算不上！",
+      "en_US": "Haha! This ambush barely counts as a warm-up!",
+      "ja_JP": "ハハッ！この程度の包囲陣、準備運動にもならんな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_BANTER_02": {
+      "zh_CN": "镜头跟紧点，摄影师！我的剑速可不会等慢半拍的机器！",
+      "en_US": "Keep up, cameraman! My blade never waits for sluggish lenses!",
+      "ja_JP": "カメラマン、遅れるなよ！俺の剣速は鈍いレンズを待たん！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_BANTER_03": {
+      "zh_CN": "红侠乔，等这场拍完，我们再去剧院屋顶比谁的连击更帅！",
+      "en_US": "Viewtiful Joe, once this wraps, let us settle style on the roof!",
+      "ja_JP": "ジョー、撮了したら劇場の屋上でどちらがクールか勝負だ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_BANTER_04": {
+      "zh_CN": "不要拿我跟普通反派混为一谈，魔剑阿拉斯托尔只忠于美学！",
+      "en_US": "Never lump me with common villains. Alastor serves pure aesthetics!",
+      "ja_JP": "並の悪役と一緒にするな、アラストルは美学のみに仕える！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_BANTER_05": {
+      "zh_CN": "完美弹反！连火花四溅的角度都无可挑剔！",
+      "en_US": "Spotless parry! Even the angle of the sparks is impeccable!",
+      "ja_JP": "完璧な弾きだ！散る火花の角度まで非の打ち所がない！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_ALAS_RIVAL_BANTER_06": {
+      "zh_CN": "啧，居然蹭到了我的披风下摆，这一笔账必须十倍奉还！",
+      "en_US": "Tch, you grazed my cloak hem. That debt demands tenfold interest!",
+      "ja_JP": "チッ、マントの裾を掠めたな。十倍の利息をつけて返してやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_BANTER_07": {
+      "zh_CN": "看清雷电落下的轨迹了吗？太迟了，胜负已定！",
+      "en_US": "Did you trace the lightning's path? Too late, the bout is over!",
+      "ja_JP": "雷の軌道が見えたか？もう遅い、勝負は決した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_BANTER_08": {
+      "zh_CN": "VIEWTIFUL! 偶尔借用一下乔的口头禅，听起来也挺顺耳！",
+      "en_US": "VIEWTIFUL! Borrowing Joe's catchphrase once sounds sharp enough!",
+      "ja_JP": "VIEWTIFUL! たまにはジョーの口癖を借りるのも悪くないな！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_RIVAL_BANTER_09": {
+      "zh_CN": "AWESOME! 这一剑的收尾姿势值得定格三秒！",
+      "en_US": "AWESOME! That finishing stance deserves a three-second freeze!",
+      "ja_JP": "AWESOME! 今の一閃の残心、三秒間フリーズフレームに値する！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_ALAS_RIVAL_BANTER_10": {
+      "zh_CN": "COOL! 毫无多余动作的雷电连斩！",
+      "en_US": "COOL! Zero wasted motion in that thunder combo!",
+      "ja_JP": "COOL! 無駄な動きが一切ない電光連斬だ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_ALAS_SWORD_ART_01": {
+      "zh_CN": "奥义『魔人漩涡（Devil Vortex）』：化身紫雷旋风席卷周围强敌！",
+      "en_US": "Art: Devil Vortex — Become a violet lightning cyclone sweeping foes!",
+      "ja_JP": "奥義『デビルボルテックス』：紫電の竜巻と化し周囲の敵を薙ぎ払う！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_ALAS_SWORD_ART_02": {
+      "zh_CN": "奥义『雷鸣突刺（Stinger）』：配合 Mach Speed 瞬间贯穿整排目标！",
+      "en_US": "Art: Thunder Stinger — Pierce entire ranks instantly with Mach Speed!",
+      "ja_JP": "奥義『サンダースティンガー』：マッハスピードで敵列を一瞬で貫く！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_ALAS_SWORD_ART_03": {
+      "zh_CN": "奥义『空中雷袭（Air Raid）』：滞空释放紫电飞刃压制地面集群！",
+      "en_US": "Art: Air Raid — Hover and rain violet thunder blades on ground swarms!",
+      "ja_JP": "奥義『エアレイド』：空中浮遊から紫電の飛刃を浴びせ地上を制圧！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_ALAS_SWORD_ART_04": {
+      "zh_CN": "奥义『居合紫闪』：在慢动作蓄力后拔剑一闪，破防威力惊人。",
+      "en_US": "Art: Violet Iai — Charge inside Slow for a guard-shattering draw!",
+      "ja_JP": "奥義『紫電居合』：スロー溜めからの抜刀一閃で強固な防御を粉砕。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_ALAS_SWORD_ART_05": {
+      "zh_CN": "奥义『雷影分身』：发动 Mach Speed 满速后召唤幻影协同挥斩！",
+      "en_US": "Art: Thunder Doppel — Max Mach Speed summons a phantom to slash!",
+      "ja_JP": "奥義『雷影分身』：マッハスピード最高速で幻影を召喚し同時斬撃！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_ALAS_SWORD_ART_06": {
+      "zh_CN": "奥义『升龙雷牙』：特写上挑将重型敌人挑飞并展开空中连斩。",
+      "en_US": "Art: Rising Fang — Zoom uppercut launches heavy foes for air strings.",
+      "ja_JP": "奥義『昇竜雷牙』：ズームイン斬り上げで重装甲敵も空中へ打ち上げる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_ALAS_SWORD_ART_07": {
+      "zh_CN": "奥义『落雷断空』：自高空竖劈落地，释放环形雷电冲击波。",
+      "en_US": "Art: Helm Thunder — Plunge downward to unleash a circular shockwave.",
+      "ja_JP": "奥義『落雷断空』：高空からの兜割りで環状の雷撃衝撃波を放つ。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_ALAS_SWORD_ART_08": {
+      "zh_CN": "奥义『圆月回旋刃』：投掷旋转魔剑代替普通回旋镖，多段切割敌人！",
+      "en_US": "Art: Round Trip — Hurl the spinning demon blade for multi-hit cuts!",
+      "ja_JP": "奥義『ラウンドトリップ』：回転魔剣を投擲し敵を多段切り裂く！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_ALAS_SWORD_TIP_01": {
+      "zh_CN": "剑技指南一：魔剑攻击距离远超拳脚，善用中距离压制先手。",
+      "en_US": "Sword Tip 1: Blade reach outranges fists. Control mid-range pace.",
+      "ja_JP": "剣技指南1：魔剣のリーチは拳を大きく上回る。中距離から先手を取れ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_ALAS_SWORD_TIP_02": {
+      "zh_CN": "剑技指南二：在慢动作中挥剑会激发出更粗壮的紫色雷弧。",
+      "en_US": "Sword Tip 2: Swinging inside Slow amplifies every violet thunder arc.",
+      "ja_JP": "剣技指南2：スロー中の斬撃は紫電アークが極太化し威力が増す。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_ALAS_SWORD_TIP_03": {
+      "zh_CN": "剑技指南三：特写期间按拳键可施展高速连刺，迅速破除 Boss 护盾。",
+      "en_US": "Sword Tip 3: Rapid thrusts during Zoom In shatter boss guards fast.",
+      "ja_JP": "剣技指南3：ズームイン中の連続突きでボスの護りを素早く崩せ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_ALAS_SWORD_TIP_04": {
+      "zh_CN": "剑技指南四：空中雷袭滞空时仍可随时切换慢动作规避对空导弹。",
+      "en_US": "Sword Tip 4: Toggle Slow mid-Air Raid to weave past anti-air fire.",
+      "ja_JP": "剣技指南4：エアレイド滞空中もスロー切替で対空弾を華麗に回避できる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_ALAS_SWORD_TIP_05": {
+      "zh_CN": "剑技指南五：投出圆月回旋刃牵制 Boss 后，本体可绕背展开连斩。",
+      "en_US": "Sword Tip 5: Pin a boss with Round Trip, then flank behind to slash.",
+      "ja_JP": "剣技指南5：ラウンドトリップで足止めし背後から連斬を叩き込め。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_ALAS_SWORD_TIP_06": {
+      "zh_CN": "剑技指南六：魔剑阿拉斯托尔同样承受更高受击倍率，闪避切勿松懈。",
+      "en_US": "Sword Tip 6: Alastor takes steeper damage too. Keep dodges sharp.",
+      "ja_JP": "剣技指南6：アラストルも被弾ダメージが高い。回避を怠るな。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_ALAS_SWORD_TIP_07": {
+      "zh_CN": "剑技指南七：利用滑铲接升龙雷牙，可无缝切入浮空斩击循环。",
+      "en_US": "Sword Tip 7: Chain Sliding into Rising Fang for seamless air loops.",
+      "ja_JP": "剣技指南7：スライディングから昇竜雷牙へ繋げば空中斬ループへ直結。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_ALAS_SWORD_TIP_08": {
+      "zh_CN": "剑技指南八：在 V-Watch 商店补满 VFX 涡轮充能器，让魔人漩涡持久不断。",
+      "en_US": "Sword Tip 8: Upgrade VFX Turbo Charger to extend Devil Vortex runs.",
+      "ja_JP": "剣技指南8：VFXターボチャージャーを強化しデビルボルテックスを持続させよ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_ALAS_SWORD_TIP_09": {
+      "zh_CN": "剑技指南九：受身成功后立即拔剑反劈，能将逆境瞬间化作反击镜头。",
+      "en_US": "Sword Tip 9: Counter-slash right off Ukemi to flip danger into style.",
+      "ja_JP": "剣技指南9：受身直後の反撃斬りでピンチを一瞬で名場面へ変えろ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_ALAS_SWORD_TIP_10": {
+      "zh_CN": "剑技指南十：面对烈焰狮子王时，Mach Speed 疾风剑舞可快速扑灭烈焰护盾。",
+      "en_US": "Sword Tip 10: Against Fire Leo, Mach Speed slashes douse flame shields.",
+      "ja_JP": "剣技指南10：ファイヤーレオ戦はマッハスピード剣舞で炎の盾を消せ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_ALAS_SWORD_LORE_01": {
+      "zh_CN": "魔剑铭文一：剑柄双翼象征雷霆觉醒，唯被认可的强者方可握持。",
+      "en_US": "Blade Lore 1: Twin hilt wings signify thunder awakening for the worthy.",
+      "ja_JP": "魔剣銘文1：柄の双翼は雷鳴覚醒の証、認められし強者のみが握れる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_SWORD_LORE_02": {
+      "zh_CN": "魔剑铭文二：剑身流淌的紫电并非凡火，而是凝固的高速胶片电流。",
+      "en_US": "Blade Lore 2: The violet sparks are condensed high-speed reel current.",
+      "ja_JP": "魔剣銘文2：刃を走る紫電は凝縮された高速フィルム電流である。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_SWORD_LORE_03": {
+      "zh_CN": "魔剑铭文三：每次精准闪避都会让剑刃共鸣，下一剑必带雷鸣暴击。",
+      "en_US": "Blade Lore 3: Each clean dodge resonates the steel for thunder crits.",
+      "ja_JP": "魔剣銘文3：ジャスト回避の度に刃が共鳴し次撃に雷鳴会心が宿る。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_SWORD_LORE_04": {
+      "zh_CN": "魔剑铭文四：在魔界与电影城的夹缝之间，唯有一剑能斩开银幕界限。",
+      "en_US": "Blade Lore 4: Between demon realm and Movieland, one blade cuts both.",
+      "ja_JP": "魔剣銘文4：魔界とムービーランドの狭間で銀幕の境界を断つ一振り。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_SWORD_LORE_05": {
+      "zh_CN": "魔剑铭文五：锋芒毕露却守武者底线，这正是魔剑阿拉斯托尔的骄傲。",
+      "en_US": "Blade Lore 5: Razor-sharp yet bound by honor. That is Alastor's pride.",
+      "ja_JP": "魔剣銘文5：鋭利にして武人の矜持を貫く、それこそアラストルの誇り。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_SWORD_HUD_VORTEX": {
+      "zh_CN": "魔人漩涡展开！紫雷风暴席卷片场！",
+      "en_US": "DEVIL VORTEX! Violet lightning storm sweeps the set!",
+      "ja_JP": "デビルボルテックス展開！紫電の嵐がスタジオを席巻！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_ALAS_SWORD_HUD_AIRRAID": {
+      "zh_CN": "空中雷袭就绪！全方向雷枪锁定目标！",
+      "en_US": "AIR RAID READY! Omnidirectional thunder lances locked!",
+      "ja_JP": "エアレイド準備完了！全方位雷槍が標的をロックオン！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_ALAS_SWORD_HUD_STINGER": {
+      "zh_CN": "雷鸣突刺穿透防线！触发破盾硬直！",
+      "en_US": "Thunder Stinger pierced the line! Guard break triggered!",
+      "ja_JP": "サンダースティンガーが防壁を貫通！ガードブレイク発生！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_ALAS_SWORD_HUD_BURNOUT": {
+      "zh_CN": "雷电共鸣中断！VFX 能量过载，立即拉开剑距重整架势！",
+      "en_US": "Thunder resonance lost! Burnout active. Step back and regroup!",
+      "ja_JP": "雷共鳴が途絶えた！バーンアウト発生、間合いを取り直せ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_ALAS_SWORD_RANK_RV": {
+      "zh_CN": "Rainbow-V！毫无瑕疵的紫电剑舞，影史为之震撼！",
+      "en_US": "Rainbow-V! Flawless violet swordplay that shakes cinema history!",
+      "ja_JP": "レインボーV！一点の曇りなき紫電剣舞、映画史が震えるぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_ALAS_SWORD_RANK_V": {
+      "zh_CN": "V 级评价！锋芒凌厉，这才是魔剑应有的水准。",
+      "en_US": "Rank V! Razor sharp. Exactly the standard Alastor demands.",
+      "ja_JP": "ランクV！鋭い切れ味だ、これぞ魔剣に相応しい水準よ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_ALAS_SWORD_RANK_A": {
+      "zh_CN": "A 级评价！尚可入眼，但离完美剑技还差一记特写收尾。",
+      "en_US": "Rank A! Passable, yet one Zoom finisher short of perfection.",
+      "ja_JP": "ランクA！悪くはないが、完璧な剣技にはズームイン締めが足りぬ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_ALAS_SWORD_RANK_B": {
+      "zh_CN": "B 级评价！剑风略显迟滞，加快 Mach Speed 压制节奏吧。",
+      "en_US": "Rank B! Cuts felt sluggish. Quicken the Mach Speed tempo.",
+      "ja_JP": "ランクB！剣風がやや鈍いな、マッハスピードで攻勢を速めろ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_ALAS_SWORD_RANK_C": {
+      "zh_CN": "C 级评价！太多多余动作，收紧防御与反击时机。",
+      "en_US": "Rank C! Too much wasted motion. Tighten counters and timing.",
+      "ja_JP": "ランクC！無駄な動きが多すぎる、反撃の好機を絞り込め。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_ALAS_SWORD_RANK_D": {
+      "zh_CN": "D 级评价！简直有辱魔剑之名，立刻重拍这一幕！",
+      "en_US": "Rank D! An insult to the demon blade. Reshoot this scene at once!",
+      "ja_JP": "ランクD！魔剣の名折れだ、今すぐこのカットを撮り直せ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_ALAS_SWORD_SHOP_GREET": {
+      "zh_CN": "哼，V-Watch 商店的道具倒还算顺手，挑两样配得上我的吧。",
+      "en_US": "Hmph, V-Watch Shop gear looks decent. Pick something worthy of me.",
+      "ja_JP": "フン、Vウォッチショップの品も悪くないな。俺に相応しい物を選べ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_ALAS_SWORD_SHOP_BUY": {
+      "zh_CN": "剑锋更添雷威！接下来的强敌可要小心项上人头了。",
+      "en_US": "More thunder on the edge! Next foes had better guard their necks.",
+      "ja_JP": "刃にさらなる雷威が宿った！次の強敵は覚悟しておくことだな。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_ALAS_SWORD_SHOP_POOR": {
+      "zh_CN": "V 点数不足？那就用更华丽的连斩去片场收割吧。",
+      "en_US": "Short on V-Points? Go harvest more with sharper combos on set.",
+      "ja_JP": "Vポイント不足か？ならばさらに華麗な連斬で稼いでくるまでだ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_ALAS_SWORD_PAUSE_01": {
+      "zh_CN": "暂且收剑入鞘。调整呼吸后继续下一场雷鸣演出。",
+      "en_US": "Blade sheathed for now. Catch your breath before the next act.",
+      "ja_JP": "ひとまず納刀しよう。呼吸を整えて次の雷鳴劇へ挑め。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_ALAS_SWORD_PAUSE_02": {
+      "zh_CN": "剑客备忘：魔人漩涡与空中雷袭皆可通过 VFX 组合流畅衔接。",
+      "en_US": "Swordsman Note: Devil Vortex and Air Raid chain seamlessly with VFX.",
+      "ja_JP": "剣士メモ：デビルボルテックスとエアレイドはVFXで自在に連携可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_ALAS_SWORD_CONTINUE": {
+      "zh_CN": "倒下？笑话！紫电闪耀之处，魔剑阿拉斯托尔绝不退场！",
+      "en_US": "Fallen? Ridiculous! Where violet thunder strikes, Alastor rises!",
+      "ja_JP": "倒れるだと？笑わせるな！紫電の閃く限りアラストルは退場せぬ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_ALAS_SWORD_CHECKPOINT": {
+      "zh_CN": "魔剑行迹已刻入胶片检查点，继续向巅峰斩进吧。",
+      "en_US": "Alastor's trail etched into the reel checkpoint. Press onward.",
+      "ja_JP": "魔剣の軌跡をフィルムへ刻んだ。頂点へ向けて斬り進め。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    }
+  }
+}

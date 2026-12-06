@@ -1,0 +1,125 @@
+add_library(vj_gfx STATIC
+    vj_config.hpp
+    vj_config.cpp
+    vj_gx_types.hpp
+    vj_host_common.hpp
+    vj_d3d11_host.hpp
+    vj_d3d11_host.cpp
+    vj_vulkan_host.hpp
+    vj_vulkan_host.cpp
+    vj_gx_tev_hlsl_gen.hpp
+    vj_gx_tev_hlsl_gen.cpp
+    vj_vfx_film_overlay.hpp
+    vj_vfx_film_overlay.cpp
+    vj_cel_outline_pass.hpp
+    vj_cel_outline_pass.cpp
+    vj_hd_texture_pack.hpp
+    vj_hd_texture_pack.cpp
+    vj_swapchain_pacing.hpp
+    vj_swapchain_pacing.cpp
+    vj_comic_font_atlas.hpp
+    vj_comic_font_atlas.cpp
+    vj_gfx_postprocess_pipeline.hpp
+    vj_gfx_postprocess_pipeline.cpp
+    vj_hd_assets_bridge.hpp
+    vj_hd_assets_bridge.cpp
+    vj_gx_render_coordinator.hpp
+    vj_gx_render_coordinator.cpp
+    vj_gfx_host.hpp
+    vj_cel_aa_compositor.cpp
+    vj_cel_aa_compositor.hpp
+    vj_gx_efb_fog_state.cpp
+    vj_gx_efb_fog_state.hpp
+    vj_gx_indirect_tex_pass.cpp
+    vj_gx_indirect_tex_pass.hpp
+    vj_hd_tex_hasher.cpp
+    vj_hd_tex_hasher.hpp
+    vj_present_latency_monitor.cpp
+    vj_present_latency_monitor.hpp
+    vj_tev_shader_cache.cpp
+    vj_tev_shader_cache.hpp
+    vj_vfx_screentone_pass.cpp
+    vj_vfx_screentone_pass.hpp
+    vj_widescreen_scissor_guard.cpp
+    vj_widescreen_scissor_guard.hpp
+    vj_color_lut_grading.cpp
+    vj_color_lut_grading.hpp
+    vj_d3d11_state_block_pool.cpp
+    vj_d3d11_state_block_pool.hpp
+    vj_display_hdr_tonemap.cpp
+    vj_display_hdr_tonemap.hpp
+    vj_gx_vertex_fmt_cache.cpp
+    vj_gx_vertex_fmt_cache.hpp
+    vj_motion_blur_afterimage.cpp
+    vj_motion_blur_afterimage.hpp
+    vj_screenshot_png_bmp_writer.cpp
+    vj_screenshot_png_bmp_writer.hpp
+    vj_shadow_projection_pass.cpp
+    vj_shadow_projection_pass.hpp
+    vj_upscale_sharpness_filter.cpp
+    vj_upscale_sharpness_filter.hpp
+    vj_vulkan_pipeline_cache_io.cpp
+    vj_vulkan_pipeline_cache_io.hpp
+    vj_gx_pixel_fmt_transcoder.cpp
+    vj_gx_pixel_fmt_transcoder.hpp
+    vj_host_d3d11_pass_library.cpp
+    vj_host_d3d11_pass_library.hpp
+    vj_host_gfx_frame_adapter.cpp
+    vj_host_gfx_frame_adapter.hpp
+    vj_host_tev_shader_compiler.cpp
+    vj_host_tev_shader_compiler.hpp
+    vj_host_vulkan_pass_library.cpp
+    vj_host_vulkan_pass_library.hpp
+    vj_prod_dual_backend_orchestrator.cpp
+    vj_prod_dual_backend_orchestrator.hpp
+    vj_prod_gx_fifo_hardware_pipeline.cpp
+    vj_prod_gx_fifo_hardware_pipeline.hpp
+    vj_prod_widescreen_fx_compositor.cpp
+    vj_prod_widescreen_fx_compositor.hpp
+    vj_w7_live_gfx_parity_driver.cpp
+    vj_w7_live_gfx_parity_driver.hpp
+    vj_v3_film_grain_widescreen.cpp
+    vj_v3_film_grain_widescreen.hpp
+    vj_v6_widescreen_camera_guard.cpp
+    vj_v6_widescreen_camera_guard.hpp
+    vj_v6_active_vfx_compositor.cpp
+    vj_v6_active_vfx_compositor.hpp
+    vj_v6_toon_ramp_parity_verifier.cpp
+    vj_v6_toon_ramp_parity_verifier.hpp
+    vj_v7_dual_backend_render_pack.cpp
+    vj_v7_dual_backend_render_pack.hpp
+    vj_v8_shader_uniform_bridge.cpp
+    vj_v8_shader_uniform_bridge.hpp
+    vj_v9_final_render_facade.cpp
+    vj_v9_final_render_facade.hpp
+    vj_v11_vulkan_sync_guard.cpp
+    vj_v11_vulkan_sync_guard.hpp
+    vj_v12_vwatch_vfx_guard.cpp
+    vj_v12_vwatch_vfx_guard.hpp
+)
+
+target_include_directories(vj_gfx PUBLIC
+    ${CMAKE_CURRENT_SOURCE_DIR}
+    ${CMAKE_SOURCE_DIR}/include
+    ${CMAKE_SOURCE_DIR}/src
+)
+
+target_link_libraries(vj_gfx PUBLIC vj_l10n vj_decompiled ngc_config_path)
+
+if(WIN32)
+    target_link_libraries(vj_gfx PUBLIC
+        d3d11
+        dxgi
+        d3dcompiler
+        user32
+        gdi32
+        winmm
+    )
+endif()
+
+add_executable(vj_gfx_smoke
+    vj_gfx_smoke.cpp
+    ${CMAKE_SOURCE_DIR}/src/runtime/ngc_logger.cpp
+)
+
+target_link_libraries(vj_gfx_smoke PRIVATE vj_gfx vj_l10n)

@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w4_ep6_magnificent_five_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 96,
+  "entries": {
+    "W4_EP6_RUSH_01": {
+      "zh_CN": "第 6 幕：华丽五魔人大决战！<04>黑暗剧场的五道聚光灯依次亮起！",
+      "en_US": "Episode 6: The Magnificent Five!<04>Five spotlights ignite across the dark stage!",
+      "ja_JP": "第6話：華麗なる五大決戦！<04>暗黒劇場の5つのスポットライトが次々と点灯する！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_RUSH_02": {
+      "zh_CN": "红侠乔：欢迎来到总集篇特别放映会！五位老对手全到齐了吗？",
+      "en_US": "Viewtiful Joe: Welcome to the clip-show special! Are all five rivals backstage?",
+      "ja_JP": "ビューティフル ジョー：総集編スペシャルへようこそ！5人のライバルは勢揃いかい？",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_RUSH_03": {
+      "zh_CN": "剧场广播：欢迎踏入 Six Majin 试炼回廊，只有全胜者能面见幕后帝王！",
+      "en_US": "Stage PA: Enter the Six Majin Gauntlet—only an undefeated star meets the Emperor!",
+      "ja_JP": "劇場放送：Six Majin（六魔人）の試練へようこそ！全勝者のみが黒幕へ辿り着ける！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_RUSH_04": {
+      "zh_CN": "第一战幕布拉开：银翼吸血鬼绅士查尔斯三世卷土重来！",
+      "en_US": "Curtain One rises: Silver-winged gentleman Charles III returns for an encore!",
+      "ja_JP": "第1幕が上がる！銀翼の紳士チャールズ3世がアンコール参戦だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_RUSH_05": {
+      "zh_CN": "查尔斯三世：这一次我可整理好了披风，绝不会再被你的慢动作弄脏！",
+      "en_US": "Charles III: My cape is freshly pressed—your Slow tricks will not soil it again!",
+      "ja_JP": "チャールズ3世：今度はマントを新調したぞ、スローごときで汚させはせん！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_RUSH_06": {
+      "zh_CN": "第一战胜利！查尔斯三世鞠躬退场，补给汉堡已投放至舞台中央。",
+      "en_US": "Round One cleared! Charles III bows out as a recovery burger drops center stage.",
+      "ja_JP": "第1戦勝利！チャールズ3世が一礼して退場し、中央に回復バーガーが出現した。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP6_RUSH_07": {
+      "zh_CN": "第二战铁门轰鸣升起：烈焰犀牛浩克·戴维森挥舞巨斧冲出！",
+      "en_US": "Gate Two thunders open: Flaming rhino Hulk Davidson charges out with his greataxe!",
+      "ja_JP": "第2ゲート開放！炎のサイ・ハルク・デビッドソンが大斧を振るって飛び出した！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_RUSH_08": {
+      "zh_CN": "浩克·戴维森：红小子！这回我换了加厚火箭弹，看你还敢不敢反弹！",
+      "en_US": "Hulk Davidson: Red kid! I loaded oversized rockets—let us see you punch these back!",
+      "ja_JP": "ハルク・デビッドソン：赤い小僧！特大ロケット弾を用意したぜ、跳ね返せるもんならやってみろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_RUSH_09": {
+      "zh_CN": "红侠乔：火箭越大，炸在你自己身上的烟花就越壮观啊！",
+      "en_US": "Viewtiful Joe: Bigger rockets just mean brighter fireworks when I send them back!",
+      "ja_JP": "ビューティフル ジョー：デカいほどお返しした時の花火がド派手になるだけだぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_RUSH_10": {
+      "zh_CN": "第二战胜利！浩克·戴维森败走，中继检查点已为您自动登记。",
+      "en_US": "Round Two cleared! Hulk Davidson retreats and your mid-gauntlet checkpoint saves.",
+      "ja_JP": "第2戦勝利！ハルク・デビッドソン撃破、中間チェックポイントが自動記録された。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP6_RUSH_11": {
+      "zh_CN": "第三战地板开启注水阀：深海暴君格兰·布鲁斯破浪跃上竞技台！",
+      "en_US": "Floor valves flood Round Three: Abyssal shark Gran Bruce breaches the arena!",
+      "ja_JP": "第3戦、床が浸水！深海暴君グラン・ブルースが水飛沫とともに躍り出た！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_RUSH_12": {
+      "zh_CN": "格兰·布鲁斯：这回我换了防碎墨镜！别想再拿水雷塞我嘴里！",
+      "en_US": "Gran Bruce: Shatterproof shades this time! No more sea mines down my hatch!",
+      "ja_JP": "グラン・ブルース：今度は割れないサングラスだ！二度と機雷は食わねえぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_RUSH_13": {
+      "zh_CN": "提示：浮游水雷配慢动作依然是格兰·布鲁斯的致命弱点，果断出击！",
+      "en_US": "Tip: Sea mines paired with Slow remain Gran Bruce's fatal weakness—strike fast!",
+      "ja_JP": "ヒント：機雷とスローの組み合わせは依然として弱点だ。迷わず叩き込め！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_RUSH_14": {
+      "zh_CN": "第三战胜利！深海巨鲨退场，舞台瞬间排水并切换至霓虹夜市布景。",
+      "en_US": "Round Three cleared! The pool drains as neon night-market backdrops roll in.",
+      "ja_JP": "第3戦勝利！プールが排水され、ネオン輝く夜のセットへ舞台が切り替わる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_RUSH_15": {
+      "zh_CN": "第四战暗影骤降：另一位乔伴随着紫红闪电从天而降！",
+      "en_US": "Round Four dims: Another Joe drops from above in a crackle of violet lightning!",
+      "ja_JP": "第4戦、紫電一閃！アナザージョーが闇の中から舞い降りた！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_RUSH_16": {
+      "zh_CN": "另一位乔：能撑到第四场算你有种——来场不留余力的宿命二番战吧！",
+      "en_US": "Another Joe: Reaching Round Four takes guts—time for an all-out rematch!",
+      "ja_JP": "アナザージョー：第4戦まで勝ち上がるとはな——全力の再戦と行こうぜ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_RUSH_17": {
+      "zh_CN": "红侠乔：正合我意！今天我就让你彻底心服口服！",
+      "en_US": "Viewtiful Joe: Sounds great! Tonight I settle this rivalry once and for all!",
+      "ja_JP": "ビューティフル ジョー：望むところだ！今日こそ完全に決着をつけてやるぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_RUSH_18": {
+      "zh_CN": "第四战胜利！另一位乔点头致意：前面还有最后一道火墙，别输了！",
+      "en_US": "Round Four cleared! Another Joe nods: One last wall of fire ahead—do not lose!",
+      "ja_JP": "第4戦勝利！アナザージョーが頷く：最後は炎の壁だ、負けんなよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_RUSH_19": {
+      "zh_CN": "第五战熔岩穹顶再临：烈焰狮子王带着五重火环震撼登场！",
+      "en_US": "Round Five ignites the dome: Fire Leo returns wreathed in five blazing rings!",
+      "ja_JP": "第5戦、溶岩ドーム再来！ファイヤーレオが5重の炎環を纏って吠える！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_RUSH_20": {
+      "zh_CN": "烈焰狮子王：吼哈哈！红侠乔，让我检验你是否配得上最终决战的舞台！",
+      "en_US": "Fire Leo: Rahaha! Viewtiful Joe, prove you are worthy of the grand finale stage!",
+      "ja_JP": "ファイヤーレオ：ガハハ！ビューティフル ジョー、最終決戦に相応しいか試してやる！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_RUSH_21": {
+      "zh_CN": "第五战胜利！五位强敌全数击破，整座暗黑剧场响起雷鸣般掌声！",
+      "en_US": "Round Five cleared! All five rivals defeated as thunderous applause fills the hall!",
+      "ja_JP": "第5戦勝利！5大ボス完全制覇！暗黒劇場に割れんばかりの拍手が鳴り響く！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_RUSH_22": {
+      "zh_CN": "车轮战五连胜达成！中继大厅的金色封印门正缓缓开启。",
+      "en_US": "Five-win gauntlet complete! The golden sealed gate in the main hall swings open.",
+      "ja_JP": "5連戦完全制覇！大広間の黄金の封印扉がゆっくりと開いていく。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP6_RUSH_23": {
+      "zh_CN": "红侠乔长舒一口气：五连战搞定！现在谁也别想拦着我去救希尔维娅！",
+      "en_US": "Viewtiful Joe exhales: Five down! Nobody left to stand between me and Silvia!",
+      "ja_JP": "ジョーは息を吐く：5連戦クリアだ！もう誰も俺とシルヴィアの間を邪魔できねえ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_RUSH_24": {
+      "zh_CN": "就在踏出门槛的瞬间，一道苍蓝雷霆劈落舞台中央，空气骤然凝固！",
+      "en_US": "At the threshold, azure lightning splits the stage and freezes the air dead still!",
+      "ja_JP": "扉をくぐろうとした瞬間、蒼い雷撃が舞台中央へ落ち、空気が凍りついた！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_01": {
+      "zh_CN": "紫黑披风在雷光中猎猎飞舞，神秘剑士魔剑阿拉斯托尔冷峻现身！",
+      "en_US": "A dark cloak snaps in the storm as the blade spirit Alastor materializes!",
+      "ja_JP": "雷光の中に漆黒のマントが翻り、謎の剣士・魔剣アラストルが静かに現れた！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_02": {
+      "zh_CN": "魔剑阿拉斯托尔：止步吧，身披红衣的人类。你的灵魂燃烧得格外耀眼。",
+      "en_US": "Alastor: Halt, crimson-clad human. Your spirit burns with an unusual brilliance.",
+      "ja_JP": "アラストル：止まれ、真紅の衣を纏う人間よ。貴様の魂は実に眩しく燃えている。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_03": {
+      "zh_CN": "红侠乔：哇，好酷的雷电大剑！你也是 Six Majin 派来的客串反派吗？",
+      "en_US": "Viewtiful Joe: Whoa, slick thunder blade! Are you a guest villain for the Six Majin?",
+      "ja_JP": "ビューティフル ジョー：うわ、イカした雷の大剣だな！Six Majin（六魔人）の助っ人か？",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_04": {
+      "zh_CN": "魔剑阿拉斯托尔：休把本座与凡俗杂兵混为一谈！我是只追求极致强敌的雷霆之刃。",
+      "en_US": "Alastor: Do not lump me with common lackeys! I am the Thunder Blade seeking true equals.",
+      "ja_JP": "アラストル：下郎どもと一緒にするな！俺は真の強者のみを求める雷の刃だ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_05": {
+      "zh_CN": "魔剑阿拉斯托尔：以午夜剑契为誓——若你能接下我的雷霆剑舞，便准你通行！",
+      "en_US": "Alastor: By the Midnight Pact—survive my thunder blade dance and you may pass!",
+      "ja_JP": "アラストル：真夜中の剣契にかけて——俺の雷剣舞を凌ぎ切れば通してやろう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_06": {
+      "zh_CN": "隐藏强敌——魔剑阿拉斯托尔，拔剑迎战！",
+      "en_US": "Secret Duelist—Alastor draws his thunder blade!",
+      "ja_JP": "隠されし強敵——魔剣アラストル、抜刀！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_07": {
+      "zh_CN": "Boss 战术：魔剑阿拉斯托尔同样精通高速闪现与 VFX 剑气，切忌盲目出拳！",
+      "en_US": "Boss Tip: Alastor wields lightning dashes and VFX waves—do not mash punches blindly!",
+      "ja_JP": "ボス戦術：アラストルは高速閃光とVFX剣波を操る。無策な連打は禁物だ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_ALASTOR_08": {
+      "zh_CN": "魔剑阿拉斯托尔释放三连回旋飞剑！开启慢动作将飞剑逐一弹回剑身！",
+      "en_US": "Alastor hurls triple vortex blades! Trigger Slow to bat each sword back!",
+      "ja_JP": "アラストルが3連旋回剣を放った！スローで飛剣を次々と弾き返せ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_ALASTOR_09": {
+      "zh_CN": "飞剑被红侠乔精准反弹，震散了魔剑阿拉斯托尔周身的雷电护幕！",
+      "en_US": "Deflected blades shatter Alastor's crackling thunder barrier in midair!",
+      "ja_JP": "弾き返した飛剣がアラストルの雷撃バリアを粉砕した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_10": {
+      "zh_CN": "魔剑阿拉斯托尔：有意思！你的慢动作节奏竟然能切开我的闪电残影！",
+      "en_US": "Alastor: Intriguing! Your Slow timing actually slices through my lightning afterimages!",
+      "ja_JP": "アラストル：面白い！貴様のスローの間合いは俺の雷残像すら切り裂くか！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_11": {
+      "zh_CN": "警告！魔剑阿拉斯托尔高举大剑召唤雷电魔人形态，攻击范围成倍扩大！",
+      "en_US": "Warning! Alastor triggers his Thunder Devil form—blade reach expands dramatically!",
+      "ja_JP": "警告！アラストルが雷魔人形態を解放！斬撃範囲が一気に拡大したぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_12": {
+      "zh_CN": "在雷电魔人形态下，先用精准上下段闪避消耗他的变身能量槽再反击！",
+      "en_US": "While his Thunder Devil aura holds, chain clean dodges until his stance cracks!",
+      "ja_JP": "雷魔人形態の間は上下段回避に徹し、隙が生まれた瞬間に反撃を叩き込め！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_ALASTOR_13": {
+      "zh_CN": "红侠乔：你也会变身？那咱俩这就是真正的英雄对剑圣大片啦！",
+      "en_US": "Viewtiful Joe: You transform too? Now this is a genuine hero-versus-blade blockbuster!",
+      "ja_JP": "ビューティフル ジョー：あんたも変身できるのか！これぞヒーロー対剣聖の超大作だぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_14": {
+      "zh_CN": "魔剑阿拉斯托尔发动苍雷突刺！看准头顶骷髅标记下蹲闪避！",
+      "en_US": "Alastor lunges with an Azure Stinger! Read the skull cue and duck low!",
+      "ja_JP": "アラストルの蒼雷スティンガー！ドクロを見て下回避でかわし切れ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_ALASTOR_15": {
+      "zh_CN": "漂亮闪避！慢动作特写下，红侠乔的炽热百烈拳连绵倾泻！",
+      "en_US": "Clean dodge! Under Slow Zoom, Viewtiful Joe unloads Red Hot One Hundred!",
+      "ja_JP": "ジャスト回避！スロー＆ズームでレッドホットワンハンドレッドが炸裂する！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_16": {
+      "zh_CN": "魔剑阿拉斯托尔：痛快！这股滚烫的斗志，值得本座全力以赴！",
+      "en_US": "Alastor: Splendid! That blazing fighting spirit deserves my full might!",
+      "ja_JP": "アラストル：見事だ！その熱き闘志、俺も全力で応えてやろう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_17": {
+      "zh_CN": "小心空中落雷阵列！保持 Mach Speed 横向移动穿梭于雷柱间隙！",
+      "en_US": "Watch the skyfall thunder pillars! Sprint with Mach Speed between the strikes!",
+      "ja_JP": "落雷の陣に気をつけろ！マッハスピードで雷柱の隙間を駆け抜けろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_ALASTOR_18": {
+      "zh_CN": "魔剑阿拉斯托尔化作闪电瞬移至红侠乔身后，务必立刻起跳或闪避！",
+      "en_US": "Alastor blinks behind Viewtiful Joe in a flash—jump or dodge immediately!",
+      "ja_JP": "アラストルが雷光とともに背後へ瞬間移動！即座に回避かジャンプで対応しろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_ALASTOR_19": {
+      "zh_CN": "刀光与红影在半空碰撞出漫天蓝金电花，镜头定格如经典漫画跨页！",
+      "en_US": "Steel and crimson collide midair in blue-gold sparks like a comic splash page!",
+      "ja_JP": "剣閃と真紅の影が空中で激突し、アメコミ見開きのような青金の火花が散る！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_20": {
+      "zh_CN": "蓝队长通讯：魔剑阿拉斯托尔并非凡俗反派，赢下这场决斗你将收获最强盟友！",
+      "en_US": "Captain Blue on comms: Alastor is no ordinary foe—win here and earn his respect!",
+      "ja_JP": "キャプテン・ブルー通信：アラストルは並の敵ではない。勝ち抜けば最強の敬意を得るぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_21": {
+      "zh_CN": "魔剑阿拉斯托尔进入最终剑势：雷霆旋风斩接空中下劈！",
+      "en_US": "Alastor enters his final stance: Thunder Vortex Slash into an aerial helm-breaker!",
+      "ja_JP": "アラストル最終剣勢！雷鳴旋風斬から空中兜割りの連続攻撃だ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_ALASTOR_22": {
+      "zh_CN": "完美格挡反击！红侠乔一记满蓄力特写飞踢震飞了雷霆大剑！",
+      "en_US": "Textbook counter! A charged Zoom Kick sends the thunder blade spinning skyward!",
+      "ja_JP": "完璧なカウンター！フルチャージのズームキックが雷の大剣を弾き飛ばした！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_23": {
+      "zh_CN": "K.O.! 魔剑阿拉斯托尔收剑入鞘，雷云散去，剧场穹顶重归星夜。",
+      "en_US": "K.O.! Alastor sheathes his blade as storm clouds part to reveal a starry sky.",
+      "ja_JP": "K.O.! アラストルが剣を納めると雷雲が晴れ、星空のドームが戻った。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_24": {
+      "zh_CN": "魔剑阿拉斯托尔：哈哈哈哈，真是一场酣畅淋漓的决斗，红侠乔！",
+      "en_US": "Alastor: Hahaha, what an exhilarating duel, Viewtiful Joe!",
+      "ja_JP": "アラストル：ハハハハ、実に爽快な一戦だったぞ、ビューティフル ジョー！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_25": {
+      "zh_CN": "魔剑阿拉斯托尔：遵照剑契，我为你敞开通往最终决战的大门。",
+      "en_US": "Alastor: By our pact, I unseal the gate leading to your final showdown.",
+      "ja_JP": "アラストル：剣契に従い、最終決戦へと続く門を貴様のために開こう。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_26": {
+      "zh_CN": "魔剑阿拉斯托尔：若你能在更严苛的难度下通关，我便亲自随你并肩演出！",
+      "en_US": "Alastor: Clear the higher trials and I shall take the stage beside you myself!",
+      "ja_JP": "アラストル：さらなる高難度を制した暁には、俺自ら貴様の舞台へ立ってやろう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_27": {
+      "zh_CN": "红侠乔竖起大拇指：一言为定！下次咱俩一起合拍一部双主角动作大片！",
+      "en_US": "Viewtiful Joe grins: Deal! Next time we co-star in a double-hero action epic!",
+      "ja_JP": "ジョーが親指を立てる：約束だぜ！次はW主演のアクション大作を撮ろうぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_28": {
+      "zh_CN": "魔剑阿拉斯托尔的剑契徽记化作苍蓝星光，永久铭刻在你的解锁档案中。",
+      "en_US": "Alastor's Pact Crest dissolves into azure light, etched into your unlock profile.",
+      "ja_JP": "アラストルの剣契紋章が蒼い光となり、アンロック記録へ刻まれた。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP6_ALASTOR_29": {
+      "zh_CN": "提示：通关 Adult（标准）难度后即可解锁可操作角色“魔剑阿拉斯托尔”路线！",
+      "en_US": "Tip: Clearing Adult difficulty unlocks the playable Alastor campaign route!",
+      "ja_JP": "ヒント：Adult難易度をクリアすると、プレイアブル「アラストル」編が解放されるぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_ALASTOR_30": {
+      "zh_CN": "魔剑阿拉斯托尔在个人路线中自带雷电斩击与华丽空中连段，别具一格。",
+      "en_US": "Alastor's playable route features lightning slashes and stylish aerial combos.",
+      "ja_JP": "アラストル編では雷撃斬りと華麗な空中コンボを存分に味わえる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_ALASTOR_31": {
+      "zh_CN": "苍蓝雷光渐渐消散，前方的宇宙轨道电梯大门缓缓开启。",
+      "en_US": "The azure glow fades as the Orbital Space Elevator doors slide open ahead.",
+      "ja_JP": "蒼い雷光が消え、前方の宇宙軌道エレベーターの扉が静かに開いた。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_32": {
+      "zh_CN": "希尔维娅的影像再次出现在巨幕上，而站在她身旁的身影竟让乔大吃一惊！",
+      "en_US": "Silvia appears on the giant screen—and the figure beside her stuns Joe speechless!",
+      "ja_JP": "巨大スクリーンにシルヴィアが映る。だが隣に立つ人物にジョーは息を呑んだ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_33": {
+      "zh_CN": "红侠乔：等等……那身披风和金色王冠……难道是蓝队长？！怎么会这样？！",
+      "en_US": "Viewtiful Joe: Wait... that cape and golden crown... Captain Blue?! How can that be?!",
+      "ja_JP": "ビューティフル ジョー：待て……そのマントと黄金の王冠……キャプテン・ブルー！？嘘だろ！？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_34": {
+      "zh_CN": "屏幕中的低沉嗓音响起：来宇宙空间站见我吧，乔——一切真相都在最终幕！",
+      "en_US": "A solemn voice echoes: Meet me aboard the Space Station, Joe—the truth awaits!",
+      "ja_JP": "重厚な声が響く：宇宙ステーションへ来い、ジョー——すべての真実は最終話にある！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_ALASTOR_35": {
+      "zh_CN": "第 6 幕“华丽五魔人大决战”圆满杀青！所有车轮战成绩已锁定。",
+      "en_US": "Episode 6 'The Magnificent Five' wrapped! All gauntlet scores are locked in.",
+      "ja_JP": "第6話「華麗なる五大決戦」クランクアップ！全連戦スコアが確定しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP6_ALASTOR_36": {
+      "zh_CN": "按确认键进入最终战前的最后一次 V-Watch 商店整备！",
+      "en_US": "Press Confirm for your final V-Watch Shop stop before the Grand Finale!",
+      "ja_JP": "決定ボタンで最終決戦前最後のVウォッチショップへ進みます！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_LORE_01": {
+      "zh_CN": "【档案解密 01】Six Majin 原为 Movieland 经典反派剧团，却被暗黑胶片力量唤醒。",
+      "en_US": "[Archive 01] The Six Majin began as classic movie villains awakened by dark film power.",
+      "ja_JP": "【資料01】Six Majin（六魔人）は暗黒フィルムの力で目覚めた伝説の悪役集団だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_LORE_02": {
+      "zh_CN": "【档案解密 02】Jadow 企图打通银幕与现实的边界，把整座现实世界改写为反派剧场。",
+      "en_US": "[Archive 02] Jadow seeks to tear open the screen and rewrite reality into their stage.",
+      "ja_JP": "【資料02】ジャドーはスクリーンと現実の境界を破り、現実世界を悪役の劇場へ変えようとしている。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_LORE_03": {
+      "zh_CN": "【档案解密 03】只有拥有纯粹电影热爱的观众才能触发 V-Watch 中的真正 VFX 共鸣。",
+      "en_US": "[Archive 03] Only pure cinema passion awakens true VFX resonance inside a V-Watch.",
+      "ja_JP": "【資料03】純粋な映画愛を持つ者だけが、Vウォッチの真のVFX共鳴を引き出せる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_LORE_04": {
+      "zh_CN": "【档案解密 04】希尔维娅的特殊银幕亲和力正是启动现实传送仪的关键钥匙。",
+      "en_US": "[Archive 04] Silvia's rare silver-screen affinity is the key powering the reality gate.",
+      "ja_JP": "【資料04】シルヴィアの特異なスクリーン親和性こそ、現実転送装置の鍵なのだ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_LORE_05": {
+      "zh_CN": "【档案解密 05】蓝队长当年曾在巅峰期退居幕后，内心却始终渴望重返聚光灯中央。",
+      "en_US": "[Archive 05] Captain Blue retired at his peak, yet longed to reclaim center spotlight.",
+      "ja_JP": "【資料05】キャプテン・ブルーは全盛期に裏方へ退いたが、再び脚光を浴びる日を夢見ていた。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_LORE_06": {
+      "zh_CN": "【档案解密 06】在暗黑胶片蛊惑下，蓝队长披上雷霆战甲化身最终首领“蓝王”。",
+      "en_US": "[Archive 06] Tempted by dark celluloid, Captain Blue donned thunder armor as King Blue.",
+      "ja_JP": "【資料06】暗黒フィルムに魅入られた彼は、雷霆の鎧を纏い「キング・ブルー」へと変貌した。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_LORE_07": {
+      "zh_CN": "【档案解密 07】查尔斯三世掌管银色古堡与暗夜空域，是 Six Majin 的首位守门人。",
+      "en_US": "[Archive 07] Charles III rules Silver Castle's skies as the first gatekeeper of the Six Majin.",
+      "ja_JP": "【資料07】チャールズ3世はシルバー城の夜空を統べる最初の門番である。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_LORE_08": {
+      "zh_CN": "【档案解密 08】浩克·戴维森以蛮力与烈焰巨斧镇守深海船坞，最忌惮慢动作反击。",
+      "en_US": "[Archive 08] Hulk Davidson guards the docks with blazing axe swings, weak to Slow counters.",
+      "ja_JP": "【資料08】ハルク・デビッドソンは業火の大斧でドックを守るが、スロー反撃に弱い。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_LORE_09": {
+      "zh_CN": "【档案解密 09】格兰·布鲁斯掌控深海潜艇水池，浮游水雷是他自傲却致命的武器。",
+      "en_US": "[Archive 09] Gran Bruce commands the flooded sub bay—his own sea mines are his downfall.",
+      "ja_JP": "【資料09】グラン・ブルースは深海ドックを支配するが、自慢の機雷が命取りとなる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_LORE_10": {
+      "zh_CN": "【档案解密 10】另一位乔由暗影胶片映照而生，是检验主角成色的终极镜像劲敌。",
+      "en_US": "[Archive 10] Born from shadow film, Another Joe is the mirror rival testing the hero.",
+      "ja_JP": "【資料10】アナザージョーは影のフィルムから生まれた、主役の器を試す鏡のライバルだ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_LORE_11": {
+      "zh_CN": "【档案解密 11】烈焰狮子王是熔岩之巅的古代猛兽，五重火环象征炽热电影胶片。",
+      "en_US": "[Archive 11] Fire Leo is the molten beast whose five flame rings mirror scorching film reels.",
+      "ja_JP": "【資料11】ファイヤーレオは溶岩の頂に棲む猛獣で、5重の炎環は灼熱のフィルムの象徴だ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_LORE_12": {
+      "zh_CN": "【档案解密 12】魔剑阿拉斯托尔并非 Jadow 麾下，他仅因感受到了强者气息而现身。",
+      "en_US": "[Archive 12] Alastor serves no Jadow master—he appears solely for a worthy duel.",
+      "ja_JP": "【資料12】アラストルはジャドーの手下ではなく、強者の気配に惹かれて現れた剣士だ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_LORE_13": {
+      "zh_CN": "本幕击败五位 Boss 与魔剑阿拉斯托尔，获得传奇级 V 点数结算奖励！",
+      "en_US": "Legendary V-Points payout earned for clearing all five bosses and Alastor!",
+      "ja_JP": "5大ボスとアラストル撃破により、伝説級のVポイント報酬を獲得した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP6_LORE_14": {
+      "zh_CN": "是否将第 6 幕通关记录保存至记忆卡插槽 A？",
+      "en_US": "Save your Episode 6 clear record to Memory Card Slot A?",
+      "ja_JP": "第6話のクリア記録をメモリーカード スロットAに保存しますか？",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP6_LORE_15": {
+      "zh_CN": "存档写入成功！距离完整通关仅剩最后一幕最终决战！",
+      "en_US": "Save complete! Only the Grand Finale stands between you and victory!",
+      "ja_JP": "セーブ完了！完全クリアまで残すは最終決戦の第7話のみだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP6_LORE_16": {
+      "zh_CN": "下集预告：第 7 幕（最终幕）“最强英雄传说”！",
+      "en_US": "Next Episode Preview: Episode 7 (Finale) 'The Greatest Hero'!",
+      "ja_JP": "次回予告：第7話（最終話）「史上最強のヒーロー」！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_LORE_17": {
+      "zh_CN": "宇宙轨道空间站正全速逼近现实世界的影院大银幕！",
+      "en_US": "The orbital space station hurtles straight toward the real-world movie screen!",
+      "ja_JP": "宇宙軌道ステーションが現実世界の映画スクリーンへ猛スピードで接近中だ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_LORE_18": {
+      "zh_CN": "红侠乔必须驾驶六号机甲并直面雷霆帝王“蓝王”与最终暗黑魔王！",
+      "en_US": "Viewtiful Joe must pilot Six Machine and confront King Blue and the dark overlord!",
+      "ja_JP": "ジョーはシックスマジンを駆り、キング・ブルーと最終黒幕に立ち向かう！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_LORE_19": {
+      "zh_CN": "终极整备提示：确认“Take 2”、生命上限、VFX 涡轮与全部招式均已就绪！",
+      "en_US": "Final Prep Tip: Confirm Take 2, Life Up, VFX Turbo, and all key moves are ready!",
+      "ja_JP": "最終準備ヒント：テイク2・体力上限・VFXターボ・主力技を万全に揃えておけ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_LORE_20": {
+      "zh_CN": "红侠乔望向星空：蓝队长，不管发生了什么，我都会用英雄的方式把你叫醒！",
+      "en_US": "Viewtiful Joe gazes skyward: Captain Blue, whatever happened, I will wake you up!",
+      "ja_JP": "ジョーは星空を見上げる：キャプテン・ブルー、何があっても俺が目を覚まさせてやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_LORE_21": {
+      "zh_CN": "希尔维娅在空间站核心等待着红侠乔的最后一跃！",
+      "en_US": "Silvia waits inside the station core for Viewtiful Joe's final heroic leap!",
+      "ja_JP": "宇宙ステーション中枢で、シルヴィアがジョーの最後の大活躍を待っている！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_LORE_22": {
+      "zh_CN": "提示：第 7 幕将包含空战射击、巨型机甲冲锋与多阶段 Boss 决战！",
+      "en_US": "Tip: Episode 7 spans aerial combat, mecha dashes, and a multi-phase finale duel!",
+      "ja_JP": "ヒント：第7話は空中戦、巨大マシン突撃、多段階ボス決戦の総決算だ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_LORE_23": {
+      "zh_CN": "提示：面对蓝王的追踪雷电屏障，可利用慢动作精准弹反电球破盾！",
+      "en_US": "Tip: Against King Blue's lightning barrier, deflect homing bolts in Slow to break it!",
+      "ja_JP": "ヒント：キング・ブルーの雷撃バリアは、誘導雷球をスローで弾き返して破壊しろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_LORE_24": {
+      "zh_CN": "全 6 幕累计 V 胶片与连击数据已同步，准备迎接最终评分汇总。",
+      "en_US": "All six episodes' V-Films and combo totals synced for the finale tally.",
+      "ja_JP": "全6話の累計Vフィルムとコンボデータを同期。最終評価集計の準備完了。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP6_LORE_25": {
+      "zh_CN": "宇宙轨道电梯引擎点火！红侠乔迎着星光垂直升空！",
+      "en_US": "Orbital lift thrusters ignite! Viewtiful Joe rockets straight into the stars!",
+      "ja_JP": "軌道エレベーター点火！ジョーが星明かりの中へ垂直上昇していく！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_LORE_26": {
+      "zh_CN": "红侠乔：全员就位！大结局的高潮戏码，现在正式开拍！",
+      "en_US": "Viewtiful Joe: Places, everyone! The grand finale climax starts rolling right now!",
+      "ja_JP": "ビューティフル ジョー：全員配置につけ！大団円のクライマックス、いよいよ本番だぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_LORE_27": {
+      "zh_CN": "按确认键发射轨道电梯，直奔第 7 幕宇宙空间站最终决战！",
+      "en_US": "Press Confirm to launch the orbital lift into Episode 7's Space Station Finale!",
+      "ja_JP": "決定ボタンで軌道エレベーターを発射し、第7話・宇宙ステーション最終決戦へ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_LORE_28": {
+      "zh_CN": "按取消键留在 V-Watch 商店进行最后一次道具与技能调整。",
+      "en_US": "Press Cancel to stay in the V-Watch Shop for one last loadout check.",
+      "ja_JP": "キャンセルでVウォッチショップに留まり、最終装備の確認を行います。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_LORE_29": {
+      "zh_CN": "小贴士：通关任意难度后，主菜单将开放隐藏模式与片场画廊鉴赏。",
+      "en_US": "Tip: Clearing any difficulty unlocks bonus modes and the Studio Gallery.",
+      "ja_JP": "豆知識：いずれかの難易度をクリアすると、隠しモードとギャラリーが解放される。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_LORE_30": {
+      "zh_CN": "小贴士：在结算界面达成全幕 Rainbow-V（彩虹 V）将赢得最高荣誉勋章！",
+      "en_US": "Tip: Earning Rainbow-V on every episode awards the ultimate Hero Emblem!",
+      "ja_JP": "豆知識：全話でレインボーVを達成すると、最高名誉のヒーロー勲章が手に入るぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP6_LORE_31": {
+      "zh_CN": "大气层外星河璀璨，巨型电影胶片空间站正缓缓旋转。",
+      "en_US": "Beyond the atmosphere, starlight gleams across the rotating film-reel station.",
+      "ja_JP": "大気圏外に星河が煌めき、巨大なフィルム型宇宙ステーションが静かに回転する。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_LORE_32": {
+      "zh_CN": "Jadow 最终防线已全面拉响红色警报！",
+      "en_US": "Jadow's final defense perimeter sounds code-red across every deck!",
+      "ja_JP": "ジャドー最終防衛ラインの全甲板にレッドアラートが鳴り響く！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_LORE_33": {
+      "zh_CN": "魔剑阿拉斯托尔在远方塔尖注视星空：去吧，让我看看你的终极演出。",
+      "en_US": "From a distant spire, Alastor watches the stars: Go show me your grand finale.",
+      "ja_JP": "遠くの尖塔からアラストルが星空を見上げる：行け、貴様の最終幕を見せてもらおう。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_LORE_34": {
+      "zh_CN": "另一位乔双手抱胸轻笑：可别输给蓝王啊，红侠乔！",
+      "en_US": "Another Joe folds his arms and smirks: Do not lose to King Blue, Viewtiful Joe!",
+      "ja_JP": "アナザージョーが腕を組んで笑う：キング・ブルーに負けるんじゃねえぞ、ジョー！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_LORE_35": {
+      "zh_CN": "第七卷胶片装填完毕，全宇宙最燃的动作终章即将拉开帷幕！",
+      "en_US": "Reel Seven locked and loaded—the universe's hottest action finale begins!",
+      "ja_JP": "第7巻フィルム装填完了！宇宙一熱いアクション最終章が今、幕を開ける！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP6_LORE_36": {
+      "zh_CN": "第 6 幕全剧终！迈向第 7 幕“最强英雄传说”！",
+      "en_US": "End of Episode 6! Onward to Episode 7: The Greatest Hero!",
+      "ja_JP": "第6話完！最終話「史上最強のヒーロー」へ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

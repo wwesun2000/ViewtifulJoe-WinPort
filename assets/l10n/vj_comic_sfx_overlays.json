@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w3_comic_sfx_overlays_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 32,
+  "entries": {
+    "W3_SFX_VIEWTIFUL": {
+      "zh_CN": "华丽绝伦！",
+      "en_US": "VIEWTIFUL!",
+      "ja_JP": "ビューティフル！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StylizedArtSkip",
+      "scale_hint": 1.5
+    },
+    "W3_SFX_AWESOME": {
+      "zh_CN": "太棒了！",
+      "en_US": "AWESOME!",
+      "ja_JP": "オーサム！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StylizedArtSkip",
+      "scale_hint": 1.35
+    },
+    "W3_SFX_COOL": {
+      "zh_CN": "酷毙了！",
+      "en_US": "COOL!",
+      "ja_JP": "クール！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StylizedArtSkip",
+      "scale_hint": 1.2
+    },
+    "W3_SFX_AMAZING": {
+      "zh_CN": "惊艳全场！",
+      "en_US": "AMAZING!",
+      "ja_JP": "アメイジング！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StylizedArtSkip",
+      "scale_hint": 1.3
+    },
+    "W3_SFX_GOOD": {
+      "zh_CN": "干得好！",
+      "en_US": "GOOD!",
+      "ja_JP": "グッド！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StylizedArtSkip",
+      "scale_hint": 1.1
+    },
+    "W3_SFX_HENSHIN": {
+      "zh_CN": "变身！",
+      "en_US": "HENSHIN!",
+      "ja_JP": "変身！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StylizedArtSkip",
+      "scale_hint": 1.5
+    },
+    "W3_SFX_HENSHIN_GOGO": {
+      "zh_CN": "变身！加油宝贝！",
+      "en_US": "HENSHIN-A-GO-GO!",
+      "ja_JP": "変身ア・ゴーゴー！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StylizedArtSkip",
+      "scale_hint": 1.45
+    },
+    "W3_SFX_SLOW": {
+      "zh_CN": "慢放！",
+      "en_US": "SLOW!",
+      "ja_JP": "スロー！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "scale_hint": 1.25
+    },
+    "W3_SFX_MACH_SPEED": {
+      "zh_CN": "极速狂飙！",
+      "en_US": "MACH SPEED!",
+      "ja_JP": "マッハスピード！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "scale_hint": 1.35
+    },
+    "W3_SFX_ZOOM_IN": {
+      "zh_CN": "镜头拉近！",
+      "en_US": "ZOOM IN!",
+      "ja_JP": "ズームイン！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "scale_hint": 1.3
+    },
+    "W3_SFX_KO": {
+      "zh_CN": "击倒！",
+      "en_US": "K.O.!",
+      "ja_JP": "ノックアウト！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StylizedArtSkip",
+      "scale_hint": 1.5
+    },
+    "W3_SFX_VIEW": {
+      "zh_CN": "绝佳镜头！",
+      "en_US": "VIEW!",
+      "ja_JP": "ビュー！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StylizedArtSkip",
+      "scale_hint": 1.2
+    },
+    "W3_SFX_DODGE": {
+      "zh_CN": "完美闪避！",
+      "en_US": "DODGE!",
+      "ja_JP": "回避！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "scale_hint": 1.15
+    },
+    "W3_SFX_COUNTER": {
+      "zh_CN": "华丽反击！",
+      "en_US": "COUNTER!",
+      "ja_JP": "カウンター！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "scale_hint": 1.3
+    },
+    "W3_SFX_RED_HOT": {
+      "zh_CN": "炽热连击！",
+      "en_US": "RED HOT!",
+      "ja_JP": "レッドホット！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StylizedArtSkip",
+      "scale_hint": 1.35
+    },
+    "W3_SFX_ACTION": {
+      "zh_CN": "开拍！",
+      "en_US": "ACTION!",
+      "ja_JP": "アクション！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StylizedArtSkip",
+      "scale_hint": 1.4
+    },
+    "W3_SFX_CUT": {
+      "zh_CN": "卡！停机！",
+      "en_US": "CUT!",
+      "ja_JP": "カット！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StylizedArtSkip",
+      "scale_hint": 1.35
+    },
+    "W3_SFX_READY": {
+      "zh_CN": "各就各位！",
+      "en_US": "READY!",
+      "ja_JP": "レディ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "scale_hint": 1.2
+    },
+    "W3_SFX_GO": {
+      "zh_CN": "出击！",
+      "en_US": "GO!",
+      "ja_JP": "ゴー！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "scale_hint": 1.35
+    },
+    "W3_SFX_REPLAY": {
+      "zh_CN": "重播连击！",
+      "en_US": "REPLAY!",
+      "ja_JP": "リプレイ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "scale_hint": 1.3
+    },
+    "W3_SFX_SHOCKING_PINK": {
+      "zh_CN": "震撼粉红！",
+      "en_US": "SHOCKING PINK!",
+      "ja_JP": "ショッキングピンク！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StylizedArtSkip",
+      "scale_hint": 1.3
+    },
+    "W3_SFX_VFX_BURNOUT": {
+      "zh_CN": "VFX 过载！",
+      "en_US": "VFX BURNOUT!",
+      "ja_JP": "VFXバーンアウト！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "scale_hint": 1.25
+    },
+    "W3_SFX_JUST_DODGE": {
+      "zh_CN": "极限擦身！",
+      "en_US": "JUST DODGE!",
+      "ja_JP": "ジャスト回避！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "scale_hint": 1.2
+    },
+    "W3_SFX_AIR_COMBO": {
+      "zh_CN": "空中追击！",
+      "en_US": "AIR COMBO!",
+      "ja_JP": "空中コンボ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "scale_hint": 1.2
+    },
+    "W3_SFX_GUARD_BREAK": {
+      "zh_CN": "破防成功！",
+      "en_US": "GUARD BREAK!",
+      "ja_JP": "ガードブレイク！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "scale_hint": 1.3
+    },
+    "W3_SFX_RAINBOW_V": {
+      "zh_CN": "彩虹 V！",
+      "en_US": "RAINBOW-V!",
+      "ja_JP": "レインボーV！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StylizedArtSkip",
+      "scale_hint": 1.5
+    },
+    "W3_SFX_CLEAR": {
+      "zh_CN": "场景杀青！",
+      "en_US": "SCENE CLEAR!",
+      "ja_JP": "シーンクリア！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "scale_hint": 1.4
+    },
+    "W3_SFX_FINISHER": {
+      "zh_CN": "终结特写！",
+      "en_US": "VIEWTIFUL FINISH!",
+      "ja_JP": "ビューティフルフィニッシュ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StylizedArtSkip",
+      "scale_hint": 1.45
+    },
+    "W3_SFX_WARNING": {
+      "zh_CN": "强敌来袭！",
+      "en_US": "WARNING!",
+      "ja_JP": "ウォーニング！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "scale_hint": 1.4
+    },
+    "W3_SFX_NO_DAMAGE": {
+      "zh_CN": "无伤通关！",
+      "en_US": "NO DAMAGE!",
+      "ja_JP": "ノーダメージ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "scale_hint": 1.25
+    },
+    "W3_SFX_BONUS": {
+      "zh_CN": "额外加分！",
+      "en_US": "BONUS!",
+      "ja_JP": "ボーナス！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "scale_hint": 1.15
+    },
+    "W3_SFX_ENCORE": {
+      "zh_CN": "安可再演！",
+      "en_US": "ENCORE!",
+      "ja_JP": "アンコール！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StylizedArtSkip",
+      "scale_hint": 1.3
+    }
+  }
+}

@@ -1,0 +1,903 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_patch_w6_09_silvia_routes",
+  "game_id": "GVFJ08",
+  "entries": {
+    "W6_SILV_CAMPAIGN_TITLE": {
+      "zh_CN": "希尔维娅篇：甜心拉拉队英雄出击！",
+      "en_US": "Silvia Route: Sweet Cheer Heroine Hits the Set!",
+      "ja_JP": "シルヴィア編：スイートチアヒロイン出撃！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_CAMPAIGN_SUBTITLE": {
+      "zh_CN": "不再只是等待救援的女主角，这次由希尔维娅亲手改写剧本！",
+      "en_US": "No longer waiting in the wings. Silvia rewrites the script!",
+      "ja_JP": "待つだけのヒロインじゃない、シルヴィアが脚本を書き換える！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_INTRO_01": {
+      "zh_CN": "乔，这次换我戴上粉色 V-Watch 站上第一镜头啦！",
+      "en_US": "Joe, my turn to wear the pink V-Watch under the lead spotlight!",
+      "ja_JP": "ジョー、今度は私がピンクのVウォッチで主役カメラに立つ番だよ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_INTRO_02": {
+      "zh_CN": "红侠乔竖起大拇指：没问题，希尔维娅！让全片场看看你的风采！",
+      "en_US": "Viewtiful Joe gives a thumbs-up: Show the whole set your style!",
+      "ja_JP": "ビューティフル ジョーが親指を立てる：最高に決めてこい、シルヴィア！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_INTRO_03": {
+      "zh_CN": "爸爸，请看好了，希尔维娅也能拍出最闪耀的动作大片！",
+      "en_US": "Watch closely, Dad! Silvia can star in a dazzling action hit too!",
+      "ja_JP": "パパ、見ててね！シルヴィアだって最高に輝くアクションを撮れるよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_INTRO_04": {
+      "zh_CN": "蓝队长微笑点头：记住镜头走位，甜心，灯光已为你点亮。",
+      "en_US": "Captain Blue nods: Hit your marks, sweetheart. Lights are yours.",
+      "ja_JP": "キャプテン・ブルーが微笑む：立ち位置を忘れるな、照明は君のものだ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_EP1_THEATER_01": {
+      "zh_CN": "霓虹剧院的大银幕前，粉色拉拉球已经蓄势待发！",
+      "en_US": "Before the neon theater screen, pink pom-poms are ready to shine!",
+      "ja_JP": "ネオン劇場の大銀幕前、ピンクのポンポンが今こそ輝くよ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_EP1_THEATER_02": {
+      "zh_CN": "Jadow 的杂兵们竟然敢把爆米花摊弄乱，绝对不可原谅！",
+      "en_US": "Jadow goons trashed the popcorn stand? Totally unforgivable!",
+      "ja_JP": "ジャドーの雑兵がポップコーン売場を荒らすなんて絶対に許さない！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_EP1_ROOFTOP_01": {
+      "zh_CN": "高楼屋顶的风好舒服，一记回旋踢就能把坏蛋踢出取景框！",
+      "en_US": "Rooftop breeze feels great! One spin kick clears the whole frame!",
+      "ja_JP": "屋上の風が気持ちいい！回転キック一発で悪役をフレームアウトだよ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_EP2_CITY_01": {
+      "zh_CN": "火海街头片场？正好用来衬托希尔维娅的火焰连击特效！",
+      "en_US": "A blazing street set? Perfect backdrop for Silvia's fiery combos!",
+      "ja_JP": "燃える街スタジオ？シルヴィアの熱いコンボにぴったりの背景だね！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_EP2_HULK_BANTER": {
+      "zh_CN": "浩克·戴维森，你的大斧头挥得太笨重啦，看我轻巧闪过！",
+      "en_US": "Hulk Davidson, that axe is way too clunky! Watch me dance past!",
+      "ja_JP": "ハルク・デビッドソン、その斧は大振りすぎ！軽やかにかわしちゃうよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_EP3_SUB_01": {
+      "zh_CN": "深海潜艇基地居然这么潮湿，还好我的战斗服防水又闪亮！",
+      "en_US": "This undersea base is so damp! Good thing my suit stays sparkling!",
+      "ja_JP": "深海基地ってジメジメするね、でもこのスーツは防水バッチリだよ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_EP3_BRUCE_BANTER": {
+      "zh_CN": "格兰·布鲁斯，别拿大白牙吓人啦，先吃一记重播三连击！",
+      "en_US": "Gran Bruce, quit flashing those teeth and eat a triple Replay!",
+      "ja_JP": "グラン・ブルース、大きな歯で威嚇しても無駄！リプレイ三連撃だよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_EP4_ESCAPE_01": {
+      "zh_CN": "探照灯扫过来了！保持节奏感，优雅穿过警报走廊！",
+      "en_US": "Searchlights sweeping in! Keep rhythm and glide past the alarms!",
+      "ja_JP": "サーチライトが来るよ！リズムを保って華麗に警報廊下を抜けよう！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_EP4_AJOE_BANTER": {
+      "zh_CN": "另一位乔，虽然长得很像乔，可酷劲还是差了一点点呢！",
+      "en_US": "Another Joe, you look like Joe, yet you lack his real charm!",
+      "ja_JP": "アナザージョー、ジョーにそっくりだけど魅力はまだまだ足りないね！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_EP5_THUNDER_01": {
+      "zh_CN": "午夜发电厂雷声轰鸣，正好给我的甜心射线充饱电力！",
+      "en_US": "Midnight thunder roars overhead, charging up my sweet beam!",
+      "ja_JP": "真夜中の発電所に雷鳴が響く、私のビームにエネルギー満タンだよ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_EP5_FLEO_BANTER": {
+      "zh_CN": "烈焰狮子王，你的鬃毛虽然很威风，我也会用酷炫节奏压制你！",
+      "en_US": "Fire Leo, fierce mane and all, my rhythm will cool you right down!",
+      "ja_JP": "ファイヤーレオ、立派な鬣だけど私のリズムでクールダウンさせるよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_EP6_GAUNTLET_01": {
+      "zh_CN": "五连战幕间通道？希尔维娅的体力与干劲可是满格状态！",
+      "en_US": "Five-boss gauntlet? Silvia's energy and hype are at peak level!",
+      "ja_JP": "五連戦スタジオ？シルヴィアの体力とテンションは常にマックスだよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_EP6_ALASTOR_BANTER": {
+      "zh_CN": "魔剑阿拉斯托尔，紫雷虽然华丽，可粉红星光才最抢镜头！",
+      "en_US": "Alastor, violet bolts are flashy, yet pink starlight owns the lens!",
+      "ja_JP": "アラストル、紫電も派手だけど主役レンズを奪うのはピンクの星光だよ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_EP7_ORBIT_01": {
+      "zh_CN": "搭乘轨道电梯冲向星空，这绝对是影史上最浪漫的高潮戏！",
+      "en_US": "Riding the orbital lift to the stars! Most romantic climax ever!",
+      "ja_JP": "軌道エレベーターで星空へ！映画史上いちばんロマンチックな決戦だね！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_EP7_KBLUE_BANTER": {
+      "zh_CN": "爸爸，这次希尔维娅不只是你的女儿，更是独当一面的英雄！",
+      "en_US": "Dad, today Silvia is not just your daughter, I am a full hero!",
+      "ja_JP": "パパ、今のシルヴィアは娘だけじゃない、一人前のヒーローなんだよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_EP7_ENDING_01": {
+      "zh_CN": "耶！希尔维娅专属篇章全七集顺利杀青，全场掌声雷动！",
+      "en_US": "Yay! Silvia's seven-episode feature wraps to thunderous applause!",
+      "ja_JP": "やったあ！シルヴィア編全7話クランクアップ、鳴り止まない拍手だよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_EP7_ENDING_02": {
+      "zh_CN": "红侠乔笑着鼓掌：看来我得更努力，不然头号主角要被抢走啦！",
+      "en_US": "Viewtiful Joe claps: Better train harder or you will steal my lead!",
+      "ja_JP": "ジョーが笑って拍手：うかうかしてると主役の座を奪われそうだな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_REVIVAL_MODE_INFO": {
+      "zh_CN": "复活版特性：希尔维娅路线完美适配 Sweet Mode 与高难挑战。",
+      "en_US": "Revival Feature: Silvia's route shines across Sweet and high tiers.",
+      "ja_JP": "リバイバル仕様：シルヴィア編はSweet Modeから高難度まで完全対応。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_SUIT_FLAVOR_01": {
+      "zh_CN": "粉色英雄战衣在特写镜头下会绽放星形漫画高光。",
+      "en_US": "The pink hero suit blooms with star-shaped ink highlights on Zoom.",
+      "ja_JP": "ピンクのヒーロースーツはズームイン時に星形の漫画ハイライトが輝く。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_SUIT_FLAVOR_02": {
+      "zh_CN": "轻盈的二段跳与空中旋踢，让希尔维娅擅长高空压制。",
+      "en_US": "Nimble double-jumps and aerial spins let Silvia own the skies.",
+      "ja_JP": "軽快な二段ジャンプと空中蹴りでシルヴィアは空中戦を得意とする。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_SUIT_FLAVOR_03": {
+      "zh_CN": "希尔维娅的射程优势，能在敌人挥拳前率先打断出招。",
+      "en_US": "Silvia's ranged reach interrupts foes before their swings connect.",
+      "ja_JP": "シルヴィアのリーチを活かせば敵の攻撃発生前に先制中断できる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_SUIT_FLAVOR_04": {
+      "zh_CN": "受击倍率虽高于红侠乔，但精准闪避带来的回报也更丰厚！",
+      "en_US": "She takes heavier hits than Joe, yet clean dodges pay off huge!",
+      "ja_JP": "ジョーより被ダメージは大きいが、的確な回避の見返りも抜群だよ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_STAGE_CLEAR_01": {
+      "zh_CN": "本集拍摄大成功！镜头焦距、节奏与甜度全部满分！",
+      "en_US": "Episode shoot complete! Focus, rhythm, and sweetness all top tier!",
+      "ja_JP": "エピソード撮影大成功！ピントもリズムも可愛さも全部満点だよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_STAGE_CLEAR_02": {
+      "zh_CN": "希尔维娅俏皮敬礼：观众朋友们，下一集不见不散哦！",
+      "en_US": "Silvia winks and salutes: Stay tuned for the next episode, folks!",
+      "ja_JP": "シルヴィアがウインク敬礼：みんな、次のエピソードもお楽しみにね！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_CHECKPOINT_CALL": {
+      "zh_CN": "检查点胶片已记录，希尔维娅随时可以重拍最酷的一镜！",
+      "en_US": "Checkpoint reel saved. Silvia can reshoot the coolest cut anytime!",
+      "ja_JP": "チェックポイント記録完了、いつでも最高の一瞬を撮り直せるよ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_CONTINUE_CALL": {
+      "zh_CN": "可不能在这里 NG 呀！拍拍灰尘，希尔维娅立刻再起！",
+      "en_US": "No bloopers allowed here! Dust off and get right back in frame!",
+      "ja_JP": "ここでNGは出せないよ！埃を払ってシルヴィアすぐ復活だもん！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_REPLAY_INTRO_01": {
+      "zh_CN": "独家特效『重播（Replay）』：取代 Mach Speed，连放三次重影打击！",
+      "en_US": "Signature VFX Replay: Replaces Mach Speed with triple echo hits!",
+      "ja_JP": "固有VFX『リプレイ』：マッハスピードの代わりに三連残像攻撃を放つ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_INTRO_02": {
+      "zh_CN": "发动重播时，同一记重击会在片场回放三遍，爆发力惊人！",
+      "en_US": "During Replay, one heavy strike plays back three times for burst!",
+      "ja_JP": "リプレイ中は渾身の一撃が三度再生され、驚異的な瞬間火力を生む！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_TIP_01": {
+      "zh_CN": "战术提示一：在 Boss 眩晕破防时开启重播，可瞬间削减大量体力。",
+      "en_US": "Tip 1: Trigger Replay on a stunned boss to shred massive health.",
+      "ja_JP": "戦術1：ボスの気絶中にリプレイを発動すれば一気に大ダメージを奪える。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_TIP_02": {
+      "zh_CN": "战术提示二：重播同样会放大受击风险，敌人反击前请及时松开 R 键！",
+      "en_US": "Tip 2: Replay also echoes incoming hits! Release R before counters!",
+      "ja_JP": "戦術2：リプレイ中は被弾も三倍化する！反撃が来る前にRを離そう！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_TIP_03": {
+      "zh_CN": "战术提示三：先用慢动作弹反飞行道具，落地瞬间切重播追击。",
+      "en_US": "Tip 3: Deflect projectiles in Slow, then chain into Replay on land.",
+      "ja_JP": "戦術3：スローで弾を弾き返した直後、着地に合わせてリプレイ追撃。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_TIP_04": {
+      "zh_CN": "战术提示四：配合特写镜头发动重播，单次连击即可冲上高额评价！",
+      "en_US": "Tip 4: Combine Zoom In with Replay to skyrocket combo multipliers!",
+      "ja_JP": "戦術4：ズームインとリプレイを重ねれば一撃で高倍率コンボへ到達！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_TIP_05": {
+      "zh_CN": "战术提示五：重播状态下拾取 V 胶片可连续触发多倍积分加成。",
+      "en_US": "Tip 5: Collecting V-Films during Replay stacks bonus point multipliers.",
+      "ja_JP": "戦術5：リプレイ中にVフィルムを取るとスコア倍率が連続加算される。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_TIP_06": {
+      "zh_CN": "战术提示六：开启机关联动开关时，重播能同时激活多段蓄能装置。",
+      "en_US": "Tip 6: Use Replay on charge switches to trigger triple pulses fast.",
+      "ja_JP": "戦術6：連動スイッチにリプレイを当てれば三回分の入力を一瞬で完了。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_TIP_07": {
+      "zh_CN": "战术提示七：在空中发动重播旋踢，能压制查尔斯三世等浮空敌人。",
+      "en_US": "Tip 7: Aerial Replay spin kicks shut down airborne foes like Charles III.",
+      "ja_JP": "戦術7：空中リプレイ蹴りはチャールズ3世など飛行敵の制圧に最適。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_TIP_08": {
+      "zh_CN": "战术提示八：重播期间注意观察右下角 VFX 槽，防止意外能量过载。",
+      "en_US": "Tip 8: Watch the VFX gauge during Replay to prevent sudden Burnout.",
+      "ja_JP": "戦術8：リプレイ中はVFXゲージ残量に注意しバーンアウトを防ごう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_TIP_09": {
+      "zh_CN": "战术提示九：对装甲敌人先破盾再开重播，避免三连弹刀浪费能量。",
+      "en_US": "Tip 9: Break shields before Replay so hits do not bounce three times.",
+      "ja_JP": "戦術9：装甲敵は先に盾を崩してからリプレイを使い弾かれを防ごう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_TIP_10": {
+      "zh_CN": "战术提示十：搭配粉红冲击炸弹使用重播，可引发壮观的连锁引爆！",
+      "en_US": "Tip 10: Pair Shocking Pink with Replay for dazzling chain blasts!",
+      "ja_JP": "戦術10：ショッキングピンクとリプレイの併用で壮観な連鎖爆発が発生！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_TIP_11": {
+      "zh_CN": "战术提示十一：回旋镖在重播加持下能反复切割同一条直线上的杂兵。",
+      "en_US": "Tip 11: Voomerang under Replay slices lined-up foes repeatedly.",
+      "ja_JP": "戦術11：リプレイ中のブーメランは直線上の敵を何度も切り裂く。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_TIP_12": {
+      "zh_CN": "战术提示十二：精准闪避触发骷髅眩晕后，立即重播重拳收益最高。",
+      "en_US": "Tip 12: After a skull dodge stun, follow up with a Replay heavy punch.",
+      "ja_JP": "戦術12：ドクロ回避で気絶を取った直後のリプレイ強打が最も効率的。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_TIP_13": {
+      "zh_CN": "战术提示十三：面对多目标围攻时，优先用慢动作特写拉拉球清场。",
+      "en_US": "Tip 13: Against swarms, clear space with Slow Zoom pom-pom spins.",
+      "ja_JP": "戦術13：敵に囲まれたらスローとズームインのポンポン回転で一掃しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_TIP_14": {
+      "zh_CN": "战术提示十四：在 V-Watch 商店优先升级 VFX 涡轮充能器以延长重播。",
+      "en_US": "Tip 14: Prioritize VFX Turbo Charger at V-Watch Shop for longer Replay.",
+      "ja_JP": "戦術14：VウォッチショップでVFXターボチャージャーを優先強化しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_TIP_15": {
+      "zh_CN": "战术提示十五：购入受身后，即使被击飞也能立刻翻身衔接空中射击。",
+      "en_US": "Tip 15: With Ukemi unlocked, recover mid-air straight into shots.",
+      "ja_JP": "戦術15：受身を習得すれば吹き飛ばされても即座に空中射撃へ繋げる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_TIP_16": {
+      "zh_CN": "战术提示十六：Sweet Mode 下重播消耗更平缓，适合新手练习三连节奏。",
+      "en_US": "Tip 16: Sweet Mode eases Replay drain, ideal for learning triple beats.",
+      "ja_JP": "戦術16：Sweet Modeではリプレイ消費が緩やかで練習にぴったり。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_TIP_17": {
+      "zh_CN": "战术提示十七：Ultra V-Rated 难度无骷髅提示，务必凭音效预判重播收手。",
+      "en_US": "Tip 17: On Ultra V-Rated with no skulls, listen to cues to end Replay.",
+      "ja_JP": "戦術17：ドクロ表示のないUltra V-Ratedでは効果音でリプレイ解除を判断。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_TIP_18": {
+      "zh_CN": "战术提示十八：希尔维娅的远程甜心射弹可在慢动作下大幅放大威力。",
+      "en_US": "Tip 18: Silvia's ranged shots grow huge and potent inside Slow.",
+      "ja_JP": "戦術18：シルヴィアの遠距離ショットはスロー中に弾速と威力が強化される。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_TIP_19": {
+      "zh_CN": "战术提示十九：连续三段重播命中同一目标会触发专属胶片回响音效！",
+      "en_US": "Tip 19: Landing all three Replay echoes triggers a special reel chime!",
+      "ja_JP": "戦術19：三連リプレイ全段命中で専用のフィルム反響サウンドが鳴るよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_TIP_20": {
+      "zh_CN": "战术提示二十：善用滑铲快速贴近倒地 Boss，再开启重播收割残血。",
+      "en_US": "Tip 20: Use Sliding to close in on downed bosses and finish with Replay.",
+      "ja_JP": "戦術20：スライディングでダウン中のボスへ詰め寄りリプレイで決着。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_HUD_ACTIVE": {
+      "zh_CN": "重播激活！三连残影连击模式启动！",
+      "en_US": "REPLAY ACTIVE! Triple echo combo engaged!",
+      "ja_JP": "リプレイ発動！三連残像コンボモード起動！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SILV_REPLAY_HUD_TRIPLE": {
+      "zh_CN": "三重回放全命中！伤害倍率飙升！",
+      "en_US": "Triple Replay full connect! Damage multiplier soaring!",
+      "ja_JP": "トリプルリプレイ全弾命中！ダメージ倍率が急上昇！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SILV_REPLAY_HUD_RISK": {
+      "zh_CN": "注意！重播中防御降低，准备随时松开按键闪避！",
+      "en_US": "Caution! Guard lowered during Replay. Ready to release and dodge!",
+      "ja_JP": "注意！リプレイ中は被弾危険度上昇、すぐ解除して回避せよ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_HUD_CHAIN": {
+      "zh_CN": "重播连锁成立！胶片节奏丝滑衔接！",
+      "en_US": "Replay chain linked! Seamless reel rhythm!",
+      "ja_JP": "リプレイチェイン成立！滑らかなフィルム連携だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SILV_REPLAY_HUD_OVERHEAT": {
+      "zh_CN": "VFX 能量耗尽！重播中断，请等待能量条恢复。",
+      "en_US": "VFX depleted! Replay halted until the gauge recovers.",
+      "ja_JP": "VFX枯渇！リプレイ中断、ゲージ回復を待ってね。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_SHOP_DESC": {
+      "zh_CN": "希尔维娅专属：发动重播将当前招式连续回放三次，爽快加倍！",
+      "en_US": "Silvia Special: Replay echoes your active move three times in a row!",
+      "ja_JP": "シルヴィア固有：現在の技を三連続で再生する爽快バツグンの能力！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SILV_REPLAY_VOICE_01": {
+      "zh_CN": "再来一遍！再来一遍！看清楚希尔维娅的华丽三连击！",
+      "en_US": "Play it again! Again! Watch Silvia's dazzling triple strike!",
+      "ja_JP": "もう一回！もう一回！シルヴィアの華麗な三連撃を見てね！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_REPLAY_VOICE_02": {
+      "zh_CN": "好戏当然要重播三次才过瘾嘛！",
+      "en_US": "A great scene always deserves three instant replays!",
+      "ja_JP": "名シーンは三回リプレイしてこそ盛り上がるんだもん！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_REPLAY_VOICE_03": {
+      "zh_CN": "倒带、定格、三连特写，一气呵成！",
+      "en_US": "Rewind, freeze-frame, triple close-up, all in one beat!",
+      "ja_JP": "巻き戻し、静止、三連ズームイン、一気に決めるよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_REPLAY_VOICE_04": {
+      "zh_CN": "嘻嘻，是不是被三倍速度的拉拉球转晕啦？",
+      "en_US": "Hehe, getting dizzy from triple-time pom-pom strikes?",
+      "ja_JP": "ふふっ、三倍速のポンポン連打で目が回っちゃった？",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_REPLAY_VOICE_05": {
+      "zh_CN": "这一镜太完美了，导演肯定要加放两遍重播！",
+      "en_US": "That take was spotless! The director demands two more replays!",
+      "ja_JP": "今のカット完璧すぎ！監督も絶対あと二回リプレイするよ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_REPLAY_VOICE_06": {
+      "zh_CN": "慢动作铺垫，重播收尾，这就是希尔维娅的必胜公式！",
+      "en_US": "Slow setup into Replay finish. That is Silvia's winning formula!",
+      "ja_JP": "スローで仕込んでリプレイで決着、これがシルヴィアの必勝法！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_REPLAY_VOICE_07": {
+      "zh_CN": "哎呀，差点忘了松开重播键，好险好险！",
+      "en_US": "Whoops, almost forgot to drop Replay in time! Close call!",
+      "ja_JP": "わわっ、リプレイ解除し忘れるところだった！危ない危ない！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_REPLAY_VOICE_08": {
+      "zh_CN": "全能量注入！让这记粉红星光重播震撼整座影院！",
+      "en_US": "Full power in! Let this pink starlight Replay rock the theater!",
+      "ja_JP": "フルパワー注入！ピンクの星光リプレイで劇場を揺らすよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_REPLAY_COMBO_A": {
+      "zh_CN": "甜心重播连段：轻拳接轻踢再开重播，轻松打出高连击。",
+      "en_US": "Sweet Replay String: Punch into kick into Replay for easy chains.",
+      "ja_JP": "スイートリプレイ連携：パンチからキックへ繋ぎリプレイで大連撃。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_COMBO_B": {
+      "zh_CN": "空中重播连段：跳跃发射能量弹并切重播，制空压制一流。",
+      "en_US": "Air Replay String: Jump shot into Replay for crisp aerial control.",
+      "ja_JP": "空中リプレイ連携：ジャンプ射撃にリプレイを重ねて制空権を確保。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_COMBO_C": {
+      "zh_CN": "特写重播连段：先 Z 键拉近镜头再开 R 键重播，爆发登顶。",
+      "en_US": "Zoom Replay String: Hold Z then R for maximum burst scoring.",
+      "ja_JP": "ズームリプレイ連携：Zで寄せてからRリプレイで最大火力を発揮。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_REPLAY_COMBO_D": {
+      "zh_CN": "闪避重播连段：上下闪避反击后接重播，连斩多名敌兵。",
+      "en_US": "Dodge Replay String: Counter after dodging into Replay multi-K.O.",
+      "ja_JP": "回避リプレイ連携：上下回避反撃からリプレイで敵を一網打尽。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_POM_WIN_01": {
+      "zh_CN": "耶——！拉拉球高举！希尔维娅完美拿下一局！",
+      "en_US": "Yay! Pom-poms high! Silvia takes this scene in style!",
+      "ja_JP": "イェーイ！ポンポン高く掲げて！シルヴィア華麗に勝利だよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_POM_WIN_02": {
+      "zh_CN": "左挥！右挥！转圈定格！这就是头号甜心的胜利姿势！",
+      "en_US": "Left wave! Right wave! Spin and pose! Number-one heroine stance!",
+      "ja_JP": "左に振って！右に振って！くるっと決めポーズ！ナンバーワンヒロイン！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_POM_WIN_03": {
+      "zh_CN": "V-I-E-W-T-I-F-U-L！念出我的名字，全场一起欢呼吧！",
+      "en_US": "V-I-E-W-T-I-F-U-L! Spell it out and cheer with me!",
+      "ja_JP": "V-I-E-W-T-I-F-U-L！みんな一緒にコールしてね！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_POM_WIN_04": {
+      "zh_CN": "一、二、三，跳！金色彩带漫天飞舞，完美杀青！",
+      "en_US": "One, two, three, jump! Golden confetti rains on a clean wrap!",
+      "ja_JP": "いち、に、さん、ジャンプ！金色の紙吹雪で完璧クランクアップ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_POM_WIN_05": {
+      "zh_CN": "哼哼，小看拉拉队长的拳头，可是会吃大苦头的哦！",
+      "en_US": "Hehe, underestimate a cheer captain's punch and pay the price!",
+      "ja_JP": "ふふん、チアリーダーの拳を甘く見ると痛い目にあうんだから！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_POM_WIN_06": {
+      "zh_CN": "镜头拉近一点嘛！我要把最灿烂的笑容留在特写里！",
+      "en_US": "Zoom in a little closer! Gotta frame my brightest smile!",
+      "ja_JP": "カメラもっと寄って！一番きらめく笑顔をズームインで残すよ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_POM_WIN_07": {
+      "zh_CN": "零失误通关！希尔维娅的舞蹈步法连一粒灰尘都没碰到！",
+      "en_US": "Flawless clear! Silvia's footwork never missed a single beat!",
+      "ja_JP": "ノーミス突破！シルヴィアのステップは一塵も寄せ付けないよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_POM_WIN_08": {
+      "zh_CN": "加油加油红侠组！希尔维娅今天也是元气满满！",
+      "en_US": "Go, go, Viewtiful crew! Silvia is bursting with energy today!",
+      "ja_JP": "フレーフレー・ビューティフル組！シルヴィア今日も元気いっぱい！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_POM_WIN_09": {
+      "zh_CN": "这一场打戏节奏超棒，连剪辑师都不用修一帧呢！",
+      "en_US": "That fight flowed so well the editor will not trim a single frame!",
+      "ja_JP": "最高のリズムだったね、編集さんも一コマもカットしないはずだよ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_POM_WIN_10": {
+      "zh_CN": "拉拉球星光闪耀！反派们下次记得练好舞步再来吧！",
+      "en_US": "Pom-pom starlight sparkles! Villains, practice your steps first!",
+      "ja_JP": "ポンポン星光キラリ！悪役のみんなはステップ練習して出直してね！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_POM_RANK_RV": {
+      "zh_CN": "Rainbow-V 达成！希尔维娅就是银幕上最耀眼的七彩巨星！",
+      "en_US": "Rainbow-V! Silvia is the brightest seven-color star on screen!",
+      "ja_JP": "レインボーV達成！シルヴィアこそ銀幕で一番輝く七色スターだよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SILV_POM_RANK_V": {
+      "zh_CN": "V 级评价！太棒啦，拉拉球为您献上最热烈的喝彩！",
+      "en_US": "Rank V! Awesome work! Pom-poms cheer for a stellar cut!",
+      "ja_JP": "ランクV！すごいよ、ポンポンで最高のエールを贈っちゃう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SILV_POM_RANK_A": {
+      "zh_CN": "A 级评价！动作很流畅，再多加点重播特写就能拿 V 啦！",
+      "en_US": "Rank A! Smooth moves! Add a Replay close-up for Rank V next!",
+      "ja_JP": "ランクA！滑らかな動きだね、次はリプレイ特写でVを狙おう！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SILV_POM_RANK_B": {
+      "zh_CN": "B 级评价！节奏不错哦，希尔维娅帮你把干劲拉满！",
+      "en_US": "Rank B! Nice rhythm! Silvia will cheer your hype right up!",
+      "ja_JP": "ランクB！いい調子だよ、シルヴィアがもっと応援しちゃうね！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SILV_POM_RANK_C": {
+      "zh_CN": "C 级评价！别灰心，调整好慢动作和闪避，下一幕一定更帅！",
+      "en_US": "Rank C! Keep smiling! Nail Slow and dodges on the next take!",
+      "ja_JP": "ランクC！気にしないで、スローと回避を整えて次はもっと輝くよ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SILV_POM_RANK_D": {
+      "zh_CN": "D 级评价！哎呀，NG 镜头有点多呢，深呼吸重新开拍吧！",
+      "en_US": "Rank D! A few too many bloopers! Deep breath and roll again!",
+      "ja_JP": "ランクD！ちょっとNGが多かったね、深呼吸して撮り直そう！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SILV_POM_CALL_01": {
+      "zh_CN": "VIEWTIFUL! 甜心连击漂亮命中！",
+      "en_US": "VIEWTIFUL! Sweet combo landed cleanly!",
+      "ja_JP": "VIEWTIFUL! スイートコンボ綺麗に決まったよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SILV_POM_CALL_02": {
+      "zh_CN": "AWESOME! 这一记空中旋踢帅呆啦！",
+      "en_US": "AWESOME! That aerial spin kick looked amazing!",
+      "ja_JP": "AWESOME! 今の空中回転キック最高にキュートだったよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SILV_POM_CALL_03": {
+      "zh_CN": "COOL! 精准闪避像跳舞一样优雅！",
+      "en_US": "COOL! That clean dodge flowed like a dance!",
+      "ja_JP": "COOL! ダンスみたいに優雅なジャスト回避だね！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SILV_POM_CALL_04": {
+      "zh_CN": "AMAZING! 三连重播把全场节奏点燃了！",
+      "en_US": "AMAZING! Triple Replay just set the whole stage ablaze!",
+      "ja_JP": "AMAZING! 三連リプレイでスタジオ全体が盛り上がったよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SILV_POM_CALL_05": {
+      "zh_CN": "GOOD! 保持这份明快的应援节拍！",
+      "en_US": "GOOD! Keep up that bright cheerleader tempo!",
+      "ja_JP": "GOOD! その明るい応援テンポをキープしよう！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SILV_POM_CALL_06": {
+      "zh_CN": "K.O.! 坏蛋飞出银幕，完美全垒打！",
+      "en_US": "K.O.! Villain knocked clean out of the frame!",
+      "ja_JP": "K.O.! 悪役を銀幕の外へホームランだよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SILV_POM_CHEER_01": {
+      "zh_CN": "左脚踏步，右拳挥出，粉红能量闪耀全场！",
+      "en_US": "Step left, punch right, pink energy lights up the arena!",
+      "ja_JP": "左へステップ、右でパンチ、ピンクの光が会場を照らすよ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_POM_CHEER_02": {
+      "zh_CN": "观众席的掌声我都听见啦，再来一段安可演出吧！",
+      "en_US": "I hear the crowd clapping! Ready for an encore performance!",
+      "ja_JP": "客席の拍手が聞こえるよ、もう一曲アンコールいっちゃうね！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_POM_CHEER_03": {
+      "zh_CN": "粉色拉拉球旋转成星环，把所有烦恼统统吹飞！",
+      "en_US": "Spinning pom-poms form a star ring to blow every worry away!",
+      "ja_JP": "ピンクのポンポンが星の輪を描いて悩みをぜんぶ吹き飛ばすよ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_POM_CHEER_04": {
+      "zh_CN": "乔，别忘了买双人份爆米花庆祝这场大胜哦！",
+      "en_US": "Joe, do not forget jumbo popcorn for two to celebrate!",
+      "ja_JP": "ジョー、大勝利のお祝いに二人分のポップコーン忘れないでね！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_POM_CHEER_05": {
+      "zh_CN": "希尔维娅的字典里可没有怯场这两个字！",
+      "en_US": "Stage fright is not even in Silvia's dictionary!",
+      "ja_JP": "シルヴィアの辞書に舞台負けなんて言葉はないんだから！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_POM_CHEER_06": {
+      "zh_CN": "只要摄影机还在转动，我的笑容和拳头就不会停歇！",
+      "en_US": "As long as the camera rolls, my smile and fists never stop!",
+      "ja_JP": "カメラが回っている限り、私の笑顔と拳は止まらないよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_POM_CHEER_07": {
+      "zh_CN": "甜心旋风登场！这下连蓝队长都要为我竖起大拇指啦！",
+      "en_US": "Sweet cyclone arrives! Even Captain Blue has to applaud this!",
+      "ja_JP": "スイートサイクロン参上！キャプテン・ブルーも拍手間違いなし！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_POM_CHEER_08": {
+      "zh_CN": "完美落地！靴子一点都没歪，真是专业级动作明星！",
+      "en_US": "Clean landing! Boots spotless like a true action star!",
+      "ja_JP": "完璧な着地！ブーツもピカピカ、プロ級のアクションスターだよ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_POM_CHEER_09": {
+      "zh_CN": "闪光灯咔嚓咔嚓！今天的头版封面一定是希尔维娅！",
+      "en_US": "Flashbulbs popping! Today's front cover belongs to Silvia!",
+      "ja_JP": "フラッシュがパシャパシャ！今日の表紙はシルヴィアで決まり！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_POM_CHEER_10": {
+      "zh_CN": "拉拉球全速挥舞，为你送上满格的英雄元气！",
+      "en_US": "Pom-poms waving at full speed to send you full hero energy!",
+      "ja_JP": "ポンポン全力応援、ヒーロー元気を満タンでお届けするよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_POM_SHOP_HELLO": {
+      "zh_CN": "欢迎光临 V-Watch 商店！挑几样最配粉色战衣的新招式吧！",
+      "en_US": "Welcome to the V-Watch Shop! Pick moves to match the pink suit!",
+      "ja_JP": "Vウォッチショップへようこそ！ピンクのスーツに合う技を選ぼう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SILV_POM_SHOP_BUY": {
+      "zh_CN": "太棒啦！新装备到手，希尔维娅的战斗风格更加耀眼了！",
+      "en_US": "Awesome! New gear equipped and Silvia's style shines brighter!",
+      "ja_JP": "やったね！新装備ゲット、シルヴィアの戦闘スタイルがもっと輝くよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SILV_POM_SHOP_POOR": {
+      "zh_CN": "哎呀，V 点数还差一点点呢，再多打几段华丽连击攒攒吧！",
+      "en_US": "Oops, a bit short on V-Points! Chain a few more stylish combos!",
+      "ja_JP": "あれれ、Vポイントがちょっと足りないみたい。コンボで稼ごうね！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SILV_POM_PAUSE_01": {
+      "zh_CN": "中场休息时间！喝口汽水，准备下一场精彩镜头！",
+      "en_US": "Intermission! Grab a soda and get ready for the next take!",
+      "ja_JP": "ハーフタイムだよ！ソーダを飲んで次の名場面に備えよう！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_POM_PAUSE_02": {
+      "zh_CN": "希尔维娅小贴士：随时可在暂停菜单查看出招表与难度设定。",
+      "en_US": "Silvia Tip: Check move lists and difficulty anytime in Pause Menu.",
+      "ja_JP": "シルヴィアの豆知識：技表や難易度はポーズメニューで確認できるよ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SILV_POM_TAUNT_01": {
+      "zh_CN": "喂喂，反派先生，镜头在这边哦，别看呆啦！",
+      "en_US": "Hey there, Mr. Villain! The camera is over here, do not stare!",
+      "ja_JP": "もしもし悪役さん、カメラはこっちだよ、見とれちゃダメ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_POM_TAUNT_02": {
+      "zh_CN": "想要跟上希尔维娅的舞步，你至少还得再练十年呢！",
+      "en_US": "Need ten more years of rehearsal to match Silvia's footwork!",
+      "ja_JP": "シルヴィアのステップに追いつくには十年早いんだから！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SILV_POM_FINALE_CALL": {
+      "zh_CN": "拉拉球举向星海！希尔维娅主演大片，圆满落幕！",
+      "en_US": "Pom-poms raised to the stars! Silvia's feature wraps in glory!",
+      "ja_JP": "星空へポンポン掲げて！シルヴィア主演大作、堂々の閉幕だよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

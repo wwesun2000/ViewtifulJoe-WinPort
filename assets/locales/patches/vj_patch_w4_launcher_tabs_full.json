@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w4_launcher_tabs_full_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 96,
+  "entries": {
+    "W4_LNCH_TAB_01": {
+      "zh_CN": "常规与镜像",
+      "en_US": "General & ISO",
+      "ja_JP": "一般・ISO設定",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_TAB_02": {
+      "zh_CN": "图形与显示",
+      "en_US": "Graphics & Display",
+      "ja_JP": "グラフィック・表示",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_TAB_03": {
+      "zh_CN": "音频与混音",
+      "en_US": "Audio & Mixing",
+      "ja_JP": "オーディオ・ミキシング",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_TAB_04": {
+      "zh_CN": "控制器与键位",
+      "en_US": "Controls & Bindings",
+      "ja_JP": "コントローラー・キー設定",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_TAB_05": {
+      "zh_CN": "本地化与字幕",
+      "en_US": "Localization & Subtitles",
+      "ja_JP": "ローカライズ・字幕",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_TAB_06": {
+      "zh_CN": "存档与备份",
+      "en_US": "Saves & Backups",
+      "ja_JP": "セーブ・バックアップ",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_TAB_07": {
+      "zh_CN": "无障碍辅助",
+      "en_US": "Accessibility",
+      "ja_JP": "アクセシビリティ",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_TAB_08": {
+      "zh_CN": "模组与高清材质",
+      "en_US": "Mods & HD Packs",
+      "ja_JP": "MOD・HDテクスチャ",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_TAB_09": {
+      "zh_CN": "启动游戏",
+      "en_US": "Launch Game",
+      "ja_JP": "ゲームを起動",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_TAB_10": {
+      "zh_CN": "保存设置（Ctrl+S）",
+      "en_US": "Save Settings (Ctrl+S)",
+      "ja_JP": "設定を保存（Ctrl+S）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_TAB_11": {
+      "zh_CN": "重新探测镜像（F5）",
+      "en_US": "Reprobe ISO (F5)",
+      "ja_JP": "ISOを再検出（F5）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_TAB_12": {
+      "zh_CN": "恢复出厂默认",
+      "en_US": "Reset to Defaults",
+      "ja_JP": "初期設定に戻す",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_TAB_13": {
+      "zh_CN": "退出启动器（Esc）",
+      "en_US": "Exit Launcher (Esc)",
+      "ja_JP": "ランチャーを終了（Esc）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_TAB_14": {
+      "zh_CN": "浏览合法 GameCube 镜像文件",
+      "en_US": "Browse Legal GameCube Disc Image",
+      "ja_JP": "正規GameCubeイメージを参照",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_TAB_15": {
+      "zh_CN": "当前未选择合法镜像，启动按钮保持锁定。",
+      "en_US": "No legal disc image selected; Launch remains locked.",
+      "ja_JP": "正規ディスクイメージ未選択のため起動はロック中です。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_TAB_16": {
+      "zh_CN": "镜像校验通过：已识别日版复活版（GVFJ08 / Sweet Mode）。",
+      "en_US": "Disc verified: NTSC-J Revival (GVFJ08 / Sweet Mode) detected.",
+      "ja_JP": "イメージ検証完了：日本リバイバル版（GVFJ08 / Sweet Mode）を検出。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_TAB_17": {
+      "zh_CN": "镜像校验通过：已识别美版（GVFE08 / NTSC-U 60Hz）。",
+      "en_US": "Disc verified: NTSC-U North America (GVFE08 / 60Hz) detected.",
+      "ja_JP": "イメージ検証完了：北米版（GVFE08 / NTSC-U 60Hz）を検出。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_TAB_18": {
+      "zh_CN": "镜像校验通过：已识别欧版（GVFP08 / PAL 50/60Hz）。",
+      "en_US": "Disc verified: PAL Europe (GVFP08 / 50/60Hz) detected.",
+      "ja_JP": "イメージ検証完了：欧州版（GVFP08 / PAL 50/60Hz）を検出。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_TAB_19": {
+      "zh_CN": "静态漫画启动器模式（DEC-004）：零动效、零定时器、即时响应。",
+      "en_US": "Static Comic Launcher (DEC-004): zero motion, zero timers, instant response.",
+      "ja_JP": "静的コミックランチャー（DEC-004）：無アニメーション・無タイマーで即応。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_TAB_20": {
+      "zh_CN": "首次运行引导：第 1 步 选择合法 ISO -> 第 2 步 显示后端 -> 第 3 步 控制与语言。",
+      "en_US": "First-Run Guide: Step 1 Select Legal ISO -> Step 2 Display -> Step 3 Controls.",
+      "ja_JP": "初回ガイド：手順1 正規ISO選択 → 手順2 表示設定 → 手順3 操作と言語。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_TAB_21": {
+      "zh_CN": "导出脱敏模板（game_settings.template.json）：自动清空本地 iso_path。",
+      "en_US": "Export Clean Template (game_settings.template.json): strips local iso_path.",
+      "ja_JP": "クリーンテンプレート出力：ローカルiso_pathを自動で空欄化します。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_TAB_22": {
+      "zh_CN": "键盘快捷键提示：Tab 切换焦点、方向键选值、Ctrl+S 立即写入配置。",
+      "en_US": "Keyboard Shortcuts: Tab moves focus, Arrows adjust values, Ctrl+S saves now.",
+      "ja_JP": "ショートカット：Tabで移動、方向キーで選択、Ctrl+Sで即時保存。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_TAB_23": {
+      "zh_CN": "设置已成功保存至本地配置文件！",
+      "en_US": "Settings saved cleanly to your local configuration file!",
+      "ja_JP": "設定をローカル設定ファイルへ正常に保存しました！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_TAB_24": {
+      "zh_CN": "警告：检测到按键绑定冲突，请先消除重复映射后再启动游戏。",
+      "en_US": "Warning: Input binding conflict detected—resolve duplicates before launch.",
+      "ja_JP": "警告：キー割り当ての競合を検出しました。重複を解消してから起動してください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_GFX_01": {
+      "zh_CN": "图形渲染后端",
+      "en_US": "Graphics Backend",
+      "ja_JP": "グラフィックスバックエンド",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_GFX_02": {
+      "zh_CN": "Vulkan 1.3（首选高性能后端）",
+      "en_US": "Vulkan 1.3 (Primary High-Performance Backend)",
+      "ja_JP": "Vulkan 1.3（推奨・高性能バックエンド）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_GFX_03": {
+      "zh_CN": "Direct3D 11（FL11_0 稳定回退后端）",
+      "en_US": "Direct3D 11 (FL11_0 Stable Fallback Backend)",
+      "ja_JP": "Direct3D 11（FL11_0 安定フォールバック）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_GFX_04": {
+      "zh_CN": "Vulkan 1.3 就绪",
+      "en_US": "Vulkan 1.3 READY",
+      "ja_JP": "Vulkan 1.3 準備完了",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_GFX_05": {
+      "zh_CN": "Vulkan 1.3 不可用 -> 自动回退至 Direct3D 11",
+      "en_US": "Vulkan 1.3 Unavailable -> Auto Fallback to Direct3D 11",
+      "ja_JP": "Vulkan 1.3 非対応 → Direct3D 11へ自動切替",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_GFX_06": {
+      "zh_CN": "当前显卡不支持 Vulkan 1.3 或 D3D11 FL11_0，请更新显卡驱动。",
+      "en_US": "Adapter lacks Vulkan 1.3 and D3D11 FL11_0—please update GPU drivers.",
+      "ja_JP": "GPUがVulkan 1.3およびD3D11 FL11_0に非対応です。ドライバを更新してください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_GFX_07": {
+      "zh_CN": "内部渲染倍率（EFB Scale）：1x 原生 ~ 6x 4K 超采样",
+      "en_US": "Internal Resolution (EFB Scale): 1x Native to 6x 4K Supersampling",
+      "ja_JP": "内部解像度倍率（EFBスケール）：1x標準〜6x超解像",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_GFX_08": {
+      "zh_CN": "多重采样抗锯齿（MSAA）：关闭 / 2x / 4x / 8x",
+      "en_US": "Multisample Anti-Aliasing (MSAA): Off / 2x / 4x / 8x",
+      "ja_JP": "マルチサンプルアンチエイリアス（MSAA）：オフ / 2x / 4x / 8x",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_GFX_09": {
+      "zh_CN": "预估显存占用（含 EFB、MSAA、交换链与高清材质包）",
+      "en_US": "Estimated VRAM Usage (EFB, MSAA, Swapchain, and HD Pack)",
+      "ja_JP": "推定VRAM使用量（EFB・MSAA・スワップチェーン・HDパック含む）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_GFX_10": {
+      "zh_CN": "显存余量充足（低于独立显存 85 percent 安全阈值）",
+      "en_US": "VRAM headroom healthy (below 85 percent dedicated VRAM threshold)",
+      "ja_JP": "VRAM余裕あり（専用VRAMの85％安全ライン未満）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_GFX_11": {
+      "zh_CN": "显存偏紧警告：建议降低 EFB 倍率或关闭高清材质包预加载。",
+      "en_US": "Low VRAM Warning: Lower EFB scale or disable HD texture prefetch.",
+      "ja_JP": "VRAM不足警告：EFB倍率を下げるかHDテクスチャ先読みをオフにしてください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_GFX_12": {
+      "zh_CN": "画幅比例（4:3 原生 / 16:9 真宽屏 / 21:9 超宽屏）",
+      "en_US": "Aspect Ratio (4:3 Original / 16:9 True Widescreen / 21:9 Ultrawide)",
+      "ja_JP": "アスペクト比（4:3標準 / 16:9ワイド / 21:9ウルトラワイド）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_GFX_13": {
+      "zh_CN": "3D 场景采用真宽屏水平扩展，2D HUD 与过场 FMV 严格保持无拉伸居中。",
+      "en_US": "3D scenes use true Hor+ expansion; 2D HUD and FMVs stay centered unstretched.",
+      "ja_JP": "3Dは真のワイド拡張、2D HUDとFMVは引き伸ばし無しで中央維持。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_GFX_14": {
+      "zh_CN": "垂直同步（VSync）与 60Hz 帧率锁定",
+      "en_US": "VSync and 60Hz Frame Pacing Lock",
+      "ja_JP": "垂直同期（VSync）および60Hzフレーム固定",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_GFX_15": {
+      "zh_CN": "着色器管线缓存：启动时自动加载预编译缓存以消除首次卡顿。",
+      "en_US": "Shader Pipeline Cache: preloads compiled cache on boot to prevent stutter.",
+      "ja_JP": "シェーダーキャッシュ：起動時に事前コンパイル済みを読み込みカクつきを防止。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_GFX_16": {
+      "zh_CN": "清晰度滤镜（CAS 锐化）：突出卡通渲染粗黑描边细节。",
+      "en_US": "Sharpness Filter (CAS): accentuates crisp cel-shaded comic ink outlines.",
+      "ja_JP": "シャープネス（CAS）：トゥーンシェーディングの太い主線を際立たせます。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_GFX_17": {
+      "zh_CN": "HDR10 广色域色调映射：自动匹配显示器峰值亮度（nits）。",
+      "en_US": "HDR10 Tonemapping: adapts smoothly to display peak luminance in nits.",
+      "ja_JP": "HDR10トーンマッピング：モニターのピーク輝度（nits）に合わせて最適化。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_GFX_18": {
+      "zh_CN": "无损截图保存目录（支持 PNG 与 BMP 原生输出）",
+      "en_US": "Lossless Screenshot Output Folder (Native PNG and BMP)",
+      "ja_JP": "無劣化スクリーンショット保存先（PNG・BMP出力対応）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_GFX_19": {
+      "zh_CN": "VFX 慢动作与极速网点胶片滤镜强度",
+      "en_US": "VFX Slow and Mach Speed Screentone Film Filter Strength",
+      "ja_JP": "VFXスロー・マッハ網点フィルムフィルター強度",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_GFX_20": {
+      "zh_CN": "后处理色彩 LUT 预设：原版暖色漫画 / 鲜艳现代 / 复古胶片",
+      "en_US": "Color LUT Preset: Classic Warm Comic / Vivid Modern / Retro Celluloid",
+      "ja_JP": "カラーLUTプリセット：クラシック漫画 / ビビッド現代 / レトロフィルム",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_GFX_21": {
+      "zh_CN": "三重缓冲交换链（降低 60fps 帧时间抖动）",
+      "en_US": "Triple-Buffered Swapchain (reduces 60fps frame-time jitter)",
+      "ja_JP": "トリプルバッファ（60fpsフレームタイムの揺らぎを低減）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_GFX_22": {
+      "zh_CN": "显卡硬件列表已刷新，已自动选中推荐独立显卡。",
+      "en_US": "GPU adapter table refreshed; recommended discrete GPU selected.",
+      "ja_JP": "GPU一覧を更新し、推奨の独立GPUを自動選択しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_GFX_23": {
+      "zh_CN": "清空着色器磁盘缓存（下次启动游戏时将重新生成）",
+      "en_US": "Clear Shader Disk Cache (rebuilds cleanly on next launch)",
+      "ja_JP": "シェーダーキャッシュを削除（次回起動時に再構築されます）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_GFX_24": {
+      "zh_CN": "逐行扫描模拟标志：开启 480p 原生逐行输出兼容模式。",
+      "en_US": "Progressive Scan Flag: enables native 480p progressive compatibility.",
+      "ja_JP": "プログレッシブモード：480pプログレッシブ出力互換を有効化。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_A11Y_01": {
+      "zh_CN": "字幕缩放比例（100 percent ~ 150 percent 无级可调）",
+      "en_US": "Subtitle Scale (100 percent to 150 percent adjustable)",
+      "ja_JP": "字幕サイズ倍率（100％〜150％調整可能）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_A11Y_02": {
+      "zh_CN": "高对比度漫画对话气泡：提升文字与背景辨识度至 WCAG AAA 级。",
+      "en_US": "High-Contrast Speech Bubbles: boosts readability to WCAG AAA contrast.",
+      "ja_JP": "高コントラスト吹き出し：文字と背景の視認性をWCAG AAA水準へ向上。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_A11Y_03": {
+      "zh_CN": "高对比度色板预设：标准漫画纸 / 墨黑底白字 / 纯黑底亮黄字",
+      "en_US": "Contrast Palette Preset: Classic Paper / White on Ink / Yellow on Black",
+      "ja_JP": "コントラスト配色：標準コミック / 墨黒に白文字 / 黒地に黄文字",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_A11Y_04": {
+      "zh_CN": "加粗漫画文字描边（提升复杂战斗背景下的字幕清晰度）",
+      "en_US": "Bold Comic Ink Outline (improves legibility over busy combat scenes)",
+      "ja_JP": "太字コミック縁取り（激しい戦闘背景でも字幕をくっきり表示）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_A11Y_05": {
+      "zh_CN": "频闪保护（FlashGuard）：抑制能量过载与特写瞬间的强烈白光闪烁。",
+      "en_US": "FlashGuard Strobe Dampening: softens Burnout and Zoom-In bright flashes.",
+      "ja_JP": "点滅軽減（FlashGuard）：バーンアウトやズーム時の強い白閃光を緩和。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_A11Y_06": {
+      "zh_CN": "频闪抑制等级：关闭（100 percent）/ 适度（50 percent）/ 严格光敏保护（20 percent）",
+      "en_US": "FlashGuard Level: Off (100 percent) / Moderate (50 percent) / Strict (20 percent)",
+      "ja_JP": "点滅軽減レベル：オフ（100％）/ 標準（50％）/ 厳格保護（20％）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_A11Y_07": {
+      "zh_CN": "VFX 按键辅助模式：标准长按 / 切换慢动作 / 切换极速 / 全部切换",
+      "en_US": "VFX Assist Mode: Standard Hold / Toggle Slow / Toggle Mach / Toggle All",
+      "ja_JP": "VFX操作アシスト：標準長押し / スロー切替 / マッハ切替 / 全切替",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_A11Y_08": {
+      "zh_CN": "开启切换模式后，轻按一次即可持续激活慢动作或 Mach Speed，减轻手指疲劳。",
+      "en_US": "Toggle mode lets a single press hold Slow or Mach Speed to reduce hand strain.",
+      "ja_JP": "切替モードでは一度押しでスローやマッハを維持でき、指の負担を軽減します。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_A11Y_09": {
+      "zh_CN": "过场动画三语字幕强制开启（即便原版语音为英文或日文）",
+      "en_US": "Force Trilingual Cutscene Subtitles (even with English or Japanese voices)",
+      "ja_JP": "ムービー3言語字幕を常時表示（英語・日本語音声時も有効）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_A11Y_10": {
+      "zh_CN": "音效字幕提示：为关键骷髅闪避提示与 Boss 蓄力增加文字方向标签。",
+      "en_US": "Audio Cue Captions: adds directional text tags for skull cues and boss charges.",
+      "ja_JP": "効果音字幕：ドクロ回避警告やボス溜め動作に方向テキスト表示を追加。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_A11Y_11": {
+      "zh_CN": "界面无动效锁定：启动器严格遵守静态界面规范，无任何滚动或闪烁动画。",
+      "en_US": "Zero-Motion UI Lock: launcher strictly enforces static layout without animations.",
+      "ja_JP": "無モーションUI固定：ランチャーは完全静止設計で点滅や移動演出を排除。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_A11Y_12": {
+      "zh_CN": "单手简化连招提示：在暂停菜单高亮展示基础三连与闪避反击。",
+      "en_US": "Simplified Combo Hints: highlights core three-hit and dodge counters in Pause.",
+      "ja_JP": "シンプル技ガイド：ポーズ画面で基本連撃と回避カウンターを強調表示。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_A11Y_13": {
+      "zh_CN": "色盲友好提示色板：以高区分度冷暖色标示上下段攻击与安全区域。",
+      "en_US": "Colorblind-Friendly Cues: distinct cool and warm accents for high and low alerts.",
+      "ja_JP": "色覚サポート配色：上段・下段警告や安全域を識別しやすい配色へ変更。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_A11Y_14": {
+      "zh_CN": "震动反馈强度调节（0 percent ~ 100 percent，支持完全关闭手柄震动）",
+      "en_US": "Rumble Feedback Intensity (0 percent to 100 percent, or fully disabled)",
+      "ja_JP": "振動フィードバック強度（0％〜100％、完全オフ対応）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_A11Y_15": {
+      "zh_CN": "主音量、BGM、战斗音效与角色语音独立滑块调节",
+      "en_US": "Independent Sliders for Master, BGM, Combat SFX, and Character Voices",
+      "ja_JP": "マスター・BGM・効果音・ボイスの個別ボリューム調整",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_A11Y_16": {
+      "zh_CN": "单声道音频合并输出（便于单耳佩戴耳机玩家清晰辨别全部声道）",
+      "en_US": "Mono Audio Downmix (combines stereo channels clearly for single-ear listening)",
+      "ja_JP": "モノラル音声出力（片耳イヤホンでも全音声を明瞭に再生）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_A11Y_17": {
+      "zh_CN": "无障碍配置已即时生效并持久化至本地档案。",
+      "en_US": "Accessibility preferences applied immediately and saved locally.",
+      "ja_JP": "アクセシビリティ設定を即時反映し、ローカルへ保存しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_A11Y_18": {
+      "zh_CN": "重置无障碍偏好至默认标准状态",
+      "en_US": "Reset Accessibility Preferences to Standard Defaults",
+      "ja_JP": "アクセシビリティ設定を標準状態へリセット",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_A11Y_19": {
+      "zh_CN": "预览气泡样例：Henshin-a-Go-Go, Baby！红侠乔已做好准备！",
+      "en_US": "Preview Bubble: Henshin-a-Go-Go, Baby! Viewtiful Joe is ready!",
+      "ja_JP": "吹き出しプレビュー：ヘンシン・ア・ゴー・ゴー、ベイビー！準備万端だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_A11Y_20": {
+      "zh_CN": "当前气泡对比度已达到 AAA 清晰度标准。",
+      "en_US": "Current speech bubble contrast meets AAA clarity standards.",
+      "ja_JP": "現在の吹き出しコントラスト比はAAA基準を満たしています。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_A11Y_21": {
+      "zh_CN": "暂停菜单字号同步跟随字幕缩放比例。",
+      "en_US": "Pause menu font size scales cleanly alongside your subtitle scale.",
+      "ja_JP": "ポーズメニューの文字サイズも字幕倍率に連動します。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_A11Y_22": {
+      "zh_CN": "键盘焦点高亮框加粗显示（便于纯键盘操作启动器全部选项）",
+      "en_US": "Thick Keyboard Focus Outline (clear full-keyboard launcher navigation)",
+      "ja_JP": "キーボードフォーカス枠の太線強調（キーボード単独操作を支援）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_A11Y_23": {
+      "zh_CN": "游戏内 HUD 生命槽与 VFX 能量条高辨识度描边",
+      "en_US": "High-Visibility Outlines for In-Game Life Hearts and VFX Gauge",
+      "ja_JP": "ゲーム内ハートとVFXゲージの高視認性縁取り表示",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_A11Y_24": {
+      "zh_CN": "如需排查无障碍配置异常，可在存档与备份页一键导出诊断摘要。",
+      "en_US": "Export a quick diagnostic summary from Saves & Backups if needed.",
+      "ja_JP": "設定確認が必要な場合はセーブ・バックアップ画面から診断概要を出力できます。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_DPI_01": {
+      "zh_CN": "Per-Monitor DPI v2 感知已启用：窗口随显示器缩放 100 percent ~ 300 percent 清晰对齐。",
+      "en_US": "Per-Monitor DPI v2 active: crisp integer pixel alignment from 100 percent to 300 percent.",
+      "ja_JP": "Per-Monitor DPI v2有効：100％〜300％まで整数ピクセルで鮮明に表示。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_DPI_02": {
+      "zh_CN": "当前显示器缩放：96 DPI（100 percent 标准 1x 像素）",
+      "en_US": "Active Monitor Scale: 96 DPI (100 percent standard 1x pixels)",
+      "ja_JP": "現在のモニター倍率：96 DPI（100％ 標準1倍）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_DPI_03": {
+      "zh_CN": "当前显示器缩放：120 DPI（125 percent 整数像素对齐）",
+      "en_US": "Active Monitor Scale: 120 DPI (125 percent integer pixel snapped)",
+      "ja_JP": "現在のモニター倍率：120 DPI（125％ 整数ピクセル整列）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_DPI_04": {
+      "zh_CN": "当前显示器缩放：144 DPI（150 percent 高分屏清晰模式）",
+      "en_US": "Active Monitor Scale: 144 DPI (150 percent crisp HiDPI mode)",
+      "ja_JP": "現在のモニター倍率：144 DPI（150％ 高精細HiDPIモード）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_DPI_05": {
+      "zh_CN": "当前显示器缩放：192 DPI（200 percent 4K 显示器推荐）",
+      "en_US": "Active Monitor Scale: 192 DPI (200 percent ideal for 4K displays)",
+      "ja_JP": "現在のモニター倍率：192 DPI（200％ 4Kディスプレイ推奨）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_DPI_06": {
+      "zh_CN": "当前显示器缩放：288 DPI（300 percent 超高分屏安全网格）",
+      "en_US": "Active Monitor Scale: 288 DPI (300 percent ultra-HiDPI safe grid)",
+      "ja_JP": "現在のモニター倍率：288 DPI（300％ 超高精細セーフグリッド）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_DPI_07": {
+      "zh_CN": "多屏拖动时自动重新求解控件边距，确保零重叠、零裁切。",
+      "en_US": "Recalculates widget margins cleanly across monitors with zero overlap or clipping.",
+      "ja_JP": "マルチモニター移動時も自動で余白を再計算し、重なりや見切れを防ぎます。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_DPI_08": {
+      "zh_CN": "记忆卡插槽 A（主存档槽位）",
+      "en_US": "Memory Card Slot A (Primary Save Slot)",
+      "ja_JP": "メモリーカード スロットA（メインセーブ）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_DPI_09": {
+      "zh_CN": "记忆卡插槽 B（备用与挑战存档槽位）",
+      "en_US": "Memory Card Slot B (Secondary and Challenge Saves)",
+      "ja_JP": "メモリーカード スロットB（サブ・挑戦用セーブ）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_DPI_10": {
+      "zh_CN": "存档健康状态：CRC32 校验通过（完整可用）",
+      "en_US": "Save Health: CRC32 Verified (Intact and Ready)",
+      "ja_JP": "セーブ状態：CRC32検証正常（破損なし）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_DPI_11": {
+      "zh_CN": "存档异常警告：主存档 CRC32 校验失败，检测到可用的 `.bak` 校验备份！",
+      "en_US": "Corrupt Save Warning: Primary CRC32 failed, but a verified .bak backup is ready!",
+      "ja_JP": "セーブ破損警告：主データのCRC32が不一致ですが、正常な.bakバックアップがあります！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_DPI_12": {
+      "zh_CN": "一键从 `.bak` 备份恢复（原损坏文件将保留为 `.corrupt` 绝不误删）",
+      "en_US": "Restore from .bak Backup (keeps corrupt file safely as .corrupt)",
+      "ja_JP": ".bakバックアップから復元（破損ファイルは.corruptとして保全）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_DPI_13": {
+      "zh_CN": "无损导出存档副本：确认导出前不会修改原始存档文件。",
+      "en_US": "Non-Destructive Save Export: original save file stays completely untouched.",
+      "ja_JP": "非破壊セーブ書き出し：元のセーブファイルは一切変更されません。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_DPI_14": {
+      "zh_CN": "界面显示语言：简体中文 / English / 日本語（即时切换）",
+      "en_US": "Interface Language: Simplified Chinese / English / Japanese (Instant Switch)",
+      "ja_JP": "表示言語：簡体字中国語 / English / 日本語（即時切替）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_DPI_15": {
+      "zh_CN": "按键图例模式：自动切换 XInput 手柄图标与键盘键帽",
+      "en_US": "Glyph Hint Mode: Switches cleanly between XInput icons and Keyboard keycaps",
+      "ja_JP": "キー表示モード：XInputアイコンとキーボード表記を自在に切替",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_DPI_16": {
+      "zh_CN": "模组加载优先级：列表越靠下优先级越高，可覆写靠上的资源。",
+      "en_US": "Mod Load Priority: entries lower in the list override higher ones.",
+      "ja_JP": "MOD読み込み優先度：リスト下位のMODが上位のリソースを上書きします。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_DPI_17": {
+      "zh_CN": "上移选中模组 / 下移选中模组",
+      "en_US": "Move Selected Mod Up / Move Selected Mod Down",
+      "ja_JP": "選択中のMODを上へ移動 / 下へ移動",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_DPI_18": {
+      "zh_CN": "启用或禁用高清材质替换包（零版权原始素材，仅加载用户自备包）",
+      "en_US": "Enable or Disable HD Texture Replacement Packs (user-supplied only)",
+      "ja_JP": "HDテクスチャ置換パックを有効・無効化（ユーザー導入パック専用）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_DPI_19": {
+      "zh_CN": "本地化覆盖作用域（DEC-022）：默认跳过标题艺术字，完整翻译剧情与菜单。",
+      "en_US": "Overlay Scope (DEC-022): preserves stylized title art while translating story and menus.",
+      "ja_JP": "翻訳適用範囲（DEC-022）：タイトルロゴは維持し物語とメニューを完全翻訳。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_DPI_20": {
+      "zh_CN": "漫画调色板预览：红侠红、VFX 金、系统青、警示黄、漫画纸白与墨黑。",
+      "en_US": "Comic Palette Preview: HeroRed, VfxGold, SystemCyan, AlertYellow, PaperWhite, InkBlack.",
+      "ja_JP": "コミック配色プレビュー：ヒーロー赤・VFX金・システム青・警告黄・紙白・墨黒。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_DPI_21": {
+      "zh_CN": "正在校验运行时依赖与外置 JSON 词典完整性……",
+      "en_US": "Verifying runtime assets and external UTF-8 JSON dictionaries...",
+      "ja_JP": "ランタイム資産と外部UTF-8 JSON辞書の整合性を確認中……",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_DPI_22": {
+      "zh_CN": "全部启动前自检已通过，祝你在 Movieland 玩得尽兴！",
+      "en_US": "All pre-launch checks passed—have a viewtiful time in Movieland!",
+      "ja_JP": "起動前チェック完了！ムービーランドでの冒険を存分に楽しもう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_LNCH_DPI_23": {
+      "zh_CN": "如需在多台电脑同步偏好，请仅复制脱敏模板与模组清单，切勿提交本地镜像路径。",
+      "en_US": "To share preferences safely, copy only clean templates without local disc paths.",
+      "ja_JP": "設定共有時はローカルパスを含まないクリーンテンプレートのみを使用してください。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_LNCH_DPI_24": {
+      "zh_CN": "关于本移植版：面向合法自有镜像的 C++20 静态重编译与高清本地化工程。",
+      "en_US": "About WinPort: Clean-room C++20 static recompilation and HD localization for legal discs.",
+      "ja_JP": "本移植版について：正規所有ディスク向けのC++20静的再コンパイル＆HD日本語・中国語化。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    }
+  }
+}

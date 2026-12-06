@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w4_achievements_challenges_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 96,
+  "entries": {
+    "W4_ACH_STORY_01": {
+      "zh_CN": "【里程碑】银幕初登场：首次通过第 1 幕 Movieland 影院与街头激战。",
+      "en_US": "[Milestone] Silver Screen Debut: Clear Episode 1 Movieland Theater and streets.",
+      "ja_JP": "【実績】銀幕デビュー：第1話ムービーランド劇場と市街地を初クリア。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_STORY_02": {
+      "zh_CN": "【里程碑】古堡破晓：击败查尔斯三世并通关第 2 幕银色古堡。",
+      "en_US": "[Milestone] Dawn at Silver Castle: Defeat Charles III and clear Episode 2.",
+      "ja_JP": "【実績】古城の夜明け：チャールズ3世を倒し第2話シルバー城をクリア。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_STORY_03": {
+      "zh_CN": "【里程碑】深海征服者：击破浩克·戴维森与格兰·布鲁斯并通关第 3 幕。",
+      "en_US": "[Milestone] Abyssal Conqueror: Beat Hulk Davidson and Gran Bruce in Episode 3.",
+      "ja_JP": "【実績】深海の覇者：ハルクとグラン・ブルースを破り第3話をクリア。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_STORY_04": {
+      "zh_CN": "【里程碑】正牌红侠：在蓝港灯塔击败另一位乔并通关第 4 幕。",
+      "en_US": "[Milestone] The Real Deal: Defeat Another Joe at Blue Harbor in Episode 4.",
+      "ja_JP": "【実績】本物の主役：ブルーハーバーでアナザージョーを下し第4話をクリア。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_STORY_05": {
+      "zh_CN": "【里程碑】熄灭烈焰：在午夜雷霆之塔击破烈焰狮子王并通关第 5 幕。",
+      "en_US": "[Milestone] Flame Extinguisher: Defeat Fire Leo atop Thunder Tower in Episode 5.",
+      "ja_JP": "【実績】業火鎮火：サンダー塔でファイヤーレオを倒し第5話をクリア。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_STORY_06": {
+      "zh_CN": "【里程碑】五魔人制霸：连胜第 6 幕 Boss 车轮战并通过魔剑阿拉斯托尔剑契。",
+      "en_US": "[Milestone] Gauntlet Master: Clear Episode 6 Boss Rush and Alastor's Pact.",
+      "ja_JP": "【実績】五大決戦制覇：第6話ボス連戦とアラストルの剣契を突破。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_STORY_07": {
+      "zh_CN": "【里程碑】拯救希尔维娅：在宇宙空间站击败蓝王与暗黑霸主通关全 7 幕！",
+      "en_US": "[Milestone] Hero of Movieland: Defeat King Blue and clear all 7 episodes!",
+      "ja_JP": "【実績】ムービーランドの救世主：キング・ブルーを倒し全7話を完全クリア！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_STORY_08": {
+      "zh_CN": "【难度勋章】甜蜜首映：通关 Sweet Mode（复活版专属）全部 7 幕剧情。",
+      "en_US": "[Mode Medal] Sweet Premiere: Clear all 7 episodes on Sweet Mode (Revival).",
+      "ja_JP": "【難易度勲章】スイート試写会：Sweet Modeで全7話をクリア。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_STORY_09": {
+      "zh_CN": "【难度勋章】新锐动作星：通关 Kids（休闲）难度全部 7 幕。",
+      "en_US": "[Mode Medal] Rising Action Star: Clear all 7 episodes on Kids difficulty.",
+      "ja_JP": "【難易度勲章】新進スター：Kids難易度で全7話をクリア。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_STORY_10": {
+      "zh_CN": "【难度勋章】正统大银幕：通关 Adult（标准）难度并解锁 V-Rated。",
+      "en_US": "[Mode Medal] Mainstream Headliner: Clear Adult difficulty and unlock V-Rated.",
+      "ja_JP": "【難易度勲章】本格大作：Adult難易度をクリアしV-Ratedを解放。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_STORY_11": {
+      "zh_CN": "【难度勋章】V 级硬核之星：通关 V-Rated（高难）全部 7 幕考验。",
+      "en_US": "[Mode Medal] V-Rated Superstar: Clear all 7 episodes on V-Rated difficulty.",
+      "ja_JP": "【難易度勲章】V級スター：V-Rated難易度で全7話を踏破。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_STORY_12": {
+      "zh_CN": "【难度勋章】无骷髅战神：通关 Ultra V-Rated（终极）全部 7 幕！",
+      "en_US": "[Mode Medal] Skull-Free Legend: Clear all 7 episodes on Ultra V-Rated!",
+      "ja_JP": "【難易度勲章】無ドクロの戦神：Ultra V-Ratedで全7話を完全制覇！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_STORY_13": {
+      "zh_CN": "【角色勋章】粉红女主角：使用希尔维娅通关全部 7 幕剧情。",
+      "en_US": "[Hero Medal] Leading Lady: Clear the full 7-episode campaign as Silvia.",
+      "ja_JP": "【キャラ勲章】ピンクヒロイン：シルヴィアで全7話をクリア。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_STORY_14": {
+      "zh_CN": "【角色勋章】苍雷剑圣：使用魔剑阿拉斯托尔通关全部 7 幕剧情。",
+      "en_US": "[Hero Medal] Azure Blade Master: Clear the full 7-episode campaign as Alastor.",
+      "ja_JP": "【キャラ勲章】蒼雷剣聖：アラストルで全7話をクリア。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_STORY_15": {
+      "zh_CN": "【角色勋章】黄金传奇归来：使用蓝队长通关全部 7 幕剧情。",
+      "en_US": "[Hero Medal] Legend Reborn: Clear the full 7-episode campaign as Captain Blue.",
+      "ja_JP": "【キャラ勲章】伝説の帰還：キャプテン・ブルーで全7話をクリア。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_STORY_16": {
+      "zh_CN": "【角色勋章】无限红侠：解锁并体验“超级红侠乔”无限 VFX 模式。",
+      "en_US": "[Hero Medal] Unlimited Hero: Unlock and play Super Viewtiful Joe mode.",
+      "ja_JP": "【キャラ勲章】無限の紅侠：スーパービューティフル ジョーを解放してプレイ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_STORY_17": {
+      "zh_CN": "【评级勋章】首枚彩虹 V：在任意一幕达成 Rainbow-V（彩虹 V）最高评价。",
+      "en_US": "[Rank Medal] First Rainbow-V: Earn a Rainbow-V rank on any episode.",
+      "ja_JP": "【評価勲章】初レインボーV：いずれかのエピソードでレインボーVを達成。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_STORY_18": {
+      "zh_CN": "【评级勋章】全幕彩虹 V：在全部 7 幕均达成 Rainbow-V 终极大师评价！",
+      "en_US": "[Rank Medal] Complete Rainbow-V: Earn Rainbow-V across all 7 episodes!",
+      "ja_JP": "【評価勲章】全話レインボーV：全7話すべてでレインボーVを完全達成！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_STORY_19": {
+      "zh_CN": "【评级勋章】全收集影迷：回收任意单幕 100 percent 的红色与金色 V 胶片。",
+      "en_US": "[Rank Medal] Film Archivist: Collect 100 percent of V-Films in any episode.",
+      "ja_JP": "【評価勲章】フィルム収集家：いずれかの話でVフィルムを100％回収。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_STORY_20": {
+      "zh_CN": "【评级勋章】票房大亨：单周目累计赚取超过 100,000 V 点数。",
+      "en_US": "[Rank Medal] Box-Office Tycoon: Accumulate over 100,000 V-Points in one run.",
+      "ja_JP": "【評価勲章】興行王：1周で累計100,000 Vポイント以上を獲得。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_STORY_21": {
+      "zh_CN": "【商店勋章】全招式大师：在 V-Watch 商店购齐全部基础与高阶技能。",
+      "en_US": "[Shop Medal] Moveset Complete: Purchase every combat ability in the V-Watch Shop.",
+      "ja_JP": "【ショップ勲章】全技コンプリート：Vウォッチショップの技をすべて購入。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_STORY_22": {
+      "zh_CN": "【商店勋章】满配英雄：将生命上限与 VFX 涡轮充能器升至满级。",
+      "en_US": "[Shop Medal] Fully Loaded: Max out both Life Up and VFX Turbo Charger.",
+      "ja_JP": "【ショップ勲章】フル強化：ライフアップとVFXターボチャージャーを最大強化。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_STORY_23": {
+      "zh_CN": "【画廊勋章】影院收藏家：解锁全部原画设定图、影片鉴赏与 24 首 BGM。",
+      "en_US": "[Gallery Medal] Studio Curator: Unlock all concept art, movies, and 24 BGM tracks.",
+      "ja_JP": "【ギャラリー勲章】完全コレクター：全設定画・ムービー・BGM24曲を解放。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_STORY_24": {
+      "zh_CN": "【收藏提示】全部挑战里程碑均为非侵入式本地记录，绝不打断游戏节奏。",
+      "en_US": "[Milestone Note] All milestones log quietly offline without intrusive popups.",
+      "ja_JP": "【実績案内】すべての実績は非侵入型で静かに記録され、プレイを妨げません。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_ACH_NODMG_01": {
+      "zh_CN": "【无伤挑战】空中拦截专家：无伤击破第 1 幕 Jadow 武装直升机。",
+      "en_US": "[No-Damage] Sky Interceptor: Defeat the Episode 1 Jadow Gunship untouched.",
+      "ja_JP": "【ノーミス】対空迎撃王：第1話ジャドー武装ヘリをノーダメージ撃破。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_NODMG_02": {
+      "zh_CN": "【无伤挑战】银翼克星：无伤击败银色古堡 Boss 查尔斯三世。",
+      "en_US": "[No-Damage] Silver Wing Bane: Defeat Charles III without taking a hit.",
+      "ja_JP": "【ノーミス】銀翼撃墜：チャールズ3世をノーダメージで撃破。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_NODMG_03": {
+      "zh_CN": "【无伤挑战】灭火先锋：无伤击败深海机库 Boss 浩克·戴维森。",
+      "en_US": "[No-Damage] Flame Tamer: Defeat Hulk Davidson without taking a hit.",
+      "ja_JP": "【ノーミス】猛炎制圧：ハルク・デビッドソンをノーダメージで撃破。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_NODMG_04": {
+      "zh_CN": "【无伤挑战】深海猎鲨手：无伤击败深海暴君格兰·布鲁斯。",
+      "en_US": "[No-Damage] Abyssal Hunter: Defeat Gran Bruce without taking a hit.",
+      "ja_JP": "【ノーミス】深海ハンター：グラン・ブルースをノーダメージで撃破。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_NODMG_05": {
+      "zh_CN": "【无伤挑战】唯我独尊：无伤击败蓝港宿敌另一位乔且未击中任何假分身。",
+      "en_US": "[No-Damage] One True Star: Beat Another Joe untouched without hitting decoys.",
+      "ja_JP": "【ノーミス】唯一無二：偽分身を一回も叩かずアナザージョーを無傷撃破。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_NODMG_06": {
+      "zh_CN": "【无伤挑战】烈焰驯兽师：无伤击败五环火狮烈焰狮子王。",
+      "en_US": "[No-Damage] Lion Tamer: Defeat Fire Leo without taking a single hit.",
+      "ja_JP": "【ノーミス】炎帝制覇：ファイヤーレオをノーダメージで撃破。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_NODMG_07": {
+      "zh_CN": "【无伤挑战】剑契至境：无伤通过第 6 幕魔剑阿拉斯托尔决斗考验。",
+      "en_US": "[No-Damage] Blade Sovereign: Defeat Alastor in Episode 6 without taking a hit.",
+      "ja_JP": "【ノーミス】剣契の極み：第6話アラストル戦をノーダメージで勝利。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_NODMG_08": {
+      "zh_CN": "【无伤挑战】超越偶像：无伤击败第 7 幕蓝王与帝王蓝机甲两阶段。",
+      "en_US": "[No-Damage] Surpassing the Idol: Defeat both phases of King Blue untouched.",
+      "ja_JP": "【ノーミス】師匠越え：第7話キング・ブルー両形態をノーダメージ撃破。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_NODMG_09": {
+      "zh_CN": "【无伤挑战】星际守护者：无伤击败最终暗黑霸主守护两个世界。",
+      "en_US": "[No-Damage] Cosmic Guardian: Defeat the final Dark Overlord without a scratch.",
+      "ja_JP": "【ノーミス】星海の守護者：最終黒幕をノーダメージで完全撃破。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_NODMG_10": {
+      "zh_CN": "【无伤挑战】五连战完胜：在未消耗 Take 2 且零受创下打通第 6 幕车轮战！",
+      "en_US": "[No-Damage] Untouchable Five: Clear Episode 6 Boss Gauntlet with zero damage!",
+      "ja_JP": "【ノーミス】五大連戦無傷：第6話ボス連戦を完全ノーダメージ制覇！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_NODMG_11": {
+      "zh_CN": "【无伤挑战】零过载大师：整场 Boss 战中从未触发过一次能量过载（Burnout）。",
+      "en_US": "[No-Damage] Zero Burnout: Win any major boss duel without triggering Burnout.",
+      "ja_JP": "【ノーミス】過負荷ゼロ：一度もバーンアウトせず主要ボス戦に勝利。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_NODMG_12": {
+      "zh_CN": "【无伤挑战】零恢复通关：不使用任何芝士汉堡与 Take 2 完成任意一幕。",
+      "en_US": "[No-Damage] Pure Grit: Clear any episode without burgers or Take 2 revivals.",
+      "ja_JP": "【ノーミス】無補給クリア：ハンバーガーもテイク2も使わず1話クリア。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_NODMG_13": {
+      "zh_CN": "【无伤挑战】太空王牌机师：驾驶六号机甲无伤穿过陨石带与太空巡洋舰编队。",
+      "en_US": "[No-Damage] Orbital Ace: Pilot Six Machine through the space fleet untouched.",
+      "ja_JP": "【ノーミス】宇宙エース：シックスマジン宇宙戦をノーダメージ突破。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_NODMG_14": {
+      "zh_CN": "【无伤挑战】全 Boss 无伤殿堂：完成全部主要 Boss 的无伤击败纪录！",
+      "en_US": "[No-Damage] Hall of Untouchables: Record a no-damage clear on every major boss!",
+      "ja_JP": "【ノーミス】全ボス無傷殿堂：すべての主要ボスでノーダメージ撃破を達成！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_NODMG_15": {
+      "zh_CN": "【无伤挑战】无伤潜行者：在第 4 幕蓝港监狱全程未触发一次摄像头警报。",
+      "en_US": "[No-Damage] Ghost of Blue Harbor: Clear Episode 4 without tripping security cams.",
+      "ja_JP": "【ノーミス】監獄の影：第4話で監視カメラ警報を一度も鳴らさず突破。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_NODMG_16": {
+      "zh_CN": "【无伤挑战】风车特技王：在第 2 幕风车塔全程零失足零灼伤登顶。",
+      "en_US": "[No-Damage] Windmill Acrobat: Climb Silver Castle Windmill Tower untouched.",
+      "ja_JP": "【ノーミス】風車曲芸師：第2話風車塔をノーダメージで最上階まで登頂。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_NODMG_17": {
+      "zh_CN": "【无伤挑战】高压疾风：在第 5 幕高压电梯井与火箭发射台全程零触电通过。",
+      "en_US": "[No-Damage] Storm Runner: Clear Episode 5 elevator shaft without shock damage.",
+      "ja_JP": "【ノーミス】雷雲疾走：第5話高圧リフトを感電ゼロで完全突破。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_NODMG_18": {
+      "zh_CN": "【无伤挑战】终极无伤传说：在 Ultra V-Rated（终极）下无伤击败任意 Boss！",
+      "en_US": "[No-Damage] Ultra Untouchable: Defeat any boss untouched on Ultra V-Rated!",
+      "ja_JP": "【ノーミス】極限無傷伝説：Ultra V-Ratedでいずれかのボスを無傷撃破！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_NODMG_19": {
+      "zh_CN": "【无伤挑战】双倍硬核：在 V-Rated（高难）下无伤通过第 3 幕双 Boss 战。",
+      "en_US": "[No-Damage] Deep-Sea Perfection: Clear Episode 3 twin bosses untouched on V-Rated.",
+      "ja_JP": "【ノーミス】深海完全勝利：V-Ratedで第3話2大ボスを無傷撃破。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_NODMG_20": {
+      "zh_CN": "【无伤挑战】希尔维娅优雅战：使用希尔维娅无伤击败查尔斯三世或另一位乔。",
+      "en_US": "[No-Damage] Pink Perfection: Clear Charles III or Another Joe untouched as Silvia.",
+      "ja_JP": "【ノーミス】華麗なる勝利：シルヴィアでチャールズ3世またはアナザーを無傷撃破。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_NODMG_21": {
+      "zh_CN": "【无伤挑战】剑圣零伤：使用魔剑阿拉斯托尔无伤击败烈焰狮子王。",
+      "en_US": "[No-Damage] Thunder over Magma: Defeat Fire Leo untouched as Alastor.",
+      "ja_JP": "【ノーミス】雷剣制覇：アラストルでファイヤーレオをノーダメージ撃破。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_NODMG_22": {
+      "zh_CN": "【无伤挑战】蓝队长风采：使用蓝队长无伤击败蓝王完成自我超越。",
+      "en_US": "[No-Damage] Beyond the Crown: Defeat King Blue untouched as Captain Blue.",
+      "ja_JP": "【ノーミス】己を超えて：キャプテン・ブルーでキング・ブルーを無傷撃破。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_NODMG_23": {
+      "zh_CN": "【无伤挑战】完美开场秀：第 1 幕街头与直升机全程满血无伤直通结算。",
+      "en_US": "[No-Damage] Flawless Premiere: Clear all of Episode 1 with zero damage taken.",
+      "ja_JP": "【ノーミス】完璧な開幕：第1話全編を一度も被弾せずクリア。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_NODMG_24": {
+      "zh_CN": "【无伤挑战】铁壁英雄：累计在战役中达成 10 场独立无伤战斗波次。",
+      "en_US": "[No-Damage] Iron Reflexes: Achieve 10 separate no-damage combat waves.",
+      "ja_JP": "【ノーミス】鉄壁の反射神経：ノーダメージウェーブ撃破を累計10回達成。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_SKILL_01": {
+      "zh_CN": "【技巧挑战】保龄球全中：单次慢动作击飞连续撞翻 4 名以上敌兵！",
+      "en_US": "[Skill] Strike Bowling: Knock one dizzy foe through 4 or more enemies in Slow!",
+      "ja_JP": "【技巧】ストライク連鎖：1回のスロー吹き飛ばしで4体以上の敵を巻き込む！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_SKILL_02": {
+      "zh_CN": "【技巧挑战】子弹时间大师：累计用慢动作精准弹反 50 发子弹、炮弹或导弹。",
+      "en_US": "[Skill] Bullet Time Master: Deflect 50 total bullets, shells, or rockets in Slow.",
+      "ja_JP": "【技巧】弾丸返し達人：スローで銃弾・砲弾・ミサイルを累計50発弾き返す。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_SKILL_03": {
+      "zh_CN": "【技巧挑战】百连狂潮：在单次不中断连击中达成 100 连击以上！",
+      "en_US": "[Skill] Century Combo: Reach a 100-hit unbroken combo chain!",
+      "ja_JP": "【技巧】100ヒット達成：途切れない単一コンボで100ヒット以上を記録！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_SKILL_04": {
+      "zh_CN": "【技巧挑战】烈焰疾风：单次 Mach Speed 连击持续点燃火焰超过 10 秒。",
+      "en_US": "[Skill] Blazing Streak: Sustain Mach Speed flames continuously for 10 seconds.",
+      "ja_JP": "【技巧】紅蓮の疾風：マッハスピードの炎状態を10秒以上連続維持する。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_SKILL_05": {
+      "zh_CN": "【技巧挑战】特写收割者：用特写旋转飞踢单次击飞 5 名围攻敌人。",
+      "en_US": "[Skill] Zoom Crowd Clear: Blast 5 surrounding foes with a single Zoom spin kick.",
+      "ja_JP": "【技巧】ズーム一掃：1回のズーム回転キックで周囲の敵5体を吹き飛ばす。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_SKILL_06": {
+      "zh_CN": "【技巧挑战】永恒锁定：用“永恒红侠”一次锁定并消灭 3 名以上眩晕敌人。",
+      "en_US": "[Skill] Forever Lock-On: Defeat 3 or more dizzy foes in one Viewtiful Forever.",
+      "ja_JP": "【技巧】多重ロック制圧：ビューティフルフォーエバー1発で3体以上撃破。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_SKILL_07": {
+      "zh_CN": "【技巧挑战】粉红艺术：利用慢动作引爆粉红冲击炸弹一次消灭 4 名敌兵。",
+      "en_US": "[Skill] Pink Fireworks: Defeat 4 enemies with one Slow-boosted Shocking Pink.",
+      "ja_JP": "【技巧】爆破芸術：スロー増幅ショッキングピンク1発で敵4体を一掃。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_SKILL_08": {
+      "zh_CN": "【技巧挑战】回旋狙击手：用回旋镖（Voomerang）在空中击落 15 名格尔哈特。",
+      "en_US": "[Skill] Boomerang Ace: Down 15 aerial Gelhart units using Voomerang.",
+      "ja_JP": "【技巧】ブーメラン名手：ブーメランで飛行兵ゲルハルトを累計15体撃墜。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_SKILL_09": {
+      "zh_CN": "【技巧挑战】空中舞者：不落地连续使用空中连击（Air Joe）打出 30 连击。",
+      "en_US": "[Skill] Sky Dancer: Land a 30-hit aerial chain with Air Joe before touching down.",
+      "ja_JP": "【技巧】空中舞踏：着地せずにエアジョーで30ヒット連続コンボを決める。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_SKILL_10": {
+      "zh_CN": "【技巧挑战】受身宗师：累计触发 20 次精准空中受身避免倒地摔伤。",
+      "en_US": "[Skill] Ukemi Master: Trigger 20 clean midair Ukemi recoveries.",
+      "ja_JP": "【技巧】ウケミ名人：空中ウケミを累計20回成功させ着地硬直を防ぐ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_SKILL_11": {
+      "zh_CN": "【技巧挑战】钟乳石全垒打：用慢动作击飞钟乳石命中半空中的查尔斯三世。",
+      "en_US": "[Skill] Stalactite Slugger: Knock a stalactite in Slow into airborne Charles III.",
+      "ja_JP": "【技巧】鍾乳石ホームラン：スローで鍾乳石を蹴り飛ばし空中のチャールズに命中。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_SKILL_12": {
+      "zh_CN": "【技巧挑战】深海连环爆：在格兰·布鲁斯战中单次触发两枚以上水雷连锁引爆。",
+      "en_US": "[Skill] Mine Chain Blast: Trigger a multi-mine chain detonation on Gran Bruce.",
+      "ja_JP": "【技巧】機雷連鎖爆破：グラン・ブルース戦で2発以上の機雷誘爆を決める。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_SKILL_13": {
+      "zh_CN": "【技巧挑战】一轮破五环：在烈焰狮子王单轮利爪连击内吹熄全部五重火环。",
+      "en_US": "[Skill] Clean Sweep Rings: Extinguish all five Fire Leo rings in a single sequence.",
+      "ja_JP": "【技巧】五環一気消し：1回の連続爪撃回避でファイヤーレオの炎環を全消去。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_SKILL_14": {
+      "zh_CN": "【技巧挑战】三连雷球返：在蓝王战中连续弹反三颗追踪雷球一举破盾。",
+      "en_US": "[Skill] Triple Bolt Return: Reflect all three King Blue orbs in one volley.",
+      "ja_JP": "【技巧】三連雷球返し：キング・ブルーの誘導雷球3発を連続弾き返しで破盾。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_SKILL_15": {
+      "zh_CN": "【技巧挑战】绝地反杀：在仅剩一格生命心槽时反败为胜击败任意 Boss！",
+      "en_US": "[Skill] Comeback Reel: Defeat any major boss while down to your final heart!",
+      "ja_JP": "【技巧】逆転劇：残りハート1個の土壇場から主要ボス戦に勝利する！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_SKILL_16": {
+      "zh_CN": "【技巧挑战】闪避大师：在单场战斗中连续完成 10 次完美上下段闪避。",
+      "en_US": "[Skill] Untouchable Rhythm: Chain 10 straight clean high/low dodges in one fight.",
+      "ja_JP": "【技巧】回避のリズム：1戦闘中に10回連続で上下段ジャスト回避を成功。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_SKILL_17": {
+      "zh_CN": "【速通挑战】闪电首映：在 8 分钟内完成第 1 幕全部流程。",
+      "en_US": "[Speedrun] Flash Premiere: Complete Episode 1 in under 8 minutes.",
+      "ja_JP": "【速攻】電光デビュー：第1話を8分未満でクリアする。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_SKILL_18": {
+      "zh_CN": "【速通挑战】极速逃狱：在蓝港自毁倒计时剩余超过 90 秒时冲入灯塔广场。",
+      "en_US": "[Speedrun] Harbor Sprint: Reach Lighthouse Plaza with over 90 seconds left.",
+      "ja_JP": "【速攻】港湾疾走：ブルーハーバー自爆タイマー90秒以上残して突破。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_SKILL_19": {
+      "zh_CN": "【速通挑战】五连速杀：在 12 分钟内打通第 6 幕五魔人车轮战与剑圣决斗。",
+      "en_US": "[Speedrun] Rapid Gauntlet: Clear Episode 6 Boss Rush and Alastor under 12 minutes.",
+      "ja_JP": "【速攻】連戦スピードラン：第6話ボス連戦とアラストル戦を12分未満で制覇。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_SKILL_20": {
+      "zh_CN": "【速通挑战】两小时大片：在 2 小时内一口气通关全 7 幕完整战役！",
+      "en_US": "[Speedrun] Feature Length: Clear the full 7-episode campaign under 2 hours!",
+      "ja_JP": "【速攻】長編映画枠：全7話の通しプレイを2時間未満でクリア！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_SKILL_21": {
+      "zh_CN": "【探索挑战】暗巷寻宝人：发现第 1~5 幕全部隐藏黄金 V 点数密室。",
+      "en_US": "[Explore] Secret Reel Hunter: Discover every hidden golden V-Points alcove.",
+      "ja_JP": "【探索】隠し部屋ハンター：第1〜5話の隠しVポイント部屋をすべて発見。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_SKILL_22": {
+      "zh_CN": "【探索挑战】摄影师之眼：使用内置无损截图功能留念至少一张 Boss 终结特写。",
+      "en_US": "[Explore] Director's Eye: Capture a lossless PNG/BMP screenshot of a K.O. Zoom.",
+      "ja_JP": "【探索】監督の眼：無劣化スクショ機能でフィニッシュズームの名場面を撮影。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_SKILL_23": {
+      "zh_CN": "【探索挑战】三语鉴赏家：体验过中文、英文、日文全部三种本地化界面与字幕。",
+      "en_US": "[Explore] Trilingual Fan: Experience zh_CN, en_US, and ja_JP overlays in play.",
+      "ja_JP": "【探索】3言語ファン：中国語・英語・日本語の3言語オーバーレイをすべて体験。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_SKILL_24": {
+      "zh_CN": "【探索挑战】纯享点唱机：在原声点唱机中完整欣赏过片尾主题曲。",
+      "en_US": "[Explore] Encore Listener: Listen to the ending credits theme in the BGM Jukebox.",
+      "ja_JP": "【探索】音楽愛好家：BGMジュークボックスでエンディングテーマを鑑賞。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_UI_01": {
+      "zh_CN": "可选挑战里程碑（本地离线记录）",
+      "en_US": "Optional Challenge Milestones (Local Offline Log)",
+      "ja_JP": "任意チャレンジ実績（ローカル記録）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_UI_02": {
+      "zh_CN": "已达成里程碑",
+      "en_US": "Milestones Unlocked",
+      "ja_JP": "達成済み実績",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_UI_03": {
+      "zh_CN": "总完成进度",
+      "en_US": "Overall Completion",
+      "ja_JP": "総合達成率",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_UI_04": {
+      "zh_CN": "分类筛选：全部 / 剧情与难度 / 无伤 Boss / 技巧与速通",
+      "en_US": "Filter: All / Story & Modes / No-Damage Bosses / Skill & Speedrun",
+      "ja_JP": "絞り込み：すべて / 物語・難易度 / ノーミス / 技巧・速攻",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_UI_05": {
+      "zh_CN": "状态：已达成",
+      "en_US": "Status: UNLOCKED",
+      "ja_JP": "状態：達成済み",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_ACH_UI_06": {
+      "zh_CN": "状态：尚未达成",
+      "en_US": "Status: LOCKED",
+      "ja_JP": "状態：未達成",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_ACH_UI_07": {
+      "zh_CN": "静默记录模式：达成时仅写入本地日志，不弹出遮挡画面的横幅。",
+      "en_US": "Quiet Log Mode: records locally without popping up intrusive screen banners.",
+      "ja_JP": "サイレント記録：画面を遮るポップアップを出さず静かに記録します。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_UI_08": {
+      "zh_CN": "显示轻提示角标（在结算界面静态展示新达成项）",
+      "en_US": "Show Tally Badge (static summary of newly earned milestones on Clear Screen)",
+      "ja_JP": "リザルト通知（クリア画面に新規達成実績を静的に一覧表示）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_UI_09": {
+      "zh_CN": "导出挑战里程碑摘要至 JSON 报告",
+      "en_US": "Export Milestone Summary to JSON Report",
+      "ja_JP": "実績サマリーをJSONレポートへ出力",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_UI_10": {
+      "zh_CN": "里程碑摘要已成功导出！",
+      "en_US": "Milestone summary exported cleanly!",
+      "ja_JP": "実績サマリーを正常に出力しました！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_ACH_UI_11": {
+      "zh_CN": "重置本地挑战里程碑记录（不影响主线存档与角色解锁）",
+      "en_US": "Reset Local Milestone Log (does not affect saves or character unlocks)",
+      "ja_JP": "ローカル実績をリセット（セーブやキャラ解放には影響しません）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_UI_12": {
+      "zh_CN": "确认清空本地里程碑统计吗？",
+      "en_US": "Confirm clearing your local milestone statistics?",
+      "ja_JP": "ローカル実績の統計データを消去してもよろしいですか？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_ACH_UI_13": {
+      "zh_CN": "本幕新达成里程碑列表",
+      "en_US": "Newly Earned Milestones This Episode",
+      "ja_JP": "今回新たに達成した実績",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_UI_14": {
+      "zh_CN": "距离下一枚难度勋章还差最后几幕，继续加油！",
+      "en_US": "Only a few episodes away from your next difficulty medal—keep rolling!",
+      "ja_JP": "次の難易度勲章まであと少し、そのまま突き進め！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_UI_15": {
+      "zh_CN": "无伤 Boss 达人进度",
+      "en_US": "No-Damage Boss Mastery Progress",
+      "ja_JP": "ノーミスボス撃破進捗",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_UI_16": {
+      "zh_CN": "全 7 幕 Rainbow-V（彩虹 V）收集进度",
+      "en_US": "7-Episode Rainbow-V Progress",
+      "ja_JP": "全7話レインボーV達成進捗",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_UI_17": {
+      "zh_CN": "最高单次连击纪录",
+      "en_US": "All-Time Best Combo",
+      "ja_JP": "歴代最高コンボ記録",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_UI_18": {
+      "zh_CN": "最快全 7 幕通关纪录",
+      "en_US": "Best Full-Campaign Clear Time",
+      "ja_JP": "全7話最速クリア記録",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_UI_19": {
+      "zh_CN": "累计精准闪避反击次数",
+      "en_US": "Lifetime Clean Dodge Counters",
+      "ja_JP": "累計ジャスト回避カウンター数",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_UI_20": {
+      "zh_CN": "累计慢动作弹反飞行物次数",
+      "en_US": "Lifetime Slow Deflections",
+      "ja_JP": "累計スロー弾き返し回数",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_UI_21": {
+      "zh_CN": "当前使用角色与难度徽章状态",
+      "en_US": "Active Hero & Difficulty Emblem Status",
+      "ja_JP": "使用中キャラ・難易度エンブレム状況",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_UI_22": {
+      "zh_CN": "提示：使用“超级红侠乔”游玩时，普通娱乐成就照常记录，硬核无伤榜单独标注。",
+      "en_US": "Note: Super Viewtiful Joe logs casual milestones while hardcore records tag separately.",
+      "ja_JP": "注意：スーパーモードでの記録は通常実績とハードコア記録を分けて管理します。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_ACH_UI_23": {
+      "zh_CN": "全部里程碑数据均采用本地纯文本 JSON 存储，无需联网、零账号绑定。",
+      "en_US": "All milestone data stays in local plain-text JSON—fully offline, zero accounts.",
+      "ja_JP": "全実績データはローカルJSONに保存。完全オフライン・アカウント不要です。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_ACH_UI_24": {
+      "zh_CN": "祝你斩获全部勋章，成为 Movieland 当之无愧的终极红侠！",
+      "en_US": "Go claim every medal and become Movieland's undisputed Viewtiful Legend!",
+      "ja_JP": "全勲章を制覇し、ムービーランド最強のビューティフル伝説となれ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

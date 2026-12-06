@@ -1,0 +1,646 @@
+{
+  "schema_version": "1.1.0",
+  "patch_id": "vj_patch_v6_stage4_7_finale_modes",
+  "entries": {
+    "VJV6_S47_AJOE_01": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "另一个乔：你以为你才是唯一的主角吗？让我取代你的席位！",
+      "en_US": "Another Joe: Think you are the only star? Let me take your spotlight!",
+      "ja_JP": "アナザージョー：お前だけが主役だと思うなよ、その座を奪ってやる！"
+    },
+    "VJV6_S47_AJOE_02": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "另一个乔会召唤分身突袭，用放大特写可瞬间识破本体。",
+      "en_US": "Another Joe summons decoys; trigger Zoom-In to expose the real body.",
+      "ja_JP": "アナザージョーの分身はズームイン衝撃波で本体を見破れる。"
+    },
+    "VJV6_S47_AJOE_03": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "警惕六架无人机齐射，开启慢动作把能量弹踢回给另一个乔。",
+      "en_US": "Watch the six-drone volley and kick energy bolts back in Slow.",
+      "ja_JP": "ドローン一斉射撃に注意。スローでエネルギー弾を蹴り返せ。"
+    },
+    "VJV6_S47_AJOE_04": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔：模仿我的动作可以，但英雄之心你永远学不来！",
+      "en_US": "Joe: Copy my moves all you want, you will never copy a hero heart!",
+      "ja_JP": "ジョー：技のマネはできても、ヒーローの心まではコピーできないぜ！"
+    },
+    "VJV6_S47_AJOE_05": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "在另一个乔高速瞬移停顿的瞬间，用音速连击打断他的反击。",
+      "en_US": "Interrupt Another Joe right after his teleport pause with Mach strikes.",
+      "ja_JP": "ワープ直後の硬直を狙い、マッハ連打で反撃を封じ込めろ。"
+    },
+    "VJV6_S47_AJOE_06": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "另一个乔：可恶，我的戏份竟然在这里就杀青了吗！",
+      "en_US": "Another Joe: Curse it, my scene cannot wrap up like this!",
+      "ja_JP": "アナザージョー：くそっ、俺の出番がここでクランクアップだと！"
+    },
+    "VJV6_S47_ALAS_01": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "阿拉斯托：午夜雷霆之子在此！唯有强者的利刃配与我交锋！",
+      "en_US": "Alastor: The Midnight Thunder Boy stands before you! Only worthy blades clash with me!",
+      "ja_JP": "アラストル：ミッドナイトサンダーボーイ参上！強者の刃のみ我と交われ！"
+    },
+    "VJV6_S47_ALAS_02": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "阿拉斯托的落雷斩速度极快，看清头顶雷光征兆立即闪避。",
+      "en_US": "Alastor strikes fast with thunder slashes; dodge the overhead lightning cue.",
+      "ja_JP": "アラストルの雷撃斬は超高速。頭上の雷光を見て即座に回避せよ。"
+    },
+    "VJV6_S47_ALAS_03": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "当阿拉斯托发动魔人化加速时，同样开启音速加速正面抗衡。",
+      "en_US": "Match Alastor with Mach Speed when he triggers his Devil Trigger rush.",
+      "ja_JP": "アラストルの魔人加速には同じくマッハスピードで対抗せよ。"
+    },
+    "VJV6_S47_ALAS_04": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "慢动作状态下弹反飞剑，能让阿拉斯托短暂失去霸体护盾。",
+      "en_US": "Deflect flying blades in Slow to strip Alastor of his armor briefly.",
+      "ja_JP": "スロー中に飛剣を弾き返せばアラストルのアーマーを剥がせる。"
+    },
+    "VJV6_S47_ALAS_05": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔：好锋利的剑气！但这出戏的导演可是我！",
+      "en_US": "Joe: Razor-sharp sword aura! Still, I am the director of this scene!",
+      "ja_JP": "ジョー：鋭い剣気だぜ！だがこのシーンの監督は俺様だ！"
+    },
+    "VJV6_S47_ALAS_06": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "阿拉斯托：精彩绝伦的决斗！期待与你再度交手，红衣英雄。",
+      "en_US": "Alastor: A magnificent duel! I await our next clash, crimson hero.",
+      "ja_JP": "アラストル：見事な決闘だった！再戦を楽しみにしてるぜ、紅の英雄よ。"
+    },
+    "VJV6_S47_FLEO_01": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "烈焰狮子：吼啊！在太阳般的炙热鬃毛面前化作灰烬吧！",
+      "en_US": "Fire Leo: Roar! Turn to ash before my blazing solar mane!",
+      "ja_JP": "ファイヤーレオ：ガオオッ！太陽のごとき灼熱のたてがみで灰になれ！"
+    },
+    "VJV6_S47_FLEO_02": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "烈焰狮子浑身燃烧时切勿直接拳击，先以音速或慢动作熄火。",
+      "en_US": "Do not punch Fire Leo while ablaze; douse his flames with Mach or Slow first.",
+      "ja_JP": "炎を纏うファイヤーレオへの直接攻撃は危険。まずマッハかスローで消火せよ。"
+    },
+    "VJV6_S47_FLEO_03": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "连续闪避烈焰狮子的五连爪击，即可在最后一击后触发大破绽。",
+      "en_US": "Dodge all five claw swipes of Fire Leo to open a huge counter window.",
+      "ja_JP": "ファイヤーレオの５連爪撃を全て避ければ大きな反撃の隙が生まれる。"
+    },
+    "VJV6_S47_FLEO_04": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "当岩浆陨石坠落时，使用慢动作躲入安全间隙并反击本体。",
+      "en_US": "Use Slow during the magma meteor shower to slip safely and counter.",
+      "ja_JP": "溶岩メテオ落下時はスローで安全地帯へ滑り込み本体を叩け。"
+    },
+    "VJV6_S47_FLEO_05": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔：虽然烫得要命，但我的热血比岩浆还要滚烫！",
+      "en_US": "Joe: Blazing hot in here, yet my hero spirit burns hotter than lava!",
+      "ja_JP": "ジョー：アツくてたまらねえが、俺の熱い魂は溶岩以上だぜ！"
+    },
+    "VJV6_S47_FLEO_06": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "烈焰狮子：真是一场痛快淋漓的激战，你配得上英雄之名！",
+      "en_US": "Fire Leo: What a roaring battle, you truly earned the title of hero!",
+      "ja_JP": "ファイヤーレオ：実に熱い激闘だった、お前こそ真のヒーローだ！"
+    },
+    "VJV6_S47_KBLUE_01": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝王：站出来吧，乔！让我看看蓝队长托付的变身表有多少分量！",
+      "en_US": "King Blue: Step forward, Joe! Show me the weight of the V-Watch from Captain Blue!",
+      "ja_JP": "キングブルー：前へ出ろジョー！キャプテンブルーが託したＶウォッチの力を見せろ！"
+    },
+    "VJV6_S47_KBLUE_02": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "蓝王发射雷电光柱时，先横移避开再开启慢动作重击核心。",
+      "en_US": "Sidestep King Blue thunder beams before punishing his core in Slow.",
+      "ja_JP": "キングブルーの雷光柱を横移動で避け、スローでコアを強打せよ。"
+    },
+    "VJV6_S47_KBLUE_03": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "面对蓝王召唤的巨型闪电球，使用慢动作放大特写将其击碎。",
+      "en_US": "Shatter the giant lightning orb of King Blue with Slow plus Zoom-In.",
+      "ja_JP": "キングブルーの巨大雷球はスローとズームインの重ね技で砕け。"
+    },
+    "VJV6_S47_KBLUE_04": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔：无论对手是蓝队长还是蓝王，我都要救出西尔维娅！",
+      "en_US": "Joe: Whether facing Captain Blue or King Blue, I am saving Sylvia!",
+      "ja_JP": "ジョー：相手がキャプテンブルーでもキングブルーでも、シルヴィアは必ず救う！"
+    },
+    "VJV6_S47_KBLUE_05": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "最终决战第二阶段开启！全力运用全部特效终结蓝王霸权！",
+      "en_US": "Final battle phase two! Unleash every VFX power to topple King Blue!",
+      "ja_JP": "最終決戦第２段階突入！全ＶＦＸを解放してキングブルーを打ち倒せ！"
+    },
+    "VJV6_S47_KBLUE_06": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝队长：太棒了，乔！银幕的新时代已经交到你手中！",
+      "en_US": "Captain Blue: Superb, Joe! The new era of the silver screen is yours!",
+      "ja_JP": "キャプテンブルー：見事だジョー！銀幕の新時代はお前に託された！"
+    },
+    "VJV6_S47_SYL_01": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "西尔维娅：乔，我就知道你一定会冲破银幕来救我！",
+      "en_US": "Sylvia: Joe, I knew you would smash through the screen to save me!",
+      "ja_JP": "シルヴィア：ジョー、きっとスクリーンを破って助けに来てくれると信じてたわ！"
+    },
+    "VJV6_S47_SYL_02": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔：英雄从不迟到，谢幕之前让我们来一场最华丽的退场！",
+      "en_US": "Joe: A hero is never late; let us make a grand exit before the curtain falls!",
+      "ja_JP": "ジョー：ヒーローは遅れない。幕が下りる前に最高に華麗なフィナーレを飾ろう！"
+    },
+    "VJV6_S47_SYL_03": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝队长：恭喜通关！电影城重新恢复了和平与欢呼声。",
+      "en_US": "Captain Blue: Congratulations on clearing the story! Movieland cheers in peace.",
+      "ja_JP": "キャプテンブルー：クリアおめでとう！ムービーランドに平和と歓声が戻った。"
+    },
+    "VJV6_S47_SYL_04": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "西尔维娅：下一部续集里，也让我一起上场大显身手吧！",
+      "en_US": "Sylvia: In the next sequel, let me jump into the action too!",
+      "ja_JP": "シルヴィア：次の続編では、私も一緒に大暴れさせてよね！"
+    },
+    "VJV6_S47_EPI_01": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "全剧终！感谢演出，真正的英雄传奇永不落幕！",
+      "en_US": "The End! Thank you for starring; a true hero legend never fades!",
+      "ja_JP": "完！ご出演ありがとう、真のヒーロー伝説は永遠に終わらない！"
+    },
+    "VJV6_S47_EPI_02": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "已解锁全新难度与隐藏角色，可在标题画面自由切换体验。",
+      "en_US": "New difficulties and unlockable heroes are now ready on the title screen.",
+      "ja_JP": "新難易度と隠しキャラクターが解放されました。タイトル画面で選択可能。"
+    },
+    "VJV6_S47_HERO_JOE": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "可操作角色：红衣乔，攻守均衡且拥有全面特效连段。",
+      "en_US": "Playable Hero: Joe, balanced offense and defense with full VFX combos.",
+      "ja_JP": "プレイ可能ヒーロー：ジョー。攻守バランスに優れ多彩なＶＦＸ連撃が可能。"
+    },
+    "VJV6_S47_HERO_SYL": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "可操作角色：西尔维娅，具备回放连击与远程射线攻击。",
+      "en_US": "Playable Hero: Sylvia, equipped with Replay combos and ranged pom-pom shots.",
+      "ja_JP": "プレイ可能ヒーロー：シルヴィア。リプレイ連撃と遠距離ショットを操る。"
+    },
+    "VJV6_S47_HERO_ALA": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "可操作角色：阿拉斯托，持雷电魔剑施展迅捷浮空连斩。",
+      "en_US": "Playable Hero: Alastor, wielding a thunder blade for swift aerial slashes.",
+      "ja_JP": "プレイ可能ヒーロー：アラストル。雷撃の魔剣で高速空中連斬を放つ。"
+    },
+    "VJV6_S47_HERO_CB": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "可操作角色：蓝队长，具备滞空滑翔与强力蓝色雷霆冲击。",
+      "en_US": "Playable Hero: Captain Blue, featuring aerial hover and mighty thunder bursts.",
+      "ja_JP": "プレイ可能ヒーロー：キャプテンブルー。空中ホバーと強力な蒼雷撃を誇る。"
+    },
+    "VJV6_S47_HERO_UNLOCK1": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "隐藏角色西尔维娅已解锁！在新游戏选单中即可选用。",
+      "en_US": "Unlockable hero Sylvia is now available in the New Game menu!",
+      "ja_JP": "隠しキャラ・シルヴィア解放！ニューゲーム選択画面から使用可能。"
+    },
+    "VJV6_S47_HERO_UNLOCK2": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "隐藏角色阿拉斯托已解锁！体验午夜雷霆之子的剑技吧。",
+      "en_US": "Unlockable hero Alastor is now available! Master the Midnight Thunder blade.",
+      "ja_JP": "隠しキャラ・アラストル解放！ミッドナイトサンダーの剣技を体感せよ。"
+    },
+    "VJV6_S47_HERO_UNLOCK3": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "隐藏角色蓝队长已解锁！亲自驾驭传说中的银幕宗师！",
+      "en_US": "Unlockable hero Captain Blue is now available! Command the screen legend!",
+      "ja_JP": "隠しキャラ・キャプテンブルー解放！伝説の銀幕マスターを操れ！"
+    },
+    "VJV6_S47_HERO_TIP_SYL": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "西尔维娅技巧：利用回放特效可让关键一击连续生效三次。",
+      "en_US": "Sylvia Tip: Replay VFX repeats a heavy strike three times in succession.",
+      "ja_JP": "シルヴィア助言：リプレイＶＦＸで決定打を３回連続ヒットさせられる。"
+    },
+    "VJV6_S47_HERO_TIP_ALA": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "阿拉斯托技巧：空中二段跳接落雷斩可快速压制飞行敌人。",
+      "en_US": "Alastor Tip: Chain double-jump into thunder dive to pin aerial enemies.",
+      "ja_JP": "アラストル助言：二段ジャンプからの雷撃斬で空中敵を素早く制圧できる。"
+    },
+    "VJV6_S47_HERO_TIP_CB": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "蓝队长技巧：按住跳跃键保持滞空，从高空精准投放雷暴。",
+      "en_US": "Captain Blue Tip: Hold jump to hover and drop precision thunder strikes.",
+      "ja_JP": "キャプテンブルー助言：ジャンプ長押しで滞空し高所から雷撃を落とせ。"
+    },
+    "VJV6_S47_BOSS_RUSH_01": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "第六幕六魔神连战开启！做好连续迎战历代强敌的准备！",
+      "en_US": "Episode six Six Majin boss rush begins! Prepare for back-to-back titans!",
+      "ja_JP": "第６話シックスマジン連戦開始！歴代強敵との連続決戦に備えろ！"
+    },
+    "VJV6_S47_BOSS_RUSH_02": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "连战间隙请优先拾取场地中央的恢复道具与胶片补给。",
+      "en_US": "Grab center-stage health refills and film reels between rush bouts.",
+      "ja_JP": "連戦の合間に中央の回復アイテムとフィルム補給を確実に回収せよ。"
+    },
+    "VJV6_S47_BOSS_RUSH_03": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝队长：连克五位强敌，你已经超越了我当年的巅峰！",
+      "en_US": "Captain Blue: Five titans down in a row, you have surpassed my prime!",
+      "ja_JP": "キャプテンブルー：５体の強敵を連破したか、かつての俺を超えたな！"
+    },
+    "VJV6_S47_BOSS_RUSH_04": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔：好戏还在后头，现在就去终结一切幕后黑手！",
+      "en_US": "Joe: The best reel is next; time to stop the mastermind behind it all!",
+      "ja_JP": "ジョー：本番はこれからだ、全ての黒幕に決着をつけてやる！"
+    },
+    "VJV6_S47_MODE_SWEET": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "甜蜜模式：复活版专属轻松难度，敌人攻势缓和且补给充裕。",
+      "en_US": "Sweet Mode: Revival-exclusive relaxed difficulty with gentler foes and generous pickups.",
+      "ja_JP": "スウィートモード：リバイバル版限定の快適難易度。敵が穏やかで補給も豊富。"
+    },
+    "VJV6_S47_MODE_KIDS": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "新手模式：适合初次接触特效战斗的玩家，闪避提示清晰。",
+      "en_US": "Kids Mode: Great for newcomers learning VFX combat with clear dodge cues.",
+      "ja_JP": "キッズモード：ＶＦＸバトル初心者向け。回避サインが分かりやすい。"
+    },
+    "VJV6_S47_MODE_ADULTS": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "成人模式：标准动作挑战难度，充分考验特效连段与闪避反应。",
+      "en_US": "Adults Mode: Standard action challenge testing VFX combos and dodge reflexes.",
+      "ja_JP": "アダルトモード：標準の本格アクション難易度。連撃と回避精度が試される。"
+    },
+    "VJV6_S47_MODE_VRATED": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "Ｖ级模式：敌人攻击力与进攻频率显著提升，适合进阶高手。",
+      "en_US": "V-Rated Mode: Higher enemy damage and aggression built for seasoned players.",
+      "ja_JP": "Ｖレイテッド：敵の攻撃力と積極性が大幅上昇する上級者向け難易度。"
+    },
+    "VJV6_S47_MODE_UVR": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "究极Ｖ级模式：关闭骷髅闪避预警，纯凭肉眼观察动作决胜负！",
+      "en_US": "Ultra V-Rated Mode: Disables skull dodge cues; read every animation by eye!",
+      "ja_JP": "ウルトラＶレイテッド：ドクロ回避予告なし！敵の動きを純粋に見切れ！"
+    },
+    "VJV6_S47_TIP_SWEET": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "甜蜜模式提示：适合熟悉地图机关与收集全彩Ｖ评级奖励。",
+      "en_US": "Sweet Mode Tip: Ideal for learning stage puzzles and farming V-Points.",
+      "ja_JP": "スウィート助言：ステージ仕掛けの把握やＶポイント稼ぎに最適。"
+    },
+    "VJV6_S47_TIP_KIDS": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "新手模式提示：多练习慢动作重击，为挑战成人模式打好基础。",
+      "en_US": "Kids Mode Tip: Practice Slow heavy counters to prepare for Adults Mode.",
+      "ja_JP": "キッズ助言：スロー強打を練習してアダルトモード挑戦の土台を作ろう。"
+    },
+    "VJV6_S47_TIP_ADULTS": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "成人模式提示：合理规划红热商店升级路线可稳步通关七幕。",
+      "en_US": "Adults Mode Tip: Plan Red Hot Shop upgrades carefully across all seven episodes.",
+      "ja_JP": "アダルト助言：レッドホットショップの強化順を計画すれば全７話安定突破。"
+    },
+    "VJV6_S47_TIP_VRATED": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "Ｖ级模式提示：务必善用受身与重拍胶片应对高伤头目连招。",
+      "en_US": "V-Rated Tip: Rely on Ukemi and Take 2 to survive heavy boss strings.",
+      "ja_JP": "Ｖレイテッド助言：高火力ボス連撃にはウケミとテイク２を必ず活用せよ。"
+    },
+    "VJV6_S47_TIP_UVR": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "究极Ｖ级提示：熟记每位头目的起手音效与动作帧，稳健闪避。",
+      "en_US": "Ultra V-Rated Tip: Memorize each boss audio cue and startup pose.",
+      "ja_JP": "ウルトラＶ助言：各ボスの予備動作と効果音を覚えて確実に回避せよ。"
+    },
+    "VJV6_S47_UNLOCK_VR": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "已解锁Ｖ级难度！准备好迎接更炽热的英雄试炼了吗？",
+      "en_US": "V-Rated difficulty unlocked! Ready for an even hotter hero trial?",
+      "ja_JP": "難易度Ｖレイテッド解放！さらに熱いヒーロー試練へ挑め！"
+    },
+    "VJV6_S47_UNLOCK_UVR": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "已解锁究极Ｖ级难度！银幕传奇的终极荣誉等你摘取！",
+      "en_US": "Ultra V-Rated unlocked! Claim the ultimate silver-screen honor!",
+      "ja_JP": "難易度ウルトラＶレイテッド解放！銀幕伝説の最高栄誉を掴み取れ！"
+    },
+    "VJV6_S47_DIFF_LOCKED": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "该高阶难度需先通关前置难度后方可解锁。",
+      "en_US": "Clear the prerequisite difficulty first to unlock this tier.",
+      "ja_JP": "この上位難易度は前提難易度のクリア後に解放されます。"
+    },
+    "VJV6_S47_DIFF_SELECT": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "选择挑战难度：甜蜜、新手、成人、Ｖ级或究极Ｖ级。",
+      "en_US": "Select difficulty: Sweet, Kids, Adults, V-Rated, or Ultra V-Rated.",
+      "ja_JP": "難易度を選択：スウィート、キッズ、アダルト、Ｖ、ウルトラＶ。"
+    },
+    "VJV6_S47_DIFF_CONFIRM": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "确认以此难度开启全新胶片冒险？",
+      "en_US": "Start a new film adventure on this difficulty?",
+      "ja_JP": "この難易度で新たなフィルム冒険を開始しますか？"
+    },
+    "VJV6_S47_REVIVAL_NOTE": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "复活版特性：包含甜蜜难度与优化后的战斗节奏调校。",
+      "en_US": "Revival Edition: Includes Sweet Mode and refined combat pacing.",
+      "ja_JP": "リバイバル版仕様：スウィートモードと洗練されたバトル調整を収録。"
+    },
+    "VJV6_S47_INPUT_PAD": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "当前输入方案：现代手柄预设，支持精准闪避与双扳机特效。",
+      "en_US": "Active input preset: Modern Gamepad with precision dodge and dual triggers.",
+      "ja_JP": "現在の操作設定：モダンパッド構成。精密回避と両トリガーＶＦＸ対応。"
+    },
+    "VJV6_S47_INPUT_KB": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "当前输入方案：桌面键盘预设，零延迟响应各项动作指令。",
+      "en_US": "Active input preset: Desktop Keyboard with crisp zero-latency response.",
+      "ja_JP": "現在の操作設定：デスクトップキーボード構成。全アクションへ即応。"
+    },
+    "VJV6_S47_BACKEND_VK": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "图形后端：Vulkan 1.3 已激活，双后端着色一致性校验通过。",
+      "en_US": "Graphics backend: Vulkan 1.3 active with dual-backend shader parity verified.",
+      "ja_JP": "描画バックエンド：Vulkan 1.3 稼働中。デュアルシェーダー一致確認済み。"
+    },
+    "VJV6_S47_BACKEND_D3D": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "图形后端：Direct3D 11 已激活，宽屏卡通渲染管线运行稳定。",
+      "en_US": "Graphics backend: Direct3D 11 active with stable widescreen cel-shading.",
+      "ja_JP": "描画バックエンド：Direct3D 11 稼働中。ワイドトゥーン描画安定動作。"
+    },
+    "VJV6_S47_RAINBOW_V": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "彩虹Ｖ级总评！所有分项皆达Ｖ级，真正的电影之王！",
+      "en_US": "Rainbow-V Grade! Every category ranked V, true monarch of cinema!",
+      "ja_JP": "レインボーＶ総合評価！全項目Ｖ達成、真のシネマ王者だ！"
+    },
+    "VJV6_S47_GRADE_VP": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "分项得分Ｖ点评价：以华丽慢动作连锁斩获海量Ｖ点！",
+      "en_US": "Category V-Points: Massive V-Point haul from stylish Slow chains!",
+      "ja_JP": "項目評価Ｖポイント：華麗なスロー連鎖で大量Ｖポイント獲得！"
+    },
+    "VJV6_S47_GRADE_DEF": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "分项得分防御评价：近乎零失误闪避，展现大师级身法！",
+      "en_US": "Category Defense: Near-flawless dodging worthy of a master!",
+      "ja_JP": "項目評価ディフェンス：ほぼ無傷の回避で達人級の立ち回り！"
+    },
+    "VJV6_S47_GRADE_TIME": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "分项得分时间评价：行云流水般速通本幕，节拍紧凑！",
+      "en_US": "Category Time: Blazing clear speed with razor-tight pacing!",
+      "ja_JP": "項目評価タイム：電光石火のスピードクリア、圧巻のテンポ！"
+    },
+    "VJV6_S47_CONT_TITLE": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "拍摄中断！是否消耗续关机会从当前检查点重新开拍？",
+      "en_US": "Cut! Continue from the latest checkpoint and roll again?",
+      "ja_JP": "カット！直前のチェックポイントから撮影を再開しますか？"
+    },
+    "VJV6_S47_CONT_YES": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "继续挑战：回到最近检查点，重振旗鼓再战强敌！",
+      "en_US": "Continue: Return to the latest checkpoint and strike back!",
+      "ja_JP": "コンティニュー：直前のチェックポイントから再び挑む！"
+    },
+    "VJV6_S47_CONT_NO": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "返回标题：保存当前已获Ｖ点并返回主菜单画面。",
+      "en_US": "Return to Title: Keep earned V-Points and return to the main menu.",
+      "ja_JP": "タイトルへ戻る：獲得Ｖポイントを保持してメインメニューへ戻る。"
+    },
+    "VJV6_S47_RETRY_BOSS": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "头目战重试：立刻重置头目血量与初始站位，重新开战。",
+      "en_US": "Retry Boss: Reset boss health and opening positions immediately.",
+      "ja_JP": "ボス戦リトライ：ボス体力と初期配置をリセットして即再戦。"
+    },
+    "VJV6_S47_SAVE_ASK": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "本幕结算完成，是否将当前进度写入记忆卡存档？",
+      "en_US": "Episode tally complete; save your current progress to Memory Card?",
+      "ja_JP": "エピソード集計完了。現在の進行をメモリーカードへ保存しますか？"
+    },
+    "VJV6_S47_SAVE_WRITING": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "正在写入存档数据，请勿关闭程序或断开存储设备。",
+      "en_US": "Saving progress data; please do not close the app or disconnect storage.",
+      "ja_JP": "セーブデータ書き込み中。終了やストレージ切断を行わないでください。"
+    },
+    "VJV6_S47_SAVE_DONE": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "存档完成！英雄的胶片记录已安全保存。",
+      "en_US": "Save complete! Your hero reel is safely recorded.",
+      "ja_JP": "セーブ完了！ヒーローのフィルム記録が安全に保存されました。"
+    },
+    "VJV6_S47_SAVE_FAIL": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "存档写入失败，请检查存储目录权限后重试。",
+      "en_US": "Save failed; please check folder permissions and try again.",
+      "ja_JP": "セーブに失敗しました。保存先フォルダ権限を確認して再試行してください。"
+    },
+    "VJV6_S47_LOAD_OK": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "读取存档成功！已恢复至上次保存的幕次与强化配置。",
+      "en_US": "Load complete! Restored your last saved episode and upgrades.",
+      "ja_JP": "ロード完了！前回保存したエピソードと強化構成を復元しました。"
+    },
+    "VJV6_S47_PAUSE_RESUME": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "继续拍摄：关闭暂停菜单，立刻回到火热战局。",
+      "en_US": "Resume Filming: Close the pause menu and jump back into battle.",
+      "ja_JP": "撮影再開：ポーズメニューを閉じ、熱いバトルへ即復帰する。"
+    },
+    "VJV6_S47_PAUSE_OPT": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "系统设置：调整宽屏比例、字幕语言与音频限幅选项。",
+      "en_US": "Options: Adjust widescreen ratio, subtitle language, and audio limiter.",
+      "ja_JP": "オプション：ワイド比率、字幕言語、オーディオ設定を調整。"
+    },
+    "VJV6_S47_NEXT_EP": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "准备开拍下一幕！镜头就位，灯光就绪，行动！",
+      "en_US": "Rolling into the next episode! Cameras ready, lights set, action!",
+      "ja_JP": "次のエピソード撮影開始！カメラ良し、照明良し、アクション！"
+    }
+  }
+}

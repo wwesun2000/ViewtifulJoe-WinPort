@@ -1,0 +1,903 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_patch_w6_13_vwatch_moves_faq",
+  "game_id": "GVFJ08",
+  "entries": {
+    "W6_MOVE_SLIDING_DESC": {
+      "zh_CN": "【滑铲】贴地滑行突进并可铲倒轻型敌兵，衔接慢动作上勾拳极易起手浮空。",
+      "en_US": "[Sliding] Low ground slide that trips light foes and links cleanly into Slow launchers.",
+      "ja_JP": "【スライディング】低姿勢で滑り込み敵の足元を払う技。スロー昇竜への繋ぎに最適だ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MOVE_SLIDING_INPUT": {
+      "zh_CN": "【滑铲·按键与触发条件】注意观察角色起手帧与 VFX 槽余量，避免在能量见底时强行发动终结技。",
+      "en_US": "[Sliding - Input & Trigger] Watch startup frames and remaining VFX gauge before committing to finishers.",
+      "ja_JP": "【スライディング・入力コマンドと条件】発生フレームとVFX残量を確認し、ゲージ枯渇寸前での無理な発動を避けよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_SLIDING_COMBO": {
+      "zh_CN": "【滑铲·推荐连段衔接】先以闪避反击制造眩晕，再切慢动作加特写衔接主力招式可最大化 V 点数。",
+      "en_US": "[Sliding - Combo Route] Open with a dodge counter stun, then cancel into Slow and Zoom In for V-Points.",
+      "ja_JP": "【スライディング・おすすめコンボ連携】回避カウンターの気絶からスロー＋ズームインへ繋ぐとVポイント効率が最大になる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_SLIDING_VFX_COST": {
+      "zh_CN": "【滑铲·VFX 消耗评估】合理控制按住时长并在收招瞬间松开 VFX，可兼顾高伤害与槽位续航。",
+      "en_US": "[Sliding - VFX Efficiency] Release VFX right on recovery frames to balance burst damage with gauge economy.",
+      "ja_JP": "【スライディング・VFX消費バランス】技の硬直解除と同時にVFXを切れば、高火力とゲージ温存を両立できる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_SLIDING_BOSS_USE": {
+      "zh_CN": "【滑铲·首领战实战应用】面对 Six Majin 护盾或破绽窗口时使用，能在短暂硬直内倾泻成倍输出。",
+      "en_US": "[Sliding - Boss Fight Usage] Deploy during Six Majin stagger windows to pour multiplied damage before recovery.",
+      "ja_JP": "【スライディング・ボス戦での活用法】Six Majinの隙やシールド破壊直後に合わせれば、短時間で大ダメージを奪える。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_SLIDING_TIP": {
+      "zh_CN": "【滑铲·进阶实战贴士】搭配回旋镖与粉红冲击炸弹牵制敌群，可为蓄力招式创造零干扰输出环境。",
+      "en_US": "[Sliding - Pro Combat Tip] Pair with Voomerang or Shocking Pink crowd control to keep charge setups safe.",
+      "ja_JP": "【スライディング・上級者向けアドバイス】ブーメランやショッキングピンクで周囲を牽制すると、大技の溜めが安定する。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_AIRJOE_DESC": {
+      "zh_CN": "【空中连击（Air Joe）】在空中连续挥出多段拳脚并延缓下落，配合特写镜头可打出华丽浮空连段。",
+      "en_US": "[Air Joe] Extends aerial punch and kick strings while slowing descent for Zoom In combos.",
+      "ja_JP": "【エアジョー】空中で連続攻撃を繰り出し滞空時間を延ばす。ズームイン連撃と好相性。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MOVE_AIRJOE_INPUT": {
+      "zh_CN": "【空中连击（Air Joe）·按键与触发条件】注意观察角色起手帧与 VFX 槽余量，避免在能量见底时强行发动终结技。",
+      "en_US": "[Air Joe - Input & Trigger] Watch startup frames and remaining VFX gauge before committing to finishers.",
+      "ja_JP": "【エアジョー・入力コマンドと条件】発生フレームとVFX残量を確認し、ゲージ枯渇寸前での無理な発動を避けよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_AIRJOE_COMBO": {
+      "zh_CN": "【空中连击（Air Joe）·推荐连段衔接】先以闪避反击制造眩晕，再切慢动作加特写衔接主力招式可最大化 V 点数。",
+      "en_US": "[Air Joe - Combo Route] Open with a dodge counter stun, then cancel into Slow and Zoom In for V-Points.",
+      "ja_JP": "【エアジョー・おすすめコンボ連携】回避カウンターの気絶からスロー＋ズームインへ繋ぐとVポイント効率が最大になる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_AIRJOE_VFX_COST": {
+      "zh_CN": "【空中连击（Air Joe）·VFX 消耗评估】合理控制按住时长并在收招瞬间松开 VFX，可兼顾高伤害与槽位续航。",
+      "en_US": "[Air Joe - VFX Efficiency] Release VFX right on recovery frames to balance burst damage with gauge economy.",
+      "ja_JP": "【エアジョー・VFX消費バランス】技の硬直解除と同時にVFXを切れば、高火力とゲージ温存を両立できる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_AIRJOE_BOSS_USE": {
+      "zh_CN": "【空中连击（Air Joe）·首领战实战应用】面对 Six Majin 护盾或破绽窗口时使用，能在短暂硬直内倾泻成倍输出。",
+      "en_US": "[Air Joe - Boss Fight Usage] Deploy during Six Majin stagger windows to pour multiplied damage before recovery.",
+      "ja_JP": "【エアジョー・ボス戦での活用法】Six Majinの隙やシールド破壊直後に合わせれば、短時間で大ダメージを奪える。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_AIRJOE_TIP": {
+      "zh_CN": "【空中连击（Air Joe）·进阶实战贴士】搭配回旋镖与粉红冲击炸弹牵制敌群，可为蓄力招式创造零干扰输出环境。",
+      "en_US": "[Air Joe - Pro Combat Tip] Pair with Voomerang or Shocking Pink crowd control to keep charge setups safe.",
+      "ja_JP": "【エアジョー・上級者向けアドバイス】ブーメランやショッキングピンクで周囲を牽制すると、大技の溜めが安定する。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_RHOH_DESC": {
+      "zh_CN": "【炽热百烈拳】在慢动作与特写同时开启时爆发超高速连打，对眩晕首领造成毁灭性伤害。",
+      "en_US": "[Red Hot One Hundred] Unleashes rapid-fire fists during Slow and Zoom In, melting stunned bosses.",
+      "ja_JP": "【レッドホットワンハンドレッド】スローとズームインの併用で超高速連打を叩き込み、気絶ボスに大打撃を与える。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MOVE_RHOH_INPUT": {
+      "zh_CN": "【炽热百烈拳·按键与触发条件】注意观察角色起手帧与 VFX 槽余量，避免在能量见底时强行发动终结技。",
+      "en_US": "[Red Hot One Hundred - Input & Trigger] Watch startup frames and remaining VFX gauge before committing to finishers.",
+      "ja_JP": "【レッドホットワンハンドレッド・入力コマンドと条件】発生フレームとVFX残量を確認し、ゲージ枯渇寸前での無理な発動を避けよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_RHOH_COMBO": {
+      "zh_CN": "【炽热百烈拳·推荐连段衔接】先以闪避反击制造眩晕，再切慢动作加特写衔接主力招式可最大化 V 点数。",
+      "en_US": "[Red Hot One Hundred - Combo Route] Open with a dodge counter stun, then cancel into Slow and Zoom In for V-Points.",
+      "ja_JP": "【レッドホットワンハンドレッド・おすすめコンボ連携】回避カウンターの気絶からスロー＋ズームインへ繋ぐとVポイント効率が最大になる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_RHOH_VFX_COST": {
+      "zh_CN": "【炽热百烈拳·VFX 消耗评估】合理控制按住时长并在收招瞬间松开 VFX，可兼顾高伤害与槽位续航。",
+      "en_US": "[Red Hot One Hundred - VFX Efficiency] Release VFX right on recovery frames to balance burst damage with gauge economy.",
+      "ja_JP": "【レッドホットワンハンドレッド・VFX消費バランス】技の硬直解除と同時にVFXを切れば、高火力とゲージ温存を両立できる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_RHOH_BOSS_USE": {
+      "zh_CN": "【炽热百烈拳·首领战实战应用】面对 Six Majin 护盾或破绽窗口时使用，能在短暂硬直内倾泻成倍输出。",
+      "en_US": "[Red Hot One Hundred - Boss Fight Usage] Deploy during Six Majin stagger windows to pour multiplied damage before recovery.",
+      "ja_JP": "【レッドホットワンハンドレッド・ボス戦での活用法】Six Majinの隙やシールド破壊直後に合わせれば、短時間で大ダメージを奪える。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_RHOH_TIP": {
+      "zh_CN": "【炽热百烈拳·进阶实战贴士】搭配回旋镖与粉红冲击炸弹牵制敌群，可为蓄力招式创造零干扰输出环境。",
+      "en_US": "[Red Hot One Hundred - Pro Combat Tip] Pair with Voomerang or Shocking Pink crowd control to keep charge setups safe.",
+      "ja_JP": "【レッドホットワンハンドレッド・上級者向けアドバイス】ブーメランやショッキングピンクで周囲を牽制すると、大技の溜めが安定する。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_VFOREVER_DESC": {
+      "zh_CN": "【永恒红侠】按住特写与慢动作蓄力摆出招牌英雄姿，松手瞬间震爆周围全部敌人。",
+      "en_US": "[Viewtiful Forever] Hold Slow and Zoom In to strike a heroic pose, blasting every nearby foe.",
+      "ja_JP": "【ビューティフルフォーエバー】スローとズームインで決めポーズを取り、周囲の敵を一斉に吹き飛ばす大技。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MOVE_VFOREVER_INPUT": {
+      "zh_CN": "【永恒红侠·按键与触发条件】注意观察角色起手帧与 VFX 槽余量，避免在能量见底时强行发动终结技。",
+      "en_US": "[Viewtiful Forever - Input & Trigger] Watch startup frames and remaining VFX gauge before committing to finishers.",
+      "ja_JP": "【ビューティフルフォーエバー・入力コマンドと条件】発生フレームとVFX残量を確認し、ゲージ枯渇寸前での無理な発動を避けよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_VFOREVER_COMBO": {
+      "zh_CN": "【永恒红侠·推荐连段衔接】先以闪避反击制造眩晕，再切慢动作加特写衔接主力招式可最大化 V 点数。",
+      "en_US": "[Viewtiful Forever - Combo Route] Open with a dodge counter stun, then cancel into Slow and Zoom In for V-Points.",
+      "ja_JP": "【ビューティフルフォーエバー・おすすめコンボ連携】回避カウンターの気絶からスロー＋ズームインへ繋ぐとVポイント効率が最大になる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_VFOREVER_VFX_COST": {
+      "zh_CN": "【永恒红侠·VFX 消耗评估】合理控制按住时长并在收招瞬间松开 VFX，可兼顾高伤害与槽位续航。",
+      "en_US": "[Viewtiful Forever - VFX Efficiency] Release VFX right on recovery frames to balance burst damage with gauge economy.",
+      "ja_JP": "【ビューティフルフォーエバー・VFX消費バランス】技の硬直解除と同時にVFXを切れば、高火力とゲージ温存を両立できる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_VFOREVER_BOSS_USE": {
+      "zh_CN": "【永恒红侠·首领战实战应用】面对 Six Majin 护盾或破绽窗口时使用，能在短暂硬直内倾泻成倍输出。",
+      "en_US": "[Viewtiful Forever - Boss Fight Usage] Deploy during Six Majin stagger windows to pour multiplied damage before recovery.",
+      "ja_JP": "【ビューティフルフォーエバー・ボス戦での活用法】Six Majinの隙やシールド破壊直後に合わせれば、短時間で大ダメージを奪える。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_VFOREVER_TIP": {
+      "zh_CN": "【永恒红侠·进阶实战贴士】搭配回旋镖与粉红冲击炸弹牵制敌群，可为蓄力招式创造零干扰输出环境。",
+      "en_US": "[Viewtiful Forever - Pro Combat Tip] Pair with Voomerang or Shocking Pink crowd control to keep charge setups safe.",
+      "ja_JP": "【ビューティフルフォーエバー・上級者向けアドバイス】ブーメランやショッキングピンクで周囲を牽制すると、大技の溜めが安定する。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_UKEMI_DESC": {
+      "zh_CN": "【受身】被击飞落地瞬间按键翻滚起身并恢复部分失血，是高难模式必备保命技。",
+      "en_US": "[Ukemi] Tap on landing after knockback to roll upright and recover lost vitality.",
+      "ja_JP": "【ウケミ】吹き飛ばされた着地瞬間に受け身を取り、ダメージの一部を回復する必須技。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MOVE_UKEMI_INPUT": {
+      "zh_CN": "【受身·按键与触发条件】注意观察角色起手帧与 VFX 槽余量，避免在能量见底时强行发动终结技。",
+      "en_US": "[Ukemi - Input & Trigger] Watch startup frames and remaining VFX gauge before committing to finishers.",
+      "ja_JP": "【ウケミ・入力コマンドと条件】発生フレームとVFX残量を確認し、ゲージ枯渇寸前での無理な発動を避けよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_UKEMI_COMBO": {
+      "zh_CN": "【受身·推荐连段衔接】先以闪避反击制造眩晕，再切慢动作加特写衔接主力招式可最大化 V 点数。",
+      "en_US": "[Ukemi - Combo Route] Open with a dodge counter stun, then cancel into Slow and Zoom In for V-Points.",
+      "ja_JP": "【ウケミ・おすすめコンボ連携】回避カウンターの気絶からスロー＋ズームインへ繋ぐとVポイント効率が最大になる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_UKEMI_VFX_COST": {
+      "zh_CN": "【受身·VFX 消耗评估】合理控制按住时长并在收招瞬间松开 VFX，可兼顾高伤害与槽位续航。",
+      "en_US": "[Ukemi - VFX Efficiency] Release VFX right on recovery frames to balance burst damage with gauge economy.",
+      "ja_JP": "【ウケミ・VFX消費バランス】技の硬直解除と同時にVFXを切れば、高火力とゲージ温存を両立できる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_UKEMI_BOSS_USE": {
+      "zh_CN": "【受身·首领战实战应用】面对 Six Majin 护盾或破绽窗口时使用，能在短暂硬直内倾泻成倍输出。",
+      "en_US": "[Ukemi - Boss Fight Usage] Deploy during Six Majin stagger windows to pour multiplied damage before recovery.",
+      "ja_JP": "【ウケミ・ボス戦での活用法】Six Majinの隙やシールド破壊直後に合わせれば、短時間で大ダメージを奪える。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_UKEMI_TIP": {
+      "zh_CN": "【受身·进阶实战贴士】搭配回旋镖与粉红冲击炸弹牵制敌群，可为蓄力招式创造零干扰输出环境。",
+      "en_US": "[Ukemi - Pro Combat Tip] Pair with Voomerang or Shocking Pink crowd control to keep charge setups safe.",
+      "ja_JP": "【ウケミ・上級者向けアドバイス】ブーメランやショッキングピンクで周囲を牽制すると、大技の溜めが安定する。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_MACH_SPEED_DESC": {
+      "zh_CN": "【Mach Speed 火焰冲刺】高速连打触发全身缠火状态，可点燃导火索并同时攻击多名目标。",
+      "en_US": "[Mach Speed Flame Dash] Rapid strikes ignite Joe in flames, lighting fuses and scorching crowds.",
+      "ja_JP": "【マッハスピード炎上突進】連続ヒットで全身が炎に包まれ、導火線への着火と広範囲攻撃が可能になる。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MOVE_MACH_SPEED_INPUT": {
+      "zh_CN": "【Mach Speed 火焰冲刺·按键与触发条件】注意观察角色起手帧与 VFX 槽余量，避免在能量见底时强行发动终结技。",
+      "en_US": "[Mach Speed Flame Dash - Input & Trigger] Watch startup frames and remaining VFX gauge before committing to finishers.",
+      "ja_JP": "【マッハスピード炎上突進・入力コマンドと条件】発生フレームとVFX残量を確認し、ゲージ枯渇寸前での無理な発動を避けよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_MACH_SPEED_COMBO": {
+      "zh_CN": "【Mach Speed 火焰冲刺·推荐连段衔接】先以闪避反击制造眩晕，再切慢动作加特写衔接主力招式可最大化 V 点数。",
+      "en_US": "[Mach Speed Flame Dash - Combo Route] Open with a dodge counter stun, then cancel into Slow and Zoom In for V-Points.",
+      "ja_JP": "【マッハスピード炎上突進・おすすめコンボ連携】回避カウンターの気絶からスロー＋ズームインへ繋ぐとVポイント効率が最大になる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_MACH_SPEED_VFX_COST": {
+      "zh_CN": "【Mach Speed 火焰冲刺·VFX 消耗评估】合理控制按住时长并在收招瞬间松开 VFX，可兼顾高伤害与槽位续航。",
+      "en_US": "[Mach Speed Flame Dash - VFX Efficiency] Release VFX right on recovery frames to balance burst damage with gauge economy.",
+      "ja_JP": "【マッハスピード炎上突進・VFX消費バランス】技の硬直解除と同時にVFXを切れば、高火力とゲージ温存を両立できる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_MACH_SPEED_BOSS_USE": {
+      "zh_CN": "【Mach Speed 火焰冲刺·首领战实战应用】面对 Six Majin 护盾或破绽窗口时使用，能在短暂硬直内倾泻成倍输出。",
+      "en_US": "[Mach Speed Flame Dash - Boss Fight Usage] Deploy during Six Majin stagger windows to pour multiplied damage before recovery.",
+      "ja_JP": "【マッハスピード炎上突進・ボス戦での活用法】Six Majinの隙やシールド破壊直後に合わせれば、短時間で大ダメージを奪える。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_MACH_SPEED_TIP": {
+      "zh_CN": "【Mach Speed 火焰冲刺·进阶实战贴士】搭配回旋镖与粉红冲击炸弹牵制敌群，可为蓄力招式创造零干扰输出环境。",
+      "en_US": "[Mach Speed Flame Dash - Pro Combat Tip] Pair with Voomerang or Shocking Pink crowd control to keep charge setups safe.",
+      "ja_JP": "【マッハスピード炎上突進・上級者向けアドバイス】ブーメランやショッキングピンクで周囲を牽制すると、大技の溜めが安定する。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_SLOW_ZOOM_DESC": {
+      "zh_CN": "【慢动作特写重击】慢动作叠加特写镜头会大幅强化拳脚冲击波，轻松击碎敌兵护盾。",
+      "en_US": "[Slow Zoom Heavy Strike] Combining Slow with Zoom In supercharges impact shockwaves to shatter guards.",
+      "ja_JP": "【スローズーム強打】スローとズームインの同時発動で衝撃波が強化され、敵のガードを粉砕する。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MOVE_SLOW_ZOOM_INPUT": {
+      "zh_CN": "【慢动作特写重击·按键与触发条件】注意观察角色起手帧与 VFX 槽余量，避免在能量见底时强行发动终结技。",
+      "en_US": "[Slow Zoom Heavy Strike - Input & Trigger] Watch startup frames and remaining VFX gauge before committing to finishers.",
+      "ja_JP": "【スローズーム強打・入力コマンドと条件】発生フレームとVFX残量を確認し、ゲージ枯渇寸前での無理な発動を避けよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_SLOW_ZOOM_COMBO": {
+      "zh_CN": "【慢动作特写重击·推荐连段衔接】先以闪避反击制造眩晕，再切慢动作加特写衔接主力招式可最大化 V 点数。",
+      "en_US": "[Slow Zoom Heavy Strike - Combo Route] Open with a dodge counter stun, then cancel into Slow and Zoom In for V-Points.",
+      "ja_JP": "【スローズーム強打・おすすめコンボ連携】回避カウンターの気絶からスロー＋ズームインへ繋ぐとVポイント効率が最大になる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_SLOW_ZOOM_VFX_COST": {
+      "zh_CN": "【慢动作特写重击·VFX 消耗评估】合理控制按住时长并在收招瞬间松开 VFX，可兼顾高伤害与槽位续航。",
+      "en_US": "[Slow Zoom Heavy Strike - VFX Efficiency] Release VFX right on recovery frames to balance burst damage with gauge economy.",
+      "ja_JP": "【スローズーム強打・VFX消費バランス】技の硬直解除と同時にVFXを切れば、高火力とゲージ温存を両立できる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_SLOW_ZOOM_BOSS_USE": {
+      "zh_CN": "【慢动作特写重击·首领战实战应用】面对 Six Majin 护盾或破绽窗口时使用，能在短暂硬直内倾泻成倍输出。",
+      "en_US": "[Slow Zoom Heavy Strike - Boss Fight Usage] Deploy during Six Majin stagger windows to pour multiplied damage before recovery.",
+      "ja_JP": "【スローズーム強打・ボス戦での活用法】Six Majinの隙やシールド破壊直後に合わせれば、短時間で大ダメージを奪える。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_SLOW_ZOOM_TIP": {
+      "zh_CN": "【慢动作特写重击·进阶实战贴士】搭配回旋镖与粉红冲击炸弹牵制敌群，可为蓄力招式创造零干扰输出环境。",
+      "en_US": "[Slow Zoom Heavy Strike - Pro Combat Tip] Pair with Voomerang or Shocking Pink crowd control to keep charge setups safe.",
+      "ja_JP": "【スローズーム強打・上級者向けアドバイス】ブーメランやショッキングピンクで周囲を牽制すると、大技の溜めが安定する。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_RED_HOT_KICK_DESC": {
+      "zh_CN": "【炽热飞踢】空中斜下俯冲飞踢，开启慢动作后可借火焰冲击直接引爆路径上的炸弹。",
+      "en_US": "[Red Hot Kick] Diagonal dive kick that ignites in Slow and detonates bombs along its path.",
+      "ja_JP": "【レッドホットキック】空中から斜め下へ急降下する飛び蹴り。スロー併用で爆弾の誘爆も狙える。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MOVE_RED_HOT_KICK_INPUT": {
+      "zh_CN": "【炽热飞踢·按键与触发条件】注意观察角色起手帧与 VFX 槽余量，避免在能量见底时强行发动终结技。",
+      "en_US": "[Red Hot Kick - Input & Trigger] Watch startup frames and remaining VFX gauge before committing to finishers.",
+      "ja_JP": "【レッドホットキック・入力コマンドと条件】発生フレームとVFX残量を確認し、ゲージ枯渇寸前での無理な発動を避けよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_RED_HOT_KICK_COMBO": {
+      "zh_CN": "【炽热飞踢·推荐连段衔接】先以闪避反击制造眩晕，再切慢动作加特写衔接主力招式可最大化 V 点数。",
+      "en_US": "[Red Hot Kick - Combo Route] Open with a dodge counter stun, then cancel into Slow and Zoom In for V-Points.",
+      "ja_JP": "【レッドホットキック・おすすめコンボ連携】回避カウンターの気絶からスロー＋ズームインへ繋ぐとVポイント効率が最大になる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_RED_HOT_KICK_VFX_COST": {
+      "zh_CN": "【炽热飞踢·VFX 消耗评估】合理控制按住时长并在收招瞬间松开 VFX，可兼顾高伤害与槽位续航。",
+      "en_US": "[Red Hot Kick - VFX Efficiency] Release VFX right on recovery frames to balance burst damage with gauge economy.",
+      "ja_JP": "【レッドホットキック・VFX消費バランス】技の硬直解除と同時にVFXを切れば、高火力とゲージ温存を両立できる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_RED_HOT_KICK_BOSS_USE": {
+      "zh_CN": "【炽热飞踢·首领战实战应用】面对 Six Majin 护盾或破绽窗口时使用，能在短暂硬直内倾泻成倍输出。",
+      "en_US": "[Red Hot Kick - Boss Fight Usage] Deploy during Six Majin stagger windows to pour multiplied damage before recovery.",
+      "ja_JP": "【レッドホットキック・ボス戦での活用法】Six Majinの隙やシールド破壊直後に合わせれば、短時間で大ダメージを奪える。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_RED_HOT_KICK_TIP": {
+      "zh_CN": "【炽热飞踢·进阶实战贴士】搭配回旋镖与粉红冲击炸弹牵制敌群，可为蓄力招式创造零干扰输出环境。",
+      "en_US": "[Red Hot Kick - Pro Combat Tip] Pair with Voomerang or Shocking Pink crowd control to keep charge setups safe.",
+      "ja_JP": "【レッドホットキック・上級者向けアドバイス】ブーメランやショッキングピンクで周囲を牽制すると、大技の溜めが安定する。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_VOOMERANG_DESC": {
+      "zh_CN": "【回旋镖（Voomerang）】投掷远程回旋镖触发机关或牵制空军，在慢动作下可同时锁定多个目标。",
+      "en_US": "[Voomerang] Throws a ranged boomerang to flip switches or tag flyers, enhanced by Slow.",
+      "ja_JP": "【ブーメラン】遠距離の敵やスイッチを狙える投擲武器。スロー中は複数ロックが可能。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MOVE_VOOMERANG_INPUT": {
+      "zh_CN": "【回旋镖（Voomerang）·按键与触发条件】注意观察角色起手帧与 VFX 槽余量，避免在能量见底时强行发动终结技。",
+      "en_US": "[Voomerang - Input & Trigger] Watch startup frames and remaining VFX gauge before committing to finishers.",
+      "ja_JP": "【ブーメラン・入力コマンドと条件】発生フレームとVFX残量を確認し、ゲージ枯渇寸前での無理な発動を避けよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_VOOMERANG_COMBO": {
+      "zh_CN": "【回旋镖（Voomerang）·推荐连段衔接】先以闪避反击制造眩晕，再切慢动作加特写衔接主力招式可最大化 V 点数。",
+      "en_US": "[Voomerang - Combo Route] Open with a dodge counter stun, then cancel into Slow and Zoom In for V-Points.",
+      "ja_JP": "【ブーメラン・おすすめコンボ連携】回避カウンターの気絶からスロー＋ズームインへ繋ぐとVポイント効率が最大になる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_VOOMERANG_VFX_COST": {
+      "zh_CN": "【回旋镖（Voomerang）·VFX 消耗评估】合理控制按住时长并在收招瞬间松开 VFX，可兼顾高伤害与槽位续航。",
+      "en_US": "[Voomerang - VFX Efficiency] Release VFX right on recovery frames to balance burst damage with gauge economy.",
+      "ja_JP": "【ブーメラン・VFX消費バランス】技の硬直解除と同時にVFXを切れば、高火力とゲージ温存を両立できる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_VOOMERANG_BOSS_USE": {
+      "zh_CN": "【回旋镖（Voomerang）·首领战实战应用】面对 Six Majin 护盾或破绽窗口时使用，能在短暂硬直内倾泻成倍输出。",
+      "en_US": "[Voomerang - Boss Fight Usage] Deploy during Six Majin stagger windows to pour multiplied damage before recovery.",
+      "ja_JP": "【ブーメラン・ボス戦での活用法】Six Majinの隙やシールド破壊直後に合わせれば、短時間で大ダメージを奪える。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_VOOMERANG_TIP": {
+      "zh_CN": "【回旋镖（Voomerang）·进阶实战贴士】搭配回旋镖与粉红冲击炸弹牵制敌群，可为蓄力招式创造零干扰输出环境。",
+      "en_US": "[Voomerang - Pro Combat Tip] Pair with Voomerang or Shocking Pink crowd control to keep charge setups safe.",
+      "ja_JP": "【ブーメラン・上級者向けアドバイス】ブーメランやショッキングピンクで周囲を牽制すると、大技の溜めが安定する。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_SHOCK_PINK_DESC": {
+      "zh_CN": "【粉红冲击炸弹】放置定时炸弹后用慢动作扩大爆炸范围，能一次性清扫重甲小队。",
+      "en_US": "[Shocking Pink] Drops a timed bomb whose blast radius expands dramatically under Slow.",
+      "ja_JP": "【ショッキングピンク】時限爆弾を設置する。スロー中に起爆すると爆発範囲と威力が大幅に拡大。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MOVE_SHOCK_PINK_INPUT": {
+      "zh_CN": "【粉红冲击炸弹·按键与触发条件】注意观察角色起手帧与 VFX 槽余量，避免在能量见底时强行发动终结技。",
+      "en_US": "[Shocking Pink - Input & Trigger] Watch startup frames and remaining VFX gauge before committing to finishers.",
+      "ja_JP": "【ショッキングピンク・入力コマンドと条件】発生フレームとVFX残量を確認し、ゲージ枯渇寸前での無理な発動を避けよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_SHOCK_PINK_COMBO": {
+      "zh_CN": "【粉红冲击炸弹·推荐连段衔接】先以闪避反击制造眩晕，再切慢动作加特写衔接主力招式可最大化 V 点数。",
+      "en_US": "[Shocking Pink - Combo Route] Open with a dodge counter stun, then cancel into Slow and Zoom In for V-Points.",
+      "ja_JP": "【ショッキングピンク・おすすめコンボ連携】回避カウンターの気絶からスロー＋ズームインへ繋ぐとVポイント効率が最大になる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_SHOCK_PINK_VFX_COST": {
+      "zh_CN": "【粉红冲击炸弹·VFX 消耗评估】合理控制按住时长并在收招瞬间松开 VFX，可兼顾高伤害与槽位续航。",
+      "en_US": "[Shocking Pink - VFX Efficiency] Release VFX right on recovery frames to balance burst damage with gauge economy.",
+      "ja_JP": "【ショッキングピンク・VFX消費バランス】技の硬直解除と同時にVFXを切れば、高火力とゲージ温存を両立できる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_SHOCK_PINK_BOSS_USE": {
+      "zh_CN": "【粉红冲击炸弹·首领战实战应用】面对 Six Majin 护盾或破绽窗口时使用，能在短暂硬直内倾泻成倍输出。",
+      "en_US": "[Shocking Pink - Boss Fight Usage] Deploy during Six Majin stagger windows to pour multiplied damage before recovery.",
+      "ja_JP": "【ショッキングピンク・ボス戦での活用法】Six Majinの隙やシールド破壊直後に合わせれば、短時間で大ダメージを奪える。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_SHOCK_PINK_TIP": {
+      "zh_CN": "【粉红冲击炸弹·进阶实战贴士】搭配回旋镖与粉红冲击炸弹牵制敌群，可为蓄力招式创造零干扰输出环境。",
+      "en_US": "[Shocking Pink - Pro Combat Tip] Pair with Voomerang or Shocking Pink crowd control to keep charge setups safe.",
+      "ja_JP": "【ショッキングピンク・上級者向けアドバイス】ブーメランやショッキングピンクで周囲を牽制すると、大技の溜めが安定する。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_TAKE2_DESC": {
+      "zh_CN": "【Take 2 额外生命】增加一条备用生命并保留战斗进度，在挑战六魔人首领前务必常备。",
+      "en_US": "[Take 2 Extra Life] Grants an extra life reserve, highly recommended before Six Majin boss fights.",
+      "ja_JP": "【テイク2】残機を1つ増やす安心の保険。Six Majinとのボス戦前に備えておこう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MOVE_TAKE2_INPUT": {
+      "zh_CN": "【Take 2 额外生命·按键与触发条件】注意观察角色起手帧与 VFX 槽余量，避免在能量见底时强行发动终结技。",
+      "en_US": "[Take 2 Extra Life - Input & Trigger] Watch startup frames and remaining VFX gauge before committing to finishers.",
+      "ja_JP": "【テイク2・入力コマンドと条件】発生フレームとVFX残量を確認し、ゲージ枯渇寸前での無理な発動を避けよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_TAKE2_COMBO": {
+      "zh_CN": "【Take 2 额外生命·推荐连段衔接】先以闪避反击制造眩晕，再切慢动作加特写衔接主力招式可最大化 V 点数。",
+      "en_US": "[Take 2 Extra Life - Combo Route] Open with a dodge counter stun, then cancel into Slow and Zoom In for V-Points.",
+      "ja_JP": "【テイク2・おすすめコンボ連携】回避カウンターの気絶からスロー＋ズームインへ繋ぐとVポイント効率が最大になる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_TAKE2_VFX_COST": {
+      "zh_CN": "【Take 2 额外生命·VFX 消耗评估】合理控制按住时长并在收招瞬间松开 VFX，可兼顾高伤害与槽位续航。",
+      "en_US": "[Take 2 Extra Life - VFX Efficiency] Release VFX right on recovery frames to balance burst damage with gauge economy.",
+      "ja_JP": "【テイク2・VFX消費バランス】技の硬直解除と同時にVFXを切れば、高火力とゲージ温存を両立できる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_TAKE2_BOSS_USE": {
+      "zh_CN": "【Take 2 额外生命·首领战实战应用】面对 Six Majin 护盾或破绽窗口时使用，能在短暂硬直内倾泻成倍输出。",
+      "en_US": "[Take 2 Extra Life - Boss Fight Usage] Deploy during Six Majin stagger windows to pour multiplied damage before recovery.",
+      "ja_JP": "【テイク2・ボス戦での活用法】Six Majinの隙やシールド破壊直後に合わせれば、短時間で大ダメージを奪える。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_TAKE2_TIP": {
+      "zh_CN": "【Take 2 额外生命·进阶实战贴士】搭配回旋镖与粉红冲击炸弹牵制敌群，可为蓄力招式创造零干扰输出环境。",
+      "en_US": "[Take 2 Extra Life - Pro Combat Tip] Pair with Voomerang or Shocking Pink crowd control to keep charge setups safe.",
+      "ja_JP": "【テイク2・上級者向けアドバイス】ブーメランやショッキングピンクで周囲を牽制すると、大技の溜めが安定する。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_LIFE_UP_DESC": {
+      "zh_CN": "【生命上限提升】永久提升红侠乔的最大生命格数，同时立即补满当前全部生命值。",
+      "en_US": "[Life Up] Permanently raises Viewtiful Joe's maximum hearts and refills health.",
+      "ja_JP": "【ライフアップ】ビューティフル ジョーの最大ライフを永久増加させ、同時に全回復する。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MOVE_LIFE_UP_INPUT": {
+      "zh_CN": "【生命上限提升·按键与触发条件】注意观察角色起手帧与 VFX 槽余量，避免在能量见底时强行发动终结技。",
+      "en_US": "[Life Up - Input & Trigger] Watch startup frames and remaining VFX gauge before committing to finishers.",
+      "ja_JP": "【ライフアップ・入力コマンドと条件】発生フレームとVFX残量を確認し、ゲージ枯渇寸前での無理な発動を避けよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_LIFE_UP_COMBO": {
+      "zh_CN": "【生命上限提升·推荐连段衔接】先以闪避反击制造眩晕，再切慢动作加特写衔接主力招式可最大化 V 点数。",
+      "en_US": "[Life Up - Combo Route] Open with a dodge counter stun, then cancel into Slow and Zoom In for V-Points.",
+      "ja_JP": "【ライフアップ・おすすめコンボ連携】回避カウンターの気絶からスロー＋ズームインへ繋ぐとVポイント効率が最大になる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_LIFE_UP_VFX_COST": {
+      "zh_CN": "【生命上限提升·VFX 消耗评估】合理控制按住时长并在收招瞬间松开 VFX，可兼顾高伤害与槽位续航。",
+      "en_US": "[Life Up - VFX Efficiency] Release VFX right on recovery frames to balance burst damage with gauge economy.",
+      "ja_JP": "【ライフアップ・VFX消費バランス】技の硬直解除と同時にVFXを切れば、高火力とゲージ温存を両立できる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_LIFE_UP_BOSS_USE": {
+      "zh_CN": "【生命上限提升·首领战实战应用】面对 Six Majin 护盾或破绽窗口时使用，能在短暂硬直内倾泻成倍输出。",
+      "en_US": "[Life Up - Boss Fight Usage] Deploy during Six Majin stagger windows to pour multiplied damage before recovery.",
+      "ja_JP": "【ライフアップ・ボス戦での活用法】Six Majinの隙やシールド破壊直後に合わせれば、短時間で大ダメージを奪える。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_LIFE_UP_TIP": {
+      "zh_CN": "【生命上限提升·进阶实战贴士】搭配回旋镖与粉红冲击炸弹牵制敌群，可为蓄力招式创造零干扰输出环境。",
+      "en_US": "[Life Up - Pro Combat Tip] Pair with Voomerang or Shocking Pink crowd control to keep charge setups safe.",
+      "ja_JP": "【ライフアップ・上級者向けアドバイス】ブーメランやショッキングピンクで周囲を牽制すると、大技の溜めが安定する。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_VFX_TURBO_DESC": {
+      "zh_CN": "【VFX 涡轮充能器】显著加快 VFX 槽自然恢复速度，让慢动作与 Mach Speed 切换更加流畅。",
+      "en_US": "[VFX Turbo Charger] Accelerates automatic VFX gauge recovery for seamless Slow and Mach Speed.",
+      "ja_JP": "【VFXターボチャージャー】VFXゲージの自然回復を加速し、スローとマッハスピードの回転率を高める。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MOVE_VFX_TURBO_INPUT": {
+      "zh_CN": "【VFX 涡轮充能器·按键与触发条件】注意观察角色起手帧与 VFX 槽余量，避免在能量见底时强行发动终结技。",
+      "en_US": "[VFX Turbo Charger - Input & Trigger] Watch startup frames and remaining VFX gauge before committing to finishers.",
+      "ja_JP": "【VFXターボチャージャー・入力コマンドと条件】発生フレームとVFX残量を確認し、ゲージ枯渇寸前での無理な発動を避けよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_VFX_TURBO_COMBO": {
+      "zh_CN": "【VFX 涡轮充能器·推荐连段衔接】先以闪避反击制造眩晕，再切慢动作加特写衔接主力招式可最大化 V 点数。",
+      "en_US": "[VFX Turbo Charger - Combo Route] Open with a dodge counter stun, then cancel into Slow and Zoom In for V-Points.",
+      "ja_JP": "【VFXターボチャージャー・おすすめコンボ連携】回避カウンターの気絶からスロー＋ズームインへ繋ぐとVポイント効率が最大になる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_VFX_TURBO_VFX_COST": {
+      "zh_CN": "【VFX 涡轮充能器·VFX 消耗评估】合理控制按住时长并在收招瞬间松开 VFX，可兼顾高伤害与槽位续航。",
+      "en_US": "[VFX Turbo Charger - VFX Efficiency] Release VFX right on recovery frames to balance burst damage with gauge economy.",
+      "ja_JP": "【VFXターボチャージャー・VFX消費バランス】技の硬直解除と同時にVFXを切れば、高火力とゲージ温存を両立できる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_VFX_TURBO_BOSS_USE": {
+      "zh_CN": "【VFX 涡轮充能器·首领战实战应用】面对 Six Majin 护盾或破绽窗口时使用，能在短暂硬直内倾泻成倍输出。",
+      "en_US": "[VFX Turbo Charger - Boss Fight Usage] Deploy during Six Majin stagger windows to pour multiplied damage before recovery.",
+      "ja_JP": "【VFXターボチャージャー・ボス戦での活用法】Six Majinの隙やシールド破壊直後に合わせれば、短時間で大ダメージを奪える。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_VFX_TURBO_TIP": {
+      "zh_CN": "【VFX 涡轮充能器·进阶实战贴士】搭配回旋镖与粉红冲击炸弹牵制敌群，可为蓄力招式创造零干扰输出环境。",
+      "en_US": "[VFX Turbo Charger - Pro Combat Tip] Pair with Voomerang or Shocking Pink crowd control to keep charge setups safe.",
+      "ja_JP": "【VFXターボチャージャー・上級者向けアドバイス】ブーメランやショッキングピンクで周囲を牽制すると、大技の溜めが安定する。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_UPPERCUT_DESC": {
+      "zh_CN": "【慢动作升龙拳】在慢动作下发动强力上勾拳将敌人挑至高空，顺势接空中连击收割 V 点数。",
+      "en_US": "[Slow Uppercut Launcher] Launches enemies skyward under Slow, setting up high-scoring aerial juggles.",
+      "ja_JP": "【スローアッパー】スロー中に強烈なアッパーで敵を打ち上げ、空中コンボへ繋げる起点技。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MOVE_UPPERCUT_INPUT": {
+      "zh_CN": "【慢动作升龙拳·按键与触发条件】注意观察角色起手帧与 VFX 槽余量，避免在能量见底时强行发动终结技。",
+      "en_US": "[Slow Uppercut Launcher - Input & Trigger] Watch startup frames and remaining VFX gauge before committing to finishers.",
+      "ja_JP": "【スローアッパー・入力コマンドと条件】発生フレームとVFX残量を確認し、ゲージ枯渇寸前での無理な発動を避けよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_UPPERCUT_COMBO": {
+      "zh_CN": "【慢动作升龙拳·推荐连段衔接】先以闪避反击制造眩晕，再切慢动作加特写衔接主力招式可最大化 V 点数。",
+      "en_US": "[Slow Uppercut Launcher - Combo Route] Open with a dodge counter stun, then cancel into Slow and Zoom In for V-Points.",
+      "ja_JP": "【スローアッパー・おすすめコンボ連携】回避カウンターの気絶からスロー＋ズームインへ繋ぐとVポイント効率が最大になる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_UPPERCUT_VFX_COST": {
+      "zh_CN": "【慢动作升龙拳·VFX 消耗评估】合理控制按住时长并在收招瞬间松开 VFX，可兼顾高伤害与槽位续航。",
+      "en_US": "[Slow Uppercut Launcher - VFX Efficiency] Release VFX right on recovery frames to balance burst damage with gauge economy.",
+      "ja_JP": "【スローアッパー・VFX消費バランス】技の硬直解除と同時にVFXを切れば、高火力とゲージ温存を両立できる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_UPPERCUT_BOSS_USE": {
+      "zh_CN": "【慢动作升龙拳·首领战实战应用】面对 Six Majin 护盾或破绽窗口时使用，能在短暂硬直内倾泻成倍输出。",
+      "en_US": "[Slow Uppercut Launcher - Boss Fight Usage] Deploy during Six Majin stagger windows to pour multiplied damage before recovery.",
+      "ja_JP": "【スローアッパー・ボス戦での活用法】Six Majinの隙やシールド破壊直後に合わせれば、短時間で大ダメージを奪える。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_UPPERCUT_TIP": {
+      "zh_CN": "【慢动作升龙拳·进阶实战贴士】搭配回旋镖与粉红冲击炸弹牵制敌群，可为蓄力招式创造零干扰输出环境。",
+      "en_US": "[Slow Uppercut Launcher - Pro Combat Tip] Pair with Voomerang or Shocking Pink crowd control to keep charge setups safe.",
+      "ja_JP": "【スローアッパー・上級者向けアドバイス】ブーメランやショッキングピンクで周囲を牽制すると、大技の溜めが安定する。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_DODGE_CNT_DESC": {
+      "zh_CN": "【闪避反击（Viewtiful Counter）】顺应骷髅提示精准上下闪避可令敌兵头晕，随后一击必将触发全场连锁晕眩。",
+      "en_US": "[Dodge Counter] Dodging per skull cues dizzies foes so one strike triggers a chain stun.",
+      "ja_JP": "【回避カウンター】ドクロに合わせて上下回避を決めると敵が気絶し、反撃で周囲も巻き込める。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MOVE_DODGE_CNT_INPUT": {
+      "zh_CN": "【闪避反击（Viewtiful Counter）·按键与触发条件】注意观察角色起手帧与 VFX 槽余量，避免在能量见底时强行发动终结技。",
+      "en_US": "[Dodge Counter - Input & Trigger] Watch startup frames and remaining VFX gauge before committing to finishers.",
+      "ja_JP": "【回避カウンター・入力コマンドと条件】発生フレームとVFX残量を確認し、ゲージ枯渇寸前での無理な発動を避けよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_DODGE_CNT_COMBO": {
+      "zh_CN": "【闪避反击（Viewtiful Counter）·推荐连段衔接】先以闪避反击制造眩晕，再切慢动作加特写衔接主力招式可最大化 V 点数。",
+      "en_US": "[Dodge Counter - Combo Route] Open with a dodge counter stun, then cancel into Slow and Zoom In for V-Points.",
+      "ja_JP": "【回避カウンター・おすすめコンボ連携】回避カウンターの気絶からスロー＋ズームインへ繋ぐとVポイント効率が最大になる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_DODGE_CNT_VFX_COST": {
+      "zh_CN": "【闪避反击（Viewtiful Counter）·VFX 消耗评估】合理控制按住时长并在收招瞬间松开 VFX，可兼顾高伤害与槽位续航。",
+      "en_US": "[Dodge Counter - VFX Efficiency] Release VFX right on recovery frames to balance burst damage with gauge economy.",
+      "ja_JP": "【回避カウンター・VFX消費バランス】技の硬直解除と同時にVFXを切れば、高火力とゲージ温存を両立できる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_DODGE_CNT_BOSS_USE": {
+      "zh_CN": "【闪避反击（Viewtiful Counter）·首领战实战应用】面对 Six Majin 护盾或破绽窗口时使用，能在短暂硬直内倾泻成倍输出。",
+      "en_US": "[Dodge Counter - Boss Fight Usage] Deploy during Six Majin stagger windows to pour multiplied damage before recovery.",
+      "ja_JP": "【回避カウンター・ボス戦での活用法】Six Majinの隙やシールド破壊直後に合わせれば、短時間で大ダメージを奪える。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_DODGE_CNT_TIP": {
+      "zh_CN": "【闪避反击（Viewtiful Counter）·进阶实战贴士】搭配回旋镖与粉红冲击炸弹牵制敌群，可为蓄力招式创造零干扰输出环境。",
+      "en_US": "[Dodge Counter - Pro Combat Tip] Pair with Voomerang or Shocking Pink crowd control to keep charge setups safe.",
+      "ja_JP": "【回避カウンター・上級者向けアドバイス】ブーメランやショッキングピンクで周囲を牽制すると、大技の溜めが安定する。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_ZOOM_SPIN_DESC": {
+      "zh_CN": "【特写旋风踢】特写镜头状态下旋转踢击四周敌兵，被包围时能瞬间打开安全缺口。",
+      "en_US": "[Zoom In Spin Kick] Spins through surrounding squads under Zoom In to carve instant breathing room.",
+      "ja_JP": "【ズームイン旋風脚】ズームイン中の回転蹴りで周囲の敵を一掃し、包囲網を素早く突破できる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MOVE_ZOOM_SPIN_INPUT": {
+      "zh_CN": "【特写旋风踢·按键与触发条件】注意观察角色起手帧与 VFX 槽余量，避免在能量见底时强行发动终结技。",
+      "en_US": "[Zoom In Spin Kick - Input & Trigger] Watch startup frames and remaining VFX gauge before committing to finishers.",
+      "ja_JP": "【ズームイン旋風脚・入力コマンドと条件】発生フレームとVFX残量を確認し、ゲージ枯渇寸前での無理な発動を避けよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_ZOOM_SPIN_COMBO": {
+      "zh_CN": "【特写旋风踢·推荐连段衔接】先以闪避反击制造眩晕，再切慢动作加特写衔接主力招式可最大化 V 点数。",
+      "en_US": "[Zoom In Spin Kick - Combo Route] Open with a dodge counter stun, then cancel into Slow and Zoom In for V-Points.",
+      "ja_JP": "【ズームイン旋風脚・おすすめコンボ連携】回避カウンターの気絶からスロー＋ズームインへ繋ぐとVポイント効率が最大になる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_ZOOM_SPIN_VFX_COST": {
+      "zh_CN": "【特写旋风踢·VFX 消耗评估】合理控制按住时长并在收招瞬间松开 VFX，可兼顾高伤害与槽位续航。",
+      "en_US": "[Zoom In Spin Kick - VFX Efficiency] Release VFX right on recovery frames to balance burst damage with gauge economy.",
+      "ja_JP": "【ズームイン旋風脚・VFX消費バランス】技の硬直解除と同時にVFXを切れば、高火力とゲージ温存を両立できる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_ZOOM_SPIN_BOSS_USE": {
+      "zh_CN": "【特写旋风踢·首领战实战应用】面对 Six Majin 护盾或破绽窗口时使用，能在短暂硬直内倾泻成倍输出。",
+      "en_US": "[Zoom In Spin Kick - Boss Fight Usage] Deploy during Six Majin stagger windows to pour multiplied damage before recovery.",
+      "ja_JP": "【ズームイン旋風脚・ボス戦での活用法】Six Majinの隙やシールド破壊直後に合わせれば、短時間で大ダメージを奪える。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_ZOOM_SPIN_TIP": {
+      "zh_CN": "【特写旋风踢·进阶实战贴士】搭配回旋镖与粉红冲击炸弹牵制敌群，可为蓄力招式创造零干扰输出环境。",
+      "en_US": "[Zoom In Spin Kick - Pro Combat Tip] Pair with Voomerang or Shocking Pink crowd control to keep charge setups safe.",
+      "ja_JP": "【ズームイン旋風脚・上級者向けアドバイス】ブーメランやショッキングピンクで周囲を牽制すると、大技の溜めが安定する。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_FAQ_01_RHOH_TIMING": {
+      "zh_CN": "炽热百烈拳问答：按住慢动作与特写后快速连点攻击键，命中次数越多终结拳威力越高。",
+      "en_US": "Red Hot One Hundred FAQ: Hold Slow and Zoom In while tapping attack for max hits.",
+      "ja_JP": "レッドホットワンハンドレッドFAQ：スロー＋ズームイン中に連打するほど威力が伸びる。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_FAQ_02_RHOH_GAUGE": {
+      "zh_CN": "炽热百烈拳问答：发动前建议保留至少半槽 VFX，防止收尾重拳前意外能量过载。",
+      "en_US": "Red Hot One Hundred FAQ: Keep half a VFX bar so Burnout does not cut the finisher.",
+      "ja_JP": "レッドホットワンハンドレッドFAQ：フィニッシュ前のバーンアウトを防ぐため半分以上残そう。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_FAQ_03_VF_CHARGE": {
+      "zh_CN": "永恒红侠问答：当多名敌人同时头晕时原地蓄力永恒红侠，可一击清空整波小队。",
+      "en_US": "Viewtiful Forever FAQ: Charge once several foes are dizzy to clear the whole wave.",
+      "ja_JP": "ビューティフルフォーエバーFAQ：複数の敵が気絶した瞬間に溜めれば一気に殲滅できる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_FAQ_04_VF_INVULN": {
+      "zh_CN": "永恒红侠问答：摆出特写姿势瞬间附带短暂无敌判定，能借此躲过贴身爆炸冲击。",
+      "en_US": "Viewtiful Forever FAQ: The hero pose grants brief invulnerability against blasts.",
+      "ja_JP": "ビューティフルフォーエバーFAQ：ポーズ発動直後は短い無敵があり爆発も回避可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_FAQ_05_UKEMI_WINDOW": {
+      "zh_CN": "受身问答：触地瞬间轻点跳跃或方向键即可触发受身，同时返还刚损失的浅色血量。",
+      "en_US": "Ukemi FAQ: Tap jump right on ground impact to spring up and reclaim partial health.",
+      "ja_JP": "ウケミFAQ：地面に叩きつけられる瞬間にボタン入力すると体力の一部を取り戻せる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_FAQ_06_UKEMI_SPIKE": {
+      "zh_CN": "受身问答：落入尖刺或深坑地形时无法靠受身免伤，请先用二段跳调整落点。",
+      "en_US": "Ukemi FAQ: Spikes and pits cannot be teched with Ukemi; steer landings with double jump.",
+      "ja_JP": "ウケミFAQ：トゲや落下穴ではウケミ不可。二段ジャンプで着地位置を調整しよう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_FAQ_07_SHOP_ORDER": {
+      "zh_CN": "V-Watch 商店采购顺序：优先购入滑铲、受身与空中连击，再补齐生命上限提升。",
+      "en_US": "V-Watch Shop Order: Buy Sliding, Ukemi, and Air Joe first, then stack Life Up.",
+      "ja_JP": "Vウォッチショップ購入順：スライディング・ウケミ・エアジョーを最優先に揃えよう。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MOVE_FAQ_08_SHOP_TURBO": {
+      "zh_CN": "V-Watch 商店贴士：VFX 涡轮充能器在后期 Boss 车轮战中收益远高于单一消耗品。",
+      "en_US": "V-Watch Shop Tip: VFX Turbo Charger outperforms consumables in late boss rushes.",
+      "ja_JP": "Vウォッチショップ助言：後半のボス連戦ではVFXターボチャージャーの恩恵が絶大だ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MOVE_FAQ_09_PINK_SLOW": {
+      "zh_CN": "粉红冲击炸弹问答：在炸弹闪红瞬间开启慢动作，爆炸火球会翻倍膨胀并击飞重甲兵。",
+      "en_US": "Shocking Pink FAQ: Trigger Slow as the bomb flashes red to double its blast wave.",
+      "ja_JP": "ショッキングピンクFAQ：赤点滅の瞬間にスローを入れると爆風が倍増する。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_FAQ_10_VOOM_MULTI": {
+      "zh_CN": "回旋镖问答：慢动作下投出回旋镖可依次锁定至多五个目标，轻松触发高倍率连击。",
+      "en_US": "Voomerang FAQ: Under Slow, lock onto up to five targets in sequence for huge combos.",
+      "ja_JP": "ブーメランFAQ：スロー発動中は最大5体の敵を連続ロックしてコンボを繋げられる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_FAQ_11_MACH_FIRE": {
+      "zh_CN": "Mach Speed 问答：连续拳击命中触发火焰形态后，残影会自动追击屏幕内其他敌兵。",
+      "en_US": "Mach Speed FAQ: Once flames ignite, afterimages automatically chase nearby enemies.",
+      "ja_JP": "マッハスピードFAQ：炎上状態になると分身が周囲の敵へ自動で追撃してくれる。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_FAQ_12_ZOOM_UPPER": {
+      "zh_CN": "特写升龙问答：特写镜头下的上勾拳附带烈焰冲击波，可同时破除飞行敌兵的护盾。",
+      "en_US": "Zoom Uppercut FAQ: A Zoom In uppercut emits a fiery wave that breaks aerial shields.",
+      "ja_JP": "ズームアッパーFAQ：ズームイン中のアッパーは炎の衝撃波で飛行敵の盾も砕く。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_FAQ_13_SLOW_BULLET": {
+      "zh_CN": "子弹反弹问答：开启慢动作并用拳脚击回敌方子弹与导弹，可精准轰炸远程炮台。",
+      "en_US": "Bullet Deflect FAQ: Punch or kick slowed bullets and missiles back at enemy turrets.",
+      "ja_JP": "弾返しFAQ：スローで減速させた弾丸やミサイルを殴り返せば砲台を一撃で破壊可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_FAQ_14_AIR_STALL": {
+      "zh_CN": "滞空技巧问答：空中连击接慢动作可延长滞空高度，便于跨越宽阔的电流陷阱。",
+      "en_US": "Air Stall FAQ: Linking Air Joe with Slow extends hang time over wide electric traps.",
+      "ja_JP": "滞空テクニックFAQ：エアジョーとスローを組み合わせれば広い電流地帯も越えられる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_FAQ_15_GUARD_BREAK": {
+      "zh_CN": "破防技巧问答：对持盾敌兵使用慢动作重踢或粉红冲击炸弹，可立刻瓦解其防御姿态。",
+      "en_US": "Guard Break FAQ: Use a Slow heavy kick or Shocking Pink to shatter shielded stances.",
+      "ja_JP": "ガード崩しFAQ：盾持ちの敵にはスロー強キックかショッキングピンクが効果的だ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MOVE_FAQ_16_SHOP_SAVE": {
+      "zh_CN": "商店结算提示：购买招式后系统将自动提示保存至记忆卡插槽 A，避免进度丢失。",
+      "en_US": "Shop Save Note: After buying moves, save to Memory Card Slot A to keep upgrades.",
+      "ja_JP": "ショップ保存案内：技の購入後はメモリーカード スロットAへのセーブを忘れずに。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    }
+  }
+}

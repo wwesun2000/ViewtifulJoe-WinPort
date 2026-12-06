@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_stage4_7_shop_results_v1",
+  "game_id": "GVFJ08",
+  "description": "Independent trilingual delta patch covering Episode 4-7, Power-Up Shop, Difficulty Modes, and Stage Results.",
+  "entries": {
+    "STG4_EPISODE_TITLE": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "第 4 话：绝命大逃亡！另一个乔伊！",
+      "en_US": "Episode 4: Viewtiful Escape! Another Joe!",
+      "ja_JP": "第4話：大脱出！もう一人のジョー！"
+    },
+    "STG4_SEWER_INTRO": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔伊：冲出潜艇居然掉进了地下排水道……不过这昏暗布景倒挺适合悬疑大片！",
+      "en_US": "Joe: Escaped the sub only to land in the sewers... hey, moody lighting fits a thriller!",
+      "ja_JP": "ジョー：潜水艦を抜けたら今度は地下水道かよ……まあ、サスペンス映画っぽいセットだな！"
+    },
+    "STG4_SILVIA_CAPTIVE_CALL": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "希尔维亚：乔伊！他们把我关进升降机竖井顶层了，快点过来！",
+      "en_US": "Silvia: Joe! They locked me at the top of the elevator shaft—hurry!",
+      "ja_JP": "シルヴィア：ジョー！エレベーターシャフトの最上階に閉じ込められたわ、急いで！"
+    },
+    "STG4_ANOTHER_JOE_INTRO_1": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "另一个乔伊：等等，谁准你冒充本大爷在这部电影里耍帅的？",
+      "en_US": "Another Joe: Hold it! Who gave you permission to impersonate me on my own movie set?",
+      "ja_JP": "アナザージョー：待てよ、誰の許可を得て俺様の映画でカッコつけてやがる？"
+    },
+    "STG4_ANOTHER_JOE_INTRO_2": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔伊：啥？！你连战衣、围巾和姿势都跟我一模一样——冒牌货居然反咬一口！",
+      "en_US": "Joe: What?! Same suit, same scarf, same pose—and the knockoff's calling ME a fake?!",
+      "ja_JP": "ジョー：なんだと！？スーツもマフラーもポーズもそっくりじゃねぇか——偽物がよく言うぜ！"
+    },
+    "STG4_ANOTHER_JOE_CLONE": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "另一个乔伊分出了多名残影幻象！盯紧真正发光的本体再出手！",
+      "en_US": "Another Joe splits into phantom clones! Lock onto the glowing real body before striking!",
+      "ja_JP": "アナザージョーが分身を生み出した！本物の輝きを見極めて叩き込め！"
+    },
+    "STG4_ANOTHER_JOE_SIX_MACH": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "另一个乔伊：召唤六魔机轰炸！让你见识正牌主角的豪华特效！",
+      "en_US": "Another Joe: Calling in Six Machine! Feast your eyes on a real star's special effects!",
+      "ja_JP": "アナザージョー：シックスマシーン出撃だ！本物の主役の特撮パワーを思い知れ！"
+    },
+    "STG4_ANOTHER_JOE_HINT": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "当另一个乔伊投掷粉色定时炸弹时，用【慢动作】或【音速】将炸弹打回给他！",
+      "en_US": "When Another Joe tosses a Shocking Pink bomb, knock it back with SLOW or MACH SPEED!",
+      "ja_JP": "アナザージョーがピンク爆弾を投げたら、【スロー】か【マッハスピード】で打ち返せ！"
+    },
+    "STG4_ANOTHER_JOE_TAUNT": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "另一个乔伊：动作太慢啦！连我的特写镜头都追不上，还敢叫红侠乔伊？",
+      "en_US": "Another Joe: Too slow! Can't even keep up with my close-up and you call yourself Viewtiful?",
+      "ja_JP": "アナザージョー：遅いぜ！俺のズームにもついて来れないとは、それでもヒーローかよ？"
+    },
+    "STG4_ANOTHER_JOE_DEFEAT": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "另一个乔伊：可恶……真品的气场居然这么强……我先撤了，咱们片尾再见！",
+      "en_US": "Another Joe: Tch... the original packs a serious punch... I'm out—catch you in the sequel!",
+      "ja_JP": "アナザージョー：ちっ……オリジナルは伊達じゃないってか……今日は引いてやるぜ！"
+    },
+    "STG4_SIX_MACHINE_UNLOCK": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔伊：这架六魔机居然认我当驾驶员了！系好安全带，准备冲出银幕天际！",
+      "en_US": "Joe: Six Machine locked onto my V-Watch! Buckle up—we're blasting straight into the sky!",
+      "ja_JP": "ジョー：シックスマシーンが俺を認めたぜ！シートベルトを締めろ、大空へ飛び出すぞ！"
+    },
+    "STG4_LASER_TRAP_HINT": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "激光网正在周期扫描！开启【慢动作】看清缺口节奏，安全滑铲穿过。",
+      "en_US": "Laser grids sweep in rhythm! Use SLOW to read the gap and slide cleanly underneath.",
+      "ja_JP": "レーザー網が周期的に動いている！【スロー】で隙間を見切ってスライディングで抜けろ！"
+    },
+    "STG4_ELEVATOR_AMBUSH": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "升降机遭到敌军伏击！清光甲板上的所有敌人以解除紧急制动！",
+      "en_US": "Ambush on the freight lift! Clear every foe on deck to release the emergency brake!",
+      "ja_JP": "エレベーターで奇襲だ！甲板の敵を全滅させて緊急ブレーキを解除しろ！"
+    },
+    "STG4_SILVIA_BANTER": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "希尔维亚：刚才那场替身对决真精彩，不过正牌乔伊果然还是最帅的！",
+      "en_US": "Silvia: That stunt-double duel was wild—good thing the real Joe always steals the show!",
+      "ja_JP": "シルヴィア：今のスタント対決すごかったわ！やっぱり本物のジョーが一番カッコいいわね！"
+    },
+    "STG4_ALASTOR_REMATCH_1": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "阿拉斯托：别急着庆祝！想前往天空神殿，先过我雷霆魔剑这一关！",
+      "en_US": "Alastor: Don't celebrate yet! If you want the Sky Temple, get past my thunder blade first!",
+      "ja_JP": "アラストル：喜ぶのはまだ早い！天空神殿へ行きたければ、俺の雷鳴を越えていけ！"
+    },
+    "STG4_ALASTOR_REMATCH_2": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔伊：正合我意！上次没分出胜负，这次就在摄影机前把恩怨一笔勾销！",
+      "en_US": "Joe: Suits me fine! Let's settle our unfinished business right here on camera!",
+      "ja_JP": "ジョー：望むところだ！前回の決着、カメラの前でハッキリつけてやろうぜ！"
+    },
+    "STG4_ALASTOR_DEFEAT": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "阿拉斯托：痛快……真是场令魔剑沸腾的好戏！去吧，乔伊，真相就在神殿深处。",
+      "en_US": "Alastor: Exhilarating... what a duel! Go on, Joe—the truth waits inside the temple.",
+      "ja_JP": "アラストル：見事だ……血が滾る一戦だったぞ！行けジョー、真実は神殿の奥にある。"
+    },
+    "STG4_CLEAR_BANNER": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "第 4 话精彩落幕！驾驶六魔机直插云霄，神秘的古代遗迹就在前方！",
+      "en_US": "Episode 4 wrapped! Pilot Six Machine through the clouds toward the ancient ruins!",
+      "ja_JP": "第4話クリア！シックスマシーンで雲を突き抜け、古代遺跡ステージへ突入だ！"
+    },
+    "STG5_EPISODE_TITLE": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "第 5 话：烈焰雄狮！午夜雷霆神殿！",
+      "en_US": "Episode 5: The Midnight Thunder! Fire Leo!",
+      "ja_JP": "第5話：真夜中の雷鳴！灼熱のファイアレオ！"
+    },
+    "STG5_RUINS_INTRO": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔伊：高耸入云的古代神殿、熊熊燃烧的熔岩火盆……这预算绝对是年度巨制！",
+      "en_US": "Joe: Towering ancient ruins and blazing lava braziers... this movie's got a blockbuster budget!",
+      "ja_JP": "ジョー：雲を貫く古代神殿に燃え盛る溶岩……こいつは超大作の予算だぜ！"
+    },
+    "STG5_LAVA_PUZZLE_HINT": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "用【音速】点燃未燃的圣火台，或用【慢动作】稳住摇晃的吊桥机关！",
+      "en_US": "Ignite unlit braziers with fiery MACH SPEED, or steady swaying bridges with SLOW!",
+      "ja_JP": "消えた聖火台を【マッハスピード】の炎で灯し、揺れる吊り橋を【スロー】で安定させろ！"
+    },
+    "STG5_BOMB_STATUE_HINT": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "巨石像挡住了密室入口！在【慢动作】下叠加粉色炸弹威力将其彻底轰碎。",
+      "en_US": "A stone colossus seals the vault! Detonate a Shocking Pink bomb in SLOW to shatter it.",
+      "ja_JP": "巨大石像が入口を塞いでいる！【スロー】中にピンク爆弾を起爆して粉砕しろ！"
+    },
+    "STG5_BLUE_TRUTH_HINT": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝队长：乔伊，电影世界与现实世界的边界正在崩塌……幕后黑手绝非寻常反派。",
+      "en_US": "Captain Blue: Joe, the wall between Movieland and reality is crumbling... the mastermind is near.",
+      "ja_JP": "キャプテンブルー：ジョー、映画世界と現実の境界が崩れ始めている……黒幕はすぐそこだ。"
+    },
+    "STG5_FIRE_LEO_INTRO_1": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "烈焰雄狮：吼噢噢噢！凡人，你竟敢踏入我的灼热祭坛？准备好化作灰烬吧！",
+      "en_US": "Fire Leo: ROAAAR! Mortal, you dare step into my blazing arena? Prepare to turn to ash!",
+      "ja_JP": "ファイアレオ：グオオオオッ！人間め、我が灼熱の祭壇に踏み込むとは！灰にしてくれよう！"
+    },
+    "STG5_FIRE_LEO_INTRO_2": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔伊：浑身冒火的狂暴狮子王？哼，论炽热程度，我这颗英雄之心可不会输给你！",
+      "en_US": "Joe: A flaming lion king? Hah—when it comes to burning passion, a hero's heart never loses!",
+      "ja_JP": "ジョー：燃え上がる獅子の王だと？フン、燃える熱さなら俺のヒーロー魂だって負けねぇぜ！"
+    },
+    "STG5_FIRE_LEO_SHIELD_HINT": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "烈焰雄狮全身缠绕火盾时近身会被灼伤！先躲过他的五连爪击或陨石冲撞再反击！",
+      "en_US": "Fire Leo's flame aura burns on contact! Dodge his claw flurry or meteor rush to extinguish it!",
+      "ja_JP": "炎の鎧を纏うファイアレオに触れると火傷するぞ！連続爪撃や突進を回避して炎を消せ！"
+    },
+    "STG5_FIRE_LEO_CLAW_WARN": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "烈焰雄狮发动高速连环爪击！盯紧每次骷髅高低提示，连续完美闪避！",
+      "en_US": "Fire Leo unleashes a blazing claw combo! Read every skull cue and chain your dodges!",
+      "ja_JP": "ファイアレオの高速連続爪撃だ！ドクロマークの上下を見極めて連続回避を決めろ！"
+    },
+    "STG5_FIRE_LEO_METEOR": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "烈焰雄狮化作火球满场弹射！开启【慢动作】抓准弹道空隙，一拳将其击晕！",
+      "en_US": "Fire Leo turns into a ricocheting fireball! Use SLOW to spot the gap and punch him silly!",
+      "ja_JP": "ファイアレオが火球になって跳ね回る！【スロー】で軌道を見切り、一撃で炎を吹き飛ばせ！"
+    },
+    "STG5_FIRE_LEO_MAGMA_Pillar": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "地面喷出岩浆火柱！快速拉开距离并利用二段跳滞空躲避！",
+      "en_US": "Magma pillars erupt across the floor! Keep moving and double-jump clear of the blasts!",
+      "ja_JP": "地面からマグマの火柱が噴き上がる！距離を取って二段ジャンプで回避しろ！"
+    },
+    "STG5_FIRE_LEO_EXTINGUISHED": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "烈焰护盾熄灭了！趁烈焰雄狮露怯瞬间，发动【特写】+【音速】猛攻！",
+      "en_US": "His flame shield is out! Fire Leo's wide open—pour on ZOOM + MACH SPEED right now!",
+      "ja_JP": "炎の鎧が消えたぞ！ファイアレオが怯んだ今こそ、【ズーム】＋【マッハ】で畳み掛けろ！"
+    },
+    "STG5_FIRE_LEO_RAGE": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "烈焰雄狮：吼啊！区区人类竟敢熄灭我的圣火？！尝尝百兽之王的终极咆哮！",
+      "en_US": "Fire Leo: RAAAGH! How dare a mortal snuff out my sacred flame?! Taste the King's Roar!",
+      "ja_JP": "ファイアレオ：グオオッ！人間の分際で我が聖火を消すとは！？百獣の王の咆哮を喰らえ！"
+    },
+    "STG5_FIRE_LEO_DEFEAT": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "烈焰雄狮：不可思议……你的斗志竟然比熔岩还要炙热……我输得心服口服……",
+      "en_US": "Fire Leo: Unbelievable... your spirit burns hotter than magma... a truly noble defeat...",
+      "ja_JP": "ファイアレオ：信じられん……お前の闘志はマグマよりも熱い……見事な敗北だ……"
+    },
+    "STG5_JOE_RESPECT": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔伊：你是个堂堂正正的硬汉对手！下一场戏，该找幕后真正的导演算账了！",
+      "en_US": "Joe: You fought like a true champ! Now it's time to settle the score with the real director!",
+      "ja_JP": "ジョー：正々堂々とした熱い相手だったぜ！次は黒幕の監督にケリをつけに行くぞ！"
+    },
+    "STG5_BLACK_EMPEROR_HINT": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "银幕深处浮现出神秘黑影——传说中的“魔界七星”全员正在等待最终决战！",
+      "en_US": "A dark silhouette looms behind the curtain—the full syndicate awaits the final showdown!",
+      "ja_JP": "スクリーンの奥に巨大な影が浮かぶ——幹部全員が最終決戦で待ち受けている！"
+    },
+    "STG5_SILVIA_WORRY": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "希尔维亚：乔伊，前面聚集着前所未有的强大气场，你一定要小心啊！",
+      "en_US": "Silvia: Joe, the energy up ahead is off the charts—please be careful out there!",
+      "ja_JP": "シルヴィア：ジョー、この先に今まで以上の強い気配が集まっているわ……気をつけて！"
+    },
+    "STG5_CLEAR_BANNER": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "第 5 话烈焰制霸！全明星 Boss 连战大戏《华丽五人组》即将开拍！",
+      "en_US": "Episode 5 conquered in flames! Next up: the all-star boss rush, The Magnificent Five!",
+      "ja_JP": "第5話クリア！灼熱の試練を越え、次はいよいよ幹部総出演『マグニフィセント・ファイブ』だ！"
+    },
+    "STG6_EPISODE_TITLE": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "第 6 话：华丽五人组！全明星车轮战！",
+      "en_US": "Episode 6: The Magnificent Five!",
+      "ja_JP": "第6話：マグニフィセント・ファイブ！"
+    },
+    "STG6_INTRO_GAUNTLET": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔伊：搞什么鬼，前面五扇放映厅大门后面，该不会全是老熟人吧？！",
+      "en_US": "Joe: Wait a second—don't tell me every single theater door ahead holds an old rival?!",
+      "ja_JP": "ジョー：おいおい、この先の5つの映写室の扉、まさか全員顔見知りじゃねぇだろうな！？"
+    },
+    "STG6_GAUNTLET_RULE": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "本话为连续 Boss 车轮战！合理分配 VFX 能量与补给汉堡，逐一击破五强！",
+      "en_US": "Boss Rush Gauntlet! Pace your VFX gauge and cheeseburgers to defeat all five rivals in a row!",
+      "ja_JP": "連続ボスバトル開幕！VFXゲージと回復バーガーをうまくやりくりして5強を撃破しろ！"
+    },
+    "STG6_ROUND1_CHARLES": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "第一战：查尔斯三世卷土重来！“这一次，本爵士绝不会再演喜剧了！”",
+      "en_US": "Round 1: Charles the 3rd returns! 'This time, my performance shall be no comedy!'",
+      "ja_JP": "第1戦：チャールズ3世再び！「今度こそ喜劇にはさせんぞ！」"
+    },
+    "STG6_ROUND2_HULK": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "第二战：浩克·戴维森怒吼登场！“老子换了根特大号雪茄，准备受死吧！”",
+      "en_US": "Round 2: Hulk Davidson roars back! 'I brought a jumbo cigar—time for payback!'",
+      "ja_JP": "第2戦：ハルク・デビッドソン再登場！「特大の葉巻を用意したぜ、覚悟しろ！」"
+    },
+    "STG6_ROUND3_BRUCE": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "第三战：格兰·布鲁斯破浪袭来！“装好钛合金新牙了，把你一口吞掉！”",
+      "en_US": "Round 3: Gran Bruce bursts in! 'Got brand-new titanium chompers—time to dine!'",
+      "ja_JP": "第3戦：グラン・ブルース乱入！「チタン合金の新調の歯で丸呑みにしてやるぜ！」"
+    },
+    "STG6_ROUND4_ALASTOR": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "第四战：阿拉斯托雷霆降临！“让我再次见证你的动作美学吧，红侠乔伊！”",
+      "en_US": "Round 4: Alastor strikes! 'Show me your stylish action once more, Viewtiful Joe!'",
+      "ja_JP": "第4戦：アラストル降臨！「もう一度お前のスタイリッシュな戦いを見せてみろ！」"
+    },
+    "STG6_ROUND5_LEO": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "第五战：烈焰雄狮浴火重燃！“来吧，英雄，用你最耀眼的一击点燃终幕！”",
+      "en_US": "Round 5: Fire Leo blazes anew! 'Come, hero—ignite the finale with your brightest blow!'",
+      "ja_JP": "第5戦：ファイアレオ再臨！「来いヒーロー、お前の最も眩い一撃で幕を引け！」"
+    },
+    "STG6_MID_RECOVER": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "场间补给箱已投放！击破恢复生命与能量，迎接下一位强敌！",
+      "en_US": "Intermission supply crate dropped! Smash it to recover health before the next bout!",
+      "ja_JP": "インターミッション補給箱が投下された！壊して体力を回復し、次の強敵に備えろ！"
+    },
+    "STG6_JOE_FIRED_UP": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔伊：五连战又怎样？观众越沸腾，我的拳头就越带劲！放马过来！",
+      "en_US": "Joe: Five bosses in a row? The louder the crowd cheers, the harder I hit—bring it on!",
+      "ja_JP": "ジョー：5連戦がなんだ！観客が沸くほど俺の拳も冴えるぜ！全員まとめてかかってこい！"
+    },
+    "STG6_ALL_FIVE_DOWN": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "华丽五人组全数击破！通往最终王座的黄金红毯已经铺开！",
+      "en_US": "All five rivals defeated! The golden red carpet to the final throne rolls out!",
+      "ja_JP": "マグニフィセント・ファイブ全員撃破！最終決戦の玉座へと続く道が開かれた！"
+    },
+    "STG6_BLUE_SHOCK_1": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "希尔维亚：乔伊，快看大银幕后面——站在黑皇帝王座上的那个人居然是……",
+      "en_US": "Silvia: Joe, look behind the giant screen—the figure standing on the dark throne is...",
+      "ja_JP": "シルヴィア：ジョー、巨大スクリーンの奥を見て——玉座に立っているのはまさか……"
+    },
+    "STG6_BLUE_SHOCK_2": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔伊：不可能吧？！一直教我当英雄的偶像……竟然就是这场大戏的最终 Boss？！",
+      "en_US": "Joe: No way! My all-time movie idol... is the final boss behind this whole script?!",
+      "ja_JP": "ジョー：嘘だろ！？俺にヒーローを教えてくれた憧れの人が……最後のボスだなんて！？"
+    },
+    "STG6_KING_BLUE_REVEAL": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝王：没错，乔伊。唯有超越偶像的新英雄，才有资格接过银幕的火炬！",
+      "en_US": "King Blue: Precisely, Joe. Only a new hero who surpasses his idol deserves the spotlight!",
+      "ja_JP": "キングブルー：その通りだジョー。憧れを越えた新世代のヒーローこそ、次代の主役に相応しい！"
+    },
+    "STG6_FINAL_CALL": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔伊：好啊！既然导演亲自上阵，那我就拍出影史最燃的大结局给你看！",
+      "en_US": "Joe: Alright then! If the director's stepping on stage, I'll give you the greatest finale ever!",
+      "ja_JP": "ジョー：上等だ！監督自ら出番ってなら、映画史に残る最高のクライマックスを撮ってやるぜ！"
+    },
+    "STG6_CLEAR_BANNER": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "第 6 话完胜！最终话《大结局》即将开机——全力以赴吧，红侠乔伊！",
+      "en_US": "Episode 6 cleared! The Final Episode is about to roll—give it everything, Viewtiful Joe!",
+      "ja_JP": "第6話制覇！いよいよ最終話クランクイン——全力を出し切れ、ビューティフル ジョー！"
+    },
+    "STG7_EPISODE_TITLE": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "最终话：银幕大决战！超越传奇的英雄！",
+      "en_US": "Final Episode: The Final Battle! Beyond the Legend!",
+      "ja_JP": "最終話：銀幕最終決戦！伝説を越えるヒーロー！"
+    },
+    "STG7_SPACE_STAGE_INTRO": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "宇宙巨舰甲板在星海间展开！最终决战的聚光灯已锁定乔伊与蓝王！",
+      "en_US": "The starship deck unfolds across the cosmos! Spotlights lock onto Joe and King Blue!",
+      "ja_JP": "宇宙戦艦の甲板が星海に広がる！最終決戦のスポットライトがジョーとキングブルーを照らす！"
+    },
+    "STG7_KING_BLUE_INTRO_1": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝王：把你的慢动作、音速与特写全部使出来吧！让我看看你配不配被称为“红侠”！",
+      "en_US": "King Blue: Unleash Slow, Mach Speed, and Zoom! Prove you've earned the name Viewtiful!",
+      "ja_JP": "キングブルー：スロー、マッハ、ズーム——すべてを叩きつけろ！ビューティフルの名に恥じぬ力を見せてみろ！"
+    },
+    "STG7_KING_BLUE_INTRO_2": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔伊：这可是你亲手交给我的一切！蓝队长，看我用最帅的一击超越你！",
+      "en_US": "Joe: Everything I know came from you! Watch me surpass my hero in one viewtiful strike!",
+      "ja_JP": "ジョー：あんたから受け継いだ力だ！キャプテンブルー、最高にカッコいい一撃で超えてみせるぜ！"
+    },
+    "STG7_KING_BLUE_LIGHTNING": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝王召唤天雷轰击甲板！开启【慢动作】观察雷柱落点，穿隙近身反击！",
+      "en_US": "King Blue calls down heavenly thunder! Use SLOW to weave between lightning bolts and strike!",
+      "ja_JP": "キングブルーが天雷を召喚した！【スロー】で落雷の隙間を縫い、懐へ飛び込め！"
+    },
+    "STG7_KING_BLUE_DASH": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝王发动极速披风突袭！盯紧骷髅提示，反手闪避即可破除霸体！",
+      "en_US": "King Blue lunges with a cape blitz! Nail the skull dodge to shatter his super armor!",
+      "ja_JP": "キングブルーの超高速突進だ！ドクロマークを見切って回避すればアーマーを崩せるぞ！"
+    },
+    "STG7_KING_BLUE_PHASE2": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "巨型决战兵器【王牌蓝神】启动！驾驶六魔机在宇宙中迎击激光炮雨！",
+      "en_US": "Colossal mecha King Blue launches! Pilot Six Machine through the cosmic laser barrage!",
+      "ja_JP": "巨大決戦兵器『キングブルー』起動！シックスマシーンで宇宙のレーザー砲火を突破しろ！"
+    },
+    "STG7_MECHA_HINT": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "机甲决战中同样可使用【慢动作】反弹能量弹，瞄准核心护盾全力输出！",
+      "en_US": "Use SLOW in mecha combat to reflect energy orbs and pound the core reactor!",
+      "ja_JP": "ロボット戦でも【スロー】でエネルギー弾を弾き返せる！コアを狙って集中砲火だ！"
+    },
+    "STG7_FINAL_CLASH_QTE": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "终极对波时刻！同时发动【慢动作】与【特写】，把英雄之拳轰穿苍穹！",
+      "en_US": "Final clash! Combine SLOW and ZOOM to punch straight through the heavens!",
+      "ja_JP": "最終激突だ！【スロー】と【ズーム】を解放し、渾身のヒーローパンチを天まで突き抜けろ！"
+    },
+    "STG7_KING_BLUE_DEFEAT": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝队长：哈哈……太精彩了，乔伊。你已经不再是观众，而是真正的银幕传奇了。",
+      "en_US": "Captain Blue: Haha... bravo, Joe. You're no longer in the audience—you're a true legend.",
+      "ja_JP": "キャプテンブルー：ハハッ……見事だジョー。君はもう観客ではない、本物の銀幕の伝説だ。"
+    },
+    "STG7_SILVIA_HUG": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "希尔维亚：太好了，乔伊！这次我可也要当下一部电影的女主角哦！",
+      "en_US": "Silvia: You did it, Joe! And next movie, I'm totally co-starring right beside you!",
+      "ja_JP": "シルヴィア：やったわねジョー！次の映画では私もヒロインとして一緒に戦うからね！"
+    },
+    "STG7_JOE_ENDING_LINE": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔伊：那当然！只要正义需要聚光灯，红侠乔伊随时准备开机——Henshin-a-Go-Go, Baby！",
+      "en_US": "Joe: You bet! Whenever justice needs a spotlight, I'm ready to roll—Henshin-a-Go-Go, Baby!",
+      "ja_JP": "ジョー：もちろんだ！正義にスポットライトが必要な時はいつでも出動だ——ヘンシン・ア・ゴーゴー、ベイビー！"
+    },
+    "STG7_ENDING_THE_END": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "全剧终——感谢收看《红侠乔伊》！",
+      "en_US": "THE END — Thank you for playing Viewtiful Joe!",
+      "ja_JP": "THE END —— 『ビューティフル ジョー』をプレイしてくれてありがとう！"
+    },
+    "STG7_UNLOCK_VRATED": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "恭喜通关！已解锁高难模式【V-RATED】与隐藏角色档案！",
+      "en_US": "Campaign cleared! V-RATED difficulty and bonus character files are now unlocked!",
+      "ja_JP": "クリアおめでとう！高難易度【V-RATED】と隠しキャラクターが解放されたぞ！"
+    },
+    "STG7_UNLOCK_ULTRA_VRATED": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "巅峰成就达成！终极挑战模式【ULTRA V-RATED】现已开放！",
+      "en_US": "Ultimate achievement unlocked! ULTRA V-RATED mode is now open for true legends!",
+      "ja_JP": "究極の栄誉を達成！最高難易度【ULTRA V-RATED】がついに解放された！"
+    },
+    "STG7_SAVE_CLEAR_DATA": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "是否保存通关存档？继承全部已购技能与 V 点数开启二周目！",
+      "en_US": "Save clear data? Carry over all unlocked skills and V-Points into a New Game Plus!",
+      "ja_JP": "クリアデータを保存しますか？習得済みの技とVポイントを引き継いで2周目を遊べます！"
+    },
+    "SHOP_TITLE": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "VFX 动作强化商店",
+      "en_US": "POWER-UP SHOP",
+      "ja_JP": "パワーアップショップ"
+    },
+    "SHOP_SKILL_SLIDING": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "滑铲突袭：低姿疾驰铲倒成排杂兵，躲避高空弹幕的绝佳起手技。",
+      "en_US": "Sliding: Low-profile dash that sweeps crowds and ducks cleanly under high fire.",
+      "ja_JP": "スライディング：低い姿勢で敵を薙ぎ払い、上段攻撃をくぐり抜ける高速移動技。"
+    },
+    "SHOP_SKILL_RED_HOT_KICK": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "红热飞踢：空中斜向俯冲烈焰飞踢，配合慢动作威力爆发翻倍。",
+      "en_US": "Red Hot Kick: Blazing diagonal dive-kick from mid-air—devastating when paired with Slow.",
+      "ja_JP": "レッドホットキック：空中から炎を纏って急降下する必殺キック。スロー併用で威力倍増。"
+    },
+    "SHOP_SKILL_AIR_JOE": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "空中乔伊：在空中发动音速连踢，连击浮空敌人并大幅延长滞空时间。",
+      "en_US": "Air Joe: Mid-air Mach Speed kick flurry that juggles foes and extends hang time.",
+      "ja_JP": "エアージョー：空中でマッハ連撃を叩き込み、滞空時間を延ばしつつ追撃できる技。"
+    },
+    "SHOP_SKILL_VIEWTIFUL_FOREVER": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "永恒红侠：在敌人进攻瞬间摆出特写帅姿，释放全屏震波弹飞一切威胁！",
+      "en_US": "Viewtiful Forever: Strike a Zoom pose at the moment of impact to blast foes off-screen!",
+      "ja_JP": "ビューティフルフォーエバー：攻撃の瞬間にズームで決めポーズ！衝撃波で周囲を一掃！"
+    },
+    "SHOP_SKILL_SHOCKING_PINK": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "惊爆粉红弹：投掷倒计时定时炸弹，在慢动作下引爆可造成毁灭级范围伤害。",
+      "en_US": "Shocking Pink: Toss a timed bomb—detonate it in Slow for massive blast radius and damage.",
+      "ja_JP": "ショッキングピンク：時限爆弾を投擲。スロー中に起爆すれば凄まじい爆発範囲を誇る。"
+    },
+    "SHOP_SKILL_UKEMI": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "受身反击：被击飞落地瞬间按闪避键立刻起身回血，绝不丢掉主角体面！",
+      "en_US": "Ukemi: Tap Dodge right as you hit the floor to bounce back instantly and recover health!",
+      "ja_JP": "ウケミ：吹き飛ばされた着地の瞬間に回避入力で即座に体勢を立て直し体力も回復！"
+    },
+    "SHOP_SKILL_MACH_SPEED_LV": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "音速强化：提升音速分身数量与烈焰触发速度，让清场效率直线飙升。",
+      "en_US": "Mach Speed Upgrade: Increases afterimage count and ignites flames even faster.",
+      "ja_JP": "マッハスピード強化：残像の数と炎上までの速度が向上し、殲滅力が大幅にアップ。"
+    },
+    "SHOP_SKILL_V_WATCH": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "V-Watch 能量充能：加快非变身与待机时的 VFX 胶片槽自动回复速率。",
+      "en_US": "V-Watch Charger: Accelerates VFX film gauge recovery whenever VFX powers are idle.",
+      "ja_JP": "Vウォッチ強化：待機中のVFXゲージ自然回復スピードを大幅に引き上げる。"
+    },
+    "SHOP_ITEM_LIFE_UP": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "生命上限 +1：永久增加一颗红心格，助你在高难 Boss 战稳如泰山。",
+      "en_US": "Life Up: Permanently adds one heart container for tougher boss showdowns.",
+      "ja_JP": "ライフアップ：体力ハートの最大値が永久に1つ増加し、ボス戦の安定感が高まる。"
+    },
+    "SHOP_ITEM_VFX_TURBO": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "VFX 涡轮增压：大幅提升胶片能量回复速度，连招节奏永不断档。",
+      "en_US": "VFX Turbo Charger: Turbocharges film gauge regeneration for non-stop VFX combos.",
+      "ja_JP": "VFXターボチャージャー：ゲージ回復速度を極限まで引き上げ、途切れない連撃を実現。"
+    },
+    "SHOP_ITEM_TAKE_TWO": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "续关胶片 +1：增加一次片场重拍机会，关键时刻化险为夷。",
+      "en_US": "Take Two: Adds one extra continue credit to reshoot tough scenes without restarting.",
+      "ja_JP": "テイク2：コンティニュー回数を1つ追加し、ピンチの時でも即座に撮影を再開できる。"
+    },
+    "SHOP_ITEM_CHEESEBURGER": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "芝士汉堡补给：立刻将当前生命值回复至满格。",
+      "en_US": "Cheeseburger: Restores your current health meter completely.",
+      "ja_JP": "チーズバーガー：現在の体力ハートを全回復する定番の差し入れ。"
+    },
+    "SHOP_BUY_CONFIRM": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "确定消耗 V 点数购买这项强化吗？",
+      "en_US": "Spend V-Points to purchase this upgrade?",
+      "ja_JP": "Vポイントを消費してこの強化を購入しますか？"
+    },
+    "SHOP_SOLD_OUT": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "已售罄",
+      "en_US": "SOLD OUT",
+      "ja_JP": "売り切れ"
+    },
+    "SHOP_NOT_ENOUGH_VPOINTS": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "V 点数不足！多打出华丽慢动作连击来赚取更多片酬吧！",
+      "en_US": "Not enough V-Points! Chain stylish Slow combos to earn a bigger paycheck!",
+      "ja_JP": "Vポイントが足りない！ド派手なスローコンボを決めてもっと稼いでこい！"
+    },
+    "DIFF_DESC_SWEET": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "甜蜜模式（Revival 专属）：充裕生命与友好节奏，轻松畅享华丽连招与剧情！",
+      "en_US": "Sweet Mode (Revival): Generous health and forgiving timing—pure stylish action fun!",
+      "ja_JP": "スウィートモード（リバイバル限定）：体力と回復が充実し、気軽に爽快アクションを楽しめる！"
+    },
+    "DIFF_DESC_KIDS": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "轻松模式（KIDS）：标准入门难度，保留骷髅攻击提示与充足补给。",
+      "en_US": "Kids Mode: Balanced starter difficulty with clear skull cues and ample supplies.",
+      "ja_JP": "キッズモード：ドクロマーク表示と十分な補給を備えた標準的な入門難易度。"
+    },
+    "DIFF_DESC_ADULT": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "标准动作模式（ADULT）：原汁原味的硬核挑战，考验精准闪避与 VFX 控能。",
+      "en_US": "Adult Mode: The authentic arcade challenge—tests razor-sharp dodges and VFX mastery.",
+      "ja_JP": "アダルトモード：本来の歯ごたえを味わえる本格派。見切り回避とVFX管理が鍵だ。"
+    },
+    "DIFF_DESC_VRATED": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "V 级限制模式（V-RATED）：敌人更凶猛、伤害翻倍，专为动作老手打造！",
+      "en_US": "V-Rated Mode: Fiercer enemies and doubled damage—built for seasoned action vets!",
+      "ja_JP": "V-RATEDモード：敵の攻撃が苛烈化し被ダメージ倍増！アクション上級者向けの激戦！"
+    },
+    "DIFF_DESC_ULTRA_VRATED": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "终极 V 级模式（ULTRA V-RATED）：取消骷髅提示！凭肌肉记忆成就真正传奇！",
+      "en_US": "Ultra V-Rated Mode: No skull warnings! Rely on pure instinct to earn legendary status!",
+      "ja_JP": "ULTRA V-RATEDモード：ドクロ予告なし！己の直感と技量のみで挑む究極の試練！"
+    },
+    "RES_STAGE_CLEAR": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "本话拍摄完成！",
+      "en_US": "EPISODE CLEAR!",
+      "ja_JP": "エピソードクリア！"
+    },
+    "RES_RANK_VIEWTIFUL": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "评价：V（VIEWTIFUL）——影史留名的神级演出！",
+      "en_US": "Rank: V (VIEWTIFUL) — A legendary performance for the ages!",
+      "ja_JP": "評価：V（ビューティフル）——映画史に刻まれる神演技！"
+    },
+    "RES_RANK_COOL": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "评价：A（COOL）——干脆利落，观众席掌声雷动！",
+      "en_US": "Rank: A (COOL) — Slick action that brought the house down!",
+      "ja_JP": "評価：A（クール）——キレのある動きに観客も大歓声！"
+    },
+    "RES_RANK_GOOD": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "评价：B（GOOD）——中规中矩，多加点慢动作连击会更亮眼！",
+      "en_US": "Rank: B (GOOD) — Solid take! Mix in more Slow combos to steal the show!",
+      "ja_JP": "評価：B（グッド）——まずまずの出来！もっとスローコンボを狙おう！"
+    },
+    "RES_RANK_AVERAGE": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "评价：C（AVERAGE）——勉强过关，下一条争取减少失误！",
+      "en_US": "Rank: C (AVERAGE) — Barely made the cut—tighten up your dodges next take!",
+      "ja_JP": "評価：C（アベレージ）——ギリギリ合格。次のテイクは回避を磨け！"
+    },
+    "RES_RANK_POOR": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "评价：D（POOR）——导演皱眉了！快去商店强化再杀回来！",
+      "en_US": "Rank: D (POOR) — The director's frowning! Hit the shop and come back swinging!",
+      "ja_JP": "評価：D（プア）——監督も渋い顔だ！ショップで強化してリベンジだ！"
+    },
+    "RES_RAINBOW_V_BONUS": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "全场景彩虹 V 达成！额外奉上双倍 V 点数巨额片酬！",
+      "en_US": "Rainbow V achieved across all categories! Double V-Point bonus awarded!",
+      "ja_JP": "全項目レインボーV達成！特別ボーナスとしてVポイントが2倍進呈されるぞ！"
+    }
+  }
+}

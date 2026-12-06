@@ -1,0 +1,903 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_patch_w6_24_mcp_diag_labels",
+  "game_id": "GVFJ08",
+  "entries": {
+    "W6_MCPU_TITLE_MAIN": {
+      "zh_CN": "MCP 实时诊断与性能剖析浮层",
+      "en_US": "MCP Live Diagnostics & Profiler Overlay",
+      "ja_JP": "MCPリアルタイム診断＆プロファイラ表示",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_SUBTITLE_RPC": {
+      "zh_CN": "JSON-RPC 2.0 本地回环调试桥接器",
+      "en_US": "JSON-RPC 2.0 Loopback Debug Bridge",
+      "ja_JP": "JSON-RPC 2.0 ループバック診断ブリッジ",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_STATE_LISTENING": {
+      "zh_CN": "MCP 服务状态：监听本地回环中",
+      "en_US": "MCP Server: Listening on Loopback",
+      "ja_JP": "MCPサーバー：ループバック待機中",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_STATE_CONNECTED": {
+      "zh_CN": "MCP 客户端：已建立会话连接",
+      "en_US": "MCP Client: Active Session Connected",
+      "ja_JP": "MCPクライアント：セッション接続済み",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_STATE_STOPPED": {
+      "zh_CN": "MCP 服务状态：已关闭",
+      "en_US": "MCP Server: Stopped",
+      "ja_JP": "MCPサーバー：停止中",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_STATE_READONLY": {
+      "zh_CN": "安全策略：只读遥测模式（禁止写内存）",
+      "en_US": "Safety Policy: Read-Only Telemetry Mode",
+      "ja_JP": "安全ポリシー：読取専用テレメトリモード",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_STATE_SANDBOX_RW": {
+      "zh_CN": "安全策略：开发者写调试模式（已授权）",
+      "en_US": "Safety Policy: Authorized Dev Write Mode",
+      "ja_JP": "安全ポリシー：開発者書込モード（許可済）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_BIND_LOOPBACK": {
+      "zh_CN": "绑定地址：仅限 127.0.0.1 本地访问",
+      "en_US": "Bind Address: Strictly 127.0.0.1 Localhost",
+      "ja_JP": "バインド先：127.0.0.1ローカル専用",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_PORT_LABEL": {
+      "zh_CN": "监听端口：{port}",
+      "en_US": "Listening Port: {port}",
+      "ja_JP": "待受ポート：{port}",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_RPC_REQ_TOTAL": {
+      "zh_CN": "累计 JSON-RPC 请求数：{count}",
+      "en_US": "Total JSON-RPC Requests: {count}",
+      "ja_JP": "累計JSON-RPCリクエスト数：{count}",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_RPC_ERR_TOTAL": {
+      "zh_CN": "累计 JSON-RPC 错误响应：{count}",
+      "en_US": "Total JSON-RPC Errors: {count}",
+      "ja_JP": "累計JSON-RPCエラー数：{count}",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_RPC_LATENCY_MS": {
+      "zh_CN": "平均指令往返耗时：{ms} 毫秒",
+      "en_US": "Average RPC Round-Trip: {ms} ms",
+      "ja_JP": "平均RPC往復時間：{ms}ミリ秒",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_RPC_METHOD_PING": {
+      "zh_CN": "方法：health.ping（心跳探活）",
+      "en_US": "Method: health.ping (Heartbeat Probe)",
+      "ja_JP": "メソッド：health.ping（死活監視）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_RPC_METHOD_GSYS": {
+      "zh_CN": "方法：gvfj08.read_gsys（系统结构快照）",
+      "en_US": "Method: gvfj08.read_gsys (System Snapshot)",
+      "ja_JP": "メソッド：gvfj08.read_gsys（構造体読取）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_RPC_METHOD_FRAME": {
+      "zh_CN": "方法：runtime.step_frame（单帧步进）",
+      "en_US": "Method: runtime.step_frame (Frame Step)",
+      "ja_JP": "メソッド：runtime.step_frame（1F進行）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_RPC_METHOD_PROF": {
+      "zh_CN": "方法：profiler.get_timings（耗时采样）",
+      "en_US": "Method: profiler.get_timings (Frame Timings)",
+      "ja_JP": "メソッド：profiler.get_timings（計測取得）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_RPC_AUTH_OK": {
+      "zh_CN": "本地令牌鉴权通过。",
+      "en_US": "Local session token verified.",
+      "ja_JP": "ローカルトークン認証に成功しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MCPU_RPC_AUTH_DENIED": {
+      "zh_CN": "鉴权失败：拒绝未授权的外部 RPC 调用。",
+      "en_US": "Auth Denied: Blocked Unauthorized RPC Call.",
+      "ja_JP": "認証拒否：未許可の外部RPC呼出を遮断。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MCPU_RPC_PARSE_ERR": {
+      "zh_CN": "协议错误：收到畸形 JSON-RPC 载荷（-32700）。",
+      "en_US": "Protocol Error: Malformed JSON-RPC (-32700).",
+      "ja_JP": "プロトコル異常：不正なJSON-RPC（-32700）。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MCPU_RPC_RATE_LIMIT": {
+      "zh_CN": "流控生效：已限制高频轮询以保障 60 帧稳定。",
+      "en_US": "Rate Limit Active: Throttled Polling for 60 FPS.",
+      "ja_JP": "流量制限中：60FPS維持のためポーリング抑制。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MCPU_GSYS_PANEL_TITLE": {
+      "zh_CN": "GVFJ08 核心结构体 g_sys 实时检视器",
+      "en_US": "GVFJ08 Core g_sys Live Inspector",
+      "ja_JP": "GVFJ08中核構造体g_sysライブ検査",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_GSYS_PTR_BASE": {
+      "zh_CN": "g_sys 基址指针（0x80338F90）：{addr}",
+      "en_US": "g_sys Base Pointer (0x80338F90): {addr}",
+      "ja_JP": "g_sys基底ポインタ（0x80338F90）：{addr}",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_GSYS_FLAGS_ADDR": {
+      "zh_CN": "g_sys 状态标志（0x80338F94）：{flags}",
+      "en_US": "g_sys Global Flags (0x80338F94): {flags}",
+      "ja_JP": "g_sys状態フラグ（0x80338F94）：{flags}",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_GSYS_SDA1_R13": {
+      "zh_CN": "小数据区基址 r13（0x80340440）",
+      "en_US": "SDA1 Base Register r13 (0x80340440)",
+      "ja_JP": "小データ領域r13基底（0x80340440）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_GSYS_SDA2_R2": {
+      "zh_CN": "只读数据基址 r2（0x80350440）",
+      "en_US": "SDA2 Base Register r2 (0x80350440)",
+      "ja_JP": "読取専用領域r2基底（0x80350440）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_GSYS_VIEWPORT_XY": {
+      "zh_CN": "视口起点（+0x00A4/+0x00A8）：{x}，{y}",
+      "en_US": "Viewport Origin (+0x00A4/+0x00A8): {x}, {y}",
+      "ja_JP": "ビューポート起点（+0x00A4/+0x00A8）：{x}、{y}",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_GSYS_VIEWPORT_WH": {
+      "zh_CN": "视口尺寸（+0x00AC/+0x00B0）：{w} x {h}",
+      "en_US": "Viewport Size (+0x00AC/+0x00B0): {w} x {h}",
+      "ja_JP": "ビューポート寸法（+0x00AC/+0x00B0）：{w} x {h}",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_GSYS_FRAME_CNT": {
+      "zh_CN": "主循环帧计数（+0x00B4）：{frame}",
+      "en_US": "Main Loop Frame Counter (+0x00B4): {frame}",
+      "ja_JP": "メインループフレーム数（+0x00B4）：{frame}",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_GSYS_XFB_FRONT": {
+      "zh_CN": "前帧缓冲指针（+0x00C4）：{ptr}",
+      "en_US": "XFB Front Buffer (+0x00C4): {ptr}",
+      "ja_JP": "XFBフロントバッファ（+0x00C4）：{ptr}",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_GSYS_XFB_BACK": {
+      "zh_CN": "后帧缓冲指针（+0x00C8）：{ptr}",
+      "en_US": "XFB Back Buffer (+0x00C8): {ptr}",
+      "ja_JP": "XFBバックバッファ（+0x00C8）：{ptr}",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_GSYS_XFB_DRAW": {
+      "zh_CN": "当前绘制缓冲（+0x00CC）：{ptr}",
+      "en_US": "XFB Active Draw Ptr (+0x00CC): {ptr}",
+      "ja_JP": "XFB描画バッファ（+0x00CC）：{ptr}",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_GSYS_VI_RETRACE": {
+      "zh_CN": "VI 垂直回扫计数（+0x00D0）：{count}",
+      "en_US": "VI Retrace Count (+0x00D0): {count}",
+      "ja_JP": "VIリトレース回数（+0x00D0）：{count}",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_GSYS_DIFF_BITS": {
+      "zh_CN": "难度解锁位（+0x00D4）：{bits}",
+      "en_US": "Difficulty Unlock Bits (+0x00D4): {bits}",
+      "ja_JP": "難易度解放ビット（+0x00D4）：{bits}",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_GSYS_DIFF_VRATED": {
+      "zh_CN": "位 0x01：V-Rated 已解锁（r28 = 3）",
+      "en_US": "Bit 0x01: V-Rated Unlocked (r28 = 3)",
+      "ja_JP": "ビット0x01：V-Rated解放済（r28 = 3）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_GSYS_DIFF_ULTRA": {
+      "zh_CN": "位 0x02：Ultra V-Rated 已解锁（r28 = 7）",
+      "en_US": "Bit 0x02: Ultra V-Rated Unlocked (r28 = 7)",
+      "ja_JP": "ビット0x02：Ultra V-Rated解放済（r28 = 7）",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_GSYS_VFX_MASK": {
+      "zh_CN": "VFX 激活掩码（+0x0AB8）：{mask}",
+      "en_US": "VFX Active Bitmask (+0x0AB8): {mask}",
+      "ja_JP": "VFX有効ビットマスク（+0x0AB8）：{mask}",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_GSYS_FADE_STATE": {
+      "zh_CN": "淡入淡出清屏状态（+0x0CC4）：{state}",
+      "en_US": "Display Fade State (+0x0CC4): {state}",
+      "ja_JP": "画面フェード状態（+0x0CC4）：{state}",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_GSYS_PROJ_MTX": {
+      "zh_CN": "3D 投影矩阵缓存（+0x1A3C）",
+      "en_US": "Cached 3D Projection Matrix (+0x1A3C)",
+      "ja_JP": "3D投影行列キャッシュ（+0x1A3C）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_GSYS_CAM_FOVY": {
+      "zh_CN": "相机垂直视场角（+0x1B8C）：{fovy} 度",
+      "en_US": "Camera Vertical FOV (+0x1B8C): {fovy} deg",
+      "ja_JP": "カメラ垂直視野角（+0x1B8C）：{fovy}度",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_GSYS_PAD_HELD": {
+      "zh_CN": "端口 0 按住掩码（0x8026F7B4）：{mask}",
+      "en_US": "Port 0 Held Mask (0x8026F7B4): {mask}",
+      "ja_JP": "ポート0押下マスク（0x8026F7B4）：{mask}",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_GSYS_PAD_TRIG": {
+      "zh_CN": "端口 0 触发掩码（0x8026F7B8）：{mask}",
+      "en_US": "Port 0 Trigger Mask (0x8026F7B8): {mask}",
+      "ja_JP": "ポート0トリガー（0x8026F7B8）：{mask}",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_GSYS_CARD_WORK": {
+      "zh_CN": "记忆卡工作区指针（0x80338EE0）：{ptr}",
+      "en_US": "CARD Work Pointer (0x80338EE0): {ptr}",
+      "ja_JP": "CARDワークポインタ（0x80338EE0）：{ptr}",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_GSYS_TITLE_CTX": {
+      "zh_CN": "标题画面上下文（0x8030C9A0 · 664 字节）",
+      "en_US": "Title Context BSS (0x8030C9A0 / 664B)",
+      "ja_JP": "タイトルコンテキスト（0x8030C9A0・664B）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_GSYS_GX_FIFO": {
+      "zh_CN": "GX 命令队列缓冲（0x80338FA4）",
+      "en_US": "GX Command FIFO Buffer (0x80338FA4)",
+      "ja_JP": "GXコマンドFIFO（0x80338FA4）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_GSYS_BIGENDIAN_OK": {
+      "zh_CN": "大端序转换校验：字节序读取正常。",
+      "en_US": "Big-Endian Translation Check: Byte Order Nominal.",
+      "ja_JP": "ビッグエンディアン変換検証：正常。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MCPU_GSYS_WATCH_ADD": {
+      "zh_CN": "将当前字段加入实时监视列表",
+      "en_US": "Pin Selected Field to Live Watchlist",
+      "ja_JP": "選択項目をライブ監視リストへ固定",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_PROF_PANEL_TITLE": {
+      "zh_CN": "帧时间与渲染管线性能图例",
+      "en_US": "Frame-Time & Render Pipeline Profiler",
+      "ja_JP": "フレーム時間＆描画パイプライン計測",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_PROF_FPS_NOW": {
+      "zh_CN": "瞬时帧率：{fps} FPS",
+      "en_US": "Instant FPS: {fps} FPS",
+      "ja_JP": "現在フレームレート：{fps} FPS",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_PROF_FRAME_MS": {
+      "zh_CN": "单帧总耗时：{ms} 毫秒（目标 16.67 毫秒）",
+      "en_US": "Total Frame Time: {ms} ms (Budget 16.67 ms)",
+      "ja_JP": "総フレーム時間：{ms} ms（目標16.67 ms）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_PROF_P99_MS": {
+      "zh_CN": "99 分位帧耗时：{ms} 毫秒",
+      "en_US": "P99 Frame Time: {ms} ms",
+      "ja_JP": "99パーセンタイル時間：{ms} ms",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_PROF_LEGEND_CPU": {
+      "zh_CN": "图例［蓝］：静态重编译 CPU 逻辑耗时",
+      "en_US": "Legend [Blue]: Static-Recompiled CPU Logic",
+      "ja_JP": "凡例［青］：静的再コンパイルCPU処理",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_PROF_LEGEND_GX": {
+      "zh_CN": "图例［金］：GX 至 D3D11 命令翻译耗时",
+      "en_US": "Legend [Gold]: GX-to-D3D11 Command Translation",
+      "ja_JP": "凡例［金］：GX→D3D11コマンド変換",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_PROF_LEGEND_GPU": {
+      "zh_CN": "图例［红］：GPU 光栅化与赛璐璐描边",
+      "en_US": "Legend [Red]: GPU Raster & Cel-Outline Pass",
+      "ja_JP": "凡例［赤］：GPUラスタ＆輪郭線パス",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_PROF_LEGEND_VFX": {
+      "zh_CN": "图例［黄］：VFX 全屏胶片与残影后处理",
+      "en_US": "Legend [Yellow]: VFX Film & Afterimage Post",
+      "ja_JP": "凡例［黄］：VFXフィルム＆残像ポスト",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_PROF_LEGEND_AUDIO": {
+      "zh_CN": "图例［白］：AX/AI 音频混音与 DSP 步进",
+      "en_US": "Legend [White]: AX/AI Audio Mix & DSP Step",
+      "ja_JP": "凡例［白］：AX/AI音声ミキシング",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_PROF_DRAW_CALLS": {
+      "zh_CN": "本帧 DrawCall 数：{calls}",
+      "en_US": "Draw Calls This Frame: {calls}",
+      "ja_JP": "今フレームのドローコール：{calls}",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_PROF_TRIANGLES": {
+      "zh_CN": "提交三角形面数：{tris}",
+      "en_US": "Submitted Triangles: {tris}",
+      "ja_JP": "描画三角形数：{tris}",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_PROF_PSO_CACHE": {
+      "zh_CN": "管线状态对象命中率：{rate} percent",
+      "en_US": "PSO Cache Hit Rate: {rate} percent",
+      "ja_JP": "PSOキャッシュ一致率：{rate} percent",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_PROF_SHADER_COMP": {
+      "zh_CN": "着色器编译卡顿计数：{stutters}",
+      "en_US": "Shader Compile Stutters: {stutters}",
+      "ja_JP": "シェーダーコンパイル遅延回数：{stutters}",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_PROF_TEV_STAGES": {
+      "zh_CN": "活动 TEV 混合阶段峰值：{stages} 级",
+      "en_US": "Peak Active TEV Stages: {stages}",
+      "ja_JP": "最大アクティブTEVステージ：{stages}段",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_PROF_EFB_COPIES": {
+      "zh_CN": "EFB 纹理拷贝次数：{copies}",
+      "en_US": "EFB Texture Copies: {copies}",
+      "ja_JP": "EFBテクスチャコピー回数：{copies}",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_PROF_VRAM_USED": {
+      "zh_CN": "显存总占用：{used} MB / {budget} MB",
+      "en_US": "Total VRAM Used: {used} MB / {budget} MB",
+      "ja_JP": "総VRAM使用量：{used} MB / {budget} MB",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_PROF_RAM_MEM1": {
+      "zh_CN": "MEM1 镜像占用：24 MB（固定映射）",
+      "en_US": "MEM1 Mirror Footprint: 24 MB (Fixed Map)",
+      "ja_JP": "MEM1ミラー容量：24 MB（固定マップ）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_PROF_AUDIO_BUF": {
+      "zh_CN": "音频环形缓冲水位：{fill} percent",
+      "en_US": "Audio Ring Buffer Fill: {fill} percent",
+      "ja_JP": "音声リングバッファ充填率：{fill} percent",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_PROF_AUDIO_XRUN": {
+      "zh_CN": "音频欠载爆音次数：{xruns}",
+      "en_US": "Audio Underrun Count: {xruns}",
+      "ja_JP": "音声アンダーラン回数：{xruns}",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_PROF_PRESENT_SYNC": {
+      "zh_CN": "呈现同步模式：垂直同步已锁 60 Hz",
+      "en_US": "Present Mode: VSync Locked 60 Hz",
+      "ja_JP": "表示同期：VSync 60Hz固定",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_PROF_BUDGET_OK": {
+      "zh_CN": "帧预算健康：当前余量充足。",
+      "en_US": "Frame Budget Healthy: Ample Headroom.",
+      "ja_JP": "フレーム予算正常：余裕あり。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MCPU_PROF_BUDGET_WARN": {
+      "zh_CN": "帧预算告警：单帧耗时超过 16.67 毫秒！",
+      "en_US": "Frame Budget Alert: Frame Exceeded 16.67 ms!",
+      "ja_JP": "フレーム予算警告：16.67msを超過！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MCPU_PROF_CAPTURE_START": {
+      "zh_CN": "开始录制 300 帧性能火焰图采样",
+      "en_US": "Start 300-Frame Profiler Trace Capture",
+      "ja_JP": "300フレーム計測トレースを開始",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_PROF_CAPTURE_DONE": {
+      "zh_CN": "性能采样已保存为 JSON 报告。",
+      "en_US": "Profiler trace exported as JSON report.",
+      "ja_JP": "計測トレースをJSONレポートへ出力完了。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MCPU_OVL_TOGGLE_ALL": {
+      "zh_CN": "显示或隐藏诊断浮层（热键 F9）",
+      "en_US": "Toggle Diagnostics Overlay (Hotkey F9)",
+      "ja_JP": "診断オーバーレイ表示切替（F9）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_OVL_MODE_COMPACT": {
+      "zh_CN": "浮层样式：紧凑单行角标",
+      "en_US": "Overlay Layout: Compact Corner Strip",
+      "ja_JP": "表示形式：コンパクト角バッジ",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_OVL_MODE_FULL": {
+      "zh_CN": "浮层样式：完整性能与寄存器面板",
+      "en_US": "Overlay Layout: Full Profiler & g_sys Panel",
+      "ja_JP": "表示形式：フル計測＆g_sysパネル",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_OVL_MODE_GRAPH": {
+      "zh_CN": "浮层样式：仅保留帧时间折线图",
+      "en_US": "Overlay Layout: Frame-Time Graph Only",
+      "ja_JP": "表示形式：フレーム時間グラフのみ",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_OVL_OPACITY_LOW": {
+      "zh_CN": "背景透明度：轻度半透（40 percent）",
+      "en_US": "Backdrop Opacity: Light (40 percent)",
+      "ja_JP": "背景透過度：薄め（40 percent）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_OVL_OPACITY_MID": {
+      "zh_CN": "背景透明度：标准半透（70 percent）",
+      "en_US": "Backdrop Opacity: Standard (70 percent)",
+      "ja_JP": "背景透過度：標準（70 percent）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_OVL_OPACITY_HIGH": {
+      "zh_CN": "背景透明度：高对比实底（92 percent）",
+      "en_US": "Backdrop Opacity: High Contrast (92 percent)",
+      "ja_JP": "背景透過度：高コントラスト（92 percent）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_OVL_ANCHOR_TL": {
+      "zh_CN": "停靠位置：左上角（避让红心血条）",
+      "en_US": "Anchor Corner: Top-Left (Below Hearts)",
+      "ja_JP": "配置位置：左上（ハート表示の下）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_OVL_ANCHOR_TR": {
+      "zh_CN": "停靠位置：右上角（宽屏侧边安全区）",
+      "en_US": "Anchor Corner: Top-Right (Widescreen Margin)",
+      "ja_JP": "配置位置：右上（ワイド余白エリア）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_OVL_ANCHOR_BL": {
+      "zh_CN": "停靠位置：左下角",
+      "en_US": "Anchor Corner: Bottom-Left",
+      "ja_JP": "配置位置：左下",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_OVL_ANCHOR_BR": {
+      "zh_CN": "停靠位置：右下角",
+      "en_US": "Anchor Corner: Bottom-Right",
+      "ja_JP": "配置位置：右下",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_OVL_FILTER_ACTORS": {
+      "zh_CN": "显示场景活动实体池计数",
+      "en_US": "Show Active Entity Pool Counters",
+      "ja_JP": "アクティブエンティティ数を表示",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_OVL_FILTER_CAMERA": {
+      "zh_CN": "显示相机视场角与宽屏防穿帮状态",
+      "en_US": "Show Camera FOV & Widescreen Edge Guard",
+      "ja_JP": "カメラ視野角と端ガード状態を表示",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_OVL_FILTER_L10N": {
+      "zh_CN": "显示三语字幕渲染缓存命中率",
+      "en_US": "Show Trilingual Overlay Glyph Cache Rate",
+      "ja_JP": "3言語字幕キャッシュ一致率を表示",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_OVL_FILTER_INPUT": {
+      "zh_CN": "显示四端口手柄位掩码（popcount）",
+      "en_US": "Show 4-Port Pad Bitmask & Active Count",
+      "ja_JP": "4ポート入力ビットマスクと接続数を表示",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_OVL_STATIC_RULE": {
+      "zh_CN": "静态渲染策略：诊断界面禁用动画定时器。",
+      "en_US": "Static Render Policy: Zero Animation Timers.",
+      "ja_JP": "静的描画方針：アニメーションタイマー不使用。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_OVL_SNAPSHOT_BTN": {
+      "zh_CN": "导出当前帧全量诊断快照",
+      "en_US": "Export Full Frame Diagnostic Snapshot",
+      "ja_JP": "現在フレームの全診断スナップショットを出力",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_OVL_SNAPSHOT_OK": {
+      "zh_CN": "诊断快照已保存，包含 g_sys 与渲染管线统计。",
+      "en_US": "Diagnostic snapshot saved with g_sys & GPU stats.",
+      "ja_JP": "g_sysとGPU統計を含む診断スナップショットを保存。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MCPU_OVL_CLEAR_PEAKS": {
+      "zh_CN": "重置帧耗时与峰值统计计数器",
+      "en_US": "Reset Frame-Time & Peak Counters",
+      "ja_JP": "フレーム時間とピーク統計をリセット",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_OVL_PEAKS_CLEARED": {
+      "zh_CN": "性能峰值计数器已归零。",
+      "en_US": "Profiler peak counters have been cleared.",
+      "ja_JP": "プロファイラのピーク統計を初期化しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MCPU_OVL_HIDE_ON_SHOT": {
+      "zh_CN": "截图时自动隐藏诊断浮层",
+      "en_US": "Auto-Hide Diagnostics Overlay on Screenshot",
+      "ja_JP": "スクリーンショット撮影時に診断表示を自動非表示",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_OVL_SAFE_4X3": {
+      "zh_CN": "4:3 模式下自动缩小图例字号以防遮挡画面。",
+      "en_US": "Auto-shrinks legend font in 4:3 to avoid clutter.",
+      "ja_JP": "4:3表示では画面遮蔽を防ぐため凡例を自動縮小。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_HLTH_CPU_OK": {
+      "zh_CN": "CPU 静态重编译核：运行正常",
+      "en_US": "Static Recomp CPU Core: Healthy",
+      "ja_JP": "静的再コンパイルCPUコア：正常",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_HLTH_GX_OK": {
+      "zh_CN": "GX 图形翻译层：运行正常",
+      "en_US": "GX Graphics Translator: Healthy",
+      "ja_JP": "GXグラフィック変換層：正常",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_HLTH_AX_OK": {
+      "zh_CN": "AX/AI 音频子系统：运行正常",
+      "en_US": "AX/AI Audio Subsystem: Healthy",
+      "ja_JP": "AX/AI音声サブシステム：正常",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_HLTH_DVD_OK": {
+      "zh_CN": "DVD/FST 虚拟光驱：运行正常",
+      "en_US": "DVD/FST Virtual Disc: Healthy",
+      "ja_JP": "DVD/FST仮想ドライブ：正常",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_HLTH_SI_OK": {
+      "zh_CN": "SI 手柄轮询器：运行正常",
+      "en_US": "SI Pad Poller: Healthy",
+      "ja_JP": "SIコントローラーポーラー：正常",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_HLTH_CARD_OK": {
+      "zh_CN": "CARD 记忆卡模拟：运行正常",
+      "en_US": "CARD Memory Emulation: Healthy",
+      "ja_JP": "CARDメモリーエミュレーション：正常",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_HLTH_L10N_OK": {
+      "zh_CN": "外部汉化覆层引擎：运行正常",
+      "en_US": "External Localization Overlay: Healthy",
+      "ja_JP": "外部ローカライズオーバーレイ：正常",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_HLTH_HOOK_WARN": {
+      "zh_CN": "检测到未注册的间接跳转目标，已交由安全解释器接管。",
+      "en_US": "Unregistered indirect branch: handled by safe fallback.",
+      "ja_JP": "未登録の間接分岐を検出、安全フォールバックで処理。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MCPU_HLTH_FIFO_STALL": {
+      "zh_CN": "警告：GX 命令队列出现短时阻塞。",
+      "en_US": "Warning: Brief GX command FIFO stall detected.",
+      "ja_JP": "警告：GXコマンドFIFOで一時的な停滞を検出。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MCPU_HLTH_DEVICE_LOST": {
+      "zh_CN": "严重错误：图形设备丢失，正在尝试自动重建交换链。",
+      "en_US": "Critical: Graphics device lost, attempting recovery.",
+      "ja_JP": "重大エラー：描画デバイス消失、自動復旧を試行中。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MCPU_HLTH_RECOVERED": {
+      "zh_CN": "图形设备重建成功，游戏画面已恢复。",
+      "en_US": "Graphics device recovered: rendering resumed.",
+      "ja_JP": "描画デバイスの復旧完了、描画を再開しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MCPU_HLTH_PAD_REPLUG": {
+      "zh_CN": "检测到控制器热插拔，已自动刷新端口映射。",
+      "en_US": "Controller hot-plug detected: port map refreshed.",
+      "ja_JP": "コントローラー着脱を検出、ポート割当を更新。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MCPU_HLTH_SAVE_CRC_OK": {
+      "zh_CN": "记忆卡 GCI 校验和完整无损。",
+      "en_US": "Memory Card GCI checksum intact.",
+      "ja_JP": "メモリーカードGCIのチェックサムは正常です。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MCPU_HLTH_SAVE_CRC_ERR": {
+      "zh_CN": "警告：记忆卡槽位校验和异常，已启用备份槽恢复。",
+      "en_US": "Warning: GCI checksum mismatch, restoring backup.",
+      "ja_JP": "警告：GCIチェックサム異常、バックアップから復元。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_MCPU_HLTH_VFX_SYNC": {
+      "zh_CN": "VFX 慢动作与音频重采样时钟同步偏差：{us} 微秒",
+      "en_US": "VFX Slow vs Audio Resampler Drift: {us} us",
+      "ja_JP": "VFXスローと音声リサンプル誤差：{us}マイクロ秒",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_HLTH_CAMERA_CLAMP": {
+      "zh_CN": "当前镜头已触碰舞台侧墙防穿帮边界。",
+      "en_US": "Camera currently clamped to stage edge guard.",
+      "ja_JP": "カメラは現在ステージ端ガードにクランプ中です。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_HLTH_WIDE_RATIO": {
+      "zh_CN": "当前渲染画幅比例：{ratio}",
+      "en_US": "Active Render Aspect Ratio: {ratio}",
+      "ja_JP": "現在の描画アスペクト比：{ratio}",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_MCPU_HLTH_TIP_HUD": {
+      "zh_CN": "诊断提示：开启 16:9 或 21:9 时，可在面板核对 4:3 HUD 偏移量。",
+      "en_US": "Tip: Inspect centered 4:3 HUD offsets at 16:9 or 21:9 here.",
+      "ja_JP": "ヒント：16:9や21:9時の4:3HUDオフセットを確認可能。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MCPU_HLTH_TIP_BOSS": {
+      "zh_CN": "诊断提示：对战 Six Majin 时可监视 g_sys+0x0AB8 核对 VFX 位掩码。",
+      "en_US": "Tip: Watch g_sys+0x0AB8 during Six Majin fights for VFX bits.",
+      "ja_JP": "ヒント：Six Majin戦ではg_sys+0x0AB8でVFX状態を確認可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_MCPU_HLTH_TIP_MCP": {
+      "zh_CN": "诊断提示：通过本地 MCP 客户端可自动化抓取基准帧率与回归报告。",
+      "en_US": "Tip: Local MCP clients can automate frame-rate regression runs.",
+      "ja_JP": "ヒント：ローカルMCP接続でフレーム計測回帰を自動化可能。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

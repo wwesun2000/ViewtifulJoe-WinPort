@@ -1,0 +1,904 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w5_captain_blue_story_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 112,
+  "entries": {
+    "W5_CBLUE_UNLOCK_BANNER": {
+      "zh_CN": "可操作角色解锁：蓝队长！",
+      "en_US": "PLAYABLE CHARACTER UNLOCKED: CAPTAIN BLUE!",
+      "ja_JP": "プレイアブル解放：キャプテン・ブルー！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_CBLUE_UNLOCK_DESC": {
+      "zh_CN": "通关 Adult 难度后，即可在全新片场中使用电影之神蓝队长。",
+      "en_US": "Clear Adult mode to star as the Silver Screen legend Captain Blue in a new run.",
+      "ja_JP": "Adultモードをクリアすると、銀幕の伝説キャプテン・ブルーが使用可能になります。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_SELECT_TAGLINE": {
+      "zh_CN": "原版银幕英雄，亲自重返聚光灯下！",
+      "en_US": "The original silver-screen hero returns to the spotlight!",
+      "ja_JP": "元祖銀幕ヒーロー、自らスポットライトへ帰還！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_CBLUE_OPENING_01": {
+      "zh_CN": "好了，年轻人，看看老派英雄怎么演完这一场！",
+      "en_US": "All right, kid, watch how a veteran hero steals the scene!",
+      "ja_JP": "よし若造、ベテランヒーローの立ち回りを見せてやろう！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_OPENING_02": {
+      "zh_CN": "红侠乔，把你的电影票收好，前排座位留给你。",
+      "en_US": "Hold onto your ticket, Viewtiful Joe. I saved you a front-row seat.",
+      "ja_JP": "ビューティフル ジョー、チケットを握っておけ。特等席を空けておいたぞ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_OPENING_03": {
+      "zh_CN": "希尔维娅，这次摄影机可不会再轻易晃动了。",
+      "en_US": "Silvia, the camera will not shake on my watch this time.",
+      "ja_JP": "シルヴィア、今回はカメラを絶対に揺らさせないさ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_OPENING_04": {
+      "zh_CN": "Six Majin 的把戏，我早在三十年前就拍过一遍了。",
+      "en_US": "I filmed every trick in the Six Majin playbook thirty years ago.",
+      "ja_JP": "Six Majin（六魔人）の手口など、三十年前に撮り終えている。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_OPENING_05": {
+      "zh_CN": "不需要替身，不需要特效钢丝，只需要真正的英雄气概。",
+      "en_US": "No stunt doubles, no rig wires, just pure heroic flair.",
+      "ja_JP": "スタントもワイヤーも不要、必要なのは本物のヒーロー魂だけだ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_OPENING_06": {
+      "zh_CN": "蓝队长的披风一扬，银幕上的反派就该自觉退场。",
+      "en_US": "When Captain Blue raises his cape, every villain knows the cue to exit.",
+      "ja_JP": "キャプテン・ブルーがマントを翻せば、悪役は退場する合図だ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_OPENING_07": {
+      "zh_CN": "别忘了，这枚 VFX 手表最初可是我交到乔手里的。",
+      "en_US": "Never forget who handed that VFX Watch to Joe in the first place.",
+      "ja_JP": "忘れるな、あのVFXウォッチを最初にジョーへ託したのは私だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_OPENING_08": {
+      "zh_CN": "灯光就位，胶片上膛，老导演要亲自上阵了！",
+      "en_US": "Lights set, film loaded, the old director is stepping onto the set!",
+      "ja_JP": "照明よし、フィルム装填完了、老監督が自ら主演だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_ABILITY_FLOAT": {
+      "zh_CN": "蓝队长专属能力：空中悬浮与闪电重击。",
+      "en_US": "Captain Blue Signature: Aerial Hover and Thunder Strike.",
+      "ja_JP": "キャプテン・ブルー固有技：空中ホバリングとサンダーストライク。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_CBLUE_ABILITY_HOVER_TIP": {
+      "zh_CN": "按住跳跃键即可借助披风在空中滞留，轻松越过地雷与陷阱。",
+      "en_US": "Hold Jump to hover with your cape and glide cleanly over mines and traps.",
+      "ja_JP": "ジャンプ長押しでマント浮遊が可能。地雷や罠を華麗に越えよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_ABILITY_THUNDER_TIP": {
+      "zh_CN": "配合慢动作释放雷霆冲击，可大范围麻痹 Jadow 杂兵。",
+      "en_US": "Trigger Thunder Strike during Slow to stun nearby Jadow grunts at once.",
+      "ja_JP": "スロー中にサンダーストライクを放てば、周囲のジャドーを一網打尽にできる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_ABILITY_NO_DOUBLE": {
+      "zh_CN": "提示：蓝队长没有二段跳，请善用悬浮高度与空中冲刺。",
+      "en_US": "Note: Captain Blue lacks Double Jump. Master hover height and air dashes.",
+      "ja_JP": "注意：キャプテン・ブルーは二段ジャンプ不可。ホバリング高度を活用しよう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_CBLUE_VFX_READY": {
+      "zh_CN": "VFX 能量满格！让银幕见证经典的一击！",
+      "en_US": "VFX Gauge full! Let the screen witness a classic strike!",
+      "ja_JP": "VFXゲージ満タン！銀幕に伝説の一撃を刻め！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP1_START": {
+      "zh_CN": "第一集开拍！电影世界的大门依然为老兵敞开。",
+      "en_US": "Episode 1 rolling! The gates of Movieland still open for a veteran.",
+      "ja_JP": "エピソード1撮影開始！ムービーランドの門は今も古兵を迎える。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP1_HELI": {
+      "zh_CN": "直升机追逐战？这可是我年轻时的拿手戏码！",
+      "en_US": "A helicopter chase? That was my signature stunt back in the day!",
+      "ja_JP": "ヘリコプターのチェイスか？若い頃の十八番だったな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP1_BOSS_CHARLES": {
+      "zh_CN": "查尔斯三世，你的蝙蝠戏法可骗不过老演员的眼睛。",
+      "en_US": "Charles III, your bat illusions cannot fool a seasoned actor.",
+      "ja_JP": "チャールズ3世、コウモリのトリックなどベテランの目は誤魔化せん。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP1_CLEAR": {
+      "zh_CN": "完美杀青！给查尔斯三世发一张退场盒饭吧。",
+      "en_US": "That is a wrap! Hand Charles III his exit voucher.",
+      "ja_JP": "見事なクランクアップだ！チャールズ3世に退場届を渡しておけ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP2_START": {
+      "zh_CN": "第二集：赤热都市！注意别把披风烤焦了。",
+      "en_US": "Episode 2: Red Hot City! Mind the flames and keep the cape crisp.",
+      "ja_JP": "エピソード2：燃える市街戦！マントを焦がさないようにな。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP2_BOSS_HULK": {
+      "zh_CN": "浩克·戴维森，收起你那把冒火的斧头，这里是片场不是铁匠铺！",
+      "en_US": "Hulk Davidson, put away that flaming axe. This is a film set, not a forge!",
+      "ja_JP": "ハルク・デビッドソン、燃える斧をしまえ。ここは撮影所であって鍛冶場ではない！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP2_MISSILE_TIP": {
+      "zh_CN": "用慢动作把导弹踢回去，老派英雄也懂以彼之道还施彼身。",
+      "en_US": "Kick missiles back in Slow. Classic heroes know how to return favors.",
+      "ja_JP": "スローでミサイルを蹴り返せ。礼には礼で返すのがヒーローの流儀だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP2_CLEAR": {
+      "zh_CN": "火力全开却敌不过冷静的节奏，下一场！",
+      "en_US": "All that firepower could not beat steady rhythm. Next reel!",
+      "ja_JP": "どれほどの火力も冷静なリズムには勝てん。次のフィルムへ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP3_START": {
+      "zh_CN": "第三集：深海基地。水压可压不垮蓝队长的斗志。",
+      "en_US": "Episode 3: Undersea Base. Ocean pressure cannot bend Captain Blue.",
+      "ja_JP": "エピソード3：海底基地。水圧ごときでキャプテン・ブルーは屈しない。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP3_WATER_TIP": {
+      "zh_CN": "水下浮力配合悬浮披风，可实现超长距离横向滑翔。",
+      "en_US": "Underwater buoyancy pairs with cape hover for long horizontal glides.",
+      "ja_JP": "水中浮力とマントホバリングを組み合わせれば、長距離滑空が可能だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP3_BOSS_BRUCE": {
+      "zh_CN": "格兰·布鲁斯，你这条大鲨鱼连片尾字幕都咬不动！",
+      "en_US": "Gran Bruce, you oversized shark could not chew through the end credits!",
+      "ja_JP": "グラン・ブルース、お前のような大鮫ではエンドロールすら噛み切れん！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP3_CLEAR": {
+      "zh_CN": "深海片场收工，记得给摄影机擦干水珠。",
+      "en_US": "Undersea shoot complete. Wipe the salt spray off the lens.",
+      "ja_JP": "海底ロケ終了だ。レンズの潮を拭いておけよ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP4_START": {
+      "zh_CN": "第四集：惊天大逃亡！谁在冒充我的好徒弟？",
+      "en_US": "Episode 4: Great Escape! Who dares impersonate my prized student?",
+      "ja_JP": "エピソード4：大脱出！私の愛弟子を騙る不届き者は誰だ？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP4_BOSS_ANOTHER": {
+      "zh_CN": "另一位乔，模仿外衣容易，模仿英雄的心却难如登天。",
+      "en_US": "Another Joe, copying a suit is easy, but copying a hero heart is impossible.",
+      "ja_JP": "アナザージョー、スーツの真似はできてもヒーローの心は真似できん。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP4_CLONE_TIP": {
+      "zh_CN": "留意分身闪光瞬间，用特写镜头精准打断连招。",
+      "en_US": "Watch the decoy flash and break the combo chain with Zoom In.",
+      "ja_JP": "分身の閃光を見切り、ズームインで連撃を断ち切れ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP4_CLEAR": {
+      "zh_CN": "赝品终究敌不过正统银幕血脉。",
+      "en_US": "An imitation can never outshine a true silver-screen legacy.",
+      "ja_JP": "偽物は本物の銀幕の血統には決して勝てないのだ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP5_START": {
+      "zh_CN": "第五集：雷霆要塞。看来有人偷学了我的雷电演出！",
+      "en_US": "Episode 5: Thunder Fortress. Someone borrowed my lightning cues!",
+      "ja_JP": "エピソード5：雷鳴の要塞。私の雷演出を真似た奴がいるようだな！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP5_BOSS_ALASTOR": {
+      "zh_CN": "魔剑阿拉斯托尔，你这把狂傲的利刃倒是挺适合客串反派。",
+      "en_US": "Alastor, your proud blade makes a fine guest villain on this stage.",
+      "ja_JP": "アラストル、その傲慢な刃はゲスト悪役にぴったりだな。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP5_CLEAR": {
+      "zh_CN": "剑锋已收，幕布继续升起！",
+      "en_US": "The blade is sheathed. Keep raising the curtain!",
+      "ja_JP": "剣は収まった。幕を上げ続けろ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP6_START": {
+      "zh_CN": "第六集：五魔人连战！来吧，一次演个痛快！",
+      "en_US": "Episode 6: Magnificent Five gauntlet! Come on, one grand showcase!",
+      "ja_JP": "エピソード6：五魔人連戦！さあ、一気に華麗な総集編といこう！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP6_BOSS_LEO": {
+      "zh_CN": "烈焰狮子王，你的熔岩护盾可挡不住极速狂飙的拳风！",
+      "en_US": "Fire Leo, your magma shield cannot withstand a Mach Speed flurry!",
+      "ja_JP": "ファイヤーレオ、その溶岩の盾もマッハスピードの連打は防げん！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP6_CLEAR": {
+      "zh_CN": "连续五场重头戏零 NG，这才是真正的影帝风范！",
+      "en_US": "Five headline bouts with zero retakes. That is true leading-man form!",
+      "ja_JP": "五番勝負をNGなしで撮り切った。これぞ名優の貫禄だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP7_START": {
+      "zh_CN": "终章：太空要塞。面对镜中的蓝王，也是面对昔日的自己。",
+      "en_US": "Finale: Orbital Fortress. Facing King Blue means facing my former self.",
+      "ja_JP": "最終章：宇宙要塞。キング・ブルーとの対峙は、かつての自分との対話だ。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP7_MIRROR_01": {
+      "zh_CN": "没想到有一天，蓝队长要亲手击败堕入执念的蓝王。",
+      "en_US": "I never imagined Captain Blue would have to defeat King Blue himself.",
+      "ja_JP": "まさかキャプテン・ブルー自身が、執念に囚われたキング・ブルーを倒す日が来るとはな。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP7_MIRROR_02": {
+      "zh_CN": "力量若不再为了观众的笑容，电影就会失去灵魂。",
+      "en_US": "When power stops serving the audience smiles, cinema loses its soul.",
+      "ja_JP": "力が観客の笑顔のためでなくなった時、映画は魂を失う。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP7_FINISHER": {
+      "zh_CN": "接招吧！这才是属于蓝队长的最终谢幕雷霆！",
+      "en_US": "Take this! Behold the true curtain-call thunder of Captain Blue!",
+      "ja_JP": "食らえ！これぞキャプテン・ブルー真のカーテンコール・サンダーだ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_EP7_ENDING": {
+      "zh_CN": "灯光渐暗，掌声响起。红侠乔，未来的银幕就交给你和希尔维娅了。",
+      "en_US": "Lights dim, applause rises. Viewtiful Joe, the future screen belongs to you and Silvia.",
+      "ja_JP": "照明が落ち、拍手が響く。ジョー、未来の銀幕はお前とシルヴィアに託したぞ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_CREDITS_QUOTE": {
+      "zh_CN": "英雄会老去，但好电影永远年轻。Henshin-a-Go-Go, Baby！",
+      "en_US": "Heroes grow older, yet great cinema stays forever young. Henshin-a-Go-Go, Baby!",
+      "ja_JP": "ヒーローは年を取るが、名作は永遠に若い。ヘンシン・ア・ゴー・ゴー、ベイビー！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_COMBO_COOL": {
+      "zh_CN": "干得漂亮，镜头感十足！",
+      "en_US": "Splendid form, pure camera presence!",
+      "ja_JP": "見事だ、カメラ映え抜群だな！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_CBLUE_COMBO_AWESOME": {
+      "zh_CN": "太棒了！这组连段值得收录进精选集！",
+      "en_US": "Awesome! That combo belongs on the highlight reel!",
+      "ja_JP": "オーサム！今のコンボは名場面集入りだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_CBLUE_COMBO_VIEWTIFUL": {
+      "zh_CN": "华丽绝伦！全场观众起立鼓掌！",
+      "en_US": "Viewtiful! The entire theater is on its feet!",
+      "ja_JP": "ビューティフル！劇場総立ちの喝采だ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_CBLUE_DODGE_QUIP": {
+      "zh_CN": "看穿了！三十年的动作戏经验可不是白练的。",
+      "en_US": "Read like a script! Thirty years of action reels pay off.",
+      "ja_JP": "見切ったぞ！三十年のアクション経験は伊達ではない。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_SLOW_QUIP": {
+      "zh_CN": "放慢胶片，细细欣赏这一帧的优雅。",
+      "en_US": "Slow the reel down and savor every frame of grace.",
+      "ja_JP": "フィルムを落とし、この一コマの美学を味わえ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_MACH_QUIP": {
+      "zh_CN": "Mach Speed 全开！快到连胶片齿孔都在发烫！",
+      "en_US": "Mach Speed engaged! Fast enough to scorch the sprocket holes!",
+      "ja_JP": "マッハスピード全開！フィルムの穴まで焼け付く速さだ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_ZOOM_QUIP": {
+      "zh_CN": "特写镜头拉近！把焦点牢牢锁在蓝队长脸上！",
+      "en_US": "Zoom In! Keep that focus locked right on Captain Blue!",
+      "ja_JP": "ズームイン！ピントはキャプテン・ブルーに釘付けだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_BURNOUT_WARN": {
+      "zh_CN": "糟糕，能量过载！老骨头得先喘口气了！",
+      "en_US": "Whoa, Burnout! These old bones need a breather!",
+      "ja_JP": "まずい、バーンアウトだ！老体にも一息入れさせてくれ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_LOW_HEALTH": {
+      "zh_CN": "别慌，好莱坞英雄总在最后一格血翻盘！",
+      "en_US": "Stay calm! Screen heroes always rally on their last heart!",
+      "ja_JP": "慌てるな、銀幕のヒーローは残りハート一つから逆転するものだ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_CONTINUE_PROMPT": {
+      "zh_CN": "胶片卡顿？立刻换一卷胶片继续拍摄！",
+      "en_US": "Reel jammed? Load a fresh reel and keep rolling!",
+      "ja_JP": "フィルム切れか？新しいリールを装填して撮影続行だ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_CBLUE_SHOP_GREETING": {
+      "zh_CN": "欢迎回到 V-Watch 商店，挑几件称手的新道具吧。",
+      "en_US": "Welcome back to the V-Watch Shop. Pick out some reliable props.",
+      "ja_JP": "Vウォッチショップへようこそ。頼れる小道具を揃えていけ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_CBLUE_SHOP_LIFE": {
+      "zh_CN": "多备几颗生命上限提升，连轴拍夜戏也不怕。",
+      "en_US": "Stock up on Life Up so overnight shoots never slow you down.",
+      "ja_JP": "ライフアップを積んでおけば、徹夜ロケもへっちゃらだ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_SHOP_VFX": {
+      "zh_CN": "升级 VFX 涡轮充能器，特效能量源源不断！",
+      "en_US": "Upgrade the VFX Turbo Charger for nonstop cinematic flair!",
+      "ja_JP": "VFXターボチャージャーを強化すれば、演出ゲージが途切れない！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_SHOP_PINK": {
+      "zh_CN": "粉红冲击炸弹配合慢动作，爆炸场面堪称教科书级。",
+      "en_US": "Shocking Pink plus Slow delivers a textbook blockbuster blast.",
+      "ja_JP": "ショッキングピンクとスローの組み合わせは、まさに大作映画の爆発だ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_SHOP_VOOMERANG": {
+      "zh_CN": "回旋镖（Voomerang）能把远程杂兵一网打尽。",
+      "en_US": "Voomerang sweeps distant grunts right off the stage.",
+      "ja_JP": "ブーメランで遠距離の雑魚もまとめて一掃できるぞ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_RANK_RAINBOW": {
+      "zh_CN": "Rainbow-V！连挑剔的影评人都挑不出毛病！",
+      "en_US": "Rainbow-V! Even the toughest film critics are speechless!",
+      "ja_JP": "レインボーV！辛口の映画評論家も脱帽の出来栄えだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_CBLUE_RANK_V": {
+      "zh_CN": "V 级评价！经典的英雄演出！",
+      "en_US": "V-Rank! A timeless heroic performance!",
+      "ja_JP": "Vランク！王道のヒーロー演技だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_CBLUE_RANK_A": {
+      "zh_CN": "A 级评价，剪辑节奏再紧凑一点就是完美。",
+      "en_US": "A-Rank! Tighten the pacing a touch for pure perfection.",
+      "ja_JP": "Aランクだ。編集のテンポをもう少し詰めれば完璧だな。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_CBLUE_RANK_B": {
+      "zh_CN": "B 级评价，还好剪辑师能帮我们救回几个镜头。",
+      "en_US": "B-Rank. Good thing the editor can polish a few angles.",
+      "ja_JP": "Bランクか。編集スタッフに何カットか助けてもらうとしよう。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_CBLUE_RANK_C": {
+      "zh_CN": "C 级评价，看来得重拍一遍动作戏了！",
+      "en_US": "C-Rank! Looks like we are scheduling reshoots for that stunt!",
+      "ja_JP": "Cランクだな。アクションシーンの撮り直しが必要そうだ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_CBLUE_THEATER_TITLE": {
+      "zh_CN": "秘密影院：蓝队长的导演评论音轨",
+      "en_US": "SECRET THEATER: CAPTAIN BLUE DIRECTOR COMMENTARY",
+      "ja_JP": "シークレットシアター：キャプテン・ブルー監督コメンタリー",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_CBLUE_THEATER_INTRO": {
+      "zh_CN": "欢迎来到放映室！以下解说均为正片幕后的珍贵花絮。",
+      "en_US": "Welcome to the projection booth! Enjoy rare commentary from behind the scenes.",
+      "ja_JP": "映写室へようこそ！本編の舞台裏を語る貴重なコメンタリーを楽しんでくれ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_THEATER_REEL_01": {
+      "zh_CN": "第一卷花絮：乔在电影院里打瞌睡那场戏，其实一次就过了。",
+      "en_US": "Reel 1 Note: Joe nodding off in the theater was captured in a single take.",
+      "ja_JP": "リール1解説：映画館でジョーが居眠りする場面は実は一発撮りだった。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_THEATER_REEL_02": {
+      "zh_CN": "第二卷花絮：希尔维娅的爆米花道具一共准备了十二桶。",
+      "en_US": "Reel 2 Note: Props prepared twelve buckets of popcorn for Silvia scene.",
+      "ja_JP": "リール2解説：シルヴィアのポップコーン小道具は十二個も用意された。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_THEATER_REEL_03": {
+      "zh_CN": "第三卷花絮：蓝队长登场时的披风鼓风机开到了最大档位。",
+      "en_US": "Reel 3 Note: The wind machine ran at full blast for Captain Blue entrance.",
+      "ja_JP": "リール3解説：キャプテン・ブルー登場時の送風機は最大出力だった。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_THEATER_REEL_04": {
+      "zh_CN": "第四卷花絮：慢动作下的雨滴与火花全部按逐帧手绘感调校。",
+      "en_US": "Reel 4 Note: Raindrops and sparks in Slow were tuned for hand-drawn impact.",
+      "ja_JP": "リール4解説：スロー時の雨粒と火花は手描き調の迫力を追求した。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_THEATER_REEL_05": {
+      "zh_CN": "第五卷花絮：查尔斯三世的斗篷阴影刻意采用了美漫网点笔触。",
+      "en_US": "Reel 5 Note: Charles III cape shadows intentionally use comic halftone ink.",
+      "ja_JP": "リール5解説：チャールズ3世のマント影はアメコミ調の網点表現を採用。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_THEATER_REEL_06": {
+      "zh_CN": "第六卷花絮：浩克·戴维森的火焰斧特效在片场差点烤化布景。",
+      "en_US": "Reel 6 Note: Hulk Davidson flame axe almost melted the cardboard backdrop.",
+      "ja_JP": "リール6解説：ハルク・デビッドソンの炎の斧でセットが焦げかけた。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_THEATER_REEL_07": {
+      "zh_CN": "第七卷花絮：海底潜艇舱室的仪表盘里藏着开发组的幸运数字。",
+      "en_US": "Reel 7 Note: The submarine gauges hide the staff lucky production numbers.",
+      "ja_JP": "リール7解説：潜水艦の計器盤には開発スタッフのラッキーナンバーが隠されている。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_THEATER_REEL_08": {
+      "zh_CN": "第八卷花絮：另一位乔的墨镜反光其实倒映着片场的聚光灯阵。",
+      "en_US": "Reel 8 Note: Another Joe visor actually reflects the studio spotlight rig.",
+      "ja_JP": "リール8解説：アナザージョーのバイザーには撮影所の照明群が映り込んでいる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_THEATER_REEL_09": {
+      "zh_CN": "第九卷花絮：魔剑阿拉斯托尔的闪电配色致敬了经典动作名作。",
+      "en_US": "Reel 9 Note: Alastor lightning palette salutes a beloved action classic.",
+      "ja_JP": "リール9解説：アラストルの雷配色は名作アクションへのオマージュだ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_THEATER_REEL_10": {
+      "zh_CN": "第十卷花絮：烈焰狮子王的陨石雨节奏与配乐鼓点严丝合缝。",
+      "en_US": "Reel 10 Note: Fire Leo meteor shower locks directly to the percussion track.",
+      "ja_JP": "リール10解説：ファイヤーレオの隕石はBGMのドラムと完璧に同期している。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_THEATER_REEL_11": {
+      "zh_CN": "第十一卷花絮：蓝王王座大厅的彩绘玻璃记录了电影世界的历史。",
+      "en_US": "Reel 11 Note: Stained glass in King Blue hall chronicles Movieland history.",
+      "ja_JP": "リール11解説：キング・ブルーの玉座のステンドグラスは映画世界の歴史を描く。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_THEATER_REEL_12": {
+      "zh_CN": "第十二卷花絮：片尾合影其实拍了三个版本，最终选了最灿烂的一张。",
+      "en_US": "Reel 12 Note: Three cast photos were shot; the brightest grin made the cut.",
+      "ja_JP": "リール12解説：エンディングの集合写真は三案撮られ、最高の笑顔が選ばれた。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_THEATER_FILTER_NOTE": {
+      "zh_CN": "影院提示：在 16:9 与 21:9 宽屏下，胶片齿孔会自动贴合屏幕边缘。",
+      "en_US": "Theater Tip: Film sprockets adapt seamlessly to 16:9 and 21:9 aspect ratios.",
+      "ja_JP": "シアター豆知識：16:9や21:9ワイド画面でもフィルム枠は自然に端へ馴染む。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_THEATER_AUDIO_NOTE": {
+      "zh_CN": "音轨提示：本作支持 Dolby Pro Logic II 环绕声场与高清重混音。",
+      "en_US": "Audio Note: Supports Dolby Pro Logic II surround and HD remaster mixing.",
+      "ja_JP": "音声解説：ドルビープロロジックIIサラウンドと高精細リマスターに対応。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_THEATER_SKIP_HINT": {
+      "zh_CN": "按 START 键可随时跳过当前花絮片段，返回影院目录。",
+      "en_US": "Press START anytime to skip the current reel and return to the index.",
+      "ja_JP": "STARTボタンでいつでも解説をスキップし、一覧へ戻れます。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_CBLUE_THEATER_NEXT_REEL": {
+      "zh_CN": "播放下一卷花絮",
+      "en_US": "Play Next Commentary Reel",
+      "ja_JP": "次のコメンタリーを再生",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_CBLUE_THEATER_PREV_REEL": {
+      "zh_CN": "返回上一卷花絮",
+      "en_US": "Previous Commentary Reel",
+      "ja_JP": "前のコメンタリーへ戻る",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_CBLUE_THEATER_LOCKED_HINT": {
+      "zh_CN": "提示：通关 V-Rated 或 Ultra V-Rated 可解锁全部隐藏花絮。",
+      "en_US": "Hint: Clear V-Rated or Ultra V-Rated to unlock every hidden reel.",
+      "ja_JP": "ヒント：V-RatedまたはUltra V-Ratedクリアで全シークレット解説が解放。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_CBLUE_THEATER_SWEET_NOTE": {
+      "zh_CN": "复活版专属 Sweet Mode 同样计入影院收藏进度。",
+      "en_US": "Revival exclusive Sweet Mode also counts toward Theater collection progress.",
+      "ja_JP": "リバイバル版限定のSweet Modeもシアター収集率に反映されます。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_THEATER_CAST_CREDIT": {
+      "zh_CN": "主演：红侠乔、希尔维娅、蓝队长、魔剑阿拉斯托尔。",
+      "en_US": "Starring: Viewtiful Joe, Silvia, Captain Blue, and Alastor.",
+      "ja_JP": "主演：ビューティフル ジョー、シルヴィア、キャプテン・ブルー、アラストル。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_THEATER_DIRECTOR_SIGN": {
+      "zh_CN": "导演寄语：愿每一位玩家都能在银幕前找到属于自己的变身时刻。",
+      "en_US": "Director Note: May every player discover their own Henshin moment.",
+      "ja_JP": "監督より：すべてのプレイヤーに最高の変身モーメントが訪れますように。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_THEATER_END_CARD": {
+      "zh_CN": "本卷花絮放映完毕，感谢光临蓝队长秘密影院！",
+      "en_US": "End of reel! Thank you for visiting Captain Blue Secret Theater!",
+      "ja_JP": "本リールの再生終了。キャプテン・ブルー秘密シアターへようこそ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_CBLUE_TRIVIA_HEADER": {
+      "zh_CN": "幕后设定与复活版档案库",
+      "en_US": "DEVELOPER TRIVIA & REVIVAL ARCHIVE",
+      "ja_JP": "開発トリビア＆リバイバル資料館",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_CBLUE_TRIVIA_01": {
+      "zh_CN": "档案 01：红侠乔的招牌配色源自经典特摄英雄与美漫厚涂线条。",
+      "en_US": "Trivia 01: Viewtiful Joe iconic crimson draws from tokusatsu and bold comic ink.",
+      "ja_JP": "豆知識01：ジョーの真紅の配色は特撮ヒーローとアメコミの太い主線に由来する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_TRIVIA_02": {
+      "zh_CN": "档案 02：VFX 三大能力对应电影剪辑中的慢镜头、快进与推镜头。",
+      "en_US": "Trivia 02: The three VFX powers mirror film editing Slow, Fast-Forward, and Zoom.",
+      "ja_JP": "豆知識02：三大VFX能力は映画編集のスロー、早送り、ズームに対応している。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_TRIVIA_03": {
+      "zh_CN": "档案 03：复活版（GVFJ08）新增了 Sweet Mode，让新手也能畅快连击。",
+      "en_US": "Trivia 03: Revival (GVFJ08) introduced Sweet Mode for approachable combo play.",
+      "ja_JP": "豆知識03：リバイバル版（GVFJ08）では初心者向けのSweet Modeが追加された。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_TRIVIA_04": {
+      "zh_CN": "档案 04：在 Ultra V-Rated 难度下，敌人攻击前的骷髅预警将被隐藏。",
+      "en_US": "Trivia 04: Ultra V-Rated hides enemy attack skull warnings for pure mastery.",
+      "ja_JP": "豆知識04：Ultra V-Ratedでは敵の攻撃予兆ドクロ表示が非表示になる。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_TRIVIA_05": {
+      "zh_CN": "档案 05：闪避成功后触发的眩晕窗口是刷出高倍 V 点数的关键。",
+      "en_US": "Trivia 05: The stun window after a clean dodge is key to multiplying V-Points.",
+      "ja_JP": "豆知識05：回避成功後の気絶チャンスこそ高倍率Vポイント稼ぎの要だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_TRIVIA_06": {
+      "zh_CN": "档案 06：在慢动作中接住敌人投射物并踢回，可触发额外演出加成。",
+      "en_US": "Trivia 06: Catching and kicking back projectiles in Slow grants extra style points.",
+      "ja_JP": "豆知識06：スロー中に敵弾を蹴り返すと追加のスタイリッシュボーナスが発生。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_TRIVIA_07": {
+      "zh_CN": "档案 07：Mach Speed 连续击打会令乔浑身燃起赤红残影并引燃木箱。",
+      "en_US": "Trivia 07: Rapid Mach Speed strikes ignite Joe afterimages and nearby crates.",
+      "ja_JP": "豆知識07：マッハスピード連打でジョーの残像が炎を帯び、木箱に引火する。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_TRIVIA_08": {
+      "zh_CN": "档案 08：特写镜头下的回旋踢可击飞重甲敌人并强化打击特写。",
+      "en_US": "Trivia 08: Zoom In spinning kicks launch armored foes with dramatic framing.",
+      "ja_JP": "豆知識08：ズームイン中の回し蹴りは重装の敵を吹き飛ばし迫力を倍増させる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_TRIVIA_09": {
+      "zh_CN": "档案 09：同时开启慢动作与特写镜头，可使单发拳脚威力大幅飙升。",
+      "en_US": "Trivia 09: Combining Slow and Zoom In dramatically boosts single-hit impact.",
+      "ja_JP": "豆知識09：スローとズームインを併用すると一撃の威力が飛躍的に上昇する。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_TRIVIA_10": {
+      "zh_CN": "档案 10：受身（Ukemi）可在被击飞瞬间恢复平衡，保住无伤评价。",
+      "en_US": "Trivia 10: Ukemi recovers balance mid-knockback to preserve your Defense rank.",
+      "ja_JP": "豆知識10：ウケミで吹き飛びから即座に体勢を立て直し、ディフェンス評価を守ろう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_TRIVIA_11": {
+      "zh_CN": "档案 11：滑铲（Sliding）不仅能快速近身，还可钻过低空弹幕。",
+      "en_US": "Trivia 11: Sliding closes distance swiftly and ducks beneath low projectiles.",
+      "ja_JP": "豆知識11：スライディングは素早い接近だけでなく低空弾の回避にも有効だ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_TRIVIA_12": {
+      "zh_CN": "档案 12：空中连击（Air Joe）搭配悬浮技，可让蓝队长稳坐制空权。",
+      "en_US": "Trivia 12: Pairing Air Joe with hover gives Captain Blue total aerial command.",
+      "ja_JP": "豆知識12：エアジョーとホバリングの組み合わせでキャプテン・ブルーは制空権を握る。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_TRIVIA_13": {
+      "zh_CN": "档案 13：炽热百烈拳（Red Hot One Hundred）需要精准连打以维持节拍。",
+      "en_US": "Trivia 13: Red Hot One Hundred rewards rhythmic tapping for peak hit counts.",
+      "ja_JP": "豆知識13：レッドホットワンハンドレッドはリズミカルな連打で最大ヒット数を叩き出す。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_TRIVIA_14": {
+      "zh_CN": "档案 14：永恒红侠（Viewtiful Forever）在满槽时可震慑周围所有敌人。",
+      "en_US": "Trivia 14: Viewtiful Forever unleashes a shockwave that staggers surrounding foes.",
+      "ja_JP": "豆知識14：ビューティフルフォーエバーは周囲の敵をまとめて吹き飛ばす切り札だ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_TRIVIA_15": {
+      "zh_CN": "档案 15：希尔维娅作为可操作角色时，拥有独特的花球重击与回放连技。",
+      "en_US": "Trivia 15: Playable Silvia brings signature pom-pom strikes and Replay combos.",
+      "ja_JP": "豆知識15：プレイアブル版のシルヴィアは専用技とリプレイ演出を操る。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_TRIVIA_16": {
+      "zh_CN": "档案 16：魔剑阿拉斯托尔操作时，闪电突刺可瞬间穿梭整个竞技场。",
+      "en_US": "Trivia 16: Playable Alastor dashes across arenas with blazing lightning thrusts.",
+      "ja_JP": "豆知識16：プレイアブル版アラストルは電撃突進でステージ端まで一瞬で駆け抜ける。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_TRIVIA_17": {
+      "zh_CN": "档案 17：蓝队长的全套动作模组在开发初期曾作为隐藏彩蛋秘密制作。",
+      "en_US": "Trivia 17: Captain Blue full moveset began as a secret bonus crafted late in dev.",
+      "ja_JP": "豆知識17：キャプテン・ブルーの操作仕様は開発終盤の隠し要素として作られた。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_TRIVIA_18": {
+      "zh_CN": "档案 18：游戏内每帧逻辑严格按 60 FPS 节拍同步，确保输入零漂移。",
+      "en_US": "Trivia 18: Core gameplay ticks at a strict 60 FPS cadence for crisp input timing.",
+      "ja_JP": "豆知識18：本作のゲームロジックは厳密な60 FPS基準で同期し、快適な操作感を実現。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_TRIVIA_19": {
+      "zh_CN": "档案 19：全收集胶片图标可大幅延长连击倍率计时并提升最终结算。",
+      "en_US": "Trivia 19: Collecting V-Film icons extends combo timers and boosts stage scores.",
+      "ja_JP": "豆知識19：Vフィルムを集めるとコンボ維持時間が延び、最終スコアも伸びる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_TRIVIA_20": {
+      "zh_CN": "档案 20：在 BOSS 战中无伤通关，可稳定拿下 Defense 项 V 级评价。",
+      "en_US": "Trivia 20: Clearing a boss encounter without damage secures a V Defense grade.",
+      "ja_JP": "豆知識20：ボス戦をノーダメージで突破すればディフェンスV評価が確実になる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_TRIVIA_21": {
+      "zh_CN": "档案 21：WinPort 宽屏模式扩展了 3D 视野，同时保持 2D 字幕居中清晰。",
+      "en_US": "Trivia 21: WinPort widescreen widens 3D views while keeping 2D captions centered.",
+      "ja_JP": "豆知識21：WinPortワイド表示は3D視野を広げつつ2D字幕を中央安全域に保つ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_TRIVIA_22": {
+      "zh_CN": "档案 22：所有三语字幕均遵循禁则换行规范，杜绝行首孤立标点。",
+      "en_US": "Trivia 22: Trilingual subtitles use kinsoku line-wrapping to prevent orphan marks.",
+      "ja_JP": "豆知識22：三言語字幕は禁則処理に対応し、行頭の不自然な句読点を防いでいる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_CBLUE_TRIVIA_24": {
+      "zh_CN": "档案 24：感谢你热爱这部作品——下一场电影，随时等你开机！",
+      "en_US": "Trivia 24: Thank you for loving cinema. The next feature awaits your cue!",
+      "ja_JP": "豆知識24：本作への愛に感謝を。次の名作はいつでもクランクインを待っている！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

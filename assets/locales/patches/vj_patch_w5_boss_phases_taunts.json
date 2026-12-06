@@ -1,0 +1,904 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w5_boss_phases_taunts_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 112,
+  "entries": {
+    "W5_BTAUNT_CHAR_P1_01": {
+      "zh_CN": "查尔斯三世：哼，区区凡人也敢弄脏我的红毯？让夜幕为你拉下帷幕！",
+      "en_US": "Charles III: Hmph, a mortal daring to soil my red carpet? Let nightfall descend!",
+      "ja_JP": "チャールズ3世：フン、我がレッドカーペットを汚すか？闇の幕を下ろしてやろう！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_CHAR_P1_02": {
+      "zh_CN": "查尔斯三世：抬头看看天花板吧！我的蝙蝠群与钟乳石早已饥渴难耐！",
+      "en_US": "Charles III: Gaze at the ceiling! My bats and stalactites hunger for your fall!",
+      "ja_JP": "チャールズ3世：天井を見上げよ！コウモリと鍾乳石が貴様を待ちわびているぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_CHAR_P1_03": {
+      "zh_CN": "查尔斯三世：优雅的绅士从不恋战，空中俯冲才是艺术的极致！",
+      "en_US": "Charles III: A refined gentleman strikes from above! Aerial dives are pure art!",
+      "ja_JP": "チャールズ3世：紳士は地上で泥仕合をせぬ。空中急降下こそ至高の芸術だ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_CHAR_P2_01": {
+      "zh_CN": "阶段转换：查尔斯三世收拢斗篷升空，进入狂乱蝙蝠风暴阶段！",
+      "en_US": "Phase Shift: Charles III wraps his cape and ascends into the Bat Storm phase!",
+      "ja_JP": "フェーズ移行：チャールズ3世がマントを翻し、狂乱のコウモリ嵐へ移行！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BTAUNT_CHAR_P2_02": {
+      "zh_CN": "查尔斯三世：竟然把我逼到动真格的地步……音速俯冲，接招吧！",
+      "en_US": "Charles III: Pushing me to get serious? Face my sonic dive, little hero!",
+      "ja_JP": "チャールズ3世：私を本気にさせるとはな……音速急降下を受けてみよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_CHAR_P2_03": {
+      "zh_CN": "查尔斯三世：别妄想用慢动作抓我的尾巴，我的振翅速度超越你的镜头！",
+      "en_US": "Charles III: Do not try catching me with Slow! My wings outpace your camera!",
+      "ja_JP": "チャールズ3世：スローで捉える気か？我が羽ばたきは貴様のカメラを超える！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_CHAR_BRK_01": {
+      "zh_CN": "查尔斯三世：可恶！我的高礼帽被打歪了，你这毫无礼貌的红衣小子！",
+      "en_US": "Charles III: Curse you! You crooked my top hat, you ill-mannered red brat!",
+      "ja_JP": "チャールズ3世：おのれ！シルクハットを傾けおって、無礼な赤い小僧め！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_CHAR_BRK_02": {
+      "zh_CN": "破防反应：查尔斯三世的蝙蝠护盾被 Mach Speed 吹散，立刻追击！",
+      "en_US": "Armor Break: Charles III's bat shield scattered by Mach Speed! Press the attack!",
+      "ja_JP": "装甲破壊：チャールズ3世のコウモリ障壁がマッハスピードで霧散！追撃せよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BTAUNT_CHAR_BRK_03": {
+      "zh_CN": "查尔斯三世：呜哇！翅膀抽筋了，竟然从钟楼顶上摔了下来！",
+      "en_US": "Charles III: Gah! My wings cramped! Falling straight off the bell tower!",
+      "ja_JP": "チャールズ3世：ぐわっ！翼がつった、鐘楼の天井から墜落するとは！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_CHAR_BRK_04": {
+      "zh_CN": "查尔斯三世：这记特写重踢……连我的贵族披风都被震成碎布了！",
+      "en_US": "Charles III: That Zoom In kick tore my noble cape to shreds!",
+      "ja_JP": "チャールズ3世：このズームインの蹴り……我が気高きマントがぼろぼろだ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_CHAR_DEF_01": {
+      "zh_CN": "查尔斯三世：不可能……高贵的 Six Majin 先锋竟会败在无名小卒手下！",
+      "en_US": "Charles III: Impossible... The noble vanguard of the Six Majin defeated by a nobody!",
+      "ja_JP": "チャールズ3世：あり得ぬ……Six Majinの気高き先鋒が無名の小僧に敗れるとは！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_CHAR_DEF_02": {
+      "zh_CN": "查尔斯三世：记住我的警告，红侠乔……后面的同僚绝不会像我这般绅士！",
+      "en_US": "Charles III: Heed my warning, Viewtiful Joe... My peers will show zero courtesy!",
+      "ja_JP": "チャールズ3世：覚えておけ、ジョー……次に待つ仲間は私ほど紳士ではないぞ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_CHAR_DEF_03": {
+      "zh_CN": "查尔斯三世：我的夜曲就此休止……请把灯光调暗一些吧。",
+      "en_US": "Charles III: My nocturne ends here... Kindly dim the spotlights as I bow out.",
+      "ja_JP": "チャールズ3世：我が夜想曲はこれまで……せめて照明を落としてくれ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_CHAR_TIP_01": {
+      "zh_CN": "头目提示：查尔斯三世倒挂在天花板时，击落周围蝙蝠可迫使其坠地。",
+      "en_US": "Boss Tip: Strike nearby bats while Charles III hangs overhead to force him down.",
+      "ja_JP": "ボスヒント：天井にぶら下がるチャールズ3世は周囲のコウモリを叩くと落下する。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_CHAR_TIP_02": {
+      "zh_CN": "头目提示：在慢动作下将坠落的钟乳石打碎，可获得额外回复与 V 点数。",
+      "en_US": "Boss Tip: Shatter falling stalactites during Slow for extra recovery and V-Points.",
+      "ja_JP": "ボスヒント：落下する鍾乳石をスローで砕くと追加の回復とVポイントが得られる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_CHAR_TIP_03": {
+      "zh_CN": "查尔斯三世击败：第一幕核心胶片已回收！",
+      "en_US": "Charles III Defeated: Act One master reel recovered!",
+      "ja_JP": "チャールズ3世撃破：第一幕のマスターフィルムを回収！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BTAUNT_HULK_P1_01": {
+      "zh_CN": "浩克·戴维森：吼哦哦！老子最讨厌爱耍帅的小不点，吃我一斧！",
+      "en_US": "Hulk Davidson: Graaah! I hate flashy runts! Taste my flaming battle axe!",
+      "ja_JP": "ハルク・デビッドソン：グオオオ！気取ったチビは大嫌いだ、炎の斧を食らえ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_HULK_P1_02": {
+      "zh_CN": "浩克·戴维森：整条大街都是老子的保龄球道，别想跑掉！",
+      "en_US": "Hulk Davidson: This whole street is my bowling alley! Nowhere to run!",
+      "ja_JP": "ハルク・デビッドソン：この大通りは俺様の独壇場だ！逃げられると思うな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_HULK_P1_03": {
+      "zh_CN": "浩克·戴维森：火焰吐息预备——把你烤成焦炭红侠！",
+      "en_US": "Hulk Davidson: Flame breath ready! Time to roast you crisp, little hero!",
+      "ja_JP": "ハルク・デビッドソン：火炎放射いくぜ！こんがり丸焼きにしてやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_HULK_P2_01": {
+      "zh_CN": "阶段转换：浩克·戴维森点燃全身装甲，启动连环导弹齐射阶段！",
+      "en_US": "Phase Shift: Hulk Davidson ignites his armor and enters Missile Barrage phase!",
+      "ja_JP": "フェーズ移行：ハルク・デビッドソンが全身に炎を纏い、ミサイル連射へ移行！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BTAUNT_HULK_P2_02": {
+      "zh_CN": "浩克·戴维森：老子彻底火大了！尝尝这轮追踪导弹雨的滋味！",
+      "en_US": "Hulk Davidson: Now I am really ticked off! Eat this storm of homing missiles!",
+      "ja_JP": "ハルク・デビッドソン：完全にキレたぜ！追尾ミサイルの雨を味わいやがれ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_HULK_P2_03": {
+      "zh_CN": "浩克·戴维森：把你的慢动作收起来！老子的巨斧重劈连时间都能劈开！",
+      "en_US": "Hulk Davidson: Keep your Slow! My axe cleave splits time itself!",
+      "ja_JP": "ハルク・デビッドソン：スローなんざ引っ込めろ！俺の大斧は時間ごと叩き斬る！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_HULK_BRK_01": {
+      "zh_CN": "浩克·戴维森：咕哇！混账，你竟然把老子发射的导弹一脚踢回我脸上了！",
+      "en_US": "Hulk Davidson: Gwah! You jerk, you kicked my own missile right into my face!",
+      "ja_JP": "ハルク・デビッドソン：ぐわっ！てめえ、俺のミサイルを顔面へ蹴り返したな！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_HULK_BRK_02": {
+      "zh_CN": "破防反应：浩克·戴维森的火焰护甲被反弹导弹炸裂，防御大幅下降！",
+      "en_US": "Armor Break: Hulk Davidson's flame armor cracked by reflected missiles!",
+      "ja_JP": "装甲破壊：跳ね返したミサイルでハルクの炎装甲が粉砕！防御が大幅低下！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BTAUNT_HULK_BRK_03": {
+      "zh_CN": "浩克·戴维森：我的犀牛角都震麻了！你小子拳头里藏铁块了吗？！",
+      "en_US": "Hulk Davidson: My rhino horn is numb! Are you hiding steel in those gloves?!",
+      "ja_JP": "ハルク・デビッドソン：自慢の角が痺れやがった！グローブに鉄塊でも詰めてんのか！？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_HULK_BRK_04": {
+      "zh_CN": "浩克·戴维森：等等，我的巨斧卡在地板缝里拔不出来了！",
+      "en_US": "Hulk Davidson: Hey, wait! My axe is wedged in the pavement!",
+      "ja_JP": "ハルク・デビッドソン：おい待て、大斧が地面に食い込んで抜けねえぞ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_HULK_DEF_01": {
+      "zh_CN": "浩克·戴维森：呃啊……堂堂铁血犀牛竟会被一个小个子打翻在地！",
+      "en_US": "Hulk Davidson: Urgh... Taken down by a pint-sized hero? Unbelievable!",
+      "ja_JP": "ハルク・デビッドソン：ぐっ……この俺様がちっこいヒーローにぶっ飛ばされるとは！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_HULK_DEF_02": {
+      "zh_CN": "浩克·戴维森：算你狠，红侠乔……但海底基地的格兰·布鲁斯会把你一口吞掉！",
+      "en_US": "Hulk Davidson: You win this round, Joe... Gran Bruce will swallow you whole!",
+      "ja_JP": "ハルク・デビッドソン：今回は俺の負けだ……だがグラン・ブルースに丸呑みされろ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_HULK_DEF_03": {
+      "zh_CN": "浩克·戴维森：轰隆……老子的火焰熄灭了，今天先认栽吧。",
+      "en_US": "Hulk Davidson: Crash... My flames are out. I owe you a rematch someday.",
+      "ja_JP": "ハルク・デビッドソン：ドスン……炎が消えちまった。今日は潔く負けを認めるぜ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_HULK_TIP_01": {
+      "zh_CN": "头目提示：浩克·戴维森吐出导弹时开启慢动作，用重拳将其击回可瞬间破防。",
+      "en_US": "Boss Tip: Activate Slow when Hulk fires missiles and punch them back to stun him.",
+      "ja_JP": "ボスヒント：ミサイル発射時にスローで殴り返すと一気に装甲破壊と気絶を狙える。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_HULK_TIP_02": {
+      "zh_CN": "头目提示：躲避巨斧横扫后贴身使用炽热百烈拳，可高效削减其护甲。",
+      "en_US": "Boss Tip: Dodge his axe sweep and punish closely with Red Hot One Hundred.",
+      "ja_JP": "ボスヒント：大斧の薙ぎ払いを避けたら密着してレッドホットワンハンドレッドを叩き込め。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_HULK_TIP_03": {
+      "zh_CN": "浩克·戴维森击败：红莲大道已恢复通畅！",
+      "en_US": "Hulk Davidson Defeated: Red Hot Boulevard is clear!",
+      "ja_JP": "ハルク・デビッドソン撃破：大通りの安全を確保！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BTAUNT_BRUC_P1_01": {
+      "zh_CN": "格兰·布鲁斯：嘎哈哈！欢迎光临海底自助餐，今晚主菜就是红侠乔！",
+      "en_US": "Gran Bruce: Gahaha! Welcome to the deep-sea buffet! Tonight's entree is Joe!",
+      "ja_JP": "グラン・ブルース：ガハハ！深海ビュッフェへようこそ、今夜のメインはジョーだ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_BRUC_P1_02": {
+      "zh_CN": "格兰·布鲁斯：在深海潜艇里，谁也逃不出大白鲨的咬合范围！",
+      "en_US": "Gran Bruce: Inside this submarine, nobody escapes a great white's jaws!",
+      "ja_JP": "グラン・ブルース：深海潜水艦の中で俺の牙から逃げられる奴はいねえ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_BRUC_P1_03": {
+      "zh_CN": "格兰·布鲁斯：水压暴涨！看看你这身红衣服扛不扛得住我的甩尾！",
+      "en_US": "Gran Bruce: Water pressure rising! Can that red suit survive my tail slam?",
+      "ja_JP": "グラン・ブルース：水圧急上昇！俺の尾びれの一撃に耐えられるか試してやろう！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_BRUC_P2_01": {
+      "zh_CN": "阶段转换：格兰·布鲁斯潜入深水区，开始布设连锁浮游水雷！",
+      "en_US": "Phase Shift: Gran Bruce dives deep and deploys chained floating sea mines!",
+      "ja_JP": "フェーズ移行：グラン・ブルースが潜航し、連鎖浮遊機雷を展開開始！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BTAUNT_BRUC_P2_02": {
+      "zh_CN": "格兰·布鲁斯：吞下海水再一口喷出来！接招吧，深海漩涡吞噬！",
+      "en_US": "Gran Bruce: Gulp it down and blast it out! Taste my deep-sea vortex!",
+      "ja_JP": "グラン・ブルース：海水ごと飲み込んでやる！食らえ、深海大渦巻き！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_BRUC_P2_03": {
+      "zh_CN": "格兰·布鲁斯：嘿嘿，水雷阵已经铺满全场，我看你往哪儿落脚！",
+      "en_US": "Gran Bruce: Heh, sea mines fill the whole bay! Try finding safe ground now!",
+      "ja_JP": "グラン・ブルース：へへっ、機雷原で埋め尽くしてやったぜ！足の踏み場もあるまい！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_BRUC_BRK_01": {
+      "zh_CN": "格兰·布鲁斯：噗哈！好辣好烫！谁把水雷塞进我嘴里的？！",
+      "en_US": "Gran Bruce: Bwah! Spicy and scorching! Who stuffed a sea mine into my mouth?!",
+      "ja_JP": "グラン・ブルース：ぶはっ！熱っ！誰だ俺の口に機雷を放り込んだのは！？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_BRUC_BRK_02": {
+      "zh_CN": "破防反应：格兰·布鲁斯误吞水雷发生内爆，露出了毫无防备的腹部！",
+      "en_US": "Armor Break: Gran Bruce swallowed a sea mine! His belly is wide open!",
+      "ja_JP": "装甲破壊：グラン・ブルースが機雷を誤飲し大爆発！腹部の無防備な隙を狙え！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BTAUNT_BRUC_BRK_03": {
+      "zh_CN": "格兰·布鲁斯：哎哟我的牙！咬到铁壳子了，疼得我眼泪直流！",
+      "en_US": "Gran Bruce: Ow, my teeth! Bit straight into an iron shell!",
+      "ja_JP": "グラン・ブルース：いてて、歯が折れそうだ！鉄の塊を噛んじまったぜ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_BRUC_BRK_04": {
+      "zh_CN": "格兰·布鲁斯：别用 Mach Speed 绕着我转了，我这条大鲨鱼要晕船啦！",
+      "en_US": "Gran Bruce: Quit circling me with Mach Speed! This shark is getting seasick!",
+      "ja_JP": "グラン・ブルース：マッハスピードで回るな！サメの俺が船酔いしちまう！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_BRUC_DEF_01": {
+      "zh_CN": "格兰·布鲁斯：咕噜噜……我竟然在自己的主场被红侠乔做成了生鱼片！",
+      "en_US": "Gran Bruce: Glub... Turned into sashimi on my own home turf by Viewtiful Joe!",
+      "ja_JP": "グラン・ブルース：ごぼぼ……ホームグラウンドで刺身同然にされるとはな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_BRUC_DEF_02": {
+      "zh_CN": "格兰·布鲁斯：别笑得太早……真正恐怖的影子还在基地深处等着你呢！",
+      "en_US": "Gran Bruce: Do not laugh too soon... A far deadlier shadow waits deeper inside!",
+      "ja_JP": "グラン・ブルース：笑うのはまだ早いぜ……奥にはもっとヤバい影が待ってるからな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_BRUC_DEF_03": {
+      "zh_CN": "格兰·布鲁斯：肚子吃太饱水雷了……浮上水面休息会儿吧。",
+      "en_US": "Gran Bruce: Too many sea mines in my stomach... Floating up for a nap.",
+      "ja_JP": "グラン・ブルース：機雷を食いすぎた……ちょっと水面で昼寝してくるぜ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_BRUC_TIP_01": {
+      "zh_CN": "头目提示：当格兰·布鲁斯张口吸气时，将水雷打入其口中可触发长时间晕眩。",
+      "en_US": "Boss Tip: Knock a sea mine into Gran Bruce's jaws during his inhale to stun him.",
+      "ja_JP": "ボスヒント：吸い込み中に機雷を口へ叩き込むと長時間ピヨらせることができる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_BRUC_TIP_02": {
+      "zh_CN": "头目提示：在水中跳跃高度更高，善用慢动作滞空躲避他的冲刺撕咬。",
+      "en_US": "Boss Tip: Jumps reach higher underwater. Use Slow midair to clear his lunge.",
+      "ja_JP": "ボスヒント：水中ではジャンプ高度が上がる。スロー滞空で突進噛みつきを回避しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_BRUC_TIP_03": {
+      "zh_CN": "格兰·布鲁斯击败：深海潜艇威胁已解除！",
+      "en_US": "Gran Bruce Defeated: Deep-sea submarine threat neutralized!",
+      "ja_JP": "グラン・ブルース撃破：深海潜水艦の脅威を排除！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BTAUNT_AJOE_P1_01": {
+      "zh_CN": "另一位乔：哼，你就是那个自称主角的冒牌货？让我教你什么叫真正的帅气！",
+      "en_US": "Another Joe: Hmph, so you call yourself the star? Let me teach you real style!",
+      "ja_JP": "アナザージョー：フン、主役気取りの偽物か？本物のカッコよさを教えてやろう！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_AJOE_P1_02": {
+      "zh_CN": "另一位乔：你能用 VFX，我同样也能！准备迎接镜像对决吧！",
+      "en_US": "Another Joe: You wield VFX, and so do I! Prepare for a mirror showdown!",
+      "ja_JP": "アナザージョー：お前がVFXを使うなら俺も使う！鏡の決闘を始めようぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_AJOE_P1_03": {
+      "zh_CN": "另一位乔：先吃我一发 Six Machine 激光支援射击！",
+      "en_US": "Another Joe: First up, dodge this Six Machine laser strafing run!",
+      "ja_JP": "アナザージョー：まずはシックスマシンのレーザー援護射撃をかわしてみな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_AJOE_P2_01": {
+      "zh_CN": "阶段转换：另一位乔召唤全息分身阵，真身隐藏在幻影之中！",
+      "en_US": "Phase Shift: Another Joe summons holographic decoys to conceal his real body!",
+      "ja_JP": "フェーズ移行：アナザージョーが分身を展開！本物は幻影の中に潜んでいる！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BTAUNT_AJOE_P2_02": {
+      "zh_CN": "另一位乔：猜猜哪一个才是真正的我？猜错可是要吃粉红冲击炸弹的！",
+      "en_US": "Another Joe: Guess which one is the real me! Pick wrong and eat Shocking Pink!",
+      "ja_JP": "アナザージョー：どれが本物か当ててみな！外せばショッキングピンクのお見舞いだ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_AJOE_P2_03": {
+      "zh_CN": "另一位乔：慢动作对慢动作！看看究竟谁的反应更胜一筹！",
+      "en_US": "Another Joe: Slow against Slow! Let us see whose reflexes reign supreme!",
+      "ja_JP": "アナザージョー：スロー対スローだ！どちらの反応速度が上か勝負しようぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_AJOE_BRK_01": {
+      "zh_CN": "另一位乔：啧！竟然一眼识破了我的分身破绽，眼力不错嘛！",
+      "en_US": "Another Joe: Tch! You spotted the real body in one glance? Sharp eyes!",
+      "ja_JP": "アナザージョー：チッ！分身の隙を一目で見抜くとは、なかなか良い目をしてるな！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_AJOE_BRK_02": {
+      "zh_CN": "破防反应：另一位乔的分身全部消散，真身陷入硬直！",
+      "en_US": "Armor Break: All Another Joe decoys vanished! The real body is staggered!",
+      "ja_JP": "装甲破壊：アナザージョーの分身が全滅！本体の隙にコンボを叩き込め！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BTAUNT_AJOE_BRK_03": {
+      "zh_CN": "另一位乔：可恶，我的回旋镖怎么被你顺手弹回来了？！",
+      "en_US": "Another Joe: Damn, you deflected my own Voomerang straight back at me?!",
+      "ja_JP": "アナザージョー：くそっ、俺のブーメランをそのまま弾き返しやがったな！？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_AJOE_BRK_04": {
+      "zh_CN": "另一位乔：好险……再慢一帧，我的面罩就要被你打裂了！",
+      "en_US": "Another Joe: Close call... One frame slower and my visor would have cracked!",
+      "ja_JP": "アナザージョー：危ねえ……あと1フレーム遅れてたらバイザーが割れるところだった！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_AJOE_DEF_01": {
+      "zh_CN": "另一位乔：哈……不愧是蓝队长选中的人，你的红侠之魂确实货真价实。",
+      "en_US": "Another Joe: Ha... No wonder Captain Blue chose you. Your hero spirit is genuine.",
+      "ja_JP": "アナザージョー：はっ……さすがキャプテン・ブルーが見込んだ男だ、本物の魂だな。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_AJOE_DEF_02": {
+      "zh_CN": "另一位乔：记住，影子的存在是为了衬托主角的光芒。继续向前冲吧！",
+      "en_US": "Another Joe: Remember, shadows exist to make the star shine brighter. Keep going!",
+      "ja_JP": "アナザージョー：影は主役の光を際立たせるためにある。迷わず先へ進め！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_AJOE_DEF_03": {
+      "zh_CN": "另一位乔：这一场打得很痛快，下次再比比谁的连击更华丽！",
+      "en_US": "Another Joe: What a rush! Next time we settle whose combo looks flashier!",
+      "ja_JP": "アナザージョー：最高に熱い勝負だったぜ！次はどっちのコンボが華麗か競おうな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_AJOE_TIP_01": {
+      "zh_CN": "头目提示：另一位乔分身时，开启慢动作观察唯一动作不同步的真身。",
+      "en_US": "Boss Tip: During decoys, use Slow to spot the real body moving out of sync.",
+      "ja_JP": "ボスヒント：分身時はスローを使い、わずかに動きが異なる本物を見極めよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_AJOE_TIP_02": {
+      "zh_CN": "头目提示：当他呼叫机甲激光扫射时，贴近地面滑铲或跳至安全死角。",
+      "en_US": "Boss Tip: When he calls laser sweeps, use Sliding or jump into the safe gap.",
+      "ja_JP": "ボスヒント：レーザー掃射中はスライディングやジャンプで安全地帯へ潜り込もう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_AJOE_TIP_03": {
+      "zh_CN": "另一位乔击败：镜像试炼完美通过！",
+      "en_US": "Another Joe Defeated: Mirror trial cleared with style!",
+      "ja_JP": "アナザージョー撃破：鏡の試練を見事突破！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BTAUNT_ALAS_P1_01": {
+      "zh_CN": "魔剑阿拉斯托尔：雷霆之刃已苏醒！红衣的挑战者，展示你的觉悟吧！",
+      "en_US": "Alastor: The blade of thunder awakens! Crimson challenger, show your resolve!",
+      "ja_JP": "アラストル：雷鳴の刃は目覚めた！紅き挑戦者よ、その覚悟を示してみせよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_ALAS_P1_02": {
+      "zh_CN": "魔剑阿拉斯托尔：在电光闪耀的瞬间，弱者甚至来不及看清剑锋！",
+      "en_US": "Alastor: In a flash of lightning, the weak cannot even glimpse my edge!",
+      "ja_JP": "アラストル：稲妻の閃光の前では、弱者は剣先すら捉えることはできぬ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_ALAS_P1_03": {
+      "zh_CN": "魔剑阿拉斯托尔：来吧，让我听听你的拳头与魔剑碰撞的鸣响！",
+      "en_US": "Alastor: Come! Let me hear your fists ring against the demon blade!",
+      "ja_JP": "アラストル：来い！貴様の拳と魔剣が火花を散らす音を聞かせてみよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_ALAS_P2_01": {
+      "zh_CN": "阶段转换：魔剑阿拉斯托尔解放魔人化形态，雷暴漩涡席卷古堡！",
+      "en_US": "Phase Shift: Alastor unleashes Devil Trigger! A lightning vortex engulfs the hall!",
+      "ja_JP": "フェーズ移行：アラストルが魔人化を解放！雷撃の渦が古城を飲み込む！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BTAUNT_ALAS_P2_02": {
+      "zh_CN": "魔剑阿拉斯托尔：这才是我的真身！在疾风骤雨般的斩击中起舞吧！",
+      "en_US": "Alastor: Behold my true form! Dance amidst a tempest of thunderous slashes!",
+      "ja_JP": "アラストル：これぞ我が真の姿！疾風怒濤の雷撃斬の中で舞い踊るがいい！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_ALAS_P2_03": {
+      "zh_CN": "魔剑阿拉斯托尔：飞剑环绕！就算你开启 Mach Speed 也休想轻易近身！",
+      "en_US": "Alastor: Orbiting blades! Not even Mach Speed will let you close in lightly!",
+      "ja_JP": "アラストル：飛剣展開！マッハスピードとて容易には踏み込ませぬぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_ALAS_BRK_01": {
+      "zh_CN": "魔剑阿拉斯托尔：精彩！竟能在空手状态下架开我的雷霆突刺！",
+      "en_US": "Alastor: Splendid! Parrying my thunder thrust bare-handed takes true grit!",
+      "ja_JP": "アラストル：見事だ！素手で我が雷撃突きを弾き返すとは大した度胸だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_ALAS_BRK_02": {
+      "zh_CN": "破防反应：魔剑阿拉斯托尔的雷电护体被特写重击打断，魔人化解除！",
+      "en_US": "Armor Break: Alastor's lightning aura shattered by Zoom In! Form reverted!",
+      "ja_JP": "装甲破壊：ズームインの重撃でアラストルの雷纏いが霧散！魔人化が解除された！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BTAUNT_ALAS_BRK_03": {
+      "zh_CN": "魔剑阿拉斯托尔：哼，好一记沉重的反击……我的剑刃都在震颤！",
+      "en_US": "Alastor: Hmph, what a heavy counter... Even my blade trembles from the shock!",
+      "ja_JP": "アラストル：フン、凄まじい一撃だ……我が刃までもが震えているぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_ALAS_BRK_04": {
+      "zh_CN": "魔剑阿拉斯托尔：有意思，你的节奏竟然跟上了我的瞬移斩击！",
+      "en_US": "Alastor: Intriguing! Your rhythm actually kept pace with my blink slashes!",
+      "ja_JP": "アラストル：面白い、我が瞬間移動斬りのリズムに食らいついてくるとはな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_ALAS_DEF_01": {
+      "zh_CN": "魔剑阿拉斯托尔：哈哈哈哈！痛快！很久没有遇过如此炙热的对手了！",
+      "en_US": "Alastor: Hahaha! Exhilarating! Ages have passed since I fought such fire!",
+      "ja_JP": "アラストル：はははは！痛快だ！これほど熱い相手と斬り合ったのは久々だぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_ALAS_DEF_02": {
+      "zh_CN": "魔剑阿拉斯托尔：收下我的敬意吧，红侠乔。我们的宿命对决绝不会止步于此。",
+      "en_US": "Alastor: Take my respect, Viewtiful Joe. Our fateful duel will not end here.",
+      "ja_JP": "アラストル：敬意を表しよう、ジョー。我らの宿命の対決はまだ終わらぬぞ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_ALAS_DEF_03": {
+      "zh_CN": "魔剑阿拉斯托尔：待你通关试炼，或许我会亲自借你这把雷霆之力。",
+      "en_US": "Alastor: Clear your trial, and perhaps I will lend you this thunder myself.",
+      "ja_JP": "アラストル：試練を制した暁には、我が雷撃の力を直々に貸してやってもよい。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_ALAS_TIP_01": {
+      "zh_CN": "头目提示：魔剑阿拉斯托尔释放旋转飞剑时，可用慢动作精准反击打落剑阵。",
+      "en_US": "Boss Tip: When Alastor spins orbiting swords, use Slow to swat them down.",
+      "ja_JP": "ボスヒント：回転飛剣はスローでタイミングを合わせて打ち落とすことができる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_ALAS_TIP_02": {
+      "zh_CN": "头目提示：其瞬移斩击有固定三段节奏，连续闪避第三击后可触发大硬直。",
+      "en_US": "Boss Tip: His blink slashes follow a three-beat rhythm. Dodge the third to punish.",
+      "ja_JP": "ボスヒント：瞬間移動斬りは三拍子のリズム。三撃目を回避すると大きな隙が生じる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_ALAS_TIP_03": {
+      "zh_CN": "魔剑阿拉斯托尔击败：雷霆古堡试炼达成！",
+      "en_US": "Alastor Defeated: Thunder Castle duel conquered!",
+      "ja_JP": "アラストル撃破：雷鳴の古城の決闘を制覇！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BTAUNT_FLEO_P1_01": {
+      "zh_CN": "烈焰狮子王：咆哮吧，烈火！弱小的英雄，准备好在熔岩中化为灰烬了吗？",
+      "en_US": "Fire Leo: Roar, eternal flames! Little hero, ready to turn to ash in lava?",
+      "ja_JP": "ファイヤーレオ：吠えろ、紅蓮の炎よ！小さき英雄よ、溶岩で灰になる覚悟はあるか？",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_FLEO_P1_02": {
+      "zh_CN": "烈焰狮子王：吾乃 Six Majin 最强猛兽！普通的拳头连吾的烈焰护盾都碰不到！",
+      "en_US": "Fire Leo: I am the mightiest of the Six Majin! No mere fist pierces my flame shield!",
+      "ja_JP": "ファイヤーレオ：我こそSix Majin最強の獣！並の拳では炎の鎧に触れることすら叶わぬ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_FLEO_P1_03": {
+      "zh_CN": "烈焰狮子王：躲开这轮五连爪击吧！只要漏掉一拍，便会被烈火吞没！",
+      "en_US": "Fire Leo: Evade my five-claw rush! Miss a single beat and the fire claims you!",
+      "ja_JP": "ファイヤーレオ：五連爪撃をかわしてみよ！一拍でも遅れれば業火に呑まれるぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_FLEO_P2_01": {
+      "zh_CN": "阶段转换：烈焰狮子王冲向高空化作陨石火球，进入熔岩流星雨阶段！",
+      "en_US": "Phase Shift: Fire Leo leaps skyward as a burning meteor! Lava Meteor phase begins!",
+      "ja_JP": "フェーズ移行：ファイヤーレオが隕石と化す！溶岩メテオフェーズへ移行！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BTAUNT_FLEO_P2_02": {
+      "zh_CN": "烈焰狮子王：天空都在燃烧！迎接这场席卷竞技场的炎爆冲击吧！",
+      "en_US": "Fire Leo: The sky itself burns! Brace for the magma wave sweeping the arena!",
+      "ja_JP": "ファイヤーレオ：空そのものが燃え上がる！闘技場を焼き尽くす炎波を受けよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_FLEO_P2_03": {
+      "zh_CN": "烈焰狮子王：竟然能连续躲开吾的疾风爪击……你的双腿是由钢铁铸成的吗？",
+      "en_US": "Fire Leo: Dodging my entire claw flurry? Are your legs forged of pure steel?!",
+      "ja_JP": "ファイヤーレオ：我が疾風爪撃をすべて避けるとは……鋼の脚でも持っているのか？",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_FLEO_BRK_01": {
+      "zh_CN": "烈焰狮子王：呜吼！！吾的火焰护罩竟然被你的极速旋风吹灭了？！",
+      "en_US": "Fire Leo: Groaar!! My flame barrier extinguished by your speed whirlwind?!",
+      "ja_JP": "ファイヤーレオ：グオオッ！！我が炎の鎧が貴様の高速竜巻で吹き消されただと！？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_FLEO_BRK_02": {
+      "zh_CN": "破防反应：烈焰狮子王的烈焰外衣彻底熄灭，进入长时间晕眩窗口！",
+      "en_US": "Armor Break: Fire Leo's flame cloak extinguished! Long stun window open!",
+      "ja_JP": "装甲破壊：ファイヤーレオの炎纏いが完全消滅！今こそ最大の反撃チャンスだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BTAUNT_FLEO_BRK_03": {
+      "zh_CN": "烈焰狮子王：不可饶恕！竟敢把灼热岩浆弹原封不动打回吾的胸口！",
+      "en_US": "Fire Leo: Unforgivable! You slammed my own magma boulder back at my chest!",
+      "ja_JP": "ファイヤーレオ：許せぬ！我が溶岩弾をそのまま胸元へ打ち返すとは何事だ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_FLEO_BRK_04": {
+      "zh_CN": "烈焰狮子王：好沉重的特写连打……吾的鬃毛都在剧烈颤抖！",
+      "en_US": "Fire Leo: Such crushing Zoom In blows... Even my fiery mane shudders!",
+      "ja_JP": "ファイヤーレオ：なんと重いズームイン連撃だ……我が紅蓮の鬣が震えておる！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_FLEO_DEF_01": {
+      "zh_CN": "烈焰狮子王：吼……吾之烈焰熄灭了。红侠乔，你的勇气比岩浆更加炽热！",
+      "en_US": "Fire Leo: Roar... My flames fade. Viewtiful Joe, your courage burns hotter than magma!",
+      "ja_JP": "ファイヤーレオ：ガオォ……我が炎は尽きた。ジョーよ、貴様の勇気は溶岩より熱い！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_FLEO_DEF_02": {
+      "zh_CN": "烈焰狮子王：去吧，穿过这扇大门，去直面蓝王隐藏在星海尽头的真相！",
+      "en_US": "Fire Leo: Go forth through that gate, and face the truth King Blue hides in space!",
+      "ja_JP": "ファイヤーレオ：行け、その扉の先へ。キング・ブルーが宇宙に隠した真実を見届けよ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_FLEO_DEF_03": {
+      "zh_CN": "烈焰狮子王：能与真正的英雄死斗至此，吾这一生毫无遗憾。",
+      "en_US": "Fire Leo: Fighting a true hero to the bitter end leaves this beast with zero regrets.",
+      "ja_JP": "ファイヤーレオ：真の英雄と全力で戦えたのだ、この獣に一片の悔いもない。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_FLEO_TIP_01": {
+      "zh_CN": "头目提示：烈焰狮子王护盾开启时，请先连续闪避其五连爪击使其头晕破盾。",
+      "en_US": "Boss Tip: While his flame shield is up, dodge all five claws to dizzy and strip it.",
+      "ja_JP": "ボスヒント：炎纏い中は五連爪撃をすべて回避すると気絶し、炎の鎧が解除される。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_FLEO_TIP_02": {
+      "zh_CN": "头目提示：陨石落地产生的火圈可用二段跳配合慢动作安全越过。",
+      "en_US": "Boss Tip: Clear the shockwave rings after meteor impacts using double-jump and Slow.",
+      "ja_JP": "ボスヒント：隕石落下後の炎リングは二段ジャンプとスローで安全に飛び越えよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_FLEO_TIP_03": {
+      "zh_CN": "烈焰狮子王击败：熔岩神殿通关，通往轨道电梯的道路开启！",
+      "en_US": "Fire Leo Defeated: Magma temple cleared! The path to the orbital elevator opens!",
+      "ja_JP": "ファイヤーレオ撃破：溶岩神殿を制覇し、軌道エレベーターへの道が開かれた！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BTAUNT_KBLU_P1_01": {
+      "zh_CN": "蓝王：站上宇宙之巅的感觉如何，红侠乔？现在开始最终审核！",
+      "en_US": "King Blue: How does the summit of space feel, Viewtiful Joe? Final audition begins!",
+      "ja_JP": "キング・ブルー：宇宙の頂からの眺めはどうだ、ジョー？最終審査を始めよう！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_KBLU_P1_02": {
+      "zh_CN": "蓝王：我的雷霆不仅能撕裂银幕，更能检验你是否配得上英雄之名！",
+      "en_US": "King Blue: My thunder tears the screen and tests whether you merit a hero's name!",
+      "ja_JP": "キング・ブルー：我が雷鳴は銀幕を裂き、貴様が英雄に相応しいか見極める！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_KBLU_P1_03": {
+      "zh_CN": "蓝王：太天真了！单靠蛮力是无法击穿雷电王者的防御的！",
+      "en_US": "King Blue: Too naive! Brute force alone will never pierce the Thunder Sovereign!",
+      "ja_JP": "キング・ブルー：甘いな！力任せの拳では雷王の守りを貫くことなどできぬ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_KBLU_P2_01": {
+      "zh_CN": "阶段转换：蓝王展开全屏追踪雷网，进入雷霆霸主第二阶段！",
+      "en_US": "Phase Shift: King Blue deploys homing thunder nets! Thunder Sovereign Phase Two!",
+      "ja_JP": "フェーズ移行：キング・ブルーが追尾雷網を展開！雷霆の覇者・第二段階へ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BTAUNT_KBLU_P2_02": {
+      "zh_CN": "蓝王：看看你能否在这场雷暴交响曲中保住你的连击数吧！",
+      "en_US": "King Blue: Let us see if you can keep your combo alive inside this thunder symphony!",
+      "ja_JP": "キング・ブルー：この雷鳴の交響曲の中でコンボを繋ぎ続けられるか見せてみよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_KBLU_P2_03": {
+      "zh_CN": "蓝王：时间减速？那我也用高速雷步将你逼入绝境！",
+      "en_US": "King Blue: Time dilation? Then my lightning step will corner you regardless!",
+      "ja_JP": "キング・ブルー：時間減速か？ならば雷電歩法で貴様を追い詰めてみせよう！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_KBLU_BRK_01": {
+      "zh_CN": "蓝王：唔！雷电护甲被你的慢动作特写震碎了……干得好，乔！",
+      "en_US": "King Blue: Ngh! My thunder armor shattered by Slow Zoom In... Well done, Joe!",
+      "ja_JP": "キング・ブルー：ぐっ！スローズームインで雷装甲を砕くとは……見事だ、ジョー！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_KBLU_BRK_02": {
+      "zh_CN": "破防反应：蓝王的雷霆结界崩溃，抓住反击窗口释放终结连段！",
+      "en_US": "Armor Break: King Blue's thunder barrier collapsed! Unleash your finisher combo!",
+      "ja_JP": "装甲破壊：キング・ブルーの雷結界が崩壊！今こそフィニッシュコンボの好機だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_BTAUNT_KBLU_BRK_03": {
+      "zh_CN": "蓝王：这股压迫感……你真的把我的教诲融会贯通了！",
+      "en_US": "King Blue: That overwhelming pressure... You truly mastered everything I taught!",
+      "ja_JP": "キング・ブルー：この圧倒的な気迫……私の教えを完全に自分のものにしたな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_KBLU_BRK_04": {
+      "zh_CN": "蓝王：别停手！拿出你最华丽的永恒红侠终结这一幕吧！",
+      "en_US": "King Blue: Do not hold back! End this scene with your brightest Viewtiful Forever!",
+      "ja_JP": "キング・ブルー：手を止めるな！最高に華麗なビューティフルフォーエバーで締めよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_KBLU_DEF_01": {
+      "zh_CN": "蓝王：胜负已分……这场跨世代的英雄电影，主角毫无疑问是你，红侠乔。",
+      "en_US": "King Blue: It is decided... The star of this cross-era hero film is undeniably you.",
+      "ja_JP": "キング・ブルー：勝負あったな……この世代を超えた英雄映画の主役は間違いなく君だ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_KBLU_DEF_02": {
+      "zh_CN": "蓝王：能亲眼见证下一代英雄的诞生，我这个老前辈已经心满意足了。",
+      "en_US": "King Blue: Witnessing the rise of a new hero fills this old veteran with pride.",
+      "ja_JP": "キング・ブルー：次世代の英雄の誕生をこの目で見届けられた。先代として本望だ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_KBLU_DEF_03": {
+      "zh_CN": "蓝王：希尔维娅就托付给你了，乔……还有，别忘了继续拍出好电影！",
+      "en_US": "King Blue: Take good care of Silvia, Joe... and never stop making great movies!",
+      "ja_JP": "キング・ブルー：シルヴィアを頼んだぞ、ジョー……そして最高の映画を作り続けろ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_KBLU_TIP_01": {
+      "zh_CN": "头目提示：蓝王释放雷球阵时，击打雷球使其反弹可迅速削减护盾值。",
+      "en_US": "Boss Tip: Strike King Blue's lightning orbs back to strip his shield rapidly.",
+      "ja_JP": "ボスヒント：キング・ブルーの雷球を打ち返すとシールド値を素早く削ることができる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_KBLU_TIP_02": {
+      "zh_CN": "头目提示：保留至少半槽 VFX 能量以应对其全屏落雷的紧急闪避。",
+      "en_US": "Boss Tip: Keep at least half your VFX gauge ready to evade full-screen lightning.",
+      "ja_JP": "ボスヒント：全体落雷に備え、VFXゲージは常に半分以上温存しておこう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_BTAUNT_KBLU_TIP_03": {
+      "zh_CN": "蓝王击败：最终首领落败，电影世界重归和平！",
+      "en_US": "King Blue Defeated: The final sovereign falls and Movieland is saved!",
+      "ja_JP": "キング・ブルー撃破：最終決戦を制し、ムービーランドに平和が戻った！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    }
+  }
+}

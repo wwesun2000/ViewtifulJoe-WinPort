@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w4_enemies_moves_encyclopedia_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 96,
+  "entries": {
+    "W4_MOVE_CORE_01": {
+      "zh_CN": "【招式百科】红侠直拳三连击：起手最快的基础拳击连段，适合试探与衔接取消。",
+      "en_US": "[Move Codex] Hero Three-Hit Punch: Fastest startup chain, ideal for pokes and cancels.",
+      "ja_JP": "【技辞典】ヒーロー3連パンチ：発生最速の基本連撃。牽制やキャンセル始動に最適。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_02": {
+      "zh_CN": "【招式百科】红侠回旋踢三连：攻击距离更远且末段带击退，适合清理近身杂兵。",
+      "en_US": "[Move Codex] Hero Three-Hit Kick: Wider reach with knockback finisher for crowd control.",
+      "ja_JP": "【技辞典】ヒーロー3連キック：リーチが長く最終段に吹き飛ばし効果がある集団戦向け技。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_03": {
+      "zh_CN": "【招式百科】升龙上勾拳：下加拳击挑空敌人，可无缝衔接空中连击（Air Joe）。",
+      "en_US": "[Move Codex] Uppercut Launcher: Down plus Punch launches foes straight into Air Joe.",
+      "ja_JP": "【技辞典】アッパー打ち上げ：下＋パンチで敵を打ち上げ、そのままエアジョーへ繋げられる。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_04": {
+      "zh_CN": "【招式百科】俯冲飞踢：空中按踢击斜下高速俯冲，命中后自动弹起便于再次追击。",
+      "en_US": "[Move Codex] Red Hot Dive Kick: Aerial kick dives diagonally and bounces on impact.",
+      "ja_JP": "【技辞典】急降下キック：空中キックで斜め下へ急襲し、命中時の跳ね返りで追撃可能。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_05": {
+      "zh_CN": "【招式百科】二段跳：空中再按跳跃调整落点，躲避地面地震波与低空弹幕的必备动作。",
+      "en_US": "[Move Codex] Double Jump: Midair second leap essential for clearing shockwaves and low fire.",
+      "ja_JP": "【技辞典】二段ジャンプ：空中での再跳躍。地震波や低空弾幕をかわす基本回避動作。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_06": {
+      "zh_CN": "【招式百科】滑铲：低姿态高速突进，可钻过矮墙、打断敌人下盘并迅速拉近距离。",
+      "en_US": "[Move Codex] Sliding: Low-profile dash that slips under barriers and trips foes.",
+      "ja_JP": "【技辞典】スライディング：低姿勢高速突進。低い通路をくぐり敵の足元を崩せる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_07": {
+      "zh_CN": "【招式百科】受身：被击飞瞬间按跳跃立即空中翻身恢复姿态，免除倒地硬直并保住连击。",
+      "en_US": "[Move Codex] Ukemi: Tap Jump on knockback for instant air recovery with brief invulnerability.",
+      "ja_JP": "【技辞典】ウケミ：吹き飛ばされた瞬間にジャンプで即座に体勢を立て直す空中受け身。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_08": {
+      "zh_CN": "【招式百科】空中连击（Air Joe）：空中高速连续踢击，专治悬浮敌兵与空中 Boss。",
+      "en_US": "[Move Codex] Air Joe: Rapid midair kick flurry tailored for hovering units and aerial bosses.",
+      "ja_JP": "【技辞典】エアジョー：空中で高速連撃を叩き込む対空必殺技。飛行兵撃墜に絶大な威力。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_09": {
+      "zh_CN": "【招式百科】炽热百烈拳：在慢动作加特写下连续拳击触发狂风暴雨般的高速连打。",
+      "en_US": "[Move Codex] Red Hot One Hundred: Rapid-fire punch storm unleashed under Slow and Zoom In.",
+      "ja_JP": "【技辞典】レッドホットワンハンドレッド：スロー＆ズーム中の連打で放つ超高速百烈拳。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_10": {
+      "zh_CN": "【招式百科】永恒红侠：特写加慢动作蓄力后释放，一次性锁定多名眩晕敌人并瞬间清场！",
+      "en_US": "[Move Codex] Viewtiful Forever: Charge under Zoom and Slow to lock and blast dizzy foes!",
+      "ja_JP": "【技辞典】ビューティフルフォーエバー：ズーム＆スロー溜めで気絶敵を多重ロックし一掃！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_11": {
+      "zh_CN": "【招式百科】回旋镖（Voomerang）：投掷弧线回旋镖，慢动作下威力倍增且可远程触发机关。",
+      "en_US": "[Move Codex] Voomerang: Arcing boomerang that doubles power in Slow and hits distant switches.",
+      "ja_JP": "【技辞典】ブーメラン：弧を描いて飛ぶ投擲武器。スロー中は威力が倍増し遠隔スイッチも起動。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_12": {
+      "zh_CN": "【招式百科】粉红冲击炸弹：投出定时炸弹，在引爆瞬间开启慢动作可令爆炸范围与伤害剧增！",
+      "en_US": "[Move Codex] Shocking Pink: Timed bomb whose blast radius and damage soar when detonated in Slow!",
+      "ja_JP": "【技辞典】ショッキングピンク：時限爆弾。爆発の瞬間にスローをかけると威力と範囲が激増！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_13": {
+      "zh_CN": "【VFX 百科】慢动作（Slow）：放缓时间、放大拳脚冲击力、允许弹反子弹与导弹。",
+      "en_US": "[VFX Codex] Slow: Stretches time, amplifies melee force, and enables bullet and missile counters.",
+      "ja_JP": "【VFX辞典】スロー：時間を遅らせ打撃力を増幅。銃弾やミサイルの弾き返しが可能になる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_14": {
+      "zh_CN": "【VFX 百科】极速（Mach Speed）：高速连击点燃赤红烈焰，同时生成高速残像协同追击周围目标！",
+      "en_US": "[VFX Codex] Mach Speed: Rapid strikes ignite flames and spawn afterimages attacking nearby foes!",
+      "ja_JP": "【VFX辞典】マッハスピード：高速連撃で炎を纏い、残像が周囲の敵へ自動追撃を行う！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_15": {
+      "zh_CN": "【VFX 百科】特写（Zoom In）：拉近镜头提升单次动作倍率，解锁旋转飞踢与重击震飞。",
+      "en_US": "[VFX Codex] Zoom In: Tightens camera to boost strike multipliers and unlock spin kicks.",
+      "ja_JP": "【VFX辞典】ズームイン：カメラを寄せて単発威力を強化。回転キックや吹き飛ばし技を解放。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_16": {
+      "zh_CN": "【VFX 百科】慢动作＋特写：双特效叠加的黄金组合，既能安全看破招式又能打出极限爆发！",
+      "en_US": "[VFX Codex] Slow plus Zoom In: Golden duo delivering safe reads and maximum burst damage!",
+      "ja_JP": "【VFX辞典】スロー＋ズームイン：安全な見極めと最大瞬間火力を両立する黄金コンボ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_17": {
+      "zh_CN": "【VFX 百科】极速＋特写：高速旋转突袭，可在极短时间内击破成群轻甲杂兵并点燃导火索。",
+      "en_US": "[VFX Codex] Mach Speed plus Zoom In: Blazing spin rush that clears swarms and lights fuses fast.",
+      "ja_JP": "【VFX辞典】マッハスピード＋ズームイン：超高速回転突撃。雑魚一掃と導火線点火に最適。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_18": {
+      "zh_CN": "【VFX 百科】能量过载（Burnout）：VFX 槽归零时解除变身，切记在见底前提前松键回能！",
+      "en_US": "[VFX Codex] Burnout: Depleting the VFX gauge drops your suit—release buttons before empty!",
+      "ja_JP": "【VFX辞典】バーンアウト：VFXゲージが0になると変身解除。空になる前にボタンを離せ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_19": {
+      "zh_CN": "【道具百科】VFX 涡轮充能器：大幅加快 VFX 能量自然恢复速度，连招节奏更流畅。",
+      "en_US": "[Item Codex] VFX Turbo Charger: Greatly speeds up passive VFX recharge for smoother combos.",
+      "ja_JP": "【アイテム辞典】VFXターボチャージャー：VFXゲージの自然回復速度を大幅に高める強化装備。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_20": {
+      "zh_CN": "【道具百科】生命上限提升：永久增加一格生命心槽，高难度下显著提升容错空间。",
+      "en_US": "[Item Codex] Life Up: Permanently adds one heart container for higher-difficulty endurance.",
+      "ja_JP": "【アイテム辞典】ライフアップ：最大体力をハート1個分永続増加させる必須強化。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_21": {
+      "zh_CN": "【道具百科】Take 2：生命归零时立即原地满血复活，且不扣减当前关卡进度。",
+      "en_US": "[Item Codex] Take 2: Instant full-health revival on defeat without losing stage progress.",
+      "ja_JP": "【アイテム辞典】テイク2：体力0になってもその場で全回復復活できる保険アイテム。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_22": {
+      "zh_CN": "【连招百科】基础取消链：拳 1 -> 拳 2 -> 踢 1 -> 升龙挑空 -> 空中连击（Air Joe）。",
+      "en_US": "[Combo Codex] Core Cancel Chain: Punch 1 -> Punch 2 -> Kick 1 -> Uppercut -> Air Joe.",
+      "ja_JP": "【コンボ辞典】基本キャンセル：P1→P2→K1→アッパー→エアジョーの王道空中連携。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_23": {
+      "zh_CN": "【连招百科】保龄球爆发链：闪避致晕 -> 慢动作蓄力拳击飞 -> 连续撞倒后排敌军！",
+      "en_US": "[Combo Codex] Bowling Burst: Dodge Stun -> Slow Charged Punch -> Chain knockback bowling!",
+      "ja_JP": "【コンボ辞典】ボウリング連鎖：回避気絶→スロー強パンチ吹き飛ばし→後続まとめて撃破！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_24": {
+      "zh_CN": "【连招百科】炸弹叠加技：投掷粉红冲击炸弹 -> 慢动作击飞晕眩敌人撞向炸弹同时引爆！",
+      "en_US": "[Combo Codex] Bomb Synergy: Toss Shocking Pink -> knock dizzy foe into it under Slow!",
+      "ja_JP": "【コンボ辞典】爆弾コンボ：ショッキングピンク設置→スロー吹き飛ばしで敵ごと同時起爆！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_25": {
+      "zh_CN": "【连招百科】特写旋转解围：被敌群合围时按特写加踢击，360 度旋风腿瞬间震退四周！",
+      "en_US": "[Combo Codex] Zoom Spin Escape: Press Zoom plus Kick when surrounded to blast 360 degrees!",
+      "ja_JP": "【コンボ辞典】ズーム回転脱出：囲まれたらズーム＋キックの360度旋風脚で一気に吹き飛ばせ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_26": {
+      "zh_CN": "【连招百科】双段蓄力取消：在慢动作重拳命中瞬间松开 L 键，既打满伤害又节省 VFX！",
+      "en_US": "[Combo Codex] Hit-Stop Release: Release Slow right on impact to keep peak force and save VFX!",
+      "ja_JP": "【コンボ辞典】ヒットストップ解除：命中直後にスローを離すことで高火力と省エネを両立！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_27": {
+      "zh_CN": "【连招百科】回旋镖破防接突进：远投回旋镖打晕远程兵后，立刻滑铲贴身收割！",
+      "en_US": "[Combo Codex] Voomerang Engage: Stun distant gunners with Voomerang, then Slide in to finish!",
+      "ja_JP": "【コンボ辞典】ブーメラン始動：遠距離兵をブーメランで怯ませ、スライディングで一気に詰める！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_28": {
+      "zh_CN": "【连招百科】希尔维娅重放流：满蓄力重踢命中瞬间触发 Replay，三倍伤害瞬间融化精英怪！",
+      "en_US": "[Combo Codex] Silvia Replay Loop: Trigger Replay on a charged kick for triple burst damage!",
+      "ja_JP": "【コンボ辞典】シルヴィア連撃：強蹴り命中にリプレイを重ね、3倍火力で強敵を溶かせ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_29": {
+      "zh_CN": "【连招百科】阿拉斯托尔雷剑流：空中滑翔接旋回飞剑，落地立即衔接慢动作苍雷连斩！",
+      "en_US": "[Combo Codex] Alastor Thunder Flow: Air glide into vortex blades, landing into Slow slashes!",
+      "ja_JP": "【コンボ辞典】アラストル雷剣：空中滑空→旋回剣→着地スロー連斬の流れるような攻め！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_30": {
+      "zh_CN": "【连招百科】蓝队长披风风暴：高空滑翔释放蓄力雷球，落地接特写重击席卷整场！",
+      "en_US": "[Combo Codex] Captain Blue Storm: Glide-drop a charged lightning orb into a Zoom finisher!",
+      "ja_JP": "【コンボ辞典】ブルー雷撃嵐：滑空チャージ雷球から着地ズーム強撃で戦場を制圧！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_31": {
+      "zh_CN": "【评分百科】时间、防御、V 点数三项全 V 即达成最高荣誉“Rainbow-V（彩虹 V）”！",
+      "en_US": "[Rank Codex] Earning V in Time, Defense, and V-Points awards the ultimate Rainbow-V!",
+      "ja_JP": "【評価辞典】タイム・ディフェンス・Vポイント全Vで最高称号レインボーV獲得！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CORE_32": {
+      "zh_CN": "【评分百科】善用闪避保龄球与连续不中断连击，可在 100 percent 节奏内轻松拿满 V 点数。",
+      "en_US": "[Rank Codex] Chain dodge-bowling and unbroken combos at 100 percent tempo to cap V-Points.",
+      "ja_JP": "【評価辞典】回避ボウリングと途切れないコンボ維持で、Vポイント評価Vは確実だ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_01": {
+      "zh_CN": "【反击时机 01】头顶出现上方骷髅时，立刻向下拉摇杆下蹲即可触发完美闪避！",
+      "en_US": "[Counter Timing 01] High skull icon above foe: tilt stick down to duck for a clean dodge!",
+      "ja_JP": "【反撃タイミング01】上段ドクロ表示時はスティック下でしゃがみ回避を決めろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_02": {
+      "zh_CN": "【反击时机 02】头顶出现下方骷髅时，立刻向上推摇杆仰身即可躲过下段横扫！",
+      "en_US": "[Counter Timing 02] Low skull icon above foe: tilt stick up to hop-dodge low sweeps!",
+      "ja_JP": "【反撃タイミング02】下段ドクロ表示時はスティック上で下段薙ぎ払いを回避しろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_03": {
+      "zh_CN": "【反击时机 03】完美闪避瞬间敌人头顶冒出金色星星，此时开启慢动作可延长眩晕时间！",
+      "en_US": "[Counter Timing 03] Gold stars signal dizzy stun—activate Slow to extend the punish window!",
+      "ja_JP": "【反撃タイミング03】気絶の星が出たらスロー発動で反撃受付時間を大きく延ばせる！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_04": {
+      "zh_CN": "【反击时机 04】子弹与炮弹靠近身前两个身位时按慢动作出拳，最容易触发精准弹反！",
+      "en_US": "[Counter Timing 04] Punch in Slow when bullets or shells enter two paces for crisp deflects!",
+      "ja_JP": "【反撃タイミング04】銃弾や砲弾が目前2歩まで迫った瞬間にスローパンチで確実に弾き返せ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_05": {
+      "zh_CN": "【反击时机 05】反弹追踪导弹时建议小跳后出拳，可让导弹沿水平直线精准轰回发射源！",
+      "en_US": "[Counter Timing 05] Short-hop before punching homing rockets to send them straight back!",
+      "ja_JP": "【反撃タイミング05】誘導ミサイルは小ジャンプパンチで返すと一直線に発射元へ飛ぶぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_06": {
+      "zh_CN": "【反击时机 06】在慢动作下被敌人普通攻击擦到前，系统也会自动消耗少量 VFX 触发闪避。",
+      "en_US": "[Counter Timing 06] Active Slow auto-dodges standard strikes at a small VFX gauge cost.",
+      "ja_JP": "【反撃タイミング06】スロー中は通常攻撃を自動回避してくれるが、VFXを消費するので注意。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_07": {
+      "zh_CN": "【反击时机 07】注意：激光束、爆炸冲击波与火焰光环无法靠慢动作自动闪避，必须走位规避！",
+      "en_US": "[Counter Timing 07] Note: Lasers, blasts, and fire rings ignore Slow auto-dodge—reposition!",
+      "ja_JP": "【反撃タイミング07】注意：レーザーや爆風、炎環は自動回避不可。必ず移動や跳躍で避けろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_08": {
+      "zh_CN": "【反击时机 08】在 Ultra V-Rated（终极）无骷髅模式下，抬手蓄力必为上段，弯腰低挥必为下段。",
+      "en_US": "[Counter Timing 08] On Ultra V-Rated (no skulls), raised arms mean high; crouched swings mean low.",
+      "ja_JP": "【反撃タイミング08】Ultra V-Ratedでは振り上げが上段、低い構えが下段とモーションで見極めろ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_09": {
+      "zh_CN": "【反击时机 09】敌人眩晕时若周围还有杂兵，优先向敌群方向击飞制造保龄球多杀！",
+      "en_US": "[Counter Timing 09] Aim knockback punches toward enemy clusters to trigger bowling multi-hits!",
+      "ja_JP": "【反撃タイミング09】気絶敵の後ろに群れがいる時は、そちらへ吹き飛ばして連鎖撃破を狙え！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_10": {
+      "zh_CN": "【反击时机 10】Boss 眩晕硬直快结束时会抖动身体，提前半秒后撤或二段跳防止反扑！",
+      "en_US": "[Counter Timing 10] Bosses twitch right before stun ends—back off half a beat early!",
+      "ja_JP": "【反撃タイミング10】ボスの気絶復帰直前に体が震える。半拍早く引いて反撃を防げ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_11": {
+      "zh_CN": "【反击时机 11】面对双刀小丑二连斩，切忌只闪第一刀——连续完成两次闪避才会致晕！",
+      "en_US": "[Counter Timing 11] Against Joker twin slashes, dodge both swings to trigger the dizzy stun!",
+      "ja_JP": "【反撃タイミング11】ジョーカーの2連斬りは2撃目まで連続回避して初めて気絶するぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_12": {
+      "zh_CN": "【反击时机 12】面对重装盾兵罗司基，诱发它举盾下砸并闪避，盾牌卡地瞬间即可绕背痛击！",
+      "en_US": "[Counter Timing 12] Bait Rosky's shield slam, dodge cleanly, then punish its unguarded back!",
+      "ja_JP": "【反撃タイミング12】ロスキーの盾叩きつけを回避し、隙だらけの背中へ連撃を叩き込め！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_13": {
+      "zh_CN": "【反击时机 13】查尔斯三世倒挂天花板瞬间开启慢动作，可打断钟乳石并令其直接坠落眩晕！",
+      "en_US": "[Counter Timing 13] Trigger Slow as Charles III hangs from the ceiling to drop him stunned!",
+      "ja_JP": "【反撃タイミング13】チャールズ3世が天井にぶら下がった瞬間にスローで叩き落とせ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_14": {
+      "zh_CN": "【反击时机 14】浩克·戴维森墙体冲锋时站到舱壁前再起跳躲开，让他一头撞晕在铁墙上！",
+      "en_US": "[Counter Timing 14] Stand near the bulkhead and leap over Hulk Davidson's rush for a wall stun!",
+      "ja_JP": "【反撃タイミング14】壁際でハルクの突進を飛び越えれば、壁激突で大気絶を誘発できる！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_15": {
+      "zh_CN": "【反击时机 15】格兰·布鲁斯张口扑咬瞬间把浮游水雷用慢动作打进他嘴里，可造成巨额硬直！",
+      "en_US": "[Counter Timing 15] Knock a sea mine into Gran Bruce's open jaws in Slow for massive stagger!",
+      "ja_JP": "【反撃タイミング15】グラン・ブルースの噛みつきに合わせてスローで機雷を口へ叩き込め！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_16": {
+      "zh_CN": "【反击时机 16】另一位乔召唤四道分身时，开启慢动作盯紧唯一提前抬手闪光的真身位置！",
+      "en_US": "[Counter Timing 16] During Another Joe's clones, hold Slow to spot the lone glinting real slot!",
+      "ja_JP": "【反撃タイミング16】アナザージョーの分身中はスローで唯一光る本物の構えを見極めろ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_17": {
+      "zh_CN": "【反击时机 17】烈焰狮子王火环护体时，连续闪避完整套利爪连击即可一口气吹熄全部火环！",
+      "en_US": "[Counter Timing 17] Dodge Fire Leo's entire claw sequence cleanly to extinguish all flame rings!",
+      "ja_JP": "【反撃タイミング17】ファイヤーレオの連続爪撃を全段回避すれば炎の鎧が一気に消える！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_18": {
+      "zh_CN": "【反击时机 18】蓝王施放追踪雷电球时，贴身慢动作三连弹反即可瞬间击碎他的雷电护盾！",
+      "en_US": "[Counter Timing 18] Deflect King Blue's three homing orbs in Slow to shatter his barrier fast!",
+      "ja_JP": "【反撃タイミング18】キング・ブルーの誘導雷球を3連続スロー返しすればバリアが一瞬で砕ける！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_19": {
+      "zh_CN": "【反击时机 19】空中受击时立刻轻点跳跃发动受身，不仅避免摔伤还能直接反打空中敌人。",
+      "en_US": "[Counter Timing 19] Tap Jump on aerial hit for Ukemi—avoid hard falls and counter right away.",
+      "ja_JP": "【反撃タイミング19】空中で被弾したら即座にウケミ！着地硬直を防ぎ即反撃へ転じろ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_20": {
+      "zh_CN": "【反击时机 20】用粉红冲击炸弹对付多波次敌群时，等炸弹倒计时闪烁变快再按慢动作！",
+      "en_US": "[Counter Timing 20] For Shocking Pink crowd blasts, hold Slow right as the fuse blinks rapid!",
+      "ja_JP": "【反撃タイミング20】ショッキングピンクは点滅が速くなった瞬間にスローを重ねるのがコツだ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_21": {
+      "zh_CN": "【反击时机 21】在 Mach Speed 残像触发期间，保持连击不断可让火焰护体持续燃烧并点燃机关。",
+      "en_US": "[Counter Timing 21] Keep Mach Speed combos flowing to stay aflame for both damage and fuses.",
+      "ja_JP": "【反撃タイミング21】マッハスピード連撃を維持して炎を纏えば、火力と仕掛け起動を両立できる。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_22": {
+      "zh_CN": "【反击时机 22】特写镜头期间虽然视野收窄，但每次攻击都能获得额外电影演出倍率加成。",
+      "en_US": "[Counter Timing 22] Zoom In narrows framing yet grants a rich cinematic damage multiplier.",
+      "ja_JP": "【反撃タイミング22】ズームインは視界が狭まる分、一撃ごとのシネマ倍率ボーナスが大きい。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_23": {
+      "zh_CN": "【反击时机 23】面对武装直升机扫射弹幕，原地开启慢动作连打拳击可将整排机炮弹反弹回去！",
+      "en_US": "[Counter Timing 23] Stand firm and punch in Slow to reflect the gunship's entire cannon burst!",
+      "ja_JP": "【反撃タイミング23】武装ヘリの機銃掃射はスロー連打で弾幕ごと機体へ跳ね返せるぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_24": {
+      "zh_CN": "【反击时机 24】面对六连炮“Six Cannon”锁定光圈，在准星由黄转红的刹那起跳并反击光束！",
+      "en_US": "[Counter Timing 24] When Six Cannon's reticle turns from yellow to red, jump and counter the bolt!",
+      "ja_JP": "【反撃タイミング24】シックスキャノンの照準が赤に変わった瞬間に跳んで光弾を返せ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_25": {
+      "zh_CN": "【反击时机 25】连续无伤击败整波敌人时，系统会额外掉落金色高分 V 胶片！",
+      "en_US": "[Counter Timing 25] Clearing an entire wave untouched spawns bonus golden V-Films!",
+      "ja_JP": "【反撃タイミング25】敵ウェーブをノーダメージ撃破すると、金のボーナスVフィルムが出現する！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_26": {
+      "zh_CN": "【反击时机 26】切忌在空血且无 Take 2 时硬顶 Boss 霸体招式，先拉开距离回满 VFX 能量。",
+      "en_US": "[Counter Timing 26] Never trade into boss super-armor on one heart—step back and recharge VFX.",
+      "ja_JP": "【反撃タイミング26】残り体力わずかでボスのアーマー技と相打ちするな。距離を取って立て直せ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_27": {
+      "zh_CN": "【反击时机 27】当敌人头顶骷髅变红闪烁，代表不可防御重击，请务必使用闪避或二段跳躲开！",
+      "en_US": "[Counter Timing 27] A flashing red skull warns of an unblockable heavy—dodge or Double Jump!",
+      "ja_JP": "【反撃タイミング27】赤く点滅するドクロはガード不能の強撃！必ず回避か跳躍で避けろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_28": {
+      "zh_CN": "【反击时机 28】魔剑阿拉斯托尔瞬移至背后前会有短暂雷鸣音效，听声起跳可轻松化解偷袭！",
+      "en_US": "[Counter Timing 28] Listen for the brief thunder crack before Alastor blinks behind you and jump!",
+      "ja_JP": "【反撃タイミング28】アラストルの背後ワープ前には微かな雷鳴が鳴る。音を聞いて跳べ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_29": {
+      "zh_CN": "【反击时机 29】在 V-Rated（高难）下敌人出手前摇缩短，建议善用特写旋转踢主动抢断节奏。",
+      "en_US": "[Counter Timing 29] On V-Rated enemy startups shorten—use Zoom spin kicks to seize initiative.",
+      "ja_JP": "【反撃タイミング29】V-Ratedでは敵の出が速くなる。ズーム回転キックで先手を取れ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_30": {
+      "zh_CN": "【反击时机 30】连击数突破 50 连后 V 点数倍率飙升，优先用回旋镖续连避免断档！",
+      "en_US": "[Counter Timing 30] Past 50 hits V-Points multipliers soar—toss Voomerang to keep chains alive!",
+      "ja_JP": "【反撃タイミング30】50ヒット超えで倍率が急上昇！ブーメランでコンボ途切れを防げ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_31": {
+      "zh_CN": "【反击时机 31】遇到带电护盾敌兵时，不要直接拳击，先用投掷物或慢动作弹反破除电盾！",
+      "en_US": "[Counter Timing 31] Against shock-shielded foes, break the charge with projectiles or Slow counters!",
+      "ja_JP": "【反撃タイミング31】帯電シールド持ちには直接殴らず、投擲物やスロー返しで解除しろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_TIMING_32": {
+      "zh_CN": "【反击时机 32】熟记每名 Boss 的两阶段节奏变化，就能在车轮战中稳步冲向 Rainbow-V！",
+      "en_US": "[Counter Timing 32] Master each boss's phase shift to cruise toward Rainbow-V in the gauntlet!",
+      "ja_JP": "【反撃タイミング32】各ボスの第2フェーズ変化を覚えれば、連戦でも確実にレインボーVを狙える！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_01": {
+      "zh_CN": "【敌人图鉴】比安基（Bianky）：Jadow 基础近战杂兵；弱点：任意闪避反击与保龄球撞击。",
+      "en_US": "[Enemy Codex] Bianky: Basic Jadow melee grunt. Weakness: Any dodge counter and knockback bowling.",
+      "ja_JP": "【敵図鑑】ビアンキー：ジャドーの基本近接兵。弱点：回避カウンターと吹き飛ばし連鎖。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_02": {
+      "zh_CN": "【敌人图鉴】武装比安基：配备步枪的远程杂兵；弱点：慢动作弹反子弹直接秒杀。",
+      "en_US": "[Enemy Codex] Rifle Bianky: Ranged rifle trooper. Weakness: Slow bullet deflection.",
+      "ja_JP": "【敵図鑑】銃装備ビアンキー：遠距離射撃兵。弱点：スローによる銃弾弾き返し。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_03": {
+      "zh_CN": "【敌人图鉴】小丑（Joker）：敏捷双刃突袭者；弱点：连续闪避双斩后接慢动作升龙挑空。",
+      "en_US": "[Enemy Codex] Joker: Agile twin-blade striker. Weakness: Double-dodge stun into Slow uppercut.",
+      "ja_JP": "【敵図鑑】ジョーカー：俊敏な双剣使い。弱点：2連回避気絶からのスロー打ち上げ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_04": {
+      "zh_CN": "【敌人图鉴】罗司基（Rosky）：持盾重装猛汉；弱点：闪避砸盾后绕背重击，或反弹炮弹破盾。",
+      "en_US": "[Enemy Codex] Rosky: Heavy shield bruiser. Weakness: Back-punish after shield slam or cannon deflect.",
+      "ja_JP": "【敵図鑑】ロスキー：重装盾兵。弱点：盾叩きつけ回避後の背後攻撃、または砲弾返し。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_05": {
+      "zh_CN": "【敌人图鉴】克罗玛蒂（Cromarty）：高血量重炮兵；弱点：慢动作反弹炮弹可瞬间破甲致晕。",
+      "en_US": "[Enemy Codex] Cromarty: Heavy cannon soldier. Weakness: Deflecting its shell in Slow breaks armor.",
+      "ja_JP": "【敵図鑑】クロマティ：重砲兵。弱点：砲弾をスローで跳ね返すと一撃で装甲破壊＆気絶。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_06": {
+      "zh_CN": "【敌人图鉴】格尔哈特（Gelhart）：空中悬浮突击兵；弱点：空中连击（Air Joe）与回旋镖。",
+      "en_US": "[Enemy Codex] Gelhart: Aerial hover striker. Weakness: Air Joe combos and Voomerang.",
+      "ja_JP": "【敵図鑑】ゲルハルト：空中飛行兵。弱点：エアジョー連撃とブーメラン撃墜。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_07": {
+      "zh_CN": "【敌人图鉴】黑影蝙蝠群：查尔斯三世召唤的干扰生物；弱点：特写旋转踢或 Mach Speed 清屏。",
+      "en_US": "[Enemy Codex] Shadow Bats: Swarm summoned by Charles III. Weakness: Zoom spin kick or Mach Speed.",
+      "ja_JP": "【敵図鑑】影コウモリ群：チャールズ3世の使い魔。弱点：ズーム回転キックやマッハスピード。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_08": {
+      "zh_CN": "【敌人图鉴】Jadow 武装直升机：第 1 幕中段 Boss；弱点：慢动作踢回导弹迫使其坠地硬直。",
+      "en_US": "[Enemy Codex] Jadow Gunship: Episode 1 mid-boss. Weakness: Kick missiles back in Slow to ground it.",
+      "ja_JP": "【敵図鑑】ジャドー武装ヘリ：第1話中ボス。弱点：ミサイルをスローで蹴り返して墜落させる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_09": {
+      "zh_CN": "【敌人图鉴】自动防卫炮塔：潜艇与空间站固定炮位；弱点：慢动作弹回光球瞬间摧毁。",
+      "en_US": "[Enemy Codex] Auto Turret: Fixed sub and station emplacement. Weakness: Reflect orbs in Slow.",
+      "ja_JP": "【敵図鑑】自動砲塔：基地固定砲台。弱点：エネルギー弾のスロー弾き返し。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_10": {
+      "zh_CN": "【敌人图鉴】重装电盾兵：带电防爆盾守卫；弱点：粉红冲击炸弹与回旋镖远程破盾。",
+      "en_US": "[Enemy Codex] Shock Guard: Electrified shield unit. Weakness: Shocking Pink and Voomerang.",
+      "ja_JP": "【敵図鑑】電撃盾兵：帯電シールド装備。弱点：ショッキングピンクとブーメラン。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_11": {
+      "zh_CN": "【Boss 图鉴】查尔斯三世：第 2 幕 Boss；弱点：倒挂天花板时开启慢动作令其坠落眩晕。",
+      "en_US": "[Boss Codex] Charles III: Episode 2 Boss. Weakness: Activate Slow while ceiling-hanging to drop him.",
+      "ja_JP": "【ボス図鑑】チャールズ3世：第2話ボス。弱点：天井ぶら下がり中にスローで落下気絶。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_12": {
+      "zh_CN": "【Boss 图鉴】浩克·戴维森：第 3 幕 Boss；弱点：引诱撞墙眩晕与慢动作反弹火箭弹。",
+      "en_US": "[Boss Codex] Hulk Davidson: Episode 3 Boss. Weakness: Wall-charge stun and Slow rocket deflect.",
+      "ja_JP": "【ボス図鑑】ハルク・デビッドソン：第3話ボス。弱点：壁激突気絶とミサイルのスロー返し。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_13": {
+      "zh_CN": "【Boss 图鉴】格兰·布鲁斯：第 3 幕 Boss；弱点：慢动作将浮游水雷轰入巨口引发双倍爆破。",
+      "en_US": "[Boss Codex] Gran Bruce: Episode 3 Boss. Weakness: Knock sea mines into his jaws under Slow.",
+      "ja_JP": "【ボス図鑑】グラン・ブルース：第3話ボス。弱点：スローで機雷を口へ叩き込む大爆破。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_14": {
+      "zh_CN": "【Boss 图鉴】另一位乔：第 4 幕 Boss；弱点：慢动作看破真身闪光并反弹六连炮光束。",
+      "en_US": "[Boss Codex] Another Joe: Episode 4 Boss. Weakness: Read the real clone glint and deflect Six Cannon.",
+      "ja_JP": "【ボス図鑑】アナザージョー：第4話ボス。弱点：本物の閃光看破とシックスキャノン返し。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_15": {
+      "zh_CN": "【Boss 图鉴】烈焰狮子王：第 5 幕 Boss；弱点：完整闪避爪击熄灭火环，反弹熔岩陨石。",
+      "en_US": "[Boss Codex] Fire Leo: Episode 5 Boss. Weakness: Dodge full claw chains and counter magma meteors.",
+      "ja_JP": "【ボス図鑑】ファイヤーレオ：第5話ボス。弱点：連続爪撃の全段回避と溶岩弾返し。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_16": {
+      "zh_CN": "【Boss 图鉴】魔剑阿拉斯托尔：第 6 幕隐藏 Boss；弱点：慢动作弹回三连飞剑并闪避雷电突刺。",
+      "en_US": "[Boss Codex] Alastor: Episode 6 Secret Boss. Weakness: Deflect vortex blades in Slow and dodge stingers.",
+      "ja_JP": "【ボス図鑑】魔剣アラストル：第6話隠しボス。弱点：旋回剣のスロー返しと蒼雷突進回避。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_17": {
+      "zh_CN": "【Boss 图鉴】蓝王（第一阶段）：第 7 幕 Boss；弱点：慢动作弹反三颗追踪雷球击碎雷电屏障。",
+      "en_US": "[Boss Codex] King Blue (Phase 1): Episode 7 Boss. Weakness: Reflect three homing lightning orbs in Slow.",
+      "ja_JP": "【ボス図鑑】キング・ブルー（第1形態）：第7話ボス。弱点：誘導雷球3発のスロー弾き返し。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_18": {
+      "zh_CN": "【Boss 图鉴】帝王蓝机甲（第二阶段）：第 7 幕 Boss；弱点：反弹导弹破驾驶舱护盾并顶回激光球。",
+      "en_US": "[Boss Codex] Mecha King Blue (Phase 2): Break cockpit shield via counters and push back the mega orb.",
+      "ja_JP": "【ボス図鑑】巨大ロボ キング・ブルー：砲弾返しで装甲を割り、最終光球をスロー連打で押し返せ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_19": {
+      "zh_CN": "【Boss 图鉴】暗黑霸主：最终隐藏首领；弱点：沿浮空碎片跃击头顶核心，慢动作特写全力爆发。",
+      "en_US": "[Boss Codex] Dark Overlord: Final entity. Weakness: Double Jump debris to strike the crown core.",
+      "ja_JP": "【ボス図鑑】暗黒の支配者：最終黒幕。弱点：瓦礫を駆け上がり頭部コアへスロー＆ズーム連撃。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_20": {
+      "zh_CN": "【机关图鉴】失控道具车：第 1 幕街头机关；弱点：慢动作一拳轰飞以撞塌前方路障。",
+      "en_US": "[Gimmick Codex] Runaway Prop Truck: Episode 1 hazard. Punch in Slow to smash barricades.",
+      "ja_JP": "【ギミック図鑑】暴走トラック：第1話の仕掛け。スローパンチで吹き飛ばし障害物を破壊。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_21": {
+      "zh_CN": "【机关图鉴】古堡大风车：第 2 幕核心机关；解法：用 Mach Speed 猛击叶片驱动吊笼升降。",
+      "en_US": "[Gimmick Codex] Castle Windmill: Episode 2 rig. Strike blades with Mach Speed to power lifts.",
+      "ja_JP": "【ギミック図鑑】古城の大風車：第2話の仕掛け。マッハスピード連打でリフトを昇降させる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_22": {
+      "zh_CN": "【机关图鉴】浮游水雷：第 3 幕深海机关；解法：慢动作击飞可炸毁防爆钢板或重创巨鲨。",
+      "en_US": "[Gimmick Codex] Floating Sea Mine: Episode 3 hazard. Launch in Slow to breach walls or stun Bruce.",
+      "ja_JP": "【ギミック図鑑】浮遊機雷：第3話の仕掛け。スローで吹き飛ばし隔壁破壊やボス戦に活用。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_23": {
+      "zh_CN": "【机关图鉴】港口手摇发电机：第 4 幕电源机关；解法：Mach Speed 高速击打曲柄通电升桥。",
+      "en_US": "[Gimmick Codex] Dock Crank Generator: Episode 4 rig. Spin with Mach Speed to power the bridge.",
+      "ja_JP": "【ギミック図鑑】埠頭発電機：第4話の仕掛け。マッハスピードでクランクを回して跳ね橋起動。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_24": {
+      "zh_CN": "【机关图鉴】火箭推进引信：第 5 幕火焰机关；解法：Mach Speed 燃焰后点燃引信发射火箭。",
+      "en_US": "[Gimmick Codex] Rocket Booster Fuse: Episode 5 rig. Ignite via flaming Mach Speed to fire thrusters.",
+      "ja_JP": "【ギミック図鑑】ロケット導火線：第5話の仕掛け。マッハスピードの炎で点火し隔壁を突破。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_25": {
+      "zh_CN": "【机关图鉴】太空电磁闸门：第 7 幕空间站机关；解法：慢动作减速激光并同步摧毁三座反应堆。",
+      "en_US": "[Gimmick Codex] Orbital Laser Gate: Episode 7 rig. Slow the sweep and overload three relays.",
+      "ja_JP": "【ギミック図鑑】宇宙レーザー門：第7話の仕掛け。スロー突破後に3基の中継炉を破壊。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_26": {
+      "zh_CN": "【难度百科】Sweet Mode（复活版专属）：强化体力掉落与更宽松的闪避窗口，轻松享受剧情。",
+      "en_US": "[Mode Codex] Sweet Mode: Extra heart drops and forgiving dodge windows for relaxed play.",
+      "ja_JP": "【難易度辞典】Sweet Mode：回復が多く回避判定も緩やか。ストーリーを気軽に満喫できる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_27": {
+      "zh_CN": "【难度百科】Kids（休闲）：敌方血量与攻击频率温和，适合初次上手熟悉 VFX 联动。",
+      "en_US": "[Mode Codex] Kids: Gentle enemy health and pace, ideal for learning VFX combinations.",
+      "ja_JP": "【難易度辞典】Kids：敵の体力や攻撃頻度が控えめで、VFX連携の練習に最適な難易度。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_28": {
+      "zh_CN": "【难度百科】Adult（标准）：原汁原味的街机动作平衡，通关后解锁 V-Rated 与更多隐藏要素。",
+      "en_US": "[Mode Codex] Adult: Classic arcade balance; clearing unlocks V-Rated and bonus content.",
+      "ja_JP": "【難易度辞典】Adult：本来のアーケードバランス。クリアでV-Ratedと隠し要素が解放される。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_29": {
+      "zh_CN": "【难度百科】V-Rated（高难）：敌人攻击欲望与伤害显著增强，考验精准闪避与 VFX 续航。",
+      "en_US": "[Mode Codex] V-Rated: Aggressive enemies and higher damage testing dodge and VFX discipline.",
+      "ja_JP": "【難易度辞典】V-Rated：敵の攻撃性と火力が大幅上昇。的確な回避とVFX管理が問われる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_30": {
+      "zh_CN": "【难度百科】Ultra V-Rated（终极）：取消全部敌方骷髅提示，纯粹依靠动作前摇与直觉决胜！",
+      "en_US": "[Mode Codex] Ultra V-Rated: Removes all skull warnings—pure animation reading and mastery!",
+      "ja_JP": "【難易度辞典】Ultra V-Rated：敵のドクロ警告を完全撤廃。予備動作のみで見切る極限難度！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOVE_CODEX_31": {
+      "zh_CN": "【图鉴进度】所有敌人、Boss 与场景机关条目均可在暂停菜单与片场画廊随时查阅。",
+      "en_US": "[Codex Status] Every enemy, boss, and gimmick entry stays accessible from Pause and Gallery.",
+      "ja_JP": "【図鑑状況】全敵・ボス・ギミック資料はポーズ画面とギャラリーからいつでも閲覧可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOVE_CODEX_32": {
+      "zh_CN": "【图鉴结语】知己知彼，方能每一帧都帅气破敌——Henshin-a-Go-Go, Baby！",
+      "en_US": "[Codex Outro] Know every foe to conquer every frame in style—Henshin-a-Go-Go, Baby!",
+      "ja_JP": "【図鑑結語】敵を知り己を知れば毎フレームが華麗に決まる——ヘンシン・ア・ゴー・ゴー、ベイビー！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

@@ -1,0 +1,904 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w5_launcher_wizards_help_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 112,
+  "entries": {
+    "W5_LWIZ_WELCOME_TITLE": {
+      "zh_CN": "欢迎使用红侠乔 WinPort 启动器",
+      "en_US": "Welcome to Viewtiful Joe WinPort Launcher",
+      "ja_JP": "ビューティフル ジョー WinPort ランチャーへようこそ",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_WELCOME_SUB": {
+      "zh_CN": "首次启动向导：仅需四步即可完成合规镜像挂载与高清配置。",
+      "en_US": "First-Run Wizard: Four quick steps to mount your disc image and configure HD.",
+      "ja_JP": "初回セットアップ：4ステップで正規イメージ登録とHD設定を完了できます。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_LWIZ_STEP1_TITLE": {
+      "zh_CN": "步骤 1：选择合法自备游戏镜像",
+      "en_US": "Step 1: Select Your Legally Owned Disc Image",
+      "ja_JP": "ステップ1：正規ディスクイメージを選択",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_STEP1_DESC": {
+      "zh_CN": "请指定由本人正版光盘提取的 GameCube ISO 或 GCM 镜像文件。",
+      "en_US": "Select a GameCube ISO or GCM image dumped from your own retail disc.",
+      "ja_JP": "ご自身の正規ディスクから吸い出したGameCube用ISOまたはGCMを指定してください。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_LWIZ_STEP1_BROWSE": {
+      "zh_CN": "浏览本地镜像文件",
+      "en_US": "Browse Local Disc Image",
+      "ja_JP": "ローカルイメージを参照",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_STEP1_VERIFY": {
+      "zh_CN": "正在校验 GVFJ08 头部指纹与 FST 结构",
+      "en_US": "Verifying GVFJ08 header fingerprint and FST layout",
+      "ja_JP": "GVFJ08ヘッダ指紋とFST構造を検証中",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_LWIZ_STEP1_VALID": {
+      "zh_CN": "镜像校验通过：已识别 Viewtiful Joe Revival（GVFJ08）。",
+      "en_US": "Image verified: Viewtiful Joe Revival (GVFJ08) detected.",
+      "ja_JP": "イメージ検証完了：Viewtiful Joe Revival（GVFJ08）を確認しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_LWIZ_STEP1_INVALID": {
+      "zh_CN": "未识别到有效的 GameCube 镜像头部，请检查文件路径与完整性。",
+      "en_US": "Invalid GameCube image header. Please check file path and integrity.",
+      "ja_JP": "有効なGameCubeヘッダが見つかりません。ファイルを確認してください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_LWIZ_STEP1_ZERO_ASSETS": {
+      "zh_CN": "合规说明：本启动器不包含任何受版权保护的游戏资源或镜像。",
+      "en_US": "Compliance: This launcher bundles zero copyrighted game assets or images.",
+      "ja_JP": "規約案内：本ランチャーには著作物のゲームデータやイメージは一切含まれません。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_LWIZ_STEP2_TITLE": {
+      "zh_CN": "步骤 2：选择显示画幅与渲染后端",
+      "en_US": "Step 2: Choose Aspect Ratio & Graphics Backend",
+      "ja_JP": "ステップ2：アスペクト比と描画バックエンドを選択",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_STEP2_DESC": {
+      "zh_CN": "推荐优先使用 Vulkan 1.3；若驱动受限可自动回退至 D3D11。",
+      "en_US": "Vulkan 1.3 is recommended; D3D11 is available as a reliable fallback.",
+      "ja_JP": "Vulkan 1.3を推奨します。ドライバ非対応時はD3D11へ自動フォールバックします。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_LWIZ_STEP2_ASPECT_43": {
+      "zh_CN": "4:3 原版街机画幅（忠实复刻原始构图）",
+      "en_US": "4:3 Native Aspect (Authentic Original Framing)",
+      "ja_JP": "4:3 オリジナル画角（原典構図を忠実に再現）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_STEP2_ASPECT_169": {
+      "zh_CN": "16:9 真宽屏模式（3D 视野拓宽，2D 字幕居中）",
+      "en_US": "16:9 True Widescreen (Widened 3D, Centered 2D Captions)",
+      "ja_JP": "16:9 真ワイド画面（3D視野拡張・2D字幕中央配置）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_STEP2_ASPECT_219": {
+      "zh_CN": "21:9 超宽银幕模式（支持胶片齿孔安全钳位）",
+      "en_US": "21:9 Ultrawide Cinema (Safe Film-Sprocket Clamping)",
+      "ja_JP": "21:9 ウルトラワイド（フィルム枠安全クランプ対応）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_STEP2_RES_1X": {
+      "zh_CN": "1x 原生分辨率（640x480）",
+      "en_US": "1x Native Resolution (640x480)",
+      "ja_JP": "1x ネイティブ解像度（640x480）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_STEP2_RES_2X": {
+      "zh_CN": "2x 高清分辨率（1280x960）",
+      "en_US": "2x HD Resolution (1280x960)",
+      "ja_JP": "2x HD解像度（1280x960）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_STEP2_RES_3X": {
+      "zh_CN": "3x 全高清分辨率（1920x1440）",
+      "en_US": "3x Full HD Resolution (1920x1440)",
+      "ja_JP": "3x フルHD解像度（1920x1440）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_STEP2_RES_4X": {
+      "zh_CN": "4x 超清分辨率（2560x1920）",
+      "en_US": "4x Ultra HD Resolution (2560x1920)",
+      "ja_JP": "4x ウルトラHD解像度（2560x1920）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_STEP3_TITLE": {
+      "zh_CN": "步骤 3：配置控制器与快捷键",
+      "en_US": "Step 3: Configure Controller & Hotkeys",
+      "ja_JP": "ステップ3：コントローラとショートカット設定",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_STEP3_DESC": {
+      "zh_CN": "支持 XInput 手柄即插即用与键盘自定义映射，按键延迟极低。",
+      "en_US": "Supports plug-and-play XInput gamepads and custom keyboard bindings.",
+      "ja_JP": "XInputゲームパッドの自動認識とキーボードカスタム割り当てに対応。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_LWIZ_STEP3_PAD_DETECTED": {
+      "zh_CN": "已检测到 XInput 控制器（端口 1 就绪）。",
+      "en_US": "XInput controller detected (Port 1 ready).",
+      "ja_JP": "XInputコントローラを検出しました（ポート1準備完了）。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_LWIZ_STEP3_PAD_NONE": {
+      "zh_CN": "未检测到手柄，当前将默认启用键盘操作方案。",
+      "en_US": "No gamepad detected. Keyboard layout will be used by default.",
+      "ja_JP": "ゲームパッド未接続のため、キーボード操作が既定になります。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_LWIZ_STEP3_RUMBLE_TOGGLE": {
+      "zh_CN": "启用手柄震动反馈（支持硬停衰减模型）",
+      "en_US": "Enable Gamepad Rumble Feedback (Hard-Stop Decay Model)",
+      "ja_JP": "コントローラ振動を有効化（ハードストップ減衰対応）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_STEP4_TITLE": {
+      "zh_CN": "步骤 4：语言偏好与存档位置确认",
+      "en_US": "Step 4: Confirm Language & Save Directory",
+      "ja_JP": "ステップ4：言語設定とセーブ先を確認",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_STEP4_DESC": {
+      "zh_CN": "可随时切换简体中文、English 或日本語三语字幕与界面。",
+      "en_US": "Switch freely between Simplified Chinese, English, and Japanese anytime.",
+      "ja_JP": "簡体字中国語・英語・日本語の字幕とUIをいつでも切り替えられます。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_LWIZ_BTN_BACK": {
+      "zh_CN": "上一步",
+      "en_US": "Back",
+      "ja_JP": "戻る",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_BTN_NEXT": {
+      "zh_CN": "下一步",
+      "en_US": "Next",
+      "ja_JP": "次へ",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_BTN_FINISH": {
+      "zh_CN": "完成向导并保存配置",
+      "en_US": "Finish Wizard & Save Settings",
+      "ja_JP": "設定を保存して完了",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_DIAG_TITLE": {
+      "zh_CN": "GPU 与渲染后端诊断面板",
+      "en_US": "GPU & Graphics Backend Diagnostics",
+      "ja_JP": "GPU・描画バックエンド診断パネル",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_BACKEND_LABEL": {
+      "zh_CN": "当前渲染后端",
+      "en_US": "Active Graphics Backend",
+      "ja_JP": "現在の描画バックエンド",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_BACKEND_VK": {
+      "zh_CN": "Vulkan 1.3（推荐：低开销管线缓存）",
+      "en_US": "Vulkan 1.3 (Recommended: Low-Overhead Pipeline Cache)",
+      "ja_JP": "Vulkan 1.3（推奨：低負荷パイプラインキャッシュ）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_BACKEND_D3D11": {
+      "zh_CN": "Direct3D 11（高兼容回退后端）",
+      "en_US": "Direct3D 11 (High-Compatibility Fallback Backend)",
+      "ja_JP": "Direct3D 11（高互換フォールバックバックエンド）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_BACKEND_AUTO": {
+      "zh_CN": "自动选择（优先 Vulkan 1.3，异常时回退 D3D11）",
+      "en_US": "Auto Select (Prefer Vulkan 1.3, Fallback to D3D11)",
+      "ja_JP": "自動選択（Vulkan 1.3優先・異常時はD3D11へ切替）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_ADAPTER_NAME": {
+      "zh_CN": "主显卡设备名称",
+      "en_US": "Primary GPU Adapter",
+      "ja_JP": "プライマリGPUアダプタ",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_DRIVER_VER": {
+      "zh_CN": "显卡驱动版本",
+      "en_US": "Graphics Driver Version",
+      "ja_JP": "グラフィックスドライバ版",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_VRAM_BUDGET": {
+      "zh_CN": "可用显存预算",
+      "en_US": "Available VRAM Budget",
+      "ja_JP": "利用可能VRAM予算",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_VK_INSTANCE_OK": {
+      "zh_CN": "Vulkan 1.3 实例初始化成功。",
+      "en_US": "Vulkan 1.3 instance initialized cleanly.",
+      "ja_JP": "Vulkan 1.3インスタンスの初期化に成功しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_LWIZ_GPU_VK_INSTANCE_FAIL": {
+      "zh_CN": "Vulkan 1.3 不可用，已安全切换至 Direct3D 11 后端。",
+      "en_US": "Vulkan 1.3 unavailable. Safely switched to Direct3D 11 backend.",
+      "ja_JP": "Vulkan 1.3が利用不可のため、Direct3D 11へ安全に切り替えました。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_LWIZ_GPU_D3D11_FL_OK": {
+      "zh_CN": "Direct3D 11 特性级别 11_0 校验通过。",
+      "en_US": "Direct3D 11 Feature Level 11_0 verified.",
+      "ja_JP": "Direct3D 11機能レベル11_0を確認しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_LWIZ_GPU_D3D11_WARP_WARN": {
+      "zh_CN": "警告：当前正运行在软件光栅回退模式，性能可能显著下降。",
+      "en_US": "Warning: Software fallback active. Frame rate may drop significantly.",
+      "ja_JP": "警告：ソフトウェア描画フォールバック中です。性能低下の恐れがあります。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_LWIZ_GPU_SHADER_CACHE_LABEL": {
+      "zh_CN": "着色器管线缓存状态",
+      "en_US": "Shader Pipeline Cache Status",
+      "ja_JP": "シェーダーキャッシュ状態",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_SHADER_CACHE_HIT": {
+      "zh_CN": "着色器缓存已命中，可直接零卡顿开场。",
+      "en_US": "Shader cache warm for stutter-free startup.",
+      "ja_JP": "シェーダーキャッシュ準備完了。快適に起動できます。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_LWIZ_GPU_SHADER_CACHE_CLEAR": {
+      "zh_CN": "清空着色器缓存",
+      "en_US": "Clear Shader Cache",
+      "ja_JP": "シェーダーキャッシュを消去",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_MSAA_OFF": {
+      "zh_CN": "抗锯齿：关闭（最低延迟）",
+      "en_US": "Anti-Aliasing: Off (Lowest Latency)",
+      "ja_JP": "アンチエイリアス：オフ（最小遅延）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_MSAA_4X": {
+      "zh_CN": "抗锯齿：4x MSAA（推荐漫画锐利边缘）",
+      "en_US": "Anti-Aliasing: 4x MSAA (Crisp Comic Ink Edges)",
+      "ja_JP": "アンチエイリアス：4x MSAA（鮮明なコミック主線）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_FXAA_ON": {
+      "zh_CN": "抗锯齿：FXAA 后处理平滑",
+      "en_US": "Anti-Aliasing: FXAA Post-Process Smooth",
+      "ja_JP": "アンチエイリアス：FXAAポスト処理",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_VSYNC_ON": {
+      "zh_CN": "垂直同步：开启（消除画面撕裂）",
+      "en_US": "V-Sync: Enabled (Eliminates Screen Tearing)",
+      "ja_JP": "垂直同期：オン（ティアリング防止）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_VSYNC_OFF": {
+      "zh_CN": "垂直同步：关闭（低输入延迟模式）",
+      "en_US": "V-Sync: Disabled (Low Input Latency Mode)",
+      "ja_JP": "垂直同期：オフ（低入力遅延モード）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_TEV_STATUS": {
+      "zh_CN": "Flipper GX TEV 着色器翻译器：就绪",
+      "en_US": "Flipper GX TEV Shader Translator: Ready",
+      "ja_JP": "Flipper GX TEVシェーダー変換器：準備完了",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_EFB_COPY_STATUS": {
+      "zh_CN": "EFB 拷贝至纹理路径：GPU 加速已启用",
+      "en_US": "EFB-to-Texture Copy Path: GPU Accelerated",
+      "ja_JP": "EFBテクスチャコピー：GPUアクセラレーション有効",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_STATIC_UI_NOTE": {
+      "zh_CN": "界面规范：启动器采用零动效静态绘板（DEC-004），绝不占用额外 GPU 资源。",
+      "en_US": "UI Policy: Launcher uses a zero-motion static canvas (DEC-004) with minimal GPU load.",
+      "ja_JP": "UI方針：ランチャーは静止描画（DEC-004）を採用しGPU負荷を抑えます。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_LWIZ_GPU_RUN_SELFTEST": {
+      "zh_CN": "运行渲染后端自检",
+      "en_US": "Run Graphics Backend Self-Test",
+      "ja_JP": "描画バックエンド自己診断を実行",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_SELFTEST_PASS": {
+      "zh_CN": "渲染自检通过：交换链、着色器与清屏测试均正常。",
+      "en_US": "Graphics self-test passed: swapchain, shaders, and clear pass verified.",
+      "ja_JP": "描画自己診断合格：スワップチェーンとシェーダー動作を確認しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_LWIZ_GPU_SELFTEST_FAIL": {
+      "zh_CN": "渲染自检失败：请更新显卡驱动或切换至 Direct3D 11 后端。",
+      "en_US": "Graphics self-test failed: update GPU drivers or switch to Direct3D 11.",
+      "ja_JP": "描画自己診断失敗：ドライバ更新またはDirect3D 11への切替をお試しください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_LWIZ_GPU_EXPORT_DIAG": {
+      "zh_CN": "导出诊断报告（已自动脱敏）",
+      "en_US": "Export Sanitized Diagnostics Report",
+      "ja_JP": "診断レポートを書き出し（個人情報除去済）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_EXPORT_DONE": {
+      "zh_CN": "诊断报告已保存至本地日志目录，路径中不含个人敏感信息。",
+      "en_US": "Diagnostics report saved to the local log folder with paths sanitized.",
+      "ja_JP": "診断レポートをローカルログに保存しました（パスは匿名化済）。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_LWIZ_GPU_AUDIO_SYNC": {
+      "zh_CN": "音频驱动：WASAPI 共享模式（32 kHz AX / 48 kHz 重采样）",
+      "en_US": "Audio Driver: WASAPI Shared (32 kHz AX to 48 kHz Resampler)",
+      "ja_JP": "音声ドライバ：WASAPI共有（32 kHz AX／48 kHz変換）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_AUDIO_MUTE": {
+      "zh_CN": "静音测试模式",
+      "en_US": "Mute Audio Test Mode",
+      "ja_JP": "ミュートテストモード",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_MEMCARD_DIR": {
+      "zh_CN": "虚拟记忆卡目录（Slot A / Slot B）",
+      "en_US": "Virtual Memory Card Folder (Slot A / Slot B)",
+      "ja_JP": "仮想メモリーカードフォルダ（スロットA／B）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_MODS_DIR": {
+      "zh_CN": "本地 Mod 覆盖目录",
+      "en_US": "Local Mod Override Folder",
+      "ja_JP": "ローカルMod上書きフォルダ",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_LOCALE_STATUS": {
+      "zh_CN": "三语字幕词典状态：UTF-8 校验通过",
+      "en_US": "Trilingual Subtitle Dictionary: UTF-8 Verified",
+      "ja_JP": "三言語字幕辞書状態：UTF-8検証済",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_GPU_RESET_DEFAULTS": {
+      "zh_CN": "恢复启动器全部默认设置",
+      "en_US": "Restore All Launcher Defaults",
+      "ja_JP": "ランチャー設定を初期値に戻す",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_TITLE": {
+      "zh_CN": "无障碍与观影舒适度选项",
+      "en_US": "Accessibility & Viewing Comfort Options",
+      "ja_JP": "アクセシビリティ＆視聴快適設定",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_SUB_SCALE": {
+      "zh_CN": "漫画字幕缩放比例",
+      "en_US": "Comic Subtitle Scale",
+      "ja_JP": "コミック字幕スケール",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_SUB_SCALE_100": {
+      "zh_CN": "标准字号（100 percent）",
+      "en_US": "Standard Size (100 percent)",
+      "ja_JP": "標準サイズ（100 percent）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_SUB_SCALE_125": {
+      "zh_CN": "大号清晰字号（125 percent）",
+      "en_US": "Large Clear Size (125 percent)",
+      "ja_JP": "大きめ見やすさサイズ（125 percent）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_SUB_SCALE_150": {
+      "zh_CN": "特大无障碍字号（150 percent）",
+      "en_US": "Extra-Large Accessible Size (150 percent)",
+      "ja_JP": "特大アクセシブルサイズ（150 percent）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_HIGH_CONTRAST": {
+      "zh_CN": "高对比度字幕底板（加深描边与半透明衬底）",
+      "en_US": "High-Contrast Subtitle Backing (Bold Outline & Scrim)",
+      "ja_JP": "高コントラスト字幕背景（太枠＋半透明下地）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_OUTLINE_WEIGHT": {
+      "zh_CN": "漫画墨线描边粗细",
+      "en_US": "Comic Ink Outline Weight",
+      "ja_JP": "コミック主線の太さ",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_OUTLINE_NORMAL": {
+      "zh_CN": "标准描边（2 px）",
+      "en_US": "Standard Outline (2 px)",
+      "ja_JP": "標準アウトライン（2 px）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_OUTLINE_BOLD": {
+      "zh_CN": "加粗描边（3 px，推荐远距离观影）",
+      "en_US": "Bold Outline (3 px, Great for Living-Room Play)",
+      "ja_JP": "極太アウトライン（3 px・離れても見やすい）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_REDUCE_FLASH": {
+      "zh_CN": "减弱强光闪烁（柔和化打击闪白与雷电效果）",
+      "en_US": "Reduce Bright Flashes (Soften Hit Flash & Lightning)",
+      "ja_JP": "強い点滅を軽減（ヒット閃光や雷演出を緩和）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_REDUCE_SHAKE": {
+      "zh_CN": "减弱镜头震动幅度（减轻眩晕感）",
+      "en_US": "Reduce Camera Shake Intensity (Motion Comfort)",
+      "ja_JP": "カメラ揺れ軽減（画面酔い対策）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_COLORBLIND_LABEL": {
+      "zh_CN": "色觉辅助调色方案",
+      "en_US": "Color-Vision Assist Palette",
+      "ja_JP": "色覚サポート配色モード",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_CB_OFF": {
+      "zh_CN": "默认漫画调色（原版红金蓝配色）",
+      "en_US": "Default Comic Palette (Original Red/Gold/Cyan)",
+      "ja_JP": "既定コミック配色（原典の赤・金・シアン）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_CB_DEUTER": {
+      "zh_CN": "红绿色弱辅助（高区分度提示色）",
+      "en_US": "Deuteranopia Assist (High-Separation Cues)",
+      "ja_JP": "2型色覚サポート（高識別カラー）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_CB_PROTAN": {
+      "zh_CN": "红色弱辅助（增强亮黄与青蓝对比）",
+      "en_US": "Protanopia Assist (Boosted Yellow & Cyan Contrast)",
+      "ja_JP": "1型色覚サポート（黄・シアン強調）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_CB_TRITAN": {
+      "zh_CN": "蓝黄色弱辅助（增强品红与高对比白）",
+      "en_US": "Tritanopia Assist (Enhanced Magenta & Crisp White)",
+      "ja_JP": "3型色覚サポート（マゼンタ・白強調）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_SKULL_HINT_BOOST": {
+      "zh_CN": "增强敌人攻击方向图标（清晰区分上下段闪避）",
+      "en_US": "Boost Enemy Attack Direction Cues (High/Low Dodge)",
+      "ja_JP": "敵攻撃方向アイコン強調（上下回避を見やすく）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_AUDIO_CUES": {
+      "zh_CN": "启用关键战斗音效字幕（闪避、受击、过载提示）",
+      "en_US": "Enable Combat Audio Captions (Dodge, Hit, Burnout)",
+      "ja_JP": "戦闘効果音字幕を有効化（回避・被弾・過負荷）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_MONO_AUDIO": {
+      "zh_CN": "单声道混音输出（便于单耳耳机聆听）",
+      "en_US": "Mono Audio Downmix (Single-Ear Listening)",
+      "ja_JP": "モノラルミックス出力（片耳リスニング対応）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_HOLD_TO_TOGGLE": {
+      "zh_CN": "VFX 能力切换模式（单击切换，无需长按 L/R/Z）",
+      "en_US": "VFX Toggle Mode (Tap to Toggle Instead of Holding L/R/Z)",
+      "ja_JP": "VFX切替モード（L/R/Z長押し不要のワンタッチ操作）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_RAPID_ASSIST": {
+      "zh_CN": "炽热百烈拳连打辅助（按住攻击键自动维持节拍）",
+      "en_US": "Red Hot One Hundred Tap Assist (Hold to Maintain Beat)",
+      "ja_JP": "百烈拳連打アシスト（攻撃長押しでテンポ維持）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_DEADZONE_LABEL": {
+      "zh_CN": "摇杆死区灵敏度调节",
+      "en_US": "Analog Stick Deadzone Adjustment",
+      "ja_JP": "アナログスティック不感帯調整",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_SPEAKER_TAG": {
+      "zh_CN": "对话气泡显示说话人姓名标签",
+      "en_US": "Show Speaker Name Tag on Dialogue Bubbles",
+      "ja_JP": "セリフ吹き出しに話者名タグを表示",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_SAFE_MARGIN": {
+      "zh_CN": "2D 字幕安全边距补偿（防止电视过扫描裁切）",
+      "en_US": "2D Caption Safe Margin (Prevents TV Overscan Clip)",
+      "ja_JP": "2D字幕セーフマージン補正（オーバースキャン対策）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_SCREEN_READER": {
+      "zh_CN": "启动器按钮键盘焦点高亮与朗读标签已就绪。",
+      "en_US": "Launcher keyboard focus highlight and ARIA-style labels are active.",
+      "ja_JP": "ランチャーのキーボードフォーカス強調と読み上げラベルが有効です。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_LWIZ_A11Y_PAUSE_ON_UNFOCUS": {
+      "zh_CN": "窗口失去焦点时自动暂停游戏",
+      "en_US": "Auto-Pause Game When Window Loses Focus",
+      "ja_JP": "ウィンドウ非アクティブ時に自動ポーズ",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_A11Y_TEST_CAPTION": {
+      "zh_CN": "字幕预览：红侠乔与希尔维娅正在电影世界展开全新冒险！",
+      "en_US": "Caption Preview: Viewtiful Joe and Silvia launch a new Movieland adventure!",
+      "ja_JP": "字幕プレビュー：ジョーとシルヴィアがムービーランドで新たな冒険へ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_LWIZ_A11Y_SAVED": {
+      "zh_CN": "无障碍与舒适度配置已立即生效。",
+      "en_US": "Accessibility and comfort preferences saved.",
+      "ja_JP": "アクセシビリティ設定を保存しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_LWIZ_HELP_TITLE": {
+      "zh_CN": "常见问题与快速排障指南",
+      "en_US": "Help Center & Quick Troubleshooting",
+      "ja_JP": "ヘルプ＆クイックトラブルシューティング",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_HELP_Q1": {
+      "zh_CN": "问：启动后黑屏或无画面怎么办？",
+      "en_US": "Q: What if the window stays black after launch?",
+      "ja_JP": "Q：起動後に画面が真っ暗な場合は？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_LWIZ_HELP_A1": {
+      "zh_CN": "答：请在诊断面板中将渲染后端由 Vulkan 切换为 Direct3D 11 并重新启动。",
+      "en_US": "A: Switch the backend from Vulkan to Direct3D 11 in Diagnostics and relaunch.",
+      "ja_JP": "A：診断パネルで描画バックエンドをDirect3D 11へ切り替え再起動してください。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_LWIZ_HELP_Q2": {
+      "zh_CN": "问：如何切换 4:3、16:9 与 21:9 画幅？",
+      "en_US": "Q: How do I switch between 4:3, 16:9, and 21:9 aspect ratios?",
+      "ja_JP": "Q：4:3・16:9・21:9の画角切替方法は？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_LWIZ_HELP_A2": {
+      "zh_CN": "答：在启动器显示页直接选择目标画幅，3D 镜头与 2D 字幕会自动对齐。",
+      "en_US": "A: Pick your target ratio in Display Settings; 3D camera and 2D captions adapt automatically.",
+      "ja_JP": "A：表示設定から選ぶだけで3Dカメラと2D字幕が自動調整されます。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_LWIZ_HELP_Q3": {
+      "zh_CN": "问：手柄按键无响应怎么办？",
+      "en_US": "Q: What if my gamepad buttons do not respond?",
+      "ja_JP": "Q：ゲームパッドのボタンが反応しない時は？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_LWIZ_HELP_A3": {
+      "zh_CN": "答：请确认手柄处于 XInput 模式，并在控制器页面重新校准摇杆原点。",
+      "en_US": "A: Ensure your pad is in XInput mode and recalibrate stick origin in Controller Settings.",
+      "ja_JP": "A：XInputモードを確認し、コントローラ設定でスティック原点を再調整してください。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_LWIZ_HELP_Q4": {
+      "zh_CN": "问：如何备份我的记忆卡存档？",
+      "en_US": "Q: How do I back up my Memory Card saves?",
+      "ja_JP": "Q：メモリーカードのセーブデータをバックアップするには？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_LWIZ_HELP_A4": {
+      "zh_CN": "答：点击打开虚拟记忆卡目录，复制 Slot A 下的存档文件即可安全备份。",
+      "en_US": "A: Open the Virtual Memory Card folder and copy the Slot A save file safely.",
+      "ja_JP": "A：仮想メモリーカードフォルダを開き、スロットAのデータをコピーしてください。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_LWIZ_HELP_Q5": {
+      "zh_CN": "问：加载自定义 Mod 后出现异常怎么办？",
+      "en_US": "Q: What if a custom mod causes unexpected behavior?",
+      "ja_JP": "Q：カスタムMod導入後に不具合が出た場合は？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_LWIZ_HELP_A5": {
+      "zh_CN": "答：可在启动器中一键禁用全部 Mod 并自动回滚热补丁，恢复纯净运行。",
+      "en_US": "A: Disable all mods in the launcher to roll back hotpatches and restore a clean boot.",
+      "ja_JP": "A：ランチャーで全Modを無効化すればホットパッチが自動ロールバックされます。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_LWIZ_HELP_Q6": {
+      "zh_CN": "问：为什么部分标题艺术字没有被翻译覆盖？",
+      "en_US": "Q: Why are certain title art logos left in original artwork?",
+      "ja_JP": "Q：一部のタイトルロゴが翻訳上書きされない理由は？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_LWIZ_HELP_A6": {
+      "zh_CN": "答：依据 DEC-022 策略，原始 3D 艺术字默认保留原貌，仅翻译菜单与剧情字幕。",
+      "en_US": "A: Per DEC-022, stylized 3D logos stay untouched while menus and story captions localize.",
+      "ja_JP": "A：DEC-022方針により3Dロゴ原画は保持し、メニューと字幕のみ多言語化します。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_LWIZ_HELP_SHORTCUT_FULLSCREEN": {
+      "zh_CN": "快捷键 Alt+Enter：切换全屏与窗口模式",
+      "en_US": "Hotkey Alt+Enter: Toggle Fullscreen / Windowed",
+      "ja_JP": "ショートカット Alt+Enter：フルスクリーン切替",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_HELP_SHORTCUT_PAUSE": {
+      "zh_CN": "快捷键 F1：暂停或恢复仿真运行",
+      "en_US": "Hotkey F1: Pause or Resume Emulation",
+      "ja_JP": "ショートカット F1：一時停止／再開",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_HELP_SHORTCUT_SHOT": {
+      "zh_CN": "快捷键 F12：保存无损 BMP 截图",
+      "en_US": "Hotkey F12: Save Lossless BMP Screenshot",
+      "ja_JP": "ショートカット F12：無劣化BMPスクリーンショット保存",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_HELP_SHORTCUT_LANG": {
+      "zh_CN": "快捷键 F8：循环切换中／英／日字幕语言",
+      "en_US": "Hotkey F8: Cycle ZH / EN / JA Subtitle Language",
+      "ja_JP": "ショートカット F8：中／英／日 字幕言語を切替",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_HELP_OPEN_LOGS": {
+      "zh_CN": "打开本地日志目录",
+      "en_US": "Open Local Logs Folder",
+      "ja_JP": "ローカルログフォルダを開く",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_HELP_COPY_SYSINFO": {
+      "zh_CN": "复制硬件与后端摘要",
+      "en_US": "Copy Hardware & Backend Summary",
+      "ja_JP": "ハードウェア・バックエンド概要をコピー",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_HELP_LAUNCH_NOW": {
+      "zh_CN": "立即启动红侠乔",
+      "en_US": "Launch Viewtiful Joe Now",
+      "ja_JP": "今すぐビューティフル ジョーを起動",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_HELP_SAFE_MODE": {
+      "zh_CN": "安全模式启动（禁用 Mod 与高级着色器）",
+      "en_US": "Launch in Safe Mode (Disable Mods & Extra Shaders)",
+      "ja_JP": "セーフモード起動（Mod・追加シェーダー無効）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_LWIZ_HELP_LEGAL_NOTE": {
+      "zh_CN": "本工程为净室静态重编译启动器，仅配合玩家合法持有的正版镜像运行。",
+      "en_US": "Clean-room static recompilation launcher; requires your own legally owned game disc.",
+      "ja_JP": "本プロジェクトはクリーンルーム静的再コンパイル版です。正規ディスクが必要です。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

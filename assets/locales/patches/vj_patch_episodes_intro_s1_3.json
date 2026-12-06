@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_episodes_s1_3_hydrogen_v1",
+  "game_id": "GVFJ08",
+  "description": "Episode 1-3 story dialogue, tutorials, and boss battle trilingual comic dictionary delta patch",
+  "entries": {
+    "DLG_EP1_TITLE": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "第1话：乔伊与蓝队长",
+      "en_US": "Episode 1: Joe & Blue",
+      "ja_JP": "エピソード1：ジョー＆ブルー"
+    },
+    "DLG_EP1_THEATER_OPEN": {
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "电影院灯光暗下，经典特摄片《蓝队长》正准备开演！",
+      "en_US": "The theater lights dim as the classic Captain Blue flick begins!",
+      "ja_JP": "映画館の照明が落ち、名作『キャプテン・ブルー』の上映が始まる！"
+    },
+    "DLG_EP1_JOE_POPCORN": {
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "乔伊：大银幕上的蓝队长简直帅呆了！希尔维娅，快看这一幕！",
+      "en_US": "Joe: Captain Blue looks incredible on the big screen! Sylvia, watch this!",
+      "ja_JP": "ジョー：大スクリーンのキャプテン・ブルー最高だぜ！シルヴィア、見ろよ！"
+    },
+    "DLG_EP1_SYLVIA_BORED": {
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "希尔维娅：乔伊，你都看过这部老片子十遍了，能不能陪我说说话呀？",
+      "en_US": "Sylvia: Joe, you've seen this old movie ten times already. Pay attention to me!",
+      "ja_JP": "シルヴィア：ジョー、その古い映画もう10回も見たでしょ？たまには私を見てよ！"
+    },
+    "DLG_EP1_SCREEN_PULL": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "银幕突然伸出巨手，一把将希尔维娅拖进了电影世界！",
+      "en_US": "A giant hand bursts out of the screen and drags Sylvia into Movieland!",
+      "ja_JP": "スクリーンから巨大な手が伸び、シルヴィアを映画の世界へ連れ去った！"
+    },
+    "DLG_EP1_JOE_DIVE": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "乔伊：放开希尔维娅！不管里面是什么鬼地方，我来了！",
+      "en_US": "Joe: Let Sylvia go! Whatever crazy world is in there, here I come!",
+      "ja_JP": "ジョー：シルヴィアを離せ！映画の中だろうが何だろうが、俺が行くぜ！"
+    },
+    "DLG_EP1_MOVIELAND_ARRIVE": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "欢迎来到电影世界“影都”——在这里，动作与镜头就是一切法则。",
+      "en_US": "Welcome to Movieland, where action and camera craft rule everything.",
+      "ja_JP": "ようこそ映画の世界ムービーランドへ——ここではアクションと演出がすべてだ。"
+    },
+    "DLG_EP1_BLUE_MEET": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "蓝队长：年轻人，你竟然追进了银幕？看来你骨子里流着英雄的血。",
+      "en_US": "Captain Blue: You jumped right into the reel, kid? You've got hero blood in you.",
+      "ja_JP": "キャプテン・ブルー：スクリーンに飛び込んでくるとはな。君にはヒーローの素質がある。"
+    },
+    "DLG_EP1_VWATCH_GIFT": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "蓝队长将闪耀的 V-Watch 托付给了乔伊！<04>戴上它，你就能掌控电影特效 VFX 的力量。",
+      "en_US": "Captain Blue entrusts the shining V-Watch to Joe!<04>Wear it to command the power of VFX.",
+      "ja_JP": "キャプテン・ブルーが輝くVウォッチをジョーに託した！<04>これで映画の特殊効果VFXを操れる。"
+    },
+    "DLG_EP1_HENSHIN_FIRST": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "乔伊：变身出发，宝贝！红侠乔伊，正式登场！",
+      "en_US": "Joe: Henshin-a-Go-Go, Baby! Viewtiful Joe is on the scene!",
+      "ja_JP": "ジョー：ヘンシン・ア・ゴーゴー、ベイビー！ビューティフル・ジョー参上！"
+    },
+    "DLG_EP1_TUT_MOVE": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "教学：使用左摇杆移动，按 A 键跳跃，在空中再按一次可二段跳。",
+      "en_US": "Tutorial: Move with the Control Stick, press A to jump, and press again for a Double Jump.",
+      "ja_JP": "チュートリアル：スティックで移動、Aボタンでジャンプ、空中でもう一度押すと二段ジャンプ。"
+    },
+    "DLG_EP1_TUT_PUNCH_KICK": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "教学：按 Y 键出拳、X 键踢击，交替连按可打出爽快连段！",
+      "en_US": "Tutorial: Press Y to Punch and X to Kick. Mix them for stylish combos!",
+      "ja_JP": "チュートリアル：Yでパンチ、Xでキック。組み合わせて華麗なコンボを決めろ！"
+    },
+    "DLG_EP1_TUT_DODGE_HIGH": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "教学：敌人头上出现红色骷髅预警时，向上推摇杆可闪避下段攻击！",
+      "en_US": "Tutorial: When a red skull flashes low, tilt Up to dodge the incoming strike!",
+      "ja_JP": "チュートリアル：敵に赤いドクロが出たら、スティック上で攻撃を華麗にかわせ！"
+    },
+    "DLG_EP1_TUT_DODGE_LOW": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "教学：敌人准备高位挥击时，向下推摇杆蹲伏闪避并触发反击眩晕！",
+      "en_US": "Tutorial: Duck with Down against high swings to stun foes for a counterattack!",
+      "ja_JP": "チュートリアル：上段攻撃にはスティック下でしゃがみ回避！反撃のチャンスだ！"
+    },
+    "DLG_EP1_TUT_SLOW_INTRO": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "教学：按住 L 键发动 Slow，时间变慢、攻击威力倍增，连子弹也能看清！",
+      "en_US": "Tutorial: Hold L to activate Slow! Time crawls, hits deal extra damage, and bullets slow down.",
+      "ja_JP": "チュートリアル：Lボタンでスロー発動！時間が遅くなり、攻撃力アップ＆弾丸も回避可能！"
+    },
+    "DLG_EP1_TUT_SLOW_DODGE": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "教学：开启 Slow 期间，乔伊会自动华丽闪避敌人的普通近战与弹幕。",
+      "en_US": "Tutorial: While Slow is active, Joe automatically dodges standard melee blows and bullets.",
+      "ja_JP": "チュートリアル：スロー中は通常の打撃や弾丸を自動で華麗に回避できる。"
+    },
+    "DLG_EP1_TUT_SLOW_METER": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "教学：发动 VFX 会消耗槽位能量，松开按键或拾取电影胶片即可迅速回复。",
+      "en_US": "Tutorial: VFX drains your meter. Release the trigger or grab Film Reels to recharge.",
+      "ja_JP": "チュートリアル：VFXはゲージを消費する。ボタンを離すかフィルムを取って回復しよう。"
+    },
+    "DLG_EP1_TUT_VFX_DEPLETE": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "警告：VFX 能量耗尽会暂时解除变身，请随时留意左上角能量槽！",
+      "en_US": "Warning: Draining the VFX meter reverts your Henshin temporarily. Watch your gauge!",
+      "ja_JP": "警告：VFXゲージが空になると一時的に変身が解ける。残量に注意しろ！"
+    },
+    "DLG_EP1_BIANKEY_INTRO": {
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "小兵比安基：站住，红披风的菜鸟！这里可是贾多军团的片场！",
+      "en_US": "Bianky: Halt, red-caped rookie! This movie set belongs to Jadow!",
+      "ja_JP": "ビアンキー：待て、赤いマントの新人！ここはジャドーの撮影現場だぞ！"
+    },
+    "DLG_EP1_JOE_TAUNT_1": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "乔伊：连台词都念不利索的龙套，还是乖乖当我的热身沙包吧！",
+      "en_US": "Joe: Extras who can't even read their lines make great warm-up punching bags!",
+      "ja_JP": "ジョー：セリフもろくに言えないエキストラは、準備運動にちょうどいいぜ！"
+    },
+    "DLG_EP1_HELI_INTRO": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "武装直升机“六魔机”空降片场！用 Slow 踢回它的导弹！",
+      "en_US": "Six Majin gunship inbound! Use Slow to kick its missiles right back!",
+      "ja_JP": "武装ヘリ『シックス魔人』飛来！スローでミサイルを蹴り返せ！"
+    },
+    "DLG_EP1_HELI_TIP": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：在 Slow 状态下击打飞来的导弹，可将其原路轰回直升机装甲！",
+      "en_US": "Tip: Strike incoming missiles during Slow to send them blasting back into the chopper!",
+      "ja_JP": "ヒント：スロー中にミサイルを殴れば、そのままヘリへ撃ち返せるぞ！"
+    },
+    "DLG_EP1_HELI_CLEAR": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "武装直升机坠毁！片场大门已解锁，继续向城市深处前进！",
+      "en_US": "Gunship downed! The studio gate is open—advance deeper into the city!",
+      "ja_JP": "武装ヘリ撃破！スタジオのゲートが開いた、街の奥へ進め！"
+    },
+    "DLG_EP1_BLUE_PRAISE": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "蓝队长：干得漂亮，乔伊！你已经掌握了 Slow 的精髓，但真正的考验才刚开始。",
+      "en_US": "Captain Blue: Nice work, Joe! You've nailed Slow, but the real test starts now.",
+      "ja_JP": "キャプテン・ブルー：見事だジョー！スローは掴んだな、だが本番はこれからだ。"
+    },
+    "DLG_EP1_SWITCH_PUZZLE": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：使用 Slow 减缓高速旋转的机关风扇，即可安全穿过通道。",
+      "en_US": "Tip: Use Slow to decelerate high-speed turbine fans and slip safely across.",
+      "ja_JP": "ヒント：高速回転するファンはスローで減速させて通り抜けろ。"
+    },
+    "DLG_EP1_KEY_OBTAINED": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "获得了银幕钥匙！可以打开通往下一摄影棚的铁门。",
+      "en_US": "Obtained the Silver Screen Key! Unlock the gate to the next soundstage.",
+      "ja_JP": "スクリーンの鍵を手に入れた！次のスタジオへの扉を開けられる。"
+    },
+    "DLG_EP1_SIX_MACHINE_FIRST": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "六魔机甲呼啸而过——乔伊：好酷的座驾，我也要一台！",
+      "en_US": "The Six Machine roars past—Joe: What a ride! I've gotta get one of those!",
+      "ja_JP": "シックス魔人が疾走する——ジョー：イカしたマシンだな、俺も欲しいぜ！"
+    },
+    "DLG_EP1_BOSS_DOOR": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "前方高能预警：强敌就在摄影棚尽头，整备好体力与 V点数！",
+      "en_US": "Danger ahead: A heavyweight foe waits at the end of the stage. Check your health!",
+      "ja_JP": "強敵の気配：スタジオの奥にボスが待ち受けている。体力を確認しろ！"
+    },
+    "DLG_EP1_CAPTAIN_HINT": {
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "蓝队长：记住，英雄从不靠蛮力取胜，看准破绽再发动致命一击！",
+      "en_US": "Captain Blue: Remember, heroes win with timing, not brute force. Strike the opening!",
+      "ja_JP": "キャプテン・ブルー：ヒーローは力押しじゃ勝てん。隙を見極めて一撃を叩き込め！"
+    },
+    "DLG_EP1_CLEAR_CALL": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "第1话杀青！乔伊帅气地摆出胜利姿势，奔向下一卷胶片！",
+      "en_US": "That's a wrap on Episode 1! Joe strikes a pose and dashes to the next reel!",
+      "ja_JP": "エピソード1クランクアップ！ジョーは決めポーズで次のフィルムへ駆ける！"
+    },
+    "DLG_EP1_SWEET_TIP": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "甜蜜模式提示：敌人出手前会显示更明显的闪光预警，尽情享受连招乐趣！",
+      "en_US": "Sweet Mode Tip: Enemy attack tells flash brighter—enjoy pulling off fearless combos!",
+      "ja_JP": "スイートモード案内：敵の攻撃予兆が分かりやすくなっている。爽快なコンボを楽しもう！"
+    },
+    "DLG_EP1_V_SYMBOL_HINT": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：集齐场景中闪耀的 V 电影胶片，可大幅提升关卡结算 V点数！",
+      "en_US": "Tip: Collect glowing V-Film Reels scattered across the set for huge V-Point bonuses!",
+      "ja_JP": "ヒント：ステージ各地のVフィルムを集めると、リザルトのVポイントが大幅アップ！"
+    },
+    "DLG_EP2_TITLE": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "第2话：热情似火",
+      "en_US": "Episode 2: Some Like It Red Hot",
+      "ja_JP": "エピソード2：お熱いのがお好き"
+    },
+    "DLG_EP2_OPENING": {
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "霓虹闪烁的街区已被贾多军团封锁，空气中弥漫着焦灼的火药味。",
+      "en_US": "The neon district is locked down by Jadow, thick with the scent of gunpowder.",
+      "ja_JP": "ネオン街はジャドーに封鎖され、あたりには火薬の匂いが立ち込めている。"
+    },
+    "DLG_EP2_MACH_UNLOCK": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "新能力觉醒：按住 R 键发动 Mach Speed，化作烈焰残影以超音速连打！",
+      "en_US": "New Power: Hold R for Mach Speed! Move at supersonic speed and ignite with fiery afterimages!",
+      "ja_JP": "新能力覚醒：Rボタンでマッハスピード発動！超高速連打で炎の残像を纏え！"
+    },
+    "DLG_EP2_MACH_TIP_FIRE": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：在 Mach Speed 中连续击中敌人会点燃全身烈焰，可引爆场景中的导火索！",
+      "en_US": "Tip: Landing rapid hits in Mach Speed ignites Joe's body—use the flames to light fuses!",
+      "ja_JP": "ヒント：マッハスピード中の連続ヒットで全身が発火！ステージの導火線に火をつけろ！"
+    },
+    "DLG_EP2_MACH_AFTERIMAGE": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：Mach Speed 产生的烈焰残影会自动飞向远处目标，助你同时打击多名敌人！",
+      "en_US": "Tip: Mach Speed afterimages rocket toward nearby enemies, letting you juggle crowds at once!",
+      "ja_JP": "ヒント：マッハスピードの残像が周囲の敵へ自動追撃し、一気に蹴散らせるぞ！"
+    },
+    "DLG_EP2_SLOT_PUZZLE": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：用 Mach Speed 高速敲击老虎机转盘，或用 Slow 精准停在 V 图标上！",
+      "en_US": "Tip: Spin the slot machine fast with Mach Speed, or use Slow to lock in triple V's!",
+      "ja_JP": "ヒント：スロットはマッハスピードで回し、スローでVマークを狙い撃て！"
+    },
+    "DLG_EP2_WATER_HYDRANT": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：用 Slow 放大水压，可将消防栓喷出的水柱化作熄灭大火的强力水炮！",
+      "en_US": "Tip: Use Slow on the gushing hydrant to supercharge the water pressure and douse the flames!",
+      "ja_JP": "ヒント：消火栓の水流にスローをかけると水圧が増し、炎を一気に消火できる！"
+    },
+    "DLG_EP2_CROMARTY_INTRO": {
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "克罗马蒂：想通过这座剧场大厅？先尝尝我的铁拳吧！",
+      "en_US": "Cromarty: Wanna cross this lobby? Taste my iron knuckles first!",
+      "ja_JP": "クロマティ：このロビーを通る気か？まずは俺の鉄拳を味わいな！"
+    },
+    "DLG_EP2_BOMB_TIP": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：用 Slow 踢飞定时炸弹可延长爆炸威力并轰开脆弱墙壁。",
+      "en_US": "Tip: Kick ticking bombs during Slow to amplify the blast and shatter cracked walls.",
+      "ja_JP": "ヒント：時限爆弾をスローで蹴り飛ばせば、威力が増してひび割れた壁を破壊できる。"
+    },
+    "DLG_EP2_CHARLES_APPEAR": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "查尔斯三世：桀桀桀……欢迎来到我的空中舞台，小小红衣虫！",
+      "en_US": "Charles the 3rd: Keh-heh-heh... Welcome to my aerial stage, little red insect!",
+      "ja_JP": "チャールズ3世：ケケケ……俺様の空中ステージへようこそ、赤い虫ケラめ！"
+    },
+    "DLG_EP2_JOE_VS_CHARLES": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "乔伊：一只戴礼帽的大蝙蝠？今天我就让你见识什么叫真正的票房大片！",
+      "en_US": "Joe: A giant bat in a top hat? Time to show you what a real blockbuster looks like!",
+      "ja_JP": "ジョー：シルクハットの巨大コウモリだと？本物の大ヒット映画ってやつを見せてやるぜ！"
+    },
+    "DLG_EP2_CHARLES_PHASE1": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "头目战：查尔斯三世倒挂在天花板！先打落他的蝙蝠分身再重创本体！",
+      "en_US": "Boss: Charles III hangs from the rafters! Clear his bat swarm to force him down!",
+      "ja_JP": "ボス戦：チャールズ3世が天井にぶら下がった！コウモリ群を蹴散らして引きずり下ろせ！"
+    },
+    "DLG_EP2_CHARLES_STALACTITE": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：趁查尔斯三世俯冲时用 Slow 闪避，再以 Mach Speed 连打点燃他！",
+      "en_US": "Tip: Dodge Charles III's dive with Slow, then unleash Mach Speed to set him ablaze!",
+      "ja_JP": "ヒント：急降下をスローでかわし、マッハスピードの連打で炎上させろ！"
+    },
+    "DLG_EP2_CHARLES_PHASE2": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "查尔斯三世：竟敢烧焦本大爷的华丽披风！接招吧，音速俯冲！",
+      "en_US": "Charles the 3rd: You singed my glorious cape! Eat my Sonic Dive!",
+      "ja_JP": "チャールズ3世：よくも俺様のマントを焦がしたな！くらえ、ソニックダイブ！"
+    },
+    "DLG_EP2_CHARLES_DEFEAT": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "查尔斯三世：不……我的优雅谢幕怎么会变成烤蝙蝠……",
+      "en_US": "Charles the 3rd: No... My grand finale ruined by a flaming amateur...",
+      "ja_JP": "チャールズ3世：バカな……俺様の華麗な幕引きが丸焦げとは……"
+    },
+    "DLG_EP2_JOE_VICTORY": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "乔伊：晚安，吸血鬼先生！下一站，救回希尔维娅！",
+      "en_US": "Joe: Goodnight, Count Bat! Next stop—rescuing Sylvia!",
+      "ja_JP": "ジョー：おやすみ、コウモリ男爵！次はいよいよシルヴィア救出だ！"
+    },
+    "DLG_EP2_SEWER_ENTER": {
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "剧场暗门开启，一条通往地下秘密基地的升降梯缓缓降下。",
+      "en_US": "A hidden trapdoor opens, revealing an elevator into Jadow's underground base.",
+      "ja_JP": "劇場の隠し扉が開き、地下秘密基地へ続くエレベーターが降りてきた。"
+    },
+    "DLG_EP2_V_WATCH_SHOP_INTRO": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "章节间隙：欢迎光临 V-Watch 商店！消耗 V点数强化技能与生命上限。",
+      "en_US": "Intermission: Welcome to the V-Watch Shop! Spend V-Points to upgrade skills and health.",
+      "ja_JP": "インターミッション：Vウォッチショップへようこそ！Vポイントで技と体力を強化しよう。"
+    },
+    "DLG_EP2_SHOP_BUY_TIP": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：优先解锁滑铲、空中连击与 V字回旋镖，能让战斗评分轻松冲上 V 级！",
+      "en_US": "Tip: Unlocking Sliding, Air Joe, and Voomerang early makes earning Viewtiful ranks much easier!",
+      "ja_JP": "ヒント：スライディングやエアジョー、ブーメランを早めに買うとVランクが狙いやすい！"
+    },
+    "DLG_EP2_MACH_SPEED_GUARD": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：持盾敌人会格挡正面轻击，可用 Slow 重击或 Mach Speed 绕背破防。",
+      "en_US": "Tip: Shielded foes block light hits—break their guard with Slow heavy strikes or flank them!",
+      "ja_JP": "ヒント：盾持ちの敵はスロー強攻撃か、回り込んでガードを崩せ！"
+    },
+    "DLG_EP2_FIRE_EXTINGUISH": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "火焰屏障已熄灭，通往顶层放映室的道路畅通无阻。",
+      "en_US": "The wall of flames is extinguished. The path to the upper projection room is clear.",
+      "ja_JP": "炎の壁が消えた！上階の映写室へ進む道が開けたぞ。"
+    },
+    "DLG_EP2_REEL_BONUS": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "完美连击！触发“Viewtiful!”华丽加分倍率！",
+      "en_US": "Flawless combo! Viewtiful multiplier bonus activated!",
+      "ja_JP": "完璧なコンボ！『ビューティフル！』スコア倍率ボーナス発動！"
+    },
+    "DLG_EP2_JOKER_MOB": {
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "黑衣小丑兵：嘻嘻嘻，尝尝我们的炸弹礼盒吧！",
+      "en_US": "Black Joker: Hee-hee-hee! Catch our explosive gift boxes!",
+      "ja_JP": "ジョーカー兵：ヒヒヒ、特製ボムプレゼントを受け取りな！"
+    },
+    "DLG_EP2_AIR_COMBO_TIP": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：将敌人击飞后立刻跳起配合 Slow 追击，可大幅延长空中连段！",
+      "en_US": "Tip: Launch enemies upward and follow with Slow aerial combos to rack up huge style!",
+      "ja_JP": "ヒント：敵を打ち上げてスロー空中コンボを決めれば、評価が一気に跳ね上がる！"
+    },
+    "DLG_EP2_CAMERA_FLASH": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "镜头定格！华丽反击触发聚光灯特写，额外奖励大量 V点数！",
+      "en_US": "Freeze frame! A stylish counter triggers the spotlight bonus for extra V-Points!",
+      "ja_JP": "カメラフラッシュ！華麗なカウンターでスポットライト演出＆Vポイント獲得！"
+    },
+    "DLG_EP2_ELEVATOR_WAVE": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "升降梯警报响起！击退全部埋伏的贾多部队才能重启电源。",
+      "en_US": "Elevator alarm triggered! Defeat all ambushing Jadow troops to restore power.",
+      "ja_JP": "エレベーター警報発令！待ち伏せしたジャドー部隊を全滅させて電源を復旧しろ。"
+    },
+    "DLG_EP2_POWER_RESTORED": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "升降梯电源恢复！继续向上层摄影棚进发。",
+      "en_US": "Elevator power restored! Heading up to the next studio floor.",
+      "ja_JP": "エレベーターの電源が復旧した！上のフロアへ進もう。"
+    },
+    "DLG_EP2_BLUE_RADIO": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "蓝队长通讯：干得不错，但贾多的五巨头个个身怀绝技，千万别掉以轻心。",
+      "en_US": "Captain Blue (Comms): Good job, but Jadow's elite are no pushovers. Stay sharp!",
+      "ja_JP": "キャプテン・ブルー通信：上出来だ、だがジャドーの幹部連中は手強い。油断するな！"
+    },
+    "DLG_EP2_SYLVIA_SIGNAL": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "V-Watch 捕捉到希尔维娅的微弱信号——位置正指向海底潜艇基地！",
+      "en_US": "V-Watch detects Sylvia's faint signal—coming from the undersea submarine base!",
+      "ja_JP": "Vウォッチがシルヴィアの微弱な信号を探知——発信源は海底潜水艦基地だ！"
+    },
+    "DLG_EP2_JOE_DETERMINED": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "乔伊：等着我，希尔维娅！就算是两百万里深海，红侠乔伊也照闯不误！",
+      "en_US": "Joe: Hang tight, Sylvia! Even two million leagues under, Viewtiful Joe is coming!",
+      "ja_JP": "ジョー：待ってろシルヴィア！深海だろうとビューティフル・ジョーが必ず助けに行くぜ！"
+    },
+    "DLG_EP2_STAGE_WRAP": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "第2话圆满杀青！烈焰马赫之力已完全融入你的战斗风格！",
+      "en_US": "Episode 2 wrapped! The fiery power of Mach Speed is now yours to command!",
+      "ja_JP": "エピソード2完了！炎のマッハスピードを完全に使いこなしたな！"
+    },
+    "DLG_EP2_CHECKPOINT_SAVE": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "已抵达章节检查点。你可以在暂停菜单中随时查看连招表。",
+      "en_US": "Reached episode checkpoint. Check your move list anytime from the Pause menu.",
+      "ja_JP": "チェックポイントに到達。ポーズメニューからいつでも技リストを確認できる。"
+    },
+    "DLG_EP3_TITLE": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "第3话：海底两百万里",
+      "en_US": "Episode 3: 2,000,000 Leagues Under the Sea",
+      "ja_JP": "エピソード3：海底二百万マイル"
+    },
+    "DLG_EP3_SUB_BOARD": {
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "巨型钢铁潜艇缓缓下潜，乔伊孤身潜入危机四伏的机舱甲板。",
+      "en_US": "The colossal steel submarine dives deep as Joe infiltrates its hazardous hull.",
+      "ja_JP": "巨大鋼鉄潜水艦が潜航開始。ジョーは危険渦巻く艦内デッキへ潜入した。"
+    },
+    "DLG_EP3_ZOOM_UNLOCK": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "新能力觉醒：按 C 摇杆发动 Zoom In！镜头拉近特写，释放华丽终结技！",
+      "en_US": "New Power: Press the C-Stick for Zoom In! Pull the camera tight to unleash dazzling finishers!",
+      "ja_JP": "新能力覚醒：Cスティックでズームイン発動！カメラを寄せてド派手な必殺技を決めろ！"
+    },
+    "DLG_EP3_ZOOM_TIP_SPIN": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：在 Zoom In 状态下按拳或踢可发动红侠旋风踢与强力升龙拳！",
+      "en_US": "Tip: Press Punch or Kick during Zoom In to execute Red Hot Kick and Hurricane Spin!",
+      "ja_JP": "ヒント：ズームイン中のパンチやキックで強力な専用必殺技が炸裂する！"
+    },
+    "DLG_EP3_ZOOM_SLOW_COMBO": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：同时发动 Slow + Zoom In，可打出兼具高倍率与华丽特写的终极重击！",
+      "en_US": "Tip: Combine Slow + Zoom In for devastating, high-multiplier cinematic heavy strikes!",
+      "ja_JP": "ヒント：スロー＋ズームインの同時発動で、超高威力のシネマティック強撃を叩き込め！"
+    },
+    "DLG_EP3_ZOOM_MACH_COMBO": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：同时发动 Mach Speed + Zoom In，可施展全屏烈焰旋风连击！",
+      "en_US": "Tip: Combine Mach Speed + Zoom In to unleash a blazing whirlwind combo!",
+      "ja_JP": "ヒント：マッハスピード＋ズームインで周囲を焼き尽くす炎の乱舞が発動する！"
+    },
+    "DLG_EP3_PRESSURE_DOOR": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：潜艇水密门需要同时启动两处电力开关才能解除锁定。",
+      "en_US": "Tip: The submarine bulkhead requires activating both power switches to unlock.",
+      "ja_JP": "ヒント：潜水艦の隔壁を開くには、2か所の電源スイッチを同時に起動する必要がある。"
+    },
+    "DLG_EP3_TORPEDO_ROOM": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "进入鱼雷发射舱！小心定时装填的追踪鱼雷与高压蒸汽管。",
+      "en_US": "Entering the Torpedo Bay! Watch out for armed torpedoes and high-pressure steam pipes.",
+      "ja_JP": "魚雷発射室に突入！装填中の魚雷と高圧スチーム管に気をつけろ。"
+    },
+    "DLG_EP3_WATER_FLOOD": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "舱室开始进水！尽快冲上高处平台并关闭泄压阀门！",
+      "en_US": "The compartment is flooding! Race to the upper deck and shut the pressure valve!",
+      "ja_JP": "区画が浸水開始！急いで上段デッキへ駆け上がり、圧力バルブを閉めろ！"
+    },
+    "DLG_EP3_VALVE_CLOSED": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "泄压阀门已关闭，积水迅速排空！",
+      "en_US": "Pressure valve sealed—the floodwaters are draining fast!",
+      "ja_JP": "圧力バルブを閉鎖！海水がみるみる引いていく！"
+    },
+    "DLG_EP3_SHARK_ROBOT": {
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "机械鲨鱼警卫从暗流中扑出！抓准张口瞬间用 Zoom 重击震晕它！",
+      "en_US": "A mecha-shark sentry lunges out! Stun it with a Zoom strike the moment its jaws open!",
+      "ja_JP": "メカシャーク警備兵が襲来！口を開けた瞬間にズーム強撃で気絶させろ！"
+    },
+    "DLG_EP3_HULK_INTRO": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "浩克·戴维森：嗷呜——！哪个小鬼敢在我的战舰里大闹？！吃我一斧！",
+      "en_US": "Hulk Davidson: Grrraaagh! Who dares wreck my battleship?! Taste my axe!",
+      "ja_JP": "ハルク・デビッドソン：ガアァァッ！俺様の戦艦で暴れる小僧は誰だ！？斧を食らえ！"
+    },
+    "DLG_EP3_JOE_VS_HULK": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "乔伊：暴躁的大犀牛，你的战斧虽然够大，但镜头感可是零分哦！",
+      "en_US": "Joe: Big angry rhino! Your axe is huge, sure, but your camera presence is zero!",
+      "ja_JP": "ジョー：怒りん坊のサイ野郎め！斧はデカいが、カメラ映えはゼロ点だぜ！"
+    },
+    "DLG_EP3_HULK_AXE_TIP": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "头目战：浩克·戴维森挥舞巨斧横扫！看清预警方向闪避后立刻反击！",
+      "en_US": "Boss: Hulk Davidson swings his colossal axe! Read the tell, dodge, and counter!",
+      "ja_JP": "ボス戦：ハルク・デビッドソンの巨大斧に注意！予兆を見極めて回避から反撃だ！"
+    },
+    "DLG_EP3_HULK_FIRE_BREATH": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：浩克喷吐烈焰吐息时，用 Slow 跃至空中或借爆炸桶反伤！",
+      "en_US": "Tip: When Hulk breathes fire, leap over in Slow or knock missiles back at him!",
+      "ja_JP": "ヒント：ハルクの火炎ブレスはスローで跳び越えるか、ミサイルを撃ち返して阻止しろ！"
+    },
+    "DLG_EP3_HULK_MISSILE_TIP": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：浩克发射的重型飞弹可在 Slow 状态下反弹，直接震碎他的重甲！",
+      "en_US": "Tip: Reflect Hulk's heavy missiles using Slow to shatter his tough armor!",
+      "ja_JP": "ヒント：ハルクの大型ミサイルをスローで跳ね返せば、分厚い装甲を吹き飛ばせる！"
+    },
+    "DLG_EP3_HULK_RAGE": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "浩克·戴维森：别小看我！我要把整艘潜艇连你一起劈成两半！",
+      "en_US": "Hulk Davidson: Don't underestimate me! I'll cleave this sub—and you—in two!",
+      "ja_JP": "ハルク・デビッドソン：ナメるなよ！この潜水艦ごと真っ二つにしてやるぜ！"
+    },
+    "DLG_EP3_HULK_DEFEAT": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "浩克·戴维森：呃啊……竟然输给了一个穿紧身衣的影迷小子……",
+      "en_US": "Hulk Davidson: Gaaah... Beaten by a movie-buff kid in spandex...",
+      "ja_JP": "ハルク・デビッドソン：ぐわぁっ……映画オタクの小僧に負けるとは……"
+    },
+    "DLG_EP3_SUB_ESCAPE": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "潜艇引擎过载！快沿着紧急逃生通道冲出船舱！",
+      "en_US": "Submarine reactor overloading! Sprint through the emergency hatch to escape!",
+      "ja_JP": "潜水艦のエンジンが過負荷！緊急脱出ハッチへ急いで脱出しろ！"
+    },
+    "DLG_EP3_ESCAPE_SUCCESS": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "乔伊在爆炸火光中纵身跃出海面——教科书般的动作片经典镜头！",
+      "en_US": "Joe leaps clear of the exploding sub—a textbook action-movie stunt!",
+      "ja_JP": "爆発の炎を背に海面へ飛び出すジョー——まさにアクション映画の王道カット！"
+    },
+    "DLG_EP3_SYLVIA_CLUE": {
+      "palette": "DialogueWhite",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "希尔维娅的讯息传来：乔伊，他们把我带去了更高处的摩天影城塔楼！",
+      "en_US": "Sylvia's message comes through: Joe, they're taking me up to the skyscraper studio tower!",
+      "ja_JP": "シルヴィアからの通信：ジョー、私もっと高い高層スタジオタワーへ連れて行かれちゃう！"
+    },
+    "DLG_EP3_BLUE_NEXT": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "蓝队长：Slow、Mach Speed、Zoom 三大 VFX 你已全部掌握，去迎接真正的宿敌吧。",
+      "en_US": "Captain Blue: You've mastered Slow, Mach Speed, and Zoom. Now face your true rival.",
+      "ja_JP": "キャプテン・ブルー：スロー、マッハ、ズームの3大VFXを極めたな。真の好敵手が待つぞ。"
+    },
+    "DLG_EP3_STAGE_WRAP": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "第3话精彩杀青！三大核心 VFX 特效集齐，红侠传奇正式升级！",
+      "en_US": "Episode 3 complete! All three core VFX powers united—the legend levels up!",
+      "ja_JP": "エピソード3クリア！3大VFXが揃い、レッドヒーロー伝説はさらなる高みへ！"
+    },
+    "DLG_EP3_BUBBLE_TIP": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：水下气泡会减慢移动速度，用 Mach Speed 可瞬间冲破水流阻力。",
+      "en_US": "Tip: Underwater currents slow your stride—burst through them with Mach Speed!",
+      "ja_JP": "ヒント：水流で動きが鈍い時は、マッハスピードで一気に突破できるぞ！"
+    },
+    "DLG_EP3_LOCKER_SECRET": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "发现了隐藏补给箱！内含大量 V点数与美味芝士汉堡！",
+      "en_US": "Found a hidden supply crate packed with V-Points and a juicy Cheeseburger!",
+      "ja_JP": "隠し補給箱を発見！大量のVポイントとチーズバーガーが入っている！"
+    },
+    "DLG_EP3_LASER_GRID": {
+      "palette": "AlertYellow",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "前方激光封锁网启动！用 Slow 看清闪烁周期并穿越死角。",
+      "en_US": "Laser security grid active! Use Slow to read the pulse timing and slip through.",
+      "ja_JP": "レーザー防衛網が作動！スローで点滅周期を見極めて隙間をすり抜けろ。"
+    },
+    "DLG_EP3_CRANE_SWITCH": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "吊臂开关已激活，重型集装箱正缓缓移开通路。",
+      "en_US": "Crane switch engaged—the heavy cargo container is clearing the walkway.",
+      "ja_JP": "クレーンスイッチ作動！大型コンテナが通路から移動していく。"
+    },
+    "DLG_EP3_JOE_ONE_LINER": {
+      "palette": "HeroRed",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "乔伊：海底拍摄可真够湿冷的，不过我的热血永远沸腾！",
+      "en_US": "Joe: Filming underwater is freezing, sure, but my hero spirit always burns hot!",
+      "ja_JP": "ジョー：海底ロケは冷えるけど、俺のヒーロー魂はいつでも灼熱だぜ！"
+    },
+    "DLG_EP3_ARMOR_BREAK": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "装甲破防成功！趁敌人硬直之际倾泻全力连招！",
+      "en_US": "Armor shattered! Pour on an all-out combo while the foe is staggered!",
+      "ja_JP": "装甲ブレイク成功！敵が怯んだ隙に全力のコンボを叩き込め！"
+    },
+    "DLG_EP3_MULTI_LOCK": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "提示：连续闪避多个敌人的攻击后发动 Zoom，可触发震撼全场的群体击飞！",
+      "en_US": "Tip: Dodge multiple attacks in a row and hit Zoom to trigger a crowd-launching shockwave!",
+      "ja_JP": "ヒント：連続回避からズームを発動すれば、周囲の敵をまとめて吹き飛ばせる！"
+    },
+    "DLG_EP3_ALARM_SILENCED": {
+      "palette": "SystemCyan",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "潜艇警报已解除，可以安全探索隐藏胶片房间。",
+      "en_US": "Submarine alarm silenced. Feel free to explore for hidden Film Reels.",
+      "ja_JP": "潜水艦の警報が解除された。隠しフィルムを探して探索しよう。"
+    },
+    "DLG_EP3_NEXT_PREVIEW": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "下集预告：黑影袭来！与乔伊如出一辙的神秘劲敌即将现身……",
+      "en_US": "Next Episode Preview: A dark shadow strikes! A mysterious rival matching Joe appears...",
+      "ja_JP": "次回予告：黒い影が迫る！ジョーと瓜二つの謎のライバルがついに現れる……"
+    }
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "schema_version": "1.0.0",
+  "wave": "wave5",
+  "decision_policy": "DEC-004_ZERO_MOTION_STATIC_ONLY",
+  "motion_enabled": false,
+  "zero_motion_enforced": true,
+  "canvas": {
+    "width": 960,
+    "height": 600,
+    "focus_grid_columns": 2,
+    "control_count": 23
+  },
+  "shortcuts": [
+    {
+      "id": "shortcut_save_settings",
+      "combo": "Ctrl+S",
+      "modifiers": ["Ctrl"],
+      "key": "S",
+      "vk_code": "0x53",
+      "launcher_shortcut": "CtrlS",
+      "command": "SaveSettings",
+      "category": "persistence",
+      "accessibility_role": "global_action",
+      "description": {
+        "zh_CN": "保存当前启动器配置到 game_settings.json",
+        "en_US": "Save current launcher settings to game_settings.json",
+        "ja_JP": "現在のランチャー設定を game_settings.json に保存する"
+      }
+    },
+    {
+      "id": "shortcut_reprobe_iso",
+      "combo": "F5",
+      "modifiers": [],
+      "key": "F5",
+      "vk_code": "0x74",
+      "launcher_shortcut": "F5",
+      "command": "ReprobeIso",
+      "category": "disc_probe",
+      "accessibility_role": "global_action",
+      "description": {
+        "zh_CN": "重新探测当前选定光盘镜像的 GVFJ08 区域与甜蜜模式标记",
+        "en_US": "Re-probe the selected disc image for GVFJ08 region and Sweet Mode flags",
+        "ja_JP": "選択中のディスクイメージの GVFJ08 リージョンとスウィートモードを再検出する"
+      }
+    },
+    {
+      "id": "shortcut_cancel_exit",
+      "combo": "Esc",
+      "modifiers": [],
+      "key": "Escape",
+      "vk_code": "0x1B",
+      "launcher_shortcut": "Escape",
+      "command": "CancelExit",
+      "category": "window",
+      "accessibility_role": "dialog_cancel",
+      "description": {
+        "zh_CN": "取消启动并关闭静态启动器窗口",
+        "en_US": "Cancel launch and close the static launcher window",
+        "ja_JP": "起動をキャンセルして静的ランチャーウィンドウを閉じる"
+      }
+    },
+    {
+      "id": "shortcut_browse_iso",
+      "combo": "Ctrl+O",
+      "modifiers": ["Ctrl"],
+      "key": "O",
+      "vk_code": "0x4F",
+      "launcher_shortcut": "None",
+      "command": "BrowseIso",
+      "category": "disc_probe",
+      "accessibility_role": "file_picker",
+      "description": {
+        "zh_CN": "打开文件对话框选择合法的 .iso 或 .gcm 光盘镜像",
+        "en_US": "Open file dialog to browse for a legally owned .iso or .gcm disc image",
+        "ja_JP": "ファイル選択ダイアログを開き正当な .iso または .gcm を選択する"
+      }
+    },
+    {
+      "id": "shortcut_reset_defaults",
+      "combo": "Ctrl+Shift+R",
+      "modifiers": ["Ctrl", "Shift"],
+      "key": "R",
+      "vk_code": "0x52",
+      "launcher_shortcut": "None",
+      "command": "ResetDefaults",
+      "category": "persistence",
+      "accessibility_role": "reset_action",
+      "description": {
+        "zh_CN": "将图形、语言与手柄选项恢复为默认安全值",
+        "en_US": "Reset graphics, language, and controller options to safe defaults",
+        "ja_JP": "グラフィック・言語・コントローラー設定を安全な初期値に戻す"
+      }
+    },
+    {
+      "id": "shortcut_launch_game",
+      "combo": "Alt+L",
+      "modifiers": ["Alt"],
+      "key": "L",
+      "vk_code": "0x4C",
+      "launcher_shortcut": "None",
+      "command": "LaunchGame",
+      "category": "launch",
+      "accessibility_role": "primary_cta",
+      "description": {
+        "zh_CN": "立即以当前配置启动《红侠乔伊：重燃》原生前端",
+        "en_US": "Launch Viewtiful Joe: Revival native frontend immediately",
+        "ja_JP": "現在の設定でビューティフル ジョー リバイバルを直ちに起動する"
+      }
+    },
+    {
+      "id": "shortcut_activate_enter",
+      "combo": "Enter",
+      "modifiers": [],
+      "key": "Return",
+      "vk_code": "0x0D",
+      "launcher_shortcut": "None",
+      "command": "ActivateFocused",
+      "category": "interaction",
+      "accessibility_role": "invoke_control",
+      "description": {
+        "zh_CN": "激活当前获得焦点的按钮、复选框或下拉选项",
+        "en_US": "Activate the currently focused button, checkbox, or dropdown",
+        "ja_JP": "現在フォーカス中のボタン・チェックボックス・選択肢を実行する"
+      }
+    },
+    {
+      "id": "shortcut_activate_space",
+      "combo": "Space",
+      "modifiers": [],
+      "key": "Space",
+      "vk_code": "0x20",
+      "launcher_shortcut": "None",
+      "command": "ToggleFocused",
+      "category": "interaction",
+      "accessibility_role": "toggle_control",
+      "description": {
+        "zh_CN": "切换当前焦点复选框或轮换当前下拉设置值",
+        "en_US": "Toggle the focused checkbox or cycle the focused dropdown value",
+        "ja_JP": "フォーカス中のチェックボックス切替または選択肢の切替を行う"
+      }
+    }
+  ],
+  "focus_navigation": [
+    {
+      "id": "nav_focus_next",
+      "combo": "Tab",
+      "modifiers": [],
+      "key": "Tab",
+      "vk_code": "0x09",
+      "direction": "Next",
+      "description": {
+        "zh_CN": "按顺序将静态焦点移至下一个可聚焦控件",
+        "en_US": "Move static focus forward to the next focusable control",
+        "ja_JP": "静的フォーカスを次のフォーカス可能コントロールへ移動する"
+      }
+    },
+    {
+      "id": "nav_focus_prev",
+      "combo": "Shift+Tab",
+      "modifiers": ["Shift"],
+      "key": "Tab",
+      "vk_code": "0x09",
+      "direction": "Prev",
+      "description": {
+        "zh_CN": "逆序将静态焦点移回上一个可聚焦控件",
+        "en_US": "Move static focus backward to the previous focusable control",
+        "ja_JP": "静的フォーカスを前のフォーカス可能コントロールへ戻す"
+      }
+    },
+    {
+      "id": "nav_focus_up",
+      "combo": "Up",
+      "modifiers": [],
+      "key": "Up",
+      "vk_code": "0x26",
+      "direction": "Up",
+      "description": {
+        "zh_CN": "在当前面板列内将焦点向上移动一行",
+        "en_US": "Move focus up one row within the current panel column",
+        "ja_JP": "現在のパネル列内でフォーカスを1行上へ移動する"
+      }
+    },
+    {
+      "id": "nav_focus_down",
+      "combo": "Down",
+      "modifiers": [],
+      "key": "Down",
+      "vk_code": "0x28",
+      "direction": "Down",
+      "description": {
+        "zh_CN": "在当前面板列内将焦点向下移动一行",
+        "en_US": "Move focus down one row within the current panel column",
+        "ja_JP": "現在のパネル列内でフォーカスを1行下へ移動する"
+      }
+    },
+    {
+      "id": "nav_focus_left",
+      "combo": "Left",
+      "modifiers": [],
+      "key": "Left",
+      "vk_code": "0x25",
+      "direction": "Left",
+      "description": {
+        "zh_CN": "在双栏网格中向左切换控件，或在音量滑块上降低 5 percent 音量",
+        "en_US": "Move left across the two-column grid or lower volume by 5 percent on the slider",
+        "ja_JP": "2列グリッドで左へ移動、または音量スライダーで音量を 5 percent 下げる"
+      }
+    },
+    {
+      "id": "nav_focus_right",
+      "combo": "Right",
+      "modifiers": [],
+      "key": "Right",
+      "vk_code": "0x27",
+      "direction": "Right",
+      "description": {
+        "zh_CN": "在双栏网格中向右切换控件，或在音量滑块上提高 5 percent 音量",
+        "en_US": "Move right across the two-column grid or raise volume by 5 percent on the slider",
+        "ja_JP": "2列グリッドで右へ移動、または音量スライダーで音量を 5 percent 上げる"
+      }
+    },
+    {
+      "id": "nav_focus_first",
+      "combo": "Home",
+      "modifiers": [],
+      "key": "Home",
+      "vk_code": "0x24",
+      "direction": "First",
+      "description": {
+        "zh_CN": "直接跳至第一个可聚焦控件（Vulkan 后端开关）",
+        "en_US": "Jump directly to the first focusable control (Vulkan backend toggle)",
+        "ja_JP": "先頭のフォーカス可能コントロール（Vulkan 切替）へ直接移動する"
+      }
+    },
+    {
+      "id": "nav_focus_last",
+      "combo": "End",
+      "modifiers": [],
+      "key": "End",
+      "vk_code": "0x23",
+      "direction": "Last",
+      "description": {
+        "zh_CN": "直接跳至最后一个可聚焦控件（启动游戏主按钮）",
+        "en_US": "Jump directly to the last focusable control (Launch Game primary CTA)",
+        "ja_JP": "末尾のフォーカス可能コントロール（ゲーム起動ボタン）へ直接移動する"
+      }
+    }
+  ],
+  "accessibility": {
+    "high_contrast_theme_id": "high_contrast_comic",
+    "focus_ring_px": 3,
+    "screen_reader_hint_window_cols": 68,
+    "keyboard_only_operable": true,
+    "discrete_wheel_notch_delta": 120
+  }
+}

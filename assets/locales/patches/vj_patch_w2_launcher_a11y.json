@@ -1,0 +1,712 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w2_launcher_a11y_hydrogen_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 88,
+  "entries": {
+    "W2_A11Y_HIGH_DPI_AUTO": {
+      "zh_CN": "自动适配系统高分屏缩放（Per-Monitor DPI v2）",
+      "en_US": "Auto High-DPI Scaling (Per-Monitor DPI v2)",
+      "ja_JP": "システム高DPI自動スケーリング（Per-Monitor DPI v2）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_A11Y_UI_SCALE_100": {
+      "zh_CN": "界面缩放：100%（标准）",
+      "en_US": "UI Scale: 100% (Standard)",
+      "ja_JP": "UIスケール：100%（標準）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_A11Y_UI_SCALE_125": {
+      "zh_CN": "界面缩放：125%（舒适）",
+      "en_US": "UI Scale: 125% (Comfortable)",
+      "ja_JP": "UIスケール：125%（快適）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_A11Y_UI_SCALE_150": {
+      "zh_CN": "界面缩放：150%（大字清晰）",
+      "en_US": "UI Scale: 150% (Large & Crisp)",
+      "ja_JP": "UIスケール：150%（大型クリア）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_A11Y_UI_SCALE_200": {
+      "zh_CN": "界面缩放：200%（4K 推荐）",
+      "en_US": "UI Scale: 200% (4K Recommended)",
+      "ja_JP": "UIスケール：200%（4K推奨）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_A11Y_HIGH_CONTRAST_MODE": {
+      "zh_CN": "高对比度漫画描边模式",
+      "en_US": "High-Contrast Comic Ink Mode",
+      "ja_JP": "ハイコントラスト・コミック輪郭モード",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_A11Y_SUBTITLE_SIZE_SMALL": {
+      "zh_CN": "字幕字号：紧凑（0.70x）",
+      "en_US": "Subtitle Size: Compact (0.70x)",
+      "ja_JP": "字幕サイズ：コンパクト（0.70x）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_A11Y_SUBTITLE_SIZE_NORMAL": {
+      "zh_CN": "字幕字号：标准（0.74x）",
+      "en_US": "Subtitle Size: Standard (0.74x)",
+      "ja_JP": "字幕サイズ：標準（0.74x）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_A11Y_SUBTITLE_SIZE_LARGE": {
+      "zh_CN": "字幕字号：特大（0.92x）",
+      "en_US": "Subtitle Size: Extra Large (0.92x)",
+      "ja_JP": "字幕サイズ：特大（0.92x）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_A11Y_SUBTITLE_BG_BOX": {
+      "zh_CN": "字幕深色半透明底框",
+      "en_US": "Subtitle Dark Translucent Backdrop",
+      "ja_JP": "字幕ダーク半透明背景ボックス",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_A11Y_COLORBLIND_OFF": {
+      "zh_CN": "色觉辅助滤镜：关闭",
+      "en_US": "Colorblind Filter: Off",
+      "ja_JP": "色覚サポートフィルタ：オフ",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_A11Y_COLORBLIND_PROTANOPIA": {
+      "zh_CN": "色觉辅助滤镜：红色弱优化",
+      "en_US": "Colorblind Filter: Protanopia",
+      "ja_JP": "色覚サポートフィルタ：1型色覚補正",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_A11Y_COLORBLIND_DEUTERANOPIA": {
+      "zh_CN": "色觉辅助滤镜：绿色弱优化",
+      "en_US": "Colorblind Filter: Deuteranopia",
+      "ja_JP": "色覚サポートフィルタ：2型色覚補正",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_A11Y_COLORBLIND_TRITANOPIA": {
+      "zh_CN": "色觉辅助滤镜：蓝色弱优化",
+      "en_US": "Colorblind Filter: Tritanopia",
+      "ja_JP": "色覚サポートフィルタ：3型色覚補正",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_A11Y_SCREEN_READER_LABELS": {
+      "zh_CN": "启用屏幕阅读器控件朗读标签",
+      "en_US": "Enable Screen Reader Control Labels",
+      "ja_JP": "スクリーンリーダー読み上げラベル有効",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_A11Y_REDUCE_FLASH_FX": {
+      "zh_CN": "降低高对比度闪光频率（护眼）",
+      "en_US": "Reduce Intense Flash Frequency (Eye Comfort)",
+      "ja_JP": "強いフラッシュ点滅を軽減（目の保護）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_A11Y_STATIC_LAUNCHER_RULE": {
+      "zh_CN": "启动器零动效静态排版（DEC-004 护眼规范）",
+      "en_US": "Zero-Motion Static Launcher Layout (DEC-004)",
+      "ja_JP": "ランチャー静止レイアウト（DEC-004準拠）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_A11Y_KEYBOARD_NAV_HINT": {
+      "zh_CN": "支持 Tab / 方向键 / Enter 全键盘焦点导航",
+      "en_US": "Full Keyboard Focus Navigation (Tab / Arrows / Enter)",
+      "ja_JP": "Tab・方向キー・Enterによる全キーボード操作対応",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_A11Y_MONO_AUDIO_MIX": {
+      "zh_CN": "单声道音频混音合并",
+      "en_US": "Mono Audio Downmix",
+      "ja_JP": "モノラルオーディオ統合出力",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_A11Y_AUDIO_CUE_BOOST": {
+      "zh_CN": "强化闪避提示与头目起手音效",
+      "en_US": "Boost Dodge & Boss Telegraphs Audio",
+      "ja_JP": "回避予告とボス予備動作の効果音を強調",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_A11Y_A11Y_RESET_DEFAULTS": {
+      "zh_CN": "恢复无障碍默认配置",
+      "en_US": "Reset Accessibility Defaults",
+      "ja_JP": "アクセシビリティ設定を初期化",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_A11Y_A11Y_SAVED_TOAST": {
+      "zh_CN": "无障碍视觉与听觉配置已保存。",
+      "en_US": "Accessibility visual and audio settings saved.",
+      "ja_JP": "アクセシビリティ設定を保存しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_REMAP_SECTION_TITLE": {
+      "zh_CN": "手柄键位映射与摇杆死区校准",
+      "en_US": "Controller Remapping & Stick Deadzone Calibration",
+      "ja_JP": "コントローラー割り当てとデッドゾーン調整",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_REMAP_LSTICK_DEADZONE": {
+      "zh_CN": "左摇杆中心死区（%）",
+      "en_US": "Left Stick Inner Deadzone (%)",
+      "ja_JP": "左スティック中心デッドゾーン（%）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_REMAP_LSTICK_OUTER_GATE": {
+      "zh_CN": "左摇杆外圈饱和阈值（%）",
+      "en_US": "Left Stick Outer Saturation (%)",
+      "ja_JP": "左スティック外周飽和しきい値（%）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_REMAP_RSTICK_DEADZONE": {
+      "zh_CN": "C 摇杆中心死区（%）",
+      "en_US": "C-Stick Inner Deadzone (%)",
+      "ja_JP": "Cスティック中心デッドゾーン（%）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_REMAP_LT_THRESHOLD": {
+      "zh_CN": "左扳机（Slow）触发阈值",
+      "en_US": "Left Trigger (Slow) Actuation Threshold",
+      "ja_JP": "左トリガー（スロー）反応しきい値",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_REMAP_RT_THRESHOLD": {
+      "zh_CN": "右扳机（Mach Speed）触发阈值",
+      "en_US": "Right Trigger (Mach Speed) Actuation Threshold",
+      "ja_JP": "右トリガー（マッハスピード）反応しきい値",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_REMAP_SWAP_LT_LB": {
+      "zh_CN": "将 Slow（L）映射至左肩键 LB",
+      "en_US": "Map Slow (L) to Left Bumper (LB)",
+      "ja_JP": "スロー（L）をLBボタンに割り当て",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_REMAP_SWAP_RT_RB": {
+      "zh_CN": "将 Mach Speed（R）映射至右肩键 RB",
+      "en_US": "Map Mach Speed (R) to Right Bumper (RB)",
+      "ja_JP": "マッハスピード（R）をRBボタンに割り当て",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_REMAP_BIND_ZOOM_BUTTON": {
+      "zh_CN": "Zoom 特写键位绑定",
+      "en_US": "Zoom-In Button Binding",
+      "ja_JP": "ズームインボタン割り当て",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_REMAP_BIND_PUNCH_BUTTON": {
+      "zh_CN": "轻拳（Punch）键位绑定",
+      "en_US": "Punch Button Binding",
+      "ja_JP": "パンチボタン割り当て",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_REMAP_BIND_KICK_BUTTON": {
+      "zh_CN": "重踢（Kick）键位绑定",
+      "en_US": "Kick Button Binding",
+      "ja_JP": "キックボタン割り当て",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_REMAP_BIND_JUMP_BUTTON": {
+      "zh_CN": "跳跃（Jump）键位绑定",
+      "en_US": "Jump Button Binding",
+      "ja_JP": "ジャンプボタン割り当て",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_REMAP_BIND_DODGE_UP": {
+      "zh_CN": "向上闪避快捷键",
+      "en_US": "High Dodge Shortcut",
+      "ja_JP": "上回避ショートカット",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_REMAP_BIND_DODGE_DOWN": {
+      "zh_CN": "向下闪避快捷键",
+      "en_US": "Low Dodge Shortcut",
+      "ja_JP": "下回避ショートカット",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_REMAP_BIND_ITEM_BOMB": {
+      "zh_CN": "震撼粉红炸弹快捷键",
+      "en_US": "Shocking Pink Shortcut",
+      "ja_JP": "ショッキングピンク・ショートカット",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_REMAP_BIND_ITEM_VOOMERANG": {
+      "zh_CN": "回旋镖快捷键",
+      "en_US": "Voomerang Shortcut",
+      "ja_JP": "ブーメラン・ショートカット",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_REMAP_XINPUT_ACTIVE": {
+      "zh_CN": "已检测到 XInput 手柄（端口 1 就绪）",
+      "en_US": "XInput Controller Detected (Port 1 Ready)",
+      "ja_JP": "XInputコントローラー検出済み（ポート1準備完了）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_REMAP_XINPUT_DISCONNECTED": {
+      "zh_CN": "未检测到手柄，当前自动切换为键盘操控",
+      "en_US": "No Controller Detected — Keyboard Controls Active",
+      "ja_JP": "コントローラー未接続（キーボード操作へ自動切替）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_REMAP_RUMBLE_INTENSITY": {
+      "zh_CN": "手柄震动反馈强度",
+      "en_US": "Controller Rumble Intensity",
+      "ja_JP": "コントローラー振動強度",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_REMAP_PRESET_CLASSIC_GC": {
+      "zh_CN": "预设方案：经典 GameCube 布局",
+      "en_US": "Preset: Classic GameCube Layout",
+      "ja_JP": "プリセット：クラシックGC配列",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_REMAP_PRESET_MODERN_ACTION": {
+      "zh_CN": "预设方案：现代动作肩键布局",
+      "en_US": "Preset: Modern Action Bumper Layout",
+      "ja_JP": "プリセット：モダンアクション配列",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_REMAP_REMAP_PRESS_ANY_KEY": {
+      "zh_CN": "请按下要绑定的按键，或按 Esc 取消……",
+      "en_US": "Press a button to bind, or press Esc to cancel...",
+      "ja_JP": "割り当てるボタンを押してください（Escでキャンセル）……",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_TRAINER_PANEL_TITLE": {
+      "zh_CN": "特摄练习与金手指面板（离线娱乐）",
+      "en_US": "Practice & Trainer Panel (Offline Fun)",
+      "ja_JP": "練習＆トレーナーパネル（オフライン専用）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_TRAINER_MASTER_ENABLE": {
+      "zh_CN": "启用练习辅助总开关",
+      "en_US": "Enable Practice Trainer Master Switch",
+      "ja_JP": "練習トレーナー機能を有効化",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_TRAINER_INF_HEALTH": {
+      "zh_CN": "无限生命值（锁定满格红心）",
+      "en_US": "Infinite Health (Lock Full Hearts)",
+      "ja_JP": "体力無限（ハート最大固定）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_TRAINER_INF_VFX_GAUGE": {
+      "zh_CN": "无限 VFX 能量槽（永不过载）",
+      "en_US": "Infinite VFX Gauge (No Burnout)",
+      "ja_JP": "VFXゲージ無限（バーンアウト無効）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_TRAINER_ONE_HIT_DIZZY": {
+      "zh_CN": "一击眩晕（快速练习特写终结）",
+      "en_US": "One-Hit Dizzy (Zoom Finisher Practice)",
+      "ja_JP": "一撃気絶（ズーム必殺練習用）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_TRAINER_MAX_V_POINTS": {
+      "zh_CN": "一键补满 V 点数（测试商店全技能）",
+      "en_US": "Grant Max V-Points (Shop Testing)",
+      "ja_JP": "Vポイント最大付与（ショップ検証用）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_TRAINER_UNLOCK_ALL_DIFFS": {
+      "zh_CN": "临时解锁全部难度（含 Ultra V-Rated）",
+      "en_US": "Temporarily Unlock All Difficulties (incl. Ultra V-Rated)",
+      "ja_JP": "全難度を一時解放（ウルトラV-RATED含む）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_TRAINER_UNLOCK_ALL_CHARS": {
+      "zh_CN": "解锁全角色（希尔维娅 / 阿拉斯托 / 蓝队长）",
+      "en_US": "Unlock All Characters (Silvia / Alastor / Captain Blue)",
+      "ja_JP": "全キャラ一時解放（シルヴィア／アラストル／ブルー）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_TRAINER_FREEZE_STAGE_TIMER": {
+      "zh_CN": "冻结关卡计时器（从容探索胶片）",
+      "en_US": "Freeze Episode Timer (Relaxed Exploration)",
+      "ja_JP": "ステージタイマー停止（探索練習用）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_TRAINER_INF_SHOCKING_PINK": {
+      "zh_CN": "无限震撼粉红炸弹补给",
+      "en_US": "Infinite Shocking Pink Bombs",
+      "ja_JP": "ショッキングピンク爆弾無限",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_TRAINER_INF_VOOMERANG": {
+      "zh_CN": "无限回旋镖连发",
+      "en_US": "Infinite Voomerangs",
+      "ja_JP": "ブーメラン無限",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_TRAINER_INF_TAKE2": {
+      "zh_CN": "无限 Take 2 场记板重拍",
+      "en_US": "Infinite Take 2 Retries",
+      "ja_JP": "テイク2再撮影無限",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_TRAINER_SHOW_HITBOX_OVERLAY": {
+      "zh_CN": "显示受击框与闪避判定窗口",
+      "en_US": "Show Hitbox & Dodge Timing Overlay",
+      "ja_JP": "ヒットボックス＆回避判定ウィンドウ表示",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_TRAINER_SHOW_VFX_TELEMETRY": {
+      "zh_CN": "显示实时 VFX 时间膨胀与帧率监控",
+      "en_US": "Show Live VFX Time-Dilation & FPS Telemetry",
+      "ja_JP": "リアルタイムVFX時間倍率・FPS表示",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_TRAINER_SLOW_MO_TRAINING": {
+      "zh_CN": "半速练习模式（0.5x 熟悉头目起手）",
+      "en_US": "Half-Speed Practice Mode (0.5x Boss Reads)",
+      "ja_JP": "半速練習モード（0.5倍速でボス動作習得）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_TRAINER_SKIP_INTRO_FAST": {
+      "zh_CN": "启动后自动快进片头直达标题菜单",
+      "en_US": "Fast-Skip Intro Straight to Title Menu",
+      "ja_JP": "イントロ高速スキップでタイトルへ直行",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_TRAINER_NO_RANK_PENALTY_WARN": {
+      "zh_CN": "提示：开启金手指时本次通关将标记为练习记录。",
+      "en_US": "Note: Runs with Trainer active are tagged as Practice clears.",
+      "ja_JP": "注意：トレーナー有効時のクリアは練習記録として扱われます。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_TRAINER_RESET_ALL_CHEATS": {
+      "zh_CN": "一键关闭全部金手指开关",
+      "en_US": "Disable All Trainer Toggles",
+      "ja_JP": "すべてのトレーナー項目をオフにする",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_TRAINER_LOAD_BOSS_RUSH_SAVE": {
+      "zh_CN": "载入第 6 话 Six Majin 练功快捷存档",
+      "en_US": "Load Episode 6 Six Majin Practice Slot",
+      "ja_JP": "第6話シックス魔神練習スロット読込",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_TRAINER_DUMP_FRAME_SNAPSHOT": {
+      "zh_CN": "保存当前帧状态诊断快照（MCP）",
+      "en_US": "Save Current Frame Diagnostic Snapshot (MCP)",
+      "ja_JP": "現在フレームの診断スナップショット保存（MCP）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_TRAINER_TRAINER_ACTIVE_BADGE": {
+      "zh_CN": "练习模式运行中",
+      "en_US": "TRAINER ACTIVE",
+      "ja_JP": "トレーナー稼働中",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_TRAINER_TRAINER_SAFE_MODE": {
+      "zh_CN": "安全隔离：金手指仅影响当前运行内存，不破坏正式存档。",
+      "en_US": "Safe Isolation: Trainer affects live RAM only and never corrupts retail saves.",
+      "ja_JP": "安全分離：トレーナーは実行メモリのみに作用し、正式セーブを破損しません。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_DISPLAY_SECTION_TITLE": {
+      "zh_CN": "显示输出、HDR、VRR 与锁帧说明",
+      "en_US": "Display Output, HDR, VRR & Frame-Lock Guide",
+      "ja_JP": "表示出力・HDR・VRR・フレームロック設定",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_DISPLAY_HDR_TOGGLE": {
+      "zh_CN": "启用 HDR10 广色域漫画增强输出",
+      "en_US": "Enable HDR10 Wide-Gamut Comic Output",
+      "ja_JP": "HDR10広色域コミック出力を有効化",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_DISPLAY_HDR_PEAK_NITS": {
+      "zh_CN": "HDR 峰值亮度校准（尼特 / nits）",
+      "en_US": "HDR Peak Luminance Calibration (nits)",
+      "ja_JP": "HDRピーク輝度調整（nits）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_DISPLAY_HDR_PAPER_WHITE": {
+      "zh_CN": "HDR 漫画纸白参考亮度",
+      "en_US": "HDR Comic Paper-White Reference",
+      "ja_JP": "HDRコミック紙白基準輝度",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_DISPLAY_HDR_UNSUPPORTED_HINT": {
+      "zh_CN": "当前显示器未开启系统 HDR，已自动回退至 sRGB SDR 输出。",
+      "en_US": "System HDR is inactive on this display; falling back to sRGB SDR.",
+      "ja_JP": "システムHDR無効のため、sRGB SDR出力へ自動フォールバックしました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_DISPLAY_VRR_SYNC_ENABLE": {
+      "zh_CN": "启用可变刷新率同步（G-Sync / FreeSync VRR）",
+      "en_US": "Enable Variable Refresh Rate Sync (G-Sync / FreeSync VRR)",
+      "ja_JP": "可変リフレッシュレート同期（VRR）を有効化",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_DISPLAY_VRR_LOW_LATENCY": {
+      "zh_CN": "VRR 模式下自动降低呈现队列延迟，令闪避手感更跟手。",
+      "en_US": "VRR reduces present-queue latency for ultra-responsive dodging.",
+      "ja_JP": "VRR有効時は描画遅延が低減され、回避入力の応答性が向上します。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_DISPLAY_VSYNC_ON": {
+      "zh_CN": "垂直同步：开启（杜绝画面撕裂）",
+      "en_US": "V-Sync: On (Tear-Free)",
+      "ja_JP": "垂直同期：オン（ティアリング防止）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_DISPLAY_VSYNC_OFF": {
+      "zh_CN": "垂直同步：关闭（最低输入延迟）",
+      "en_US": "V-Sync: Off (Lowest Input Latency)",
+      "ja_JP": "垂直同期：オフ（最小入力遅延）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_DISPLAY_FRAMELOCK_30_NATIVE": {
+      "zh_CN": "帧率锁定：30 FPS（原版胶片节拍）",
+      "en_US": "Frame Lock: 30 FPS (Original Film Cadence)",
+      "ja_JP": "フレームロック：30 FPS（原作フィルム基準）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_DISPLAY_FRAMELOCK_60_SMOOTH": {
+      "zh_CN": "帧率锁定：60 FPS（平滑高帧重燃）",
+      "en_US": "Frame Lock: 60 FPS (Smooth Revival Pace)",
+      "ja_JP": "フレームロック：60 FPS（滑らか高フレーム）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_DISPLAY_FRAMELOCK_UNCAPPED_WARN": {
+      "zh_CN": "提示：解除锁帧仅用于性能基准测试，常规游玩建议锁定 30 或 60 FPS。",
+      "en_US": "Note: Uncapped FPS is for benchmarking only; lock 30 or 60 FPS for normal play.",
+      "ja_JP": "注意：フレーム上限解除はベンチマーク専用です。通常プレイは30/60 FPS推奨。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_DISPLAY_ASPECT_4_3": {
+      "zh_CN": "画面比例：4:3（经典原版比例）",
+      "en_US": "Aspect Ratio: 4:3 (Classic Original)",
+      "ja_JP": "アスペクト比：4:3（オリジナル比率）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_DISPLAY_ASPECT_16_9": {
+      "zh_CN": "画面比例：16:9（原生宽屏视野）",
+      "en_US": "Aspect Ratio: 16:9 (Native Widescreen)",
+      "ja_JP": "アスペクト比：16:9（ネイティブワイド）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_DISPLAY_ASPECT_21_9": {
+      "zh_CN": "画面比例：21:9（影院级超宽屏）",
+      "en_US": "Aspect Ratio: 21:9 (Cinema Ultrawide)",
+      "ja_JP": "アスペクト比：21:9（シネマウルトラワイド）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_DISPLAY_INTERNAL_RES_1X": {
+      "zh_CN": "内部分辨率：1x 原生（480p）",
+      "en_US": "Internal Resolution: 1x Native (480p)",
+      "ja_JP": "内部解像度：1x ネイティブ（480p）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_DISPLAY_INTERNAL_RES_3X": {
+      "zh_CN": "内部分辨率：3x 高清（1440p 推荐）",
+      "en_US": "Internal Resolution: 3x HD (1440p Recommended)",
+      "ja_JP": "内部解像度：3x HD（1440p推奨）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_DISPLAY_INTERNAL_RES_4X": {
+      "zh_CN": "内部分辨率：4x 超清（4K 影院级）",
+      "en_US": "Internal Resolution: 4x Ultra HD (4K Cinema)",
+      "ja_JP": "内部解像度：4x ウルトラHD（4Kシネマ）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_DISPLAY_AA_FXAA_COMIC": {
+      "zh_CN": "抗锯齿：FXAA 漫画边缘平滑",
+      "en_US": "Anti-Aliasing: FXAA Comic Edge Smooth",
+      "ja_JP": "アンチエイリアス：FXAAコミック輪郭補間",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_DISPLAY_AA_MSAA_4X": {
+      "zh_CN": "抗锯齿：4x MSAA 硬件多重采样",
+      "en_US": "Anti-Aliasing: 4x MSAA Hardware Multisample",
+      "ja_JP": "アンチエイリアス：4x MSAAハードウェア",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_DISPLAY_BACKEND_DX12": {
+      "zh_CN": "渲染后端：Direct3D 12（Windows 推荐）",
+      "en_US": "Graphics Backend: Direct3D 12 (Windows Recommended)",
+      "ja_JP": "描画バックエンド：Direct3D 12（Windows推奨）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W2_DISPLAY_BACKEND_VULKAN": {
+      "zh_CN": "渲染后端：Vulkan 1.3（跨平台低开销）",
+      "en_US": "Graphics Backend: Vulkan 1.3 (Low-Overhead)",
+      "ja_JP": "描画バックエンド：Vulkan 1.3（低オーバーヘッド）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    }
+  }
+}

@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w4_ep1_city_theater_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 96,
+  "entries": {
+    "W4_EP1_THEATER_01": {
+      "zh_CN": "Movieland 复古影院今晚正在重映蓝队长的经典银幕大作！",
+      "en_US": "Tonight the Movieland Theater revives Captain Blue's classic silver-screen feature!",
+      "ja_JP": "今夜、ムービーランド劇場ではキャプテン・ブルーの名作がリバイバル上映中だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_THEATER_02": {
+      "zh_CN": "乔，别光顾着挥舞爆米花桶，大银幕上的灯光暗下来了！",
+      "en_US": "Joe, stop waving the popcorn bucket—the theater lights are dimming!",
+      "ja_JP": "ジョー、ポップコーンを振り回さないで！劇場の照明が落ちたわ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_THEATER_03": {
+      "zh_CN": "希尔维娅，快看！蓝队长一登场，整个影厅都燃起来了！",
+      "en_US": "Look, Silvia! The moment Captain Blue appears, the whole hall lights up!",
+      "ja_JP": "シルヴィア、見てくれ！キャプテン・ブルーが登場すると会場が一気に熱くなるぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_THEATER_04": {
+      "zh_CN": "等等……银幕里的巨型机械手怎么直接破幕而出了？！",
+      "en_US": "Wait... how did a giant mechanical claw burst straight out of the screen?!",
+      "ja_JP": "待って……スクリーンから巨大なロボットの手が飛び出してきたわ！？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_THEATER_05": {
+      "zh_CN": "希尔维娅！快抓紧我的手，别被吸进电影世界里！",
+      "en_US": "Silvia! Grab my hand—do not get pulled into Movieland!",
+      "ja_JP": "シルヴィア！俺の手を掴め、映画の世界に引き込まれるな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_THEATER_06": {
+      "zh_CN": "乔，救命！那只黑影正把我拖向银幕深处！",
+      "en_US": "Joe, help! That shadow is dragging me deep into the screen!",
+      "ja_JP": "ジョー、助けて！謎の影が私をスクリーンの奥へ連れていくわ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_THEATER_07": {
+      "zh_CN": "别怕，希尔维娅！哪怕冲进胶片里，我也会把你带回来！",
+      "en_US": "Hang on, Silvia! Even if I have to dive into the film, I am bringing you back!",
+      "ja_JP": "心配するな、シルヴィア！フィルムの中まで追いかけて必ず取り戻してやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_THEATER_08": {
+      "zh_CN": "放映室的胶片轮突然失控加速，剧场幕布化作闪耀的传送门。",
+      "en_US": "The projector reels spin wild, turning the theater curtain into a glowing portal.",
+      "ja_JP": "映写室のリールが暴走し、劇場の幕がまばゆい光のゲートへと変わった。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_THEATER_09": {
+      "zh_CN": "一束聚光灯落在空荡的红丝绒座椅上，英雄的旅程正式开拍。",
+      "en_US": "A single spotlight strikes the empty velvet seats as the hero's reel begins.",
+      "ja_JP": "無人の赤いベルベット席にスポットライトが落ち、ヒーローの物語が幕を開ける。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_THEATER_10": {
+      "zh_CN": "欢迎来到 Movieland，年轻人！在这里，电影的法则就是一切。",
+      "en_US": "Welcome to Movieland, kid! Here, the rules of cinema govern everything.",
+      "ja_JP": "ムービーランドへようこそ、若者よ！ここでは映画のルールがすべてだ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_THEATER_11": {
+      "zh_CN": "蓝队长？！你真的就站在我面前，连披风都闪闪发亮！",
+      "en_US": "Captain Blue?! You are really standing right in front of me, cape shining and all!",
+      "ja_JP": "キャプテン・ブルー！？本当に目の前にいるのか、マントまで輝いてるぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_THEATER_12": {
+      "zh_CN": "少发呆了，乔！Jadow 军团已经绑走了你的女友希尔维娅。",
+      "en_US": "Snap out of it, Joe! The Jadow syndicate has already taken your girlfriend Silvia.",
+      "ja_JP": "ぼさっとするな、ジョー！ジャドーの連中が君の恋人シルヴィアを連れ去ったぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_THEATER_13": {
+      "zh_CN": "收下这枚 V-Watch！喊出那句台词，觉醒真正的 VFX 之力吧！",
+      "en_US": "Take this V-Watch! Shout the catchphrase and awaken true VFX power!",
+      "ja_JP": "このVウォッチを受け取れ！あの決め台詞で真のVFXパワーを目覚めさせるのだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_THEATER_14": {
+      "zh_CN": "Henshin-a-Go-Go, Baby！<04>红侠乔，闪亮登场！",
+      "en_US": "Henshin-a-Go-Go, Baby!<04>Viewtiful Joe takes the stage!",
+      "ja_JP": "ヘンシン・ア・ゴー・ゴー、ベイビー！<04>ビューティフル ジョー、華麗に参上！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_THEATER_15": {
+      "zh_CN": "漂亮极了！这身鲜红战衣比我当年还拉风！",
+      "en_US": "Magnificent! That crimson suit looks even sharper than mine did back in the day!",
+      "ja_JP": "見事だ！その真紅のスーツは全盛期の私よりもイカしてるぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_THEATER_16": {
+      "zh_CN": "第 1 幕：乔的震撼出道！<04>灯光、摄影、开拍！",
+      "en_US": "Episode 1: Joe's Outstanding Debut!<04>Lights, camera, action!",
+      "ja_JP": "第1話：ジョーの華麗なるデビュー！<04>ライト、カメラ、アクション！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_LESSON_01": {
+      "zh_CN": "第一课：按住慢动作键（L），让整个片场的时间瞬间放缓！",
+      "en_US": "Lesson One: Hold Slow (L) to stretch time across the entire set!",
+      "ja_JP": "レッスン1：スロー（L）を長押しして、セット全体の時間をスローにしろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_LESSON_02": {
+      "zh_CN": "在慢动作状态下，红侠乔的每一记拳脚威力都会大幅飙升！",
+      "en_US": "During Slow, every punch and kick from Viewtiful Joe hits with massive force!",
+      "ja_JP": "スロー中、ビューティフル ジョーのパンチとキックの威力は大きく跳ね上がる！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_LESSON_03": {
+      "zh_CN": "仔细观察敌人头顶的骷髅标记：高位攻击向下闪避，低位攻击向上闪避！",
+      "en_US": "Watch the skull marker above foes: dodge down for high strikes, up for low strikes!",
+      "ja_JP": "敵頭上のドクロに注目しろ：上段攻撃は下回避、下段攻撃は上回避だ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_LESSON_04": {
+      "zh_CN": "精准闪避会让敌人瞬间晕眩，趁现在发动慢动作重击吧！",
+      "en_US": "A clean dodge leaves enemies dizzy—follow up with a Slow heavy strike!",
+      "ja_JP": "見事な回避で敵は目を回す！今こそスロー強撃を叩き込むチャンスだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_LESSON_05": {
+      "zh_CN": "把晕眩的敌人打飞，让他们像保龄球一样撞翻整排杂兵！",
+      "en_US": "Send a dizzy foe flying to bowl straight through the whole squad!",
+      "ja_JP": "気絶した敵を吹き飛ばし、ボウリングのように後続のザコをまとめてなぎ倒せ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_LESSON_06": {
+      "zh_CN": "连击撞飞的敌人越多，获得的 V 点数倍率就越高！",
+      "en_US": "The more foes your knockback chain hits, the higher your V-Points multiplier climbs!",
+      "ja_JP": "吹き飛ばし連鎖で巻き込む敵が多いほど、獲得Vポイントの倍率が上がるぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_LESSON_07": {
+      "zh_CN": "注意左上角的 VFX 能量槽：耗尽时会触发能量过载并解除变身！",
+      "en_US": "Watch the VFX gauge at top-left: draining it triggers Burnout and drops your suit!",
+      "ja_JP": "左上のVFXゲージに注意しろ！使い切るとバーンアウトして変身が解けるぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_LESSON_08": {
+      "zh_CN": "松开 VFX 按键就能快速恢复能量，保持张弛有度的电影节奏！",
+      "en_US": "Release VFX buttons to recharge swiftly and keep a crisp cinematic rhythm!",
+      "ja_JP": "VFXボタンを離せばゲージは素早く回復する。メリハリのある映画テンポを保て！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_LESSON_09": {
+      "zh_CN": "开启慢动作时，连高速射来的子弹都能一拳弹回去！",
+      "en_US": "With Slow active, you can punch incoming bullets right back at the shooter!",
+      "ja_JP": "スローを発動すれば、高速で飛んでくる銃弾さえパンチで弾き返せるぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_LESSON_10": {
+      "zh_CN": "遇到被重物压住的开关？用慢动作放大落体冲击力即可压下！",
+      "en_US": "Stuck on a heavy floor switch? Use Slow to amplify falling weight and press it down!",
+      "ja_JP": "重いスイッチが動かない時は、スローで落下衝撃を増幅して押し込め！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_LESSON_11": {
+      "zh_CN": "连按跳跃键使出二段跳，轻松跃上影棚的钢架天桥！",
+      "en_US": "Tap Jump twice for a Double Jump and leap onto the studio catwalks!",
+      "ja_JP": "ジャンプを2回押して二段ジャンプ！スタジオの鉄骨キャットウォークへ飛び乗れ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_LESSON_12": {
+      "zh_CN": "空中出脚可触发俯冲飞踢，直接压制下方集结的 Jadow 杂兵。",
+      "en_US": "Kick in midair for a dive kick that crushes Jadow grunts gathered below.",
+      "ja_JP": "空中でキックを出せば急降下キックとなり、下に集まったジャドーを一掃できる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_LESSON_13": {
+      "zh_CN": "收集场景中的红色 V 胶片，不仅能补充 VFX 能量，还能提升通关评价！",
+      "en_US": "Collect crimson V-Films around the stage to refill VFX energy and boost clear rank!",
+      "ja_JP": "ステージ内の赤いVフィルムを集めると、VFX回復とクリア評価アップに繋がるぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_LESSON_14": {
+      "zh_CN": "击碎木箱与自动贩卖机，里面常藏着汉堡与额外 V 点数！",
+      "en_US": "Smash crates and vending machines—they often hide cheeseburgers and bonus V-Points!",
+      "ja_JP": "木箱や自販機を壊してみろ！回復ハンバーガーやボーナスVポイントが隠れているぞ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_LESSON_15": {
+      "zh_CN": "如果生命值偏低，别忘了吃掉掉落的芝士汉堡恢复体力！",
+      "en_US": "Running low on health? Grab dropped cheeseburgers to restore your hearts!",
+      "ja_JP": "体力が減ったら、ドロップしたチーズバーガーを食べてハートを回復しろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_LESSON_16": {
+      "zh_CN": "按住 Mach Speed（R）全速冲刺，让红侠乔燃起熊熊赤焰！",
+      "en_US": "Hold Mach Speed (R) to blaze forward until Viewtiful Joe ignites in crimson flames!",
+      "ja_JP": "マッハスピード（R）を長押しして高速連撃すれば、ジョーの全身が炎に包まれるぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_LESSON_17": {
+      "zh_CN": "烈焰状态下的高速冲锋可以瞬间点燃导火索或驱散寒雾。",
+      "en_US": "A flaming Mach Speed rush lights fuses in a flash and scatters freezing mist.",
+      "ja_JP": "炎を纏ったマッハスピード突進なら、導火線への点火も冷気の霧払いも一瞬だ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_LESSON_18": {
+      "zh_CN": "按下特写键（Z）拉近镜头，让红侠乔摆出华丽的英雄特写姿势！",
+      "en_US": "Press Zoom In (Z) to pull the camera tight for Viewtiful Joe's heroic close-up!",
+      "ja_JP": "ズームイン（Z）でカメラを引き寄せ、ジョーの決めポーズをド迫力で映し出せ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_LESSON_19": {
+      "zh_CN": "特写镜头下的旋转飞踢可震飞四周敌人，帮你瞬间突出重围！",
+      "en_US": "A Zoom In spinning kick blasts surrounding foes away to break any encirclement!",
+      "ja_JP": "ズームイン中の回転キックは周囲の敵を吹き飛ばし、包囲網を一気に突破できるぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_LESSON_20": {
+      "zh_CN": "慢动作与特写组合使用，能打出电影史上最华丽的终结一击！",
+      "en_US": "Combine Slow and Zoom In to unleash cinema's flashiest finishing blow!",
+      "ja_JP": "スローとズームインを組み合わせれば、映画史に残る超華麗なフィニッシュが決まる！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_LESSON_21": {
+      "zh_CN": "记住，真正的英雄不仅要赢，还要赢得帅气十足——VIEWTIFUL!",
+      "en_US": "Remember, a true hero does not just win—you win with style: VIEWTIFUL!",
+      "ja_JP": "覚えておけ、真のヒーローは勝つだけじゃない、カッコよく勝つんだ——VIEWTIFUL!",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_LESSON_22": {
+      "zh_CN": "在片场入口的检查点会自动记录进度，放心大胆地磨炼连招吧！",
+      "en_US": "Stage checkpoints save your progress automatically, so practice your combos boldly!",
+      "ja_JP": "スタジオ入口のチェックポイントで進行が記録される。大胆にコンボを磨け！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_LESSON_23": {
+      "zh_CN": "教学演练通过！你已经掌握了 Movieland 的核心演出技巧。",
+      "en_US": "Training reel complete! You have mastered Movieland's core action techniques.",
+      "ja_JP": "チュートリアル完了！ムービーランドの基本アクションはバッチリだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP1_LESSON_24": {
+      "zh_CN": "蓝队长：很好，乔！去街头把 Jadow 的杂兵全部打回老家吧！",
+      "en_US": "Captain Blue: Splendid, Joe! Head to the streets and send those Jadow goons packing!",
+      "ja_JP": "キャプテン・ブルー：上出来だ、ジョー！街へ出てジャドーどもを追い払ってこい！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_STREETS_01": {
+      "zh_CN": "霓虹闪烁的电影城大道此刻已被 Jadow 的巡逻小队封锁。",
+      "en_US": "Neon-lit Movieland Boulevard has been sealed off by Jadow patrol squads.",
+      "ja_JP": "ネオン輝くムービーランド大通りは、ジャドーの巡回部隊に封鎖されていた。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_STREETS_02": {
+      "zh_CN": "比安基小兵：站住！穿红衣服的家伙，这里禁止非剧组人员入内！",
+      "en_US": "Bianky Grunt: Halt! Red-suited stranger, no unauthorized cast past this barricade!",
+      "ja_JP": "ビアンキー：止まれ！赤いスーツの部外者はバリケードの先に立ち入り禁止だ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_STREETS_03": {
+      "zh_CN": "红侠乔：抱歉，我可是这部电影的绝对主角——准备接招吧！",
+      "en_US": "Viewtiful Joe: Sorry pal, I am the star of this picture—get ready for your close-up!",
+      "ja_JP": "ビューティフル ジョー：悪いな、この映画の主役は俺だ——出番だぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_STREETS_04": {
+      "zh_CN": "第一场街头混战：击败全部 Jadow 警卫以解除红色胶片结界！",
+      "en_US": "Street Brawl 1: Defeat all Jadow guards to break the crimson film barrier!",
+      "ja_JP": "ストリート乱闘1：すべてのジャドー警備兵を倒し、赤いフィルム結界を解除せよ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_STREETS_05": {
+      "zh_CN": "胶片结界已解除！前方道路通往市中心的高架广场。",
+      "en_US": "Film barrier shattered! The road ahead leads to the Downtown Overpass Plaza.",
+      "ja_JP": "フィルム結界が解除された！前方の道はダウンタウン高架広場へ続いている。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP1_STREETS_06": {
+      "zh_CN": "小心屋顶的狙击手！利用慢动作看清弹道再反击回去。",
+      "en_US": "Watch out for rooftop gunners! Trigger Slow to read their shots and counter.",
+      "ja_JP": "屋上の狙撃手に気をつけろ！スローで弾道を見極めて弾き返せ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_STREETS_07": {
+      "zh_CN": "高架桥上的铁门被生锈的齿轮锁住了，试试用 Mach Speed 高速击打转轮！",
+      "en_US": "The overpass gate is jammed by a rusted gear—spin it fast with Mach Speed!",
+      "ja_JP": "高架橋の鉄門が錆びた歯車で閉ざされている。マッハスピードで回転させろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_STREETS_08": {
+      "zh_CN": "齿轮高速旋转，沉重的卷帘铁门轰然升起！",
+      "en_US": "The gears whine at top speed as the heavy shutter thunders upward!",
+      "ja_JP": "歯車が高速回転し、重いシャッターが轟音とともに引き上げられた！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_STREETS_09": {
+      "zh_CN": "暗巷里埋伏着持刀的紫衣小丑，注意分辨上下段偷袭！",
+      "en_US": "Twin-blade Jokers wait in the alley—stay sharp for high and low slashes!",
+      "ja_JP": "路地裏には双剣使いのジョーカーが潜んでいる。上下段の奇襲を見極めろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_STREETS_10": {
+      "zh_CN": "太酷了！连续三次完美闪避触发了“VIEWTIFUL!”镜头特效！",
+      "en_US": "Awesome! Three straight clean dodges triggered a VIEWTIFUL! camera flash!",
+      "ja_JP": "クールだ！3連続のジャスト回避で「VIEWTIFUL!」カメラ演出が発動した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_STREETS_11": {
+      "zh_CN": "街道尽头的巨型电影广告牌正闪烁着 Six Majin 的徽记。",
+      "en_US": "A towering billboard at the end of the avenue flashes the Six Majin emblem.",
+      "ja_JP": "通りの突き当たりにある巨大看板に、Six Majin（六魔人）の紋章が明滅している。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_STREETS_12": {
+      "zh_CN": "红侠乔：Six Majin……不管你们有几个反派，我都会一个个挑翻！",
+      "en_US": "Viewtiful Joe: Six Majin... no matter how many villains show up, I will knock them all out!",
+      "ja_JP": "ビューティフル ジョー：Six Majin（六魔人）……何人いようと全員まとめて吹っ飛ばしてやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_STREETS_13": {
+      "zh_CN": "远处传来希尔维娅的呼喊声，方向就在市政剧场大楼的顶层！",
+      "en_US": "Silvia's voice echoes in the distance—coming from the top of City Theater Tower!",
+      "ja_JP": "遠くからシルヴィアの叫び声が聞こえる。方角はシティ劇場ビルの最上階だ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_STREETS_14": {
+      "zh_CN": "跳跃踩踏弹簧雨棚，借力跃上二层露台搜寻隐藏 V 胶片。",
+      "en_US": "Bounce off the striped awnings to reach the second-floor terrace for hidden V-Films.",
+      "ja_JP": "縞模様のテント屋根で弾み、2階テラスに隠されたVフィルムを手に入れろ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_STREETS_15": {
+      "zh_CN": "发现隐藏密室！里面的金色胶片箱蕴含大量 V 点数。",
+      "en_US": "Secret alcove discovered! The golden film reel chest holds a stash of V-Points.",
+      "ja_JP": "隠し部屋を発見！金のフィルム箱には大量のVポイントが収められている。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP1_STREETS_16": {
+      "zh_CN": "注意脚下的高压电缆火花，开启慢动作即可精准跳过危险区。",
+      "en_US": "Mind the live sparks on the street cable—use Slow to time a clean jump across.",
+      "ja_JP": "足元の高圧ケーブルの火花に注意しろ。スローを使えば安全に飛び越えられる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_STREETS_17": {
+      "zh_CN": "一辆失控的剧组道具车冲了过来！开启慢动作一拳把它轰飞！",
+      "en_US": "A runaway studio prop truck is barreling in! Trigger Slow and punch it sky-high!",
+      "ja_JP": "暴走した撮影用トラックが突っ込んでくる！スローで一撃のもとに吹き飛ばせ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_STREETS_18": {
+      "zh_CN": "道具车撞塌了前方的路障，通往中央广场的捷径打开了！",
+      "en_US": "The prop truck smashes through the roadblock, clearing a shortcut to Central Square!",
+      "ja_JP": "トラックがバリケードを粉砕し、中央広場への近道が開通した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_STREETS_19": {
+      "zh_CN": "提示：按暂停键可随时查看出招表，或在过场前调整镜头与音量。",
+      "en_US": "Tip: Pause anytime to inspect the move list or tune camera and audio settings.",
+      "ja_JP": "ヒント：ポーズ画面でいつでも技表の確認やカメラ・音量の調整ができる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_STREETS_20": {
+      "zh_CN": "空气突然震颤，头顶盘旋的探照灯将整条大街照得亮如白昼！",
+      "en_US": "The air trembles as overhead searchlights flood the avenue in blinding white!",
+      "ja_JP": "空気が震え、頭上のサーチライトが大通り全体を真昼のように照らし出した！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_HELI_01": {
+      "zh_CN": "警报！Jadow 武装突击直升机从楼顶俯冲而下，封锁了广场！",
+      "en_US": "Alert! A Jadow armored gunship swoops down from the rooftops, sealing the plaza!",
+      "ja_JP": "警告！ジャドーの武装ヘリがビル群から急降下し、広場を封鎖した！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_HELI_02": {
+      "zh_CN": "红侠乔：直升机都开出来了？这预算可真是大手笔啊！",
+      "en_US": "Viewtiful Joe: A full gunship already? Somebody blew the whole episode budget!",
+      "ja_JP": "ビューティフル ジョー：いきなり武装ヘリとは、ずいぶん豪華な制作費だな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_HELI_03": {
+      "zh_CN": "战术提示：当直升机发射导弹时，立刻开启慢动作把导弹踢回机身！",
+      "en_US": "Tactical Tip: When the gunship fires missiles, activate Slow and kick them back!",
+      "ja_JP": "戦術ヒント：ヘリがミサイルを撃ったら、即座にスローを発動して機体へ蹴り返せ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_HELI_04": {
+      "zh_CN": "直接跳砍直升机外壳会被旋翼气流震退，耐心等待导弹齐射窗口。",
+      "en_US": "Jumping straight at the hull gets blown back by rotor wash—wait for the missile volley.",
+      "ja_JP": "機体に直接飛びかかると強風で押し戻される。ミサイル斉射の隙を待て。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_HELI_05": {
+      "zh_CN": "导弹锁定！地面红圈亮起，准备起跳反击！",
+      "en_US": "Missile lock detected! Ground reticles glow—get ready to jump and deflect!",
+      "ja_JP": "ミサイルロックオン！地面の赤い照準が光ったぞ、迎撃の準備だ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_HELI_06": {
+      "zh_CN": "漂亮的一记反击踢！导弹带着金色尾焰轰中了直升机机腹！",
+      "en_US": "Bullseye counter-kick! The missile trails golden fire straight into the gunship's belly!",
+      "ja_JP": "見事なカウンターキック！黄金の尾を引くミサイルがヘリの腹部に直撃した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_HELI_07": {
+      "zh_CN": "直升机旋翼冒出浓烟并被迫迫降，趁现在冲上去连击驾驶舱！",
+      "en_US": "Smoke pours from the rotors as the gunship drops low—rush in and hammer the cockpit!",
+      "ja_JP": "ローターから黒煙が上がり高度が下がった！今だ、コックピットに連撃を叩き込め！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_HELI_08": {
+      "zh_CN": "趁机开启慢动作加特写，能在迫降硬直期间造成双倍以上伤害！",
+      "en_US": "Stack Slow and Zoom In during the crash stagger for more than double impact!",
+      "ja_JP": "墜落硬直中にスローとズームインを重ねれば、2倍以上の大ダメージを与えられる！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_HELI_09": {
+      "zh_CN": "小心！直升机拉升高度，开始向街道扫射机炮火网！",
+      "en_US": "Watch out! The gunship climbs high and sweeps the street with autocannon fire!",
+      "ja_JP": "危ない！ヘリが高度を上げ、機関砲の弾幕を通りへ掃射し始めたぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_HELI_10": {
+      "zh_CN": "在慢动作下精准击打机炮子弹，可将弹雨反弹击碎敌方护盾！",
+      "en_US": "Punching autocannon rounds in Slow deflects the hail right back into its armor!",
+      "ja_JP": "スロー中に機関砲弾を正確に弾き返せば、敵の装甲へそのまま跳ね返せる！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_HELI_11": {
+      "zh_CN": "舱门打开，空降增援的比安基小队滑降落入战场！",
+      "en_US": "Side doors slide open as Bianky reinforcements rappel into the plaza!",
+      "ja_JP": "サイドドアが開き、増援のビアンキー部隊がロープ降下してきた！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_HELI_12": {
+      "zh_CN": "先清理空降杂兵补充生命与 V 胶片，再专心迎击下一轮导弹！",
+      "en_US": "Clear the airborne grunts for hearts and V-Films before the next missile barrage!",
+      "ja_JP": "降下したザコを片付けてハートとVフィルムを回収し、次のミサイル斉射に備えろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_HELI_13": {
+      "zh_CN": "直升机装甲已过半损毁，尾桨发出刺耳的金属摩擦声！",
+      "en_US": "Gunship hull integrity is below 50 percent, tail rotor screeching with sparks!",
+      "ja_JP": "ヘリの装甲は残り半分以下だ！テールローターが激しい火花を散らしている！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_HELI_14": {
+      "zh_CN": "最终狂暴阶段：直升机连发三枚追踪弹，请连续反击！",
+      "en_US": "Final frenzy: the gunship launches three homing rockets—chain your counters!",
+      "ja_JP": "最終猛攻フェーズ！ヘリが3発のホーミング弾を連射してくる、連続で蹴り返せ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_HELI_15": {
+      "zh_CN": "一发、两发、三发全中！空中炸出漫天漫画风格火花！",
+      "en_US": "One, two, three—all direct hits! Comic-book sparks burst across the skyline!",
+      "ja_JP": "1発、2発、3発すべて命中！夜空にアメコミ風の火花が炸裂する！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_HELI_16": {
+      "zh_CN": "武装直升机彻底失控旋转，在巨响中化作绚丽的片场烟火！",
+      "en_US": "The armored gunship spins out and erupts into dazzling studio fireworks!",
+      "ja_JP": "武装ヘリは制御を失い、ド派手なスタジオ花火となって大爆発した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_HELI_17": {
+      "zh_CN": "中段 Boss 击破！广场四周的封锁铁网全部撤除。",
+      "en_US": "Mid-boss defeated! Every lockdown barrier around the plaza retracts.",
+      "ja_JP": "中ボス撃破！広場を囲っていた封鎖フェンスがすべて解除された。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP1_HELI_18": {
+      "zh_CN": "红侠乔：呼……热身运动总算结束了，接下来该去救希尔维娅啦！",
+      "en_US": "Viewtiful Joe: Phew... warm-up is over! Time to go rescue Silvia!",
+      "ja_JP": "ビューティフル ジョー：ふう……準備運動は終わりだ！さあシルヴィアを助けに行くぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_HELI_19": {
+      "zh_CN": "倒塌的直升机残骸搭成了一座斜坡，正好能跃上剧场屋顶！",
+      "en_US": "The downed chopper fuselage forms a ramp leading straight onto the theater roof!",
+      "ja_JP": "墜落したヘリの残骸がスロープになり、劇場ビルの屋上へ駆け上がれるぞ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_HELI_20": {
+      "zh_CN": "屋顶霓虹招牌后传来奇怪的拍翅声，看来真正的幕后强敌就在前方。",
+      "en_US": "Odd wingbeats echo behind the rooftop neon sign—a tougher rival awaits ahead.",
+      "ja_JP": "屋上のネオン看板の奥から不気味な羽音が響く。真の強敵が待ち受けているようだ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_HELI_21": {
+      "zh_CN": "蓝队长通讯：干得漂亮，乔！前方就是第一幕的终点大门！",
+      "en_US": "Captain Blue on comms: Great work, Joe! The Episode 1 finale gate lies straight ahead!",
+      "ja_JP": "キャプテン・ブルー通信：よくやった、ジョー！第1話のゴールゲートはすぐそこだ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_HELI_22": {
+      "zh_CN": "踏入聚光灯终点圈即可结束本场拍摄并进入结算界面。",
+      "en_US": "Step into the spotlight finish ring to wrap the shoot and tally your score.",
+      "ja_JP": "スポットライトのゴールリングに入れば撮影終了、リザルト集計へ進むぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_HELI_23": {
+      "zh_CN": "镜头拉远定格！红侠乔对着摄影机比出标志性的胜利手势！",
+      "en_US": "Camera pulls back to a freeze-frame as Viewtiful Joe flashes his signature V-sign!",
+      "ja_JP": "カメラが引いてフリーズフレーム！ジョーがカメラへ決めポーズのVサインを放つ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_HELI_24": {
+      "zh_CN": "卡！完美一条过！准备好进入 V-Watch 商店强化技能吧！",
+      "en_US": "Cut! Print that take! Get ready to visit the V-Watch Shop for upgrades!",
+      "ja_JP": "カット！一発OKだ！Vウォッチショップで技を強化する準備をしよう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_CLEAR_01": {
+      "zh_CN": "第 1 幕拍摄杀青！正在结算时间、防御与 V 点数三项评价。",
+      "en_US": "Episode 1 wrap complete! Tallying Time, Defense, and V-Points ratings.",
+      "ja_JP": "第1話クランクアップ！タイム・ディフェンス・Vポイントの3評価を集計中。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP1_CLEAR_02": {
+      "zh_CN": "时间评价：干脆利落，毫无拖泥带水！",
+      "en_US": "Time Rating: Crisp pacing with zero wasted frames!",
+      "ja_JP": "タイム評価：キレのあるテンポで無駄のない立ち回りだ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_CLEAR_03": {
+      "zh_CN": "防御评价：闪避如风，毫发无伤的英雄风范！",
+      "en_US": "Defense Rating: Untouched dodging with pure heroic flair!",
+      "ja_JP": "ディフェンス評価：風のような回避で傷ひとつ負わぬヒーローぶりだ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_CLEAR_04": {
+      "zh_CN": "V 点数评价：连击与胶片收集双丰收，票房大卖！",
+      "en_US": "V-Points Rating: Box-office smash from combos and V-Films!",
+      "ja_JP": "Vポイント評価：コンボとVフィルムの荒稼ぎで大ヒット間違いなし！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_CLEAR_05": {
+      "zh_CN": "恭喜达成 Rainbow-V（彩虹 V）最高评价！额外 V 点数已入账！",
+      "en_US": "Rainbow-V top rank achieved! Bonus V-Points awarded to your total!",
+      "ja_JP": "最高評価レインボーV達成！ボーナスVポイントが加算されたぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP1_CLEAR_06": {
+      "zh_CN": "欢迎光临 V-Watch 商店！用辛苦赚来的 V 点数解锁新招式吧。",
+      "en_US": "Welcome to the V-Watch Shop! Spend your earned V-Points on new moves.",
+      "ja_JP": "Vウォッチショップへようこそ！稼いだVポイントで新しい技を解放しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_CLEAR_07": {
+      "zh_CN": "推荐新手优先购入“滑铲”与“生命上限提升”，容错率立刻翻倍。",
+      "en_US": "Newcomers should grab Sliding and Life Up first to boost survivability right away.",
+      "ja_JP": "初心者にはスライディングとライフアップの優先購入がおすすめだ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP1_CLEAR_08": {
+      "zh_CN": "是否将第 1 幕通关记录保存至记忆卡插槽 A？",
+      "en_US": "Save your Episode 1 clear record to Memory Card Slot A?",
+      "ja_JP": "第1話のクリア記録をメモリーカード スロットAに保存しますか？",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP1_CLEAR_09": {
+      "zh_CN": "存档写入完成！随时可以从第 2 幕继续你的英雄冒险。",
+      "en_US": "Save complete! Resume your heroic adventure from Episode 2 anytime.",
+      "ja_JP": "セーブ完了！いつでも第2話からヒーローの冒険を再開できるぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP1_CLEAR_10": {
+      "zh_CN": "下集预告：阴森古堡中，吸血鬼绅士查尔斯三世正张开双翼等待着乔！",
+      "en_US": "Next Episode Preview: Inside a gothic castle, Charles III spreads his bat wings!",
+      "ja_JP": "次回予告：不気味な古城で、蝙蝠紳士チャールズ3世がジョーを待ち受ける！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_CLEAR_11": {
+      "zh_CN": "希尔维娅的线索直指城堡深处，红侠乔的下一场大戏即将开演！",
+      "en_US": "Silvia's trail leads deep into the castle—Viewtiful Joe's next reel starts soon!",
+      "ja_JP": "シルヴィアの手掛かりは城の奥へ。ジョーの次なる大活劇がまもなく開幕！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP1_CLEAR_12": {
+      "zh_CN": "按确认键进入第 2 幕，或返回 V-Watch 商店继续整备。",
+      "en_US": "Press Confirm to roll Episode 2, or return to the V-Watch Shop to gear up.",
+      "ja_JP": "決定ボタンで第2話へ進むか、Vウォッチショップへ戻って装備を整えよう。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    }
+  }
+}

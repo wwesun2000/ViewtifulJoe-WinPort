@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "map_id": "vj_region_font_fallback_map_v1",
+  "game_id": "GVFJ08",
+  "atlas_defaults": {
+    "atlas_width": 1024,
+    "atlas_height": 1024,
+    "gutter_px": 1,
+    "outline_px": 2,
+    "shadow_dx": 2,
+    "shadow_dy": 2,
+    "default_palette_token": "SystemWhite"
+  },
+  "unicode_ranges": {
+    "BasicLatin": {
+      "start_hex": "0x0020",
+      "end_hex": "0x007E",
+      "description": "Printable ASCII letters, digits, and arcade callout symbols"
+    },
+    "LatinSupplement": {
+      "start_hex": "0x00A0",
+      "end_hex": "0x00FF",
+      "description": "Latin-1 accents and punctuation symbols"
+    },
+    "ComicPunctuation": {
+      "start_hex": "0x3000",
+      "end_hex": "0x303F",
+      "description": "CJK fullwidth spaces, brackets, and comic quotation marks"
+    },
+    "Hiragana": {
+      "start_hex": "0x3040",
+      "end_hex": "0x309F",
+      "description": "Japanese Hiragana syllabary"
+    },
+    "Katakana": {
+      "start_hex": "0x30A0",
+      "end_hex": "0x30FF",
+      "description": "Japanese Katakana syllabary for comic SFX and character names"
+    },
+    "CjkUnified": {
+      "start_hex": "0x4E00",
+      "end_hex": "0x9FFF",
+      "description": "CJK Unified Ideographs for Simplified Chinese and Japanese Kanji"
+    },
+    "FullwidthForms": {
+      "start_hex": "0xFF00",
+      "end_hex": "0xFFEF",
+      "description": "Fullwidth ASCII and Shift-JIS scanline characters"
+    }
+  },
+  "locales": {
+    "zh_CN": {
+      "script_tag": "Hans",
+      "font_weight": 800,
+      "italic_slant_deg": 0.0,
+      "kinsoku_enabled": true,
+      "primary_faces": [
+        "Microsoft YaHei Bold",
+        "Microsoft YaHei",
+        "Source Han Sans SC Heavy"
+      ],
+      "fallback_faces": [
+        "Noto Sans CJK SC Bold",
+        "SimHei",
+        "DengXian Bold",
+        "Segoe UI Black"
+      ],
+      "range_priority": [
+        "CjkUnified",
+        "ComicPunctuation",
+        "FullwidthForms",
+        "BasicLatin",
+        "Hiragana",
+        "Katakana"
+      ]
+    },
+    "en_US": {
+      "script_tag": "Latn",
+      "font_weight": 800,
+      "italic_slant_deg": -6.0,
+      "kinsoku_enabled": false,
+      "primary_faces": [
+        "Segoe UI Black",
+        "Arial Black",
+        "Impact"
+      ],
+      "fallback_faces": [
+        "Noto Sans ExtraBold",
+        "Trebuchet MS Bold",
+        "Microsoft YaHei Bold",
+        "Meiryo Bold"
+      ],
+      "range_priority": [
+        "BasicLatin",
+        "LatinSupplement",
+        "ComicPunctuation",
+        "FullwidthForms"
+      ]
+    },
+    "ja_JP": {
+      "script_tag": "Jpan",
+      "font_weight": 800,
+      "italic_slant_deg": 0.0,
+      "kinsoku_enabled": true,
+      "primary_faces": [
+        "Meiryo Bold",
+        "Yu Gothic UI Bold",
+        "Yu Gothic Bold"
+      ],
+      "fallback_faces": [
+        "Noto Sans CJK JP Bold",
+        "MS Gothic",
+        "Microsoft YaHei Bold",
+        "Segoe UI Black"
+      ],
+      "range_priority": [
+        "Hiragana",
+        "Katakana",
+        "CjkUnified",
+        "ComicPunctuation",
+        "FullwidthForms",
+        "BasicLatin"
+      ]
+    }
+  }
+}

@@ -1,0 +1,903 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_patch_w6_17_rainbow_v_guide",
+  "game_id": "GVFJ08",
+  "entries": {
+    "W6_RNBV_GRADE_HEADER": {
+      "zh_CN": "Rainbow-V 评级指南",
+      "en_US": "Rainbow-V Grading Guide",
+      "ja_JP": "レインボーV評価ガイド",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_GRADE_OVERVIEW": {
+      "zh_CN": "时间、防御与 V 点数三项全 V 即可获得 Rainbow-V（彩虹 V）最高评价。",
+      "en_US": "Earn V ranks in Time, Defense, and V-Points to claim the top Rainbow-V medal.",
+      "ja_JP": "タイム・ディフェンス・VポイントすべてでVを取るとレインボーVを獲得できます。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_RNBV_CRIT_TIME_TITLE": {
+      "zh_CN": "时间评级（Time）",
+      "en_US": "Time Rank Criteria",
+      "ja_JP": "タイム評価基準",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CRIT_TIME_DESC": {
+      "zh_CN": "在关卡目标时限内通关即可获得时间 V，跳过过场动画可节省计时。",
+      "en_US": "Clear the stage within the par timer for a Time V rank; skipping cutscenes saves clock time.",
+      "ja_JP": "目標タイム以内にクリアするとタイムVを獲得できます。ムービー省略で時間を短縮できます。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_RNBV_CRIT_DEF_TITLE": {
+      "zh_CN": "防御评级（Defense）",
+      "en_US": "Defense Rank Criteria",
+      "ja_JP": "ディフェンス評価基準",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CRIT_DEF_DESC": {
+      "zh_CN": "全场无伤或仅受极少伤害即可达成防御 V，善用受身与闪避骷髅提示。",
+      "en_US": "Finish with zero or minimal hits for a Defense V rank; rely on Ukemi and dodge skulls.",
+      "ja_JP": "ノーダメージまたは最小限の被弾でディフェンスVとなります。ウケミと回避を活用しましょう。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_RNBV_CRIT_VPTS_TITLE": {
+      "zh_CN": "V 点数评级（V-Points）",
+      "en_US": "V-Points Rank Criteria",
+      "ja_JP": "Vポイント評価基準",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CRIT_VPTS_DESC": {
+      "zh_CN": "通过慢动作与特写连击叠加高倍率 V 胶卷，是突破点数 V 门槛的关键。",
+      "en_US": "Chain Slow and Zoom In hits to multiply V-Films and surpass the V-Points threshold.",
+      "ja_JP": "スローとズームインの連続攻撃でVフィルム倍率を伸ばすのがVポイントV達成の鍵です。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_RNBV_RANK_RAINBOW_V": {
+      "zh_CN": "Rainbow-V（彩虹 V）",
+      "en_US": "Rainbow-V",
+      "ja_JP": "レインボーV",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_RANK_V": {
+      "zh_CN": "V 级评价",
+      "en_US": "Rank V",
+      "ja_JP": "ランクV",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_RANK_A": {
+      "zh_CN": "A 级评价",
+      "en_US": "Rank A",
+      "ja_JP": "ランクA",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_RANK_B": {
+      "zh_CN": "B 级评价",
+      "en_US": "Rank B",
+      "ja_JP": "ランクB",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_RANK_C": {
+      "zh_CN": "C 级评价",
+      "en_US": "Rank C",
+      "ja_JP": "ランクC",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_RANK_D": {
+      "zh_CN": "D 级评价",
+      "en_US": "Rank D",
+      "ja_JP": "ランクD",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_DIFF_SWEET_PAR": {
+      "zh_CN": "Sweet Mode 目标放宽，适合练习红侠乔的基础连段与无伤路线。",
+      "en_US": "Sweet Mode offers generous par targets for practicing Viewtiful Joe combos and clean routes.",
+      "ja_JP": "Sweet Modeは目標値が緩やかで、ジョーの基本コンボやノーダメージ練習に最適です。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_RNBV_DIFF_KIDS_PAR": {
+      "zh_CN": "Kids 难度提供完整骷髅预警，适合冲刺全章节 Rainbow-V。",
+      "en_US": "Kids difficulty keeps full skull warnings, ideal for chasing all-episode Rainbow-V clears.",
+      "ja_JP": "Kidsはドクロ警告が常時表示され、全エピソードのレインボーV狙いに向いています。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_RNBV_DIFF_ADULT_PAR": {
+      "zh_CN": "Adult 难度采用标准街机门槛，要求稳定维持慢动作特写倍率。",
+      "en_US": "Adult difficulty enforces standard arcade thresholds requiring steady Slow and Zoom In multipliers.",
+      "ja_JP": "Adultは標準アーケード基準で、スローとズームインの倍率維持が求められます。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_RNBV_DIFF_VRATED_PAR": {
+      "zh_CN": "V-Rated 难度敌人攻势更密，需提前规划 VFX 能量与极速清场点。",
+      "en_US": "V-Rated increases enemy aggression, demanding planned VFX gauge routes and Mach Speed clears.",
+      "ja_JP": "V-Ratedは敵の攻勢が激しく、VFXゲージ配分とマッハスピードの運用計画が必要です。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_RNBV_DIFF_ULTRA_PAR": {
+      "zh_CN": "Ultra V-Rated 取消骷髅预警，须凭敌人动作前摇完成精准闪避。",
+      "en_US": "Ultra V-Rated removes skull warnings, requiring visual reads of enemy telegraphs for dodges.",
+      "ja_JP": "Ultra V-Ratedはドクロ警告が消えるため、敵の予備動作を見切って回避する必要があります。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_RNBV_NODAMAGE_BONUS": {
+      "zh_CN": "无伤通关奖励：防御项直接锁定 V 并追加额外 V 点数。",
+      "en_US": "No-Damage Bonus: locks Defense at Rank V and awards extra V-Points.",
+      "ja_JP": "ノーダメージボーナス：ディフェンスV確定に加え、追加Vポイントを獲得できます。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_NO_CONTINUE_RULE": {
+      "zh_CN": "使用 Take 2 以外的续关将重置当前小节连击并拉低综合评级。",
+      "en_US": "Continuing without Take 2 resets section multipliers and lowers the final chapter medal.",
+      "ja_JP": "テイク2以外のコンティニューは区間倍率を初期化し、最終評価を下げます。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_RNBV_BURNOUT_PENALTY": {
+      "zh_CN": "能量过载会中断连击计时，务必在 VFX 槽见底前主动取消特效。",
+      "en_US": "Burnout breaks your combo timer; cancel VFX powers before the gauge hits zero.",
+      "ja_JP": "バーンアウトするとコンボ計時が途切れるため、VFXゲージ枯渇前に解除しましょう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_RNBV_ALL_CHAPTER_REWARD": {
+      "zh_CN": "全章节达成 Rainbow-V 可在结算履历中点亮完整彩虹徽章墙。",
+      "en_US": "Clearing every episode with Rainbow-V completes the full Rainbow Medal Wall in records.",
+      "ja_JP": "全エピソードでレインボーVを達成すると、記録画面のレインボー勲章が完成します。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_RNBV_SILVIA_RANK_NOTE": {
+      "zh_CN": "希尔维娅的慢动作重放可快速累积倍率，但受击容错率更低。",
+      "en_US": "Silvia builds multipliers rapidly with Replay, but has a narrower defense margin.",
+      "ja_JP": "シルヴィアはリプレイで倍率を稼ぎやすい一方、被弾時の許容幅が狭くなります。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_RNBV_MULT_X2": {
+      "zh_CN": "2 倍红侠连击！",
+      "en_US": "2x Viewtiful Multiplier!",
+      "ja_JP": "2倍ビューティフル倍率！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_MULT_X3": {
+      "zh_CN": "3 倍慢动作连击！",
+      "en_US": "3x Slow Combo!",
+      "ja_JP": "3倍スローコンボ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_MULT_X4": {
+      "zh_CN": "4 倍特写爆发！",
+      "en_US": "4x Zoom In Burst!",
+      "ja_JP": "4倍ズームイン連撃！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_MULT_X5": {
+      "zh_CN": "5 倍炫酷连段！",
+      "en_US": "5x Stylish Chain!",
+      "ja_JP": "5倍スタイリッシュ連鎖！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_MULT_X8": {
+      "zh_CN": "8 倍炽热百烈连击！",
+      "en_US": "8x Red Hot Chain!",
+      "ja_JP": "8倍レッドホット連鎖！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_MULT_X10": {
+      "zh_CN": "10 倍电影级连段！",
+      "en_US": "10x Cinema Chain!",
+      "ja_JP": "10倍シネマティック連撃！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_MULT_X15": {
+      "zh_CN": "15 倍无双特写连击！",
+      "en_US": "15x Hyper Zoom Chain!",
+      "ja_JP": "15倍ハイパーズーム連撃！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_MULT_X20": {
+      "zh_CN": "20 倍极速火影连击！",
+      "en_US": "20x Mach Speed Blaze!",
+      "ja_JP": "20倍マッハスピード炎上連撃！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_MULT_X30": {
+      "zh_CN": "30 倍传说级胶卷风暴！",
+      "en_US": "30x Legendary Film Storm!",
+      "ja_JP": "30倍伝説フィルムストーム！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_MULT_X50": {
+      "zh_CN": "50 倍终极 Rainbow-V 狂潮！",
+      "en_US": "50x Ultimate Rainbow-V Rush!",
+      "ja_JP": "50倍究極レインボーVラッシュ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CALL_SLOW_DODGE": {
+      "zh_CN": "慢动作精准闪避！眩晕反击窗口已开启！",
+      "en_US": "Slow Precision Dodge! Stun counter window open!",
+      "ja_JP": "スロー精密回避！気絶カウンター好機！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CALL_ZOOM_SPIN": {
+      "zh_CN": "特写旋转踢命中！全屏胶卷倍率大幅提升！",
+      "en_US": "Zoom In Red Hot Kick! V-Film multiplier surged!",
+      "ja_JP": "ズームイン回転蹴り命中！Vフィルム倍率急上昇！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CALL_MACH_IGNITE": {
+      "zh_CN": "Mach Speed 火焰引燃！分身同步收割全场！",
+      "en_US": "Mach Speed ignition! Afterimages sweeping the screen!",
+      "ja_JP": "マッハスピード着火！分身が周囲を一掃！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CALL_V_COUNTER": {
+      "zh_CN": "完美 V 反击！敌人防线彻底瓦解！",
+      "en_US": "Perfect V-Counter! Enemy guard shattered!",
+      "ja_JP": "完璧なVカウンター！敵の防御を粉砕！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CALL_UKEMI_SAVE": {
+      "zh_CN": "空中受身成功！零失误保住防御 V 评级！",
+      "en_US": "Air Ukemi recovery! Defense V rank preserved!",
+      "ja_JP": "空中ウケミ成功！ディフェンスVを維持！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CALL_SHOCKING_PINK": {
+      "zh_CN": "粉红冲击炸弹慢动作引爆！超大范围眩晕！",
+      "en_US": "Slow Shocking Pink detonation! Wide-area stun!",
+      "ja_JP": "スロー・ショッキングピンク起爆！広範囲気絶！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CALL_VOOMERANG": {
+      "zh_CN": "慢动作回旋镖（Voomerang）穿透连击！",
+      "en_US": "Slow Voomerang piercing chain!",
+      "ja_JP": "スロー・ブーメラン貫通コンボ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CALL_FOREVER_CHAIN": {
+      "zh_CN": "永恒红侠触发！全屏敌人进入眩晕高倍结算！",
+      "en_US": "Viewtiful Forever! All foes stunned for max payout!",
+      "ja_JP": "ビューティフルフォーエバー発動！全員気絶ボーナス！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CALL_AIR_JOE": {
+      "zh_CN": "空中连击（Air Joe）滞空压制！",
+      "en_US": "Air Joe aerial pressure chain!",
+      "ja_JP": "エアジョー空中制圧コンボ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CALL_SLIDE_SWEEP": {
+      "zh_CN": "滑铲破防命中！低段追击倍率加成！",
+      "en_US": "Sliding guard break! Low sweep bonus active!",
+      "ja_JP": "スライディング崩し命中！追撃ボーナス発生！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CALL_ONE_HUNDRED": {
+      "zh_CN": "炽热百烈拳连打！V 点数高速狂飙！",
+      "en_US": "Red Hot One Hundred flurry! V-Points skyrocketing!",
+      "ja_JP": "レッドホットワンハンドレッド連打！Vポイント急増！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CALL_BOSS_STUN": {
+      "zh_CN": "Six Majin 首领眩晕！立刻开启慢动作特写输出！",
+      "en_US": "Six Majin boss stunned! Unleash Slow Zoom In now!",
+      "ja_JP": "Six Majinボス気絶！今すぐスローズーム連撃！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CALL_FILM_JACKPOT": {
+      "zh_CN": "V 胶卷大丰收！本区段已锁定 V 点数满额！",
+      "en_US": "V-Film jackpot! Section V-Points quota secured!",
+      "ja_JP": "Vフィルム大収穫！区間Vポイント基準達成！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CALL_COMBO_KEEP": {
+      "zh_CN": "连击倍率维持中！继续压制以防计时衰减！",
+      "en_US": "Multiplier live! Keep attacking before timer decay!",
+      "ja_JP": "倍率維持中！タイマー減衰前に攻撃を継続！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CALL_COMBO_CASHIN": {
+      "zh_CN": "连段结算完成！倍率奖励已汇入 V 点数！",
+      "en_US": "Combo cashed in! Multiplier bonus banked to V-Points!",
+      "ja_JP": "コンボ精算完了！倍率ボーナスをVポイントに加算！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CALL_COMBO_DROP": {
+      "zh_CN": "连击中断！重新触发慢动作闪避以重启倍率。",
+      "en_US": "Combo dropped! Trigger Slow dodge to rebuild multiplier.",
+      "ja_JP": "コンボ途切れ！スロー回避で倍率を立て直しましょう。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CALL_BLUE_TIP": {
+      "zh_CN": "蓝队长提示：先令多名敌人晕眩再一击清场可获最高倍率。",
+      "en_US": "Captain Blue Tip: dizzy multiple foes before finishing for peak multipliers.",
+      "ja_JP": "キャプテン・ブルーの助言：複数の敵を気絶させて一気に倒すと最高倍率になります。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CALL_ALASTOR_CHAIN": {
+      "zh_CN": "魔剑阿拉斯托尔雷电连斩！空中连段倍率额外提升！",
+      "en_US": "Alastor thunder slash! Aerial chain multiplier boosted!",
+      "ja_JP": "アラストル雷撃斬り！空中コンボ倍率上昇！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CALL_SILVIA_REPLAY": {
+      "zh_CN": "希尔维娅重放连击命中！三重回放加倍收益！",
+      "en_US": "Silvia Replay impact! Triple-hit payout doubled!",
+      "ja_JP": "シルヴィアのリプレイ命中！三連追撃で報酬倍増！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CALL_HENSHIN_STYLE": {
+      "zh_CN": "Henshin-a-Go-Go, Baby！满分英雄登场！",
+      "en_US": "Henshin-a-Go-Go, Baby! Hero entrance at peak style!",
+      "ja_JP": "ヘンシン・ア・ゴー・ゴー、ベイビー！最高評価の登場！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CALL_CLEAN_WAVE": {
+      "zh_CN": "全灭速清奖励！本波次无伤且未触发能量过载。",
+      "en_US": "Clean wave bonus! Cleared without hits or Burnout.",
+      "ja_JP": "クリーンウェーブ報酬！無傷かつバーンアウトなしで撃破。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_CALL_FINAL_BLOW": {
+      "zh_CN": "特写终结一击！双倍胶卷倍率结算！",
+      "en_US": "Zoom In finisher! Double V-Film bonus locked!",
+      "ja_JP": "ズームインフィニッシュ！Vフィルム2倍精算！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_HUD_TITLE": {
+      "zh_CN": "速通分段计时器",
+      "en_US": "Speedrun Split Timer",
+      "ja_JP": "スピードラン区間タイマー",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_IGT_LABEL": {
+      "zh_CN": "游戏内计时（IGT）",
+      "en_US": "In-Game Time (IGT)",
+      "ja_JP": "ゲーム内タイム（IGT）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_RTA_LABEL": {
+      "zh_CN": "实时总计时（RTA）",
+      "en_US": "Real-Time Attack (RTA)",
+      "ja_JP": "リアルタイム（RTA）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_PB_LABEL": {
+      "zh_CN": "个人最佳（PB）",
+      "en_US": "Personal Best (PB)",
+      "ja_JP": "自己ベスト（PB）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_SOB_LABEL": {
+      "zh_CN": "最佳分段总和（SoB）",
+      "en_US": "Sum of Best (SoB)",
+      "ja_JP": "理論値合計（SoB）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_GOLD_ALERT": {
+      "zh_CN": "金色分段！刷新本区段历史最快纪录！",
+      "en_US": "Gold Split! Fastest segment time on record!",
+      "ja_JP": "ゴールドスプリット！区間最速記録を更新！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_AHEAD_GAIN": {
+      "zh_CN": "领先个人最佳且持续扩大优势",
+      "en_US": "Ahead of PB and gaining time",
+      "ja_JP": "自己ベスト先行・さらに短縮中",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_AHEAD_LOSE": {
+      "zh_CN": "领先个人最佳但本段略有耗时",
+      "en_US": "Ahead of PB, losing slight time",
+      "ja_JP": "自己ベスト先行・区間やや遅れ",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_BEHIND_GAIN": {
+      "zh_CN": "落后个人最佳但本段正在追回",
+      "en_US": "Behind PB, gaining back time",
+      "ja_JP": "自己ベスト遅れ・区間巻き返し中",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_BEHIND_LOSE": {
+      "zh_CN": "落后个人最佳，建议调整 VFX 路线",
+      "en_US": "Behind PB; optimize VFX route",
+      "ja_JP": "自己ベスト遅れ・VFXルート見直し推奨",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_RESET_PROMPT": {
+      "zh_CN": "已重置速通分段，等待第一章开场计时触发。",
+      "en_US": "Speedrun splits reset; armed for Episode 1 start trigger.",
+      "ja_JP": "区間タイマーを初期化しました。エピソード1開始で計測します。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EXPORT_OK": {
+      "zh_CN": "分段成绩已导出至本地速通记录文件。",
+      "en_US": "Split telemetry exported to local speedrun log.",
+      "ja_JP": "区間記録をローカルのスピードランログへ出力しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP1_START": {
+      "zh_CN": "第 1 章：乔的诞生（开场）",
+      "en_US": "Ep. 1: Joe the Hero (Start)",
+      "ja_JP": "第1話：ジョー誕生（開始）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP1_HELI": {
+      "zh_CN": "第 1 章：六魔人武装直升机战",
+      "en_US": "Ep. 1: Six Majin Chopper Battle",
+      "ja_JP": "第1話：武装ヘリ戦",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP1_CHARLES": {
+      "zh_CN": "第 1 章首领：查尔斯三世击破",
+      "en_US": "Ep. 1 Boss: Charles III Defeated",
+      "ja_JP": "第1話ボス：チャールズ3世撃破",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP1_CLEAR": {
+      "zh_CN": "第 1 章结算完成",
+      "en_US": "Ep. 1 Complete",
+      "ja_JP": "第1話クリア",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP2_START": {
+      "zh_CN": "第 2 章：小镇风波（开场）",
+      "en_US": "Ep. 2: Some Like It Red Hot (Start)",
+      "ja_JP": "第2話：真紅の街角（開始）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP2_TANK": {
+      "zh_CN": "第 2 章：装甲车阻击区段",
+      "en_US": "Ep. 2: Armored Truck Gauntlet",
+      "ja_JP": "第2話：装甲車突破区間",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP2_HULK": {
+      "zh_CN": "第 2 章首领：浩克·戴维森击破",
+      "en_US": "Ep. 2 Boss: Hulk Davidson Defeated",
+      "ja_JP": "第2話ボス：ハルク・デビッドソン撃破",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP2_CLEAR": {
+      "zh_CN": "第 2 章结算完成",
+      "en_US": "Ep. 2 Complete",
+      "ja_JP": "第2話クリア",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP3_START": {
+      "zh_CN": "第 3 章：200 万英尺海底（开场）",
+      "en_US": "Ep. 3: 2,000,000 Leagues (Start)",
+      "ja_JP": "第3話：海底200万マイル（開始）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP3_SUB": {
+      "zh_CN": "第 3 章：潜艇机舱水压解谜",
+      "en_US": "Ep. 3: Submarine Engine Room",
+      "ja_JP": "第3話：潜水艦機関室ギミック",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP3_BRUCE": {
+      "zh_CN": "第 3 章首领：格兰·布鲁斯击破",
+      "en_US": "Ep. 3 Boss: Gran Bruce Defeated",
+      "ja_JP": "第3話ボス：グラン・ブルース撃破",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP3_CLEAR": {
+      "zh_CN": "第 3 章结算完成",
+      "en_US": "Ep. 3 Complete",
+      "ja_JP": "第3話クリア",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP4_START": {
+      "zh_CN": "第 4 章：英雄的诞生（开场）",
+      "en_US": "Ep. 4: Viewtiful Escape (Start)",
+      "ja_JP": "第4話：ヒーロー脱出劇（開始）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP4_TRAPS": {
+      "zh_CN": "第 4 章：激光回廊速通区段",
+      "en_US": "Ep. 4: Laser Corridor Skip",
+      "ja_JP": "第4話：レーザー回廊突破",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP4_ANOTHER": {
+      "zh_CN": "第 4 章首领：另一位乔击破",
+      "en_US": "Ep. 4 Boss: Another Joe Defeated",
+      "ja_JP": "第4話ボス：アナザージョー撃破",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP4_CLEAR": {
+      "zh_CN": "第 4 章结算完成",
+      "en_US": "Ep. 4 Complete",
+      "ja_JP": "第4話クリア",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP5_START": {
+      "zh_CN": "第 5 章：午夜雷鸣（开场）",
+      "en_US": "Ep. 5: Midnight Thunderboy (Start)",
+      "ja_JP": "第5話：真夜中の雷鳴（開始）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP5_HALL": {
+      "zh_CN": "第 5 章：暗影古堡大厅连战",
+      "en_US": "Ep. 5: Shadow Mansion Hallway",
+      "ja_JP": "第5話：暗黒館ホールの連戦",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP5_ALASTOR": {
+      "zh_CN": "第 5 章首领：魔剑阿拉斯托尔击破",
+      "en_US": "Ep. 5 Boss: Alastor Defeated",
+      "ja_JP": "第5話ボス：アラストル撃破",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP5_CLEAR": {
+      "zh_CN": "第 5 章结算完成",
+      "en_US": "Ep. 5 Complete",
+      "ja_JP": "第5話クリア",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP6_START": {
+      "zh_CN": "第 6 章：壮烈大决战（开场）",
+      "en_US": "Ep. 6: The Magnificent Five (Start)",
+      "ja_JP": "第6話：壮絶ボスラッシュ（開始）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP6_REMATCH1": {
+      "zh_CN": "第 6 章：查尔斯三世再战",
+      "en_US": "Ep. 6: Charles III Rematch",
+      "ja_JP": "第6話：チャールズ3世再戦",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP6_REMATCH2": {
+      "zh_CN": "第 6 章：浩克·戴维森再战",
+      "en_US": "Ep. 6: Hulk Davidson Rematch",
+      "ja_JP": "第6話：ハルク・デビッドソン再戦",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP6_REMATCH3": {
+      "zh_CN": "第 6 章：格兰·布鲁斯再战",
+      "en_US": "Ep. 6: Gran Bruce Rematch",
+      "ja_JP": "第6話：グラン・ブルース再戦",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP6_REMATCH4": {
+      "zh_CN": "第 6 章：另一位乔再战",
+      "en_US": "Ep. 6: Another Joe Rematch",
+      "ja_JP": "第6話：アナザージョー再戦",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP6_FIRELEO": {
+      "zh_CN": "第 6 章终极首领：烈焰狮子王击破",
+      "en_US": "Ep. 6 Final Boss: Fire Leo Defeated",
+      "ja_JP": "第6話最終ボス：ファイヤーレオ撃破",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP6_CLEAR": {
+      "zh_CN": "第 6 章结算完成",
+      "en_US": "Ep. 6 Complete",
+      "ja_JP": "第6話クリア",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP7_START": {
+      "zh_CN": "第 7 章：大结局（开场）",
+      "en_US": "Ep. 7: The Great Finale (Start)",
+      "ja_JP": "第7話：大団円（開始）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP7_ASCENT": {
+      "zh_CN": "第 7 章：宇宙基地升降梯区段",
+      "en_US": "Ep. 7: Orbital Base Elevator",
+      "ja_JP": "第7話：軌道基地エレベーター",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP7_KINGBLUE": {
+      "zh_CN": "第 7 章最终首领：蓝王击破",
+      "en_US": "Ep. 7 Final Boss: King Blue Defeated",
+      "ja_JP": "第7話最終ボス：キング・ブルー撃破",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_EP7_FINALE": {
+      "zh_CN": "全剧终！红侠乔速通计时定格！",
+      "en_US": "Fin! Viewtiful Joe speedrun clock stopped!",
+      "ja_JP": "完結！ビューティフル ジョー計測終了！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_CAT_ANY": {
+      "zh_CN": "分类：Any Percent 速通",
+      "en_US": "Category: Any Percent Speedrun",
+      "ja_JP": "カテゴリ：Any Percent 速通",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_CAT_ALL_RV": {
+      "zh_CN": "分类：全章节 Rainbow-V 速通",
+      "en_US": "Category: All-Episodes Rainbow-V",
+      "ja_JP": "カテゴリ：全話レインボーV",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_CAT_ADULT": {
+      "zh_CN": "分类：Adult 新档速通",
+      "en_US": "Category: Adult New Game",
+      "ja_JP": "カテゴリ：Adult ニューゲーム",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_CAT_VRATED": {
+      "zh_CN": "分类：V-Rated 高难速通",
+      "en_US": "Category: V-Rated Challenge",
+      "ja_JP": "カテゴリ：V-Rated 高難度",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_CAT_ULTRA": {
+      "zh_CN": "分类：Ultra V-Rated 终极速通",
+      "en_US": "Category: Ultra V-Rated Run",
+      "ja_JP": "カテゴリ：Ultra V-Rated 究極",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_CAT_SILVIA": {
+      "zh_CN": "分类：希尔维娅全通速通",
+      "en_US": "Category: Silvia Full Run",
+      "ja_JP": "カテゴリ：シルヴィア全編",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_CAT_ALASTOR": {
+      "zh_CN": "分类：魔剑阿拉斯托尔速通",
+      "en_US": "Category: Alastor Full Run",
+      "ja_JP": "カテゴリ：アラストル全編",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_CAT_BLUE": {
+      "zh_CN": "分类：蓝队长全通速通",
+      "en_US": "Category: Captain Blue Full Run",
+      "ja_JP": "カテゴリ：キャプテン・ブルー全編",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_SHOP_SPLIT": {
+      "zh_CN": "V-Watch 商店采购分段",
+      "en_US": "V-Watch Shop Purchase Split",
+      "ja_JP": "Vウォッチショップ購入区間",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_STAGE00_TAG": {
+      "zh_CN": "stage00 序幕片头区段",
+      "en_US": "stage00 Prologue Split",
+      "ja_JP": "stage00 プロローグ区間",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_STAGE08_TAG": {
+      "zh_CN": "stage08 终战太空区段",
+      "en_US": "stage08 Final Orbit Split",
+      "ja_JP": "stage08 最終軌道区間",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_AUTO_PAUSE": {
+      "zh_CN": "读盘期间自动暂停实时分段计时",
+      "en_US": "Auto-pause split clock during disc loads",
+      "ja_JP": "ロード中の区間タイマー自動一時停止",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_RNBV_SPLIT_PACE_TARGET": {
+      "zh_CN": "目标 Rainbow-V 全程耗时达标！",
+      "en_US": "On pace for full-run Rainbow-V time!",
+      "ja_JP": "全編レインボーV目標ペース達成圏内！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    }
+  }
+}

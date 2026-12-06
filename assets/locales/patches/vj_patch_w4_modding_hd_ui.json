@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w4_modding_hd_ui_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 96,
+  "entries": {
+    "W4_MOD_ORDER_01": {
+      "zh_CN": "模组管理器（Mod Manager）",
+      "en_US": "Mod Manager",
+      "ja_JP": "MODマネージャー",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_ORDER_02": {
+      "zh_CN": "扫描本地模组目录（mods/）",
+      "en_US": "Scan Local Mods Directory (mods/)",
+      "ja_JP": "ローカルMODフォルダ（mods/）をスキャン",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_ORDER_03": {
+      "zh_CN": "启用选中模组",
+      "en_US": "Enable Selected Mod",
+      "ja_JP": "選択中のMODを有効化",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_ORDER_04": {
+      "zh_CN": "禁用选中模组",
+      "en_US": "Disable Selected Mod",
+      "ja_JP": "選択中のMODを無効化",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_ORDER_05": {
+      "zh_CN": "全部启用",
+      "en_US": "Enable All Mods",
+      "ja_JP": "すべて有効化",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_ORDER_06": {
+      "zh_CN": "全部禁用（纯净原版模式）",
+      "en_US": "Disable All Mods (Clean Vanilla Mode)",
+      "ja_JP": "すべて無効化（バニラ標準モード）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_ORDER_07": {
+      "zh_CN": "上移加载顺位（降低覆写权重）",
+      "en_US": "Move Up in Load Order (Lower Override Weight)",
+      "ja_JP": "読み込み順を上へ（上書き優先度ダウン）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_ORDER_08": {
+      "zh_CN": "下移加载顺位（提高覆写权重）",
+      "en_US": "Move Down in Load Order (Higher Override Weight)",
+      "ja_JP": "読み込み順を下へ（上書き優先度アップ）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_ORDER_09": {
+      "zh_CN": "置顶至最先加载",
+      "en_US": "Move to Top (Load First)",
+      "ja_JP": "先頭へ移動（最初に読み込み）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_ORDER_10": {
+      "zh_CN": "置底至最高覆写优先级",
+      "en_US": "Move to Bottom (Highest Override Priority)",
+      "ja_JP": "末尾へ移動（最優先で上書き）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_ORDER_11": {
+      "zh_CN": "保存当前加载顺序至 mod_load_order.json",
+      "en_US": "Save Current Load Order to mod_load_order.json",
+      "ja_JP": "現在の読み込み順をmod_load_order.jsonへ保存",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_ORDER_12": {
+      "zh_CN": "还原上次已保存的模组顺序",
+      "en_US": "Revert to Last Saved Mod Order",
+      "ja_JP": "前回保存したMOD順序へ戻す",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_ORDER_13": {
+      "zh_CN": "按字母顺序整理未排序模组",
+      "en_US": "Sort Unordered Mods Alphabetically",
+      "ja_JP": "未整列MODをアルファベット順に並べる",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_ORDER_14": {
+      "zh_CN": "加载顺序说明：排在列表后方的模组会在同路径资源冲突时优先胜出。",
+      "en_US": "Load Order Rule: Mods lower in the list win whenever two packs touch the same asset.",
+      "ja_JP": "読み込み規則：リスト下位のMODほど同一アセット競合時に優先適用されます。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_ORDER_15": {
+      "zh_CN": "检测到资源路径覆写冲突，请核对两者的加载先后顺序。",
+      "en_US": "Asset override overlap detected—review the load priority between both packs.",
+      "ja_JP": "アセットパスの上書き競合を検出しました。読み込み優先順を確認してください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_ORDER_16": {
+      "zh_CN": "零冲突状态：当前已启用的所有模组资源路径互不重叠。",
+      "en_US": "Zero Conflicts: All enabled mods map to distinct asset targets cleanly.",
+      "ja_JP": "競合なし：有効化されたすべてのMODはリソース重複なく整合しています。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_ORDER_17": {
+      "zh_CN": "查看模组清单详情（manifest.json）",
+      "en_US": "Inspect Mod Manifest Details (manifest.json)",
+      "ja_JP": "MODマニフェスト詳細（manifest.json）を表示",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_ORDER_18": {
+      "zh_CN": "模组名称 / 作者 / 版本号 / 兼容 GameID",
+      "en_US": "Mod Name / Author / Version / Compatible GameID",
+      "ja_JP": "MOD名 / 作者 / バージョン / 対応GameID",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_ORDER_19": {
+      "zh_CN": "版本兼容校验通过：适用于 GVFJ08 / GVFE08 / GVFP08。",
+      "en_US": "Compatibility verified: supports GVFJ08, GVFE08, and GVFP08.",
+      "ja_JP": "互換性検証OK：GVFJ08・GVFE08・GVFP08に対応しています。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_ORDER_20": {
+      "zh_CN": "版本兼容警告：该模组声明的目标版本高于当前运行时，请谨慎启用。",
+      "en_US": "Compatibility Warning: Mod targets a newer runtime version—enable with caution.",
+      "ja_JP": "互換性警告：このMODはより新しいランタイム向けです。慎重に有効化してください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_ORDER_21": {
+      "zh_CN": "模组清单缺失必填字段（id 或 version），已自动跳过加载。",
+      "en_US": "Manifest missing required fields (id or version)—skipped safely.",
+      "ja_JP": "マニフェスト必須項目（id・version）欠落のため読み込みをスキップしました。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_ORDER_22": {
+      "zh_CN": "拒绝加载包含上级目录跳转（..）的不安全模组路径！",
+      "en_US": "Blocked unsafe mod path containing parent-directory traversal (..)!",
+      "ja_JP": "上位ディレクトリ参照（..）を含む不正なMODパスを遮断しました！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_ORDER_23": {
+      "zh_CN": "导出当前模组方案清单（仅含模组 ID 与启用状态，不含本地绝对路径）",
+      "en_US": "Export Mod Profile (mod IDs and toggles only; zero local absolute paths)",
+      "ja_JP": "MODプロファイル出力（IDと有効状態のみ、ローカル絶対パス除外）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_ORDER_24": {
+      "zh_CN": "导入模组方案清单",
+      "en_US": "Import Mod Profile List",
+      "ja_JP": "MODプロファイルを読み込み",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_ORDER_25": {
+      "zh_CN": "缺失依赖警告：选中模组依赖前置基础包，请先启用前置模组。",
+      "en_US": "Missing Dependency: Selected mod requires a base pack to be enabled first.",
+      "ja_JP": "依存関係不足：選択中のMODには前提ベースパックの有効化が必要です。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_ORDER_26": {
+      "zh_CN": "已自动将依赖的前置模组调整至靠前顺位。",
+      "en_US": "Prerequisite mod automatically placed earlier in the load order.",
+      "ja_JP": "前提MODを自動的に読み込み順の前方へ配置しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_ORDER_27": {
+      "zh_CN": "当前已启用模组数量已更新，将在下次启动游戏时生效。",
+      "en_US": "Enabled mod count updated—changes take effect on the next game launch.",
+      "ja_JP": "有効MOD数を更新しました。次回のゲーム起動時から反映されます。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_ORDER_28": {
+      "zh_CN": "快速筛选：全部 / 仅已启用 / 仅高清材质 / 仅本地化补丁",
+      "en_US": "Quick Filter: All / Enabled Only / HD Textures / Localization Patches",
+      "ja_JP": "絞り込み：すべて / 有効のみ / HDテクスチャ / 翻訳パッチ",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_ORDER_29": {
+      "zh_CN": "模组签名与 SHA-256 校验状态",
+      "en_US": "Mod Integrity & SHA-256 Checksum Status",
+      "ja_JP": "MOD整合性・SHA-256チェックサム状態",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_ORDER_30": {
+      "zh_CN": "静态列表视图（DEC-004）：切换顺位即刻重绘，零拖拽动画延迟。",
+      "en_US": "Static List View (DEC-004): instant reorder redraw with zero drag animation lag.",
+      "ja_JP": "静的リスト表示（DEC-004）：順変更を即時描画、ドラッグ演出の遅延なし。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_ORDER_31": {
+      "zh_CN": "打开本地 mods/ 文件夹位置",
+      "en_US": "Open Local mods/ Folder",
+      "ja_JP": "ローカルmods/フォルダを開く",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_ORDER_32": {
+      "zh_CN": "未发现任何已安装的外部模组，当前将使用默认内置资源运行。",
+      "en_US": "No external mods found—running with clean default assets.",
+      "ja_JP": "外部MODは検出されませんでした。標準アセットのみで起動します。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_HD_01": {
+      "zh_CN": "高清材质替换包（HD Texture Packs）",
+      "en_US": "HD Texture Replacement Packs",
+      "ja_JP": "HDテクスチャ置換パック",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_HD_02": {
+      "zh_CN": "启用自定义高清材质替换",
+      "en_US": "Enable Custom HD Texture Replacement",
+      "ja_JP": "カスタムHDテクスチャ置換を有効化",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_HD_03": {
+      "zh_CN": "启动前预加载高频 HUD 与角色材质至显存",
+      "en_US": "Prefetch Frequent HUD & Character Textures to VRAM",
+      "ja_JP": "頻出HUD・キャラテクスチャをVRAMへ事前読み込み",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_HD_04": {
+      "zh_CN": "材质缓存显存上限（256 MB / 512 MB / 1024 MB / 2048 MB）",
+      "en_US": "Texture Cache VRAM Cap (256 MB / 512 MB / 1024 MB / 2048 MB)",
+      "ja_JP": "テクスチャキャッシュ上限（256 / 512 / 1024 / 2048 MB）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_HD_05": {
+      "zh_CN": "状态徽章：HD 材质包已就绪（支持 PNG / DDS BC7）",
+      "en_US": "Status Badge: HD Pack READY (PNG & DDS BC7 Supported)",
+      "ja_JP": "ステータス：HDパック準備完了（PNG・DDS BC7対応）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_HD_06": {
+      "zh_CN": "状态徽章：HD 材质包已关闭（使用原始 GX 纹理倍增采样）",
+      "en_US": "Status Badge: HD Packs OFF (Original GX Textures Upscaled)",
+      "ja_JP": "ステータス：HDパック無効（オリジナルGXテクスチャ拡大）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_HD_07": {
+      "zh_CN": "状态徽章：部分材质尺寸非 2 的幂次，已自动回退原始纹理。",
+      "en_US": "Status Badge: Non-power-of-two textures skipped safely; original kept.",
+      "ja_JP": "ステータス：一部非2の冪サイズを安全にスキップし原版を維持。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_HD_08": {
+      "zh_CN": "状态徽章：DDS BC7 硬件压缩直通开启，显存占用降低约 70 percent！",
+      "en_US": "Status Badge: DDS BC7 hardware pass-through active—saves about 70 percent VRAM!",
+      "ja_JP": "ステータス：DDS BC7ハードウェア直通有効、VRAM消費を約70％削減！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_HD_09": {
+      "zh_CN": "哈希映射方式：基于 GameCube 纹理 TMEM 布局与调色板 CRC64 精确匹配。",
+      "en_US": "Hash Matching: Exact GameCube TMEM layout and TLUT palette CRC64 lookup.",
+      "ja_JP": "ハッシュ照合：GameCube TMEM配置とパレットCRC64で正確に置換。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_HD_10": {
+      "zh_CN": "开启异步磁盘流式读取：防止切换场景时因大图解码引起掉帧。",
+      "en_US": "Async Disk Streaming: prevents frame drops during scene texture loads.",
+      "ja_JP": "非同期ディスク読み込み：シーン切替時の高解像度デコード遅延を防止。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_HD_11": {
+      "zh_CN": "材质包路径隔离检查通过：零版权 ROM 资产、零绝对盘符泄漏。",
+      "en_US": "Pack Path Audit Passed: zero copyrighted ROM dumps and zero absolute paths.",
+      "ja_JP": "パック監査通過：著作権データ混入なし・絶対パス漏洩なし。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_HD_12": {
+      "zh_CN": "高清材质包索引统计：已登记替换纹理总数与覆盖分类。",
+      "en_US": "HD Pack Index Summary: registered replacement textures and coverage breakdown.",
+      "ja_JP": "HDパック集計：登録済み置換テクスチャ数とカテゴリ別内訳。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_HD_13": {
+      "zh_CN": "分类覆盖：主角与 Boss 模型纹理",
+      "en_US": "Category Coverage: Hero and Boss Character Textures",
+      "ja_JP": "カテゴリ：主人公・ボスキャラクターテクスチャ",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_HD_14": {
+      "zh_CN": "分类覆盖：片场建筑与漫画背景贴图",
+      "en_US": "Category Coverage: Studio Architecture & Comic Backdrops",
+      "ja_JP": "カテゴリ：スタジオ建築・アメコミ背景テクスチャ",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_HD_15": {
+      "zh_CN": "分类覆盖：HUD 血槽、VFX 能量条与漫画特效网点",
+      "en_US": "Category Coverage: HUD Hearts, VFX Gauge & Comic Screentones",
+      "ja_JP": "カテゴリ：HUDハート・VFXゲージ・コミック網点",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_HD_16": {
+      "zh_CN": "分类覆盖：V-Watch 商店图标与评级印章",
+      "en_US": "Category Coverage: V-Watch Shop Icons & Clear Rank Stamps",
+      "ja_JP": "カテゴリ：Vウォッチショップアイコン・評価スタンプ",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_HD_17": {
+      "zh_CN": "Mipmap 各向异性过滤（Anisotropic Filtering）：关闭 / 4x / 8x / 16x",
+      "en_US": "Anisotropic Filtering: Off / 4x / 8x / 16x",
+      "ja_JP": "異方性フィルタリング：オフ / 4x / 8x / 16x",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_HD_18": {
+      "zh_CN": "强制保留漫画硬朗描边：禁止对 UI 图标执行过度模糊滤镜。",
+      "en_US": "Preserve Crisp Comic Ink: disables heavy blur filters on 2D UI icons.",
+      "ja_JP": "コミック主線保護：2D UIアイコンへの過度なぼかしフィルタを無効化。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_HD_19": {
+      "zh_CN": "显存预算联动：已将当前材质包预估体积计入显卡诊断面板。",
+      "en_US": "VRAM Budget Synced: active pack footprint is reflected in GPU Diagnostics.",
+      "ja_JP": "VRAM予算連携：有効なパック容量をGPU診断パネルへ自動反映済み。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_HD_20": {
+      "zh_CN": "低显存自动降级保护：当独立显存低于 2 GB 时自动关闭预加载。",
+      "en_US": "Low-VRAM Guard: disables prefetch automatically on GPUs under 2 GB VRAM.",
+      "ja_JP": "低VRAM保護：専用VRAM 2GB未満の環境では先読みを自動オフにします。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_HD_21": {
+      "zh_CN": "重新生成高清材质哈希缓存索引（hd_pack_index.json）",
+      "en_US": "Rebuild HD Texture Hash Index (hd_pack_index.json)",
+      "ja_JP": "HDテクスチャハッシュ索引（hd_pack_index.json）を再構築",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_HD_22": {
+      "zh_CN": "索引重建完成！未发现损坏图像文件。",
+      "en_US": "Hash index rebuilt cleanly! Zero corrupted image files detected.",
+      "ja_JP": "索引の再構築完了！破損した画像ファイルは検出されませんでした。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_HD_23": {
+      "zh_CN": "发现损坏或截断的 PNG 文件，已自动忽略并记录至诊断日志。",
+      "en_US": "Corrupted or truncated PNG skipped safely and logged for review.",
+      "ja_JP": "破損または不完全なPNGを安全にスキップし、診断ログへ記録しました。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_HD_24": {
+      "zh_CN": "开启高清纹理替换日志（仅用于创作者调试哈希命中率）",
+      "en_US": "Enable Texture Hash Hit Logging (for pack authors debugging coverage)",
+      "ja_JP": "テクスチャ置換ヒットログを有効化（パック制作者向けデバッグ機能）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_HD_25": {
+      "zh_CN": "提示：将自定义材质放入 mods/<pack_name>/textures/ 即可自动被启动器识别。",
+      "en_US": "Tip: Drop custom packs into mods/<pack_name>/textures/ for automatic discovery.",
+      "ja_JP": "ヒント：mods/<pack_name>/textures/に配置すれば自動で認識されます。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_HD_26": {
+      "zh_CN": "提示：高清材质包完全独立于本地化词典，可自由组合任意语言界面。",
+      "en_US": "Tip: HD texture packs stay decoupled from locale dictionaries—mix freely.",
+      "ja_JP": "ヒント：HDテクスチャパックは翻訳辞書と独立しており、任意の言語と併用可能です。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_HD_27": {
+      "zh_CN": "支持无损导出未命中哈希的占位清单，方便社区作者制作高清补全包。",
+      "en_US": "Export unmapped hash list (metadata only) to aid community HD pack creators.",
+      "ja_JP": "未置換ハッシュ一覧（メタデータのみ）を出力し制作者を支援します。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_HD_28": {
+      "zh_CN": "注意：切勿在社区材质包内打包原版游戏光盘提取文件。",
+      "en_US": "Notice: Never bundle original copyrighted disc files inside community packs.",
+      "ja_JP": "注意：コミュニティパック内に原版ディスク抽出データを同梱しないでください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_HD_29": {
+      "zh_CN": "高清材质包切换无需重启电脑，重新启动游戏窗口即刻加载生效。",
+      "en_US": "Pack toggles apply cleanly on the next game launch—no system reboot needed.",
+      "ja_JP": "パック切替は次回のゲーム起動時に即座に反映されます。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_HD_30": {
+      "zh_CN": "当前激活的默认社区高清包占位配置：default_hd_community",
+      "en_US": "Active default community HD pack profile slot: default_hd_community",
+      "ja_JP": "現在のデフォルトHDパック構成スロット：default_hd_community",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_HD_31": {
+      "zh_CN": "预览高清材质与漫画调色板叠合效果（静态对比卡）",
+      "en_US": "Preview HD Texture and Comic Swatch Pairing (Static Comparison Card)",
+      "ja_JP": "HDテクスチャとコミック配色の組み合わせ確認（静的比較カード）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_HD_32": {
+      "zh_CN": "显存释放完成：所有临时纹理缓存已安全回收。",
+      "en_US": "VRAM released cleanly: all temporary texture caches have been reclaimed.",
+      "ja_JP": "VRAM解放完了：一時テクスチャキャッシュをすべて安全に回収しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_PATCH_01": {
+      "zh_CN": "本地化补丁管理器（Localization Delta Patches）",
+      "en_US": "Localization Delta Patch Manager",
+      "ja_JP": "ローカライズ差分パッチ管理",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_PATCH_02": {
+      "zh_CN": "当前已加载基础三语词典：zh_CN / en_US / ja_JP",
+      "en_US": "Base trilingual dictionaries loaded: zh_CN / en_US / ja_JP",
+      "ja_JP": "ベース3言語辞書を読み込み済み：zh_CN / en_US / ja_JP",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_PATCH_03": {
+      "zh_CN": "已挂载 Wave 1 ~ Wave 4 增量剧情与界面补丁包。",
+      "en_US": "Wave 1 through Wave 4 story and UI delta patches mounted cleanly.",
+      "ja_JP": "Wave 1〜Wave 4の物語・UI差分パッチを正常にマウントしました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_PATCH_04": {
+      "zh_CN": "补丁校验状态：全部 UTF-8 无 BOM、三语键名 100 percent 对称。",
+      "en_US": "Patch Audit Status: All UTF-8 without BOM and 100 percent trilingual symmetric.",
+      "ja_JP": "パッチ検証：全ファイルUTF-8 BOMなし・3言語キー完全対称。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_PATCH_05": {
+      "zh_CN": "术语一致性检查通过（红侠乔 / 希尔维娅 / 蓝队长 / VFX / Six Majin）。",
+      "en_US": "Glossary lint passed (Viewtiful Joe / Silvia / Captain Blue / VFX / Six Majin).",
+      "ja_JP": "用語一貫性チェック合格（ジョー・シルヴィア・ブルー・VFX・Six Majin）。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_PATCH_06": {
+      "zh_CN": "分页长度校验通过：每段 <04> 对话均不超过 160 显示列。",
+      "en_US": "Pagination check passed: every <04> dialogue page stays within 160 display columns.",
+      "ja_JP": "ページ幅チェック合格：全<04>セグメントが160表示列以内です。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_PATCH_07": {
+      "zh_CN": "标点规范校验通过：中日文对话全角标点完整无误。",
+      "en_US": "Punctuation check passed: CJK dialogue uses clean fullwidth punctuation.",
+      "ja_JP": "句読点チェック合格：全角約物が正しく統一されています。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_PATCH_08": {
+      "zh_CN": "外置字幕轨已就绪：支持 FMV 4:3 护框内三语帧同步显示。",
+      "en_US": "External subtitle tracks ready: frame-synced trilingual display inside 4:3 FMV bounds.",
+      "ja_JP": "外部字幕トラック準備完了：4:3 FMV枠内で3言語フレーム同期表示に対応。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_PATCH_09": {
+      "zh_CN": "外置字体图集清单已校验：中日英漫画字形与标点全覆盖。",
+      "en_US": "Font atlas manifest verified: full CJK, Kana, and Latin comic glyph coverage.",
+      "ja_JP": "フォントアトラス検証済み：漢字・かな・英数のコミック字形を完全収録。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_PATCH_10": {
+      "zh_CN": "DEC-022 保护生效：标题画面艺术字保持原版美术设计，不作生硬覆盖。",
+      "en_US": "DEC-022 active: stylized title logo artwork stays untouched while menus translate.",
+      "ja_JP": "DEC-022適用中：タイトルロゴ原画を維持しつつメニューと台詞を翻訳。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_PATCH_11": {
+      "zh_CN": "合并补丁提示：使用 tools/vj_merge_locale_patches.py 可幂等合并所有增量补丁。",
+      "en_US": "Merge Note: Run tools/vj_merge_locale_patches.py for idempotent patch merging.",
+      "ja_JP": "統合ヒント：tools/vj_merge_locale_patches.pyで全差分パッチを冪等統合できます。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_PATCH_12": {
+      "zh_CN": "检测到自定义用户翻译补丁：将按最高优先级覆写同名词条。",
+      "en_US": "Custom user translation patch detected—overrides matching keys at top priority.",
+      "ja_JP": "ユーザー独自翻訳パッチを検出：同名キーを最優先で上書きします。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_PATCH_13": {
+      "zh_CN": "补丁解析警告：发现无效 JSON 语法，已自动回退至内置基础词典。",
+      "en_US": "Patch Parse Warning: Invalid JSON syntax skipped; fell back to base dictionary.",
+      "ja_JP": "パッチ解析警告：不正なJSONをスキップしベース辞書へフォールバックしました。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_PATCH_14": {
+      "zh_CN": "演职员表本地化锁生效：开发人员真实姓名与 Capcom/Clover 版权行严格原样保留。",
+      "en_US": "Credits Lock active: original staff names and Capcom/Clover notices remain verbatim.",
+      "ja_JP": "スタッフロール保護有効：開発者実名と著作権表記は原文のまま厳格保持。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_PATCH_15": {
+      "zh_CN": "音频补丁通道：支持外置无损语音与重混音效替换（仅用户自备音频）。",
+      "en_US": "Audio Patch Channel: supports optional user-supplied lossless SFX/voice packs.",
+      "ja_JP": "音声パッチ対応：ユーザー導入の無劣化SE・ボイスパック置換に対応。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_PATCH_16": {
+      "zh_CN": "着色器微调补丁：允许切换赛璐珞描边粗细与网点阴影密度。",
+      "en_US": "Shader Tuning Patch: customize cel-outline thickness and halftone shadow density.",
+      "ja_JP": "シェーダー調整パッチ：トゥーン主線の太さや網点影の密度を微調整可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_PATCH_17": {
+      "zh_CN": "更新说明：Wave 4 完整补齐 1~7 幕剧情、隐藏角色、百科图鉴与启动器全量文案！",
+      "en_US": "Patch Notes: Wave 4 completes Episodes 1-7, bonus heroes, codex, and launcher copy!",
+      "ja_JP": "更新内容：Wave 4で全7話・隠しキャラ・辞典・ランチャーの全翻訳を網羅！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_MOD_PATCH_18": {
+      "zh_CN": "更新说明：新增 Vulkan 1.3 管线缓存与 Direct3D 11 状态块池，帧率更丝滑。",
+      "en_US": "Patch Notes: Added Vulkan 1.3 pipeline cache and D3D11 state-block pool for smooth pacing.",
+      "ja_JP": "更新内容：Vulkan 1.3キャッシュとD3D11ステートプールを追加し描画を安定化。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_PATCH_19": {
+      "zh_CN": "更新说明：新增无障碍频闪保护（FlashGuard）与高对比度漫画气泡预设。",
+      "en_US": "Patch Notes: Added FlashGuard strobe dampening and high-contrast comic bubble presets.",
+      "ja_JP": "更新内容：点滅軽減（FlashGuard）と高コントラスト吹き出しプリセットを追加。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_PATCH_20": {
+      "zh_CN": "更新说明：新增 Per-Monitor DPI v2 整数像素对齐求解器，支持 4K 200 percent 缩放。",
+      "en_US": "Patch Notes: Added Per-Monitor DPI v2 integer grid solver supporting 200 percent 4K scaling.",
+      "ja_JP": "更新内容：Per-Monitor DPI v2整数グリッドを追加し4K 200％表示に完全対応。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_PATCH_21": {
+      "zh_CN": "更新说明：新增记忆卡 Slot A/B 存档浏览、CRC32 体检与 `.bak` 一键恢复。",
+      "en_US": "Patch Notes: Added Slot A/B save browser, CRC32 health badges, and .bak recovery.",
+      "ja_JP": "更新内容：スロットA/B閲覧・CRC32診断・.bakワンクリック復元を追加。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_PATCH_22": {
+      "zh_CN": "更新说明：新增无损 PNG/BMP 截图写入与 HDR10 广色域色调映射管线。",
+      "en_US": "Patch Notes: Added lossless PNG/BMP screenshot capture and HDR10 tonemapping pass.",
+      "ja_JP": "更新内容：無劣化PNG/BMPスクショ出力とHDR10トーンマッピングを追加。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_PATCH_23": {
+      "zh_CN": "合规声明：本工程不包含任何受版权保护的光盘镜像、可执行映像或商业素材。",
+      "en_US": "Compliance Notice: Zero copyrighted disc images, binaries, or commercial assets bundled.",
+      "ja_JP": "法令遵守：本プロジェクトには著作権保護されたディスクや市販素材は一切含まれません。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_PATCH_24": {
+      "zh_CN": "合规声明：运行前请使用您合法拥有的正版 GameCube 光盘自行提取镜像。",
+      "en_US": "Compliance Notice: Please supply a legally dumped image from your own GameCube disc.",
+      "ja_JP": "法令遵守：ご自身で所有する正規GameCubeディスクから抽出したイメージをご用意ください。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_PATCH_25": {
+      "zh_CN": "重新加载全部本地化补丁（无需重启启动器）",
+      "en_US": "Reload All Localization Patches (No Launcher Restart Needed)",
+      "ja_JP": "すべての翻訳パッチを再読み込み（ランチャー再起動不要）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_PATCH_26": {
+      "zh_CN": "已刷新全部本地化词典与字幕轨，界面文案已即时同步。",
+      "en_US": "All locale dictionaries and subtitle tracks reloaded—UI text synced immediately.",
+      "ja_JP": "全翻訳辞書と字幕トラックを再読み込みし、UIへ即時反映しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_PATCH_27": {
+      "zh_CN": "查看补丁发布校验清单与 CI 红线审计报告",
+      "en_US": "View Release Checklist & CI Red-Line Audit Summary",
+      "ja_JP": "リリースチェックリストとCI監査レポートを表示",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_PATCH_28": {
+      "zh_CN": "CI 审计摘要：零编译警告、零动效违规、零未授权资源、单测全部通过。",
+      "en_US": "CI Audit Summary: Zero warnings, zero motion violations, zero copyrighted files, all tests pass.",
+      "ja_JP": "CI監査結果：警告ゼロ・DEC-004準拠・著作権混入ゼロ・全テスト合格。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_MOD_PATCH_29": {
+      "zh_CN": "社区模组开发指南详见 docs/MODDING_AND_HD_PACKS_GUIDE.md。",
+      "en_US": "See docs/MODDING_AND_HD_PACKS_GUIDE.md for the community mod creation guide.",
+      "ja_JP": "MOD制作ガイドの詳細はdocs/MODDING_AND_HD_PACKS_GUIDE.mdをご参照ください。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_PATCH_30": {
+      "zh_CN": "本地化贡献规范详见 docs/LOCALIZATION_STYLE_GUIDE.md 与三语术语表。",
+      "en_US": "See docs/LOCALIZATION_STYLE_GUIDE.md and the glossary for translation rules.",
+      "ja_JP": "翻訳規約の詳細はdocs/LOCALIZATION_STYLE_GUIDE.mdと用語集をご確認ください。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_PATCH_31": {
+      "zh_CN": "故障排查与显卡回退手册详见 docs/TROUBLESHOOTING_AND_FAQ.md。",
+      "en_US": "See docs/TROUBLESHOOTING_AND_FAQ.md for GPU fallback and troubleshooting help.",
+      "ja_JP": "トラブルシューティングとGPU切替手順はdocs/TROUBLESHOOTING_AND_FAQ.mdを参照。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_MOD_PATCH_32": {
+      "zh_CN": "感谢所有为《红侠乔》高清重编译与三语本地化贡献心血的社区伙伴！",
+      "en_US": "Thank you to every community contributor supporting Viewtiful Joe HD & L10n!",
+      "ja_JP": "『ビューティフル ジョー』HD化と3言語翻訳を支えるすべてのコミュニティへ感謝を！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

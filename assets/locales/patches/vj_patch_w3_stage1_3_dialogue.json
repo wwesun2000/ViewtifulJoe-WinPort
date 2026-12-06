@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w3_stage1_3_dialogue_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 96,
+  "entries": {
+    "W3_S13_EP1_TITLE": {
+      "zh_CN": "第一话：乔降临电影世界",
+      "en_US": "Episode 1: Joe Goes to Movieland",
+      "ja_JP": "第1話：ジョー、ムービーランドへ",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP1_NARR_01": {
+      "zh_CN": "古老的电影院里，银幕正闪烁着奇异的蓝光。",
+      "en_US": "Inside the classic theater, the silver screen flickers with an eerie blue glow.",
+      "ja_JP": "古い映画館の中、スクリーンが不気味な青い光を放っていた。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP1_JOE_01": {
+      "zh_CN": "希尔维娅，看蓝队长的经典名场面又要开始啦！",
+      "en_US": "Silvia, watch this—Captain Blue's legendary scene is about to start!",
+      "ja_JP": "シルヴィア、見てろよ！キャプテン・ブルーの名シーンが始まるぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP1_SIL_01": {
+      "zh_CN": "乔，你每次看这部老片子都这么入迷呢。",
+      "en_US": "Joe, you get hooked on this old flick every single time.",
+      "ja_JP": "ジョー、この古い映画を見るといつも夢中になるんだから。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP1_BLUE_01": {
+      "zh_CN": "站住，Jadow 的爪牙！休想在银幕上为非作歹！",
+      "en_US": "Hold it right there, Jadow fiend! You won't wreck this silver screen!",
+      "ja_JP": "待て、ジャドーの手先め！このスクリーンは渡さん！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP1_GIANT_01": {
+      "zh_CN": "巨大机械臂从银幕中伸出，一把抓走了希尔维娅！",
+      "en_US": "A colossal mechanical hand bursts from the screen and snatches Silvia away!",
+      "ja_JP": "巨大な機械の腕がスクリーンから飛び出し、シルヴィアをさらった！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP1_JOE_02": {
+      "zh_CN": "希尔维娅！可恶，快放开她！我也跳进去！",
+      "en_US": "Silvia! Hey, let her go! I'm jumping in after you!",
+      "ja_JP": "シルヴィア！くそっ、離せ！俺も飛び込んでやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP1_SIL_02": {
+      "zh_CN": "救命啊，乔！这里真的是电影里面的世界吗？",
+      "en_US": "Help, Joe! Are we really trapped inside the movie world?",
+      "ja_JP": "助けて、ジョー！ここ、本当に映画の中の世界なの？",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP1_NARR_02": {
+      "zh_CN": "穿过耀眼的放映光束，乔坠落在漫画般的电影之都。",
+      "en_US": "Through the blinding projector beam, Joe lands in a cel-shaded city of cinema.",
+      "ja_JP": "まばゆい映写機の光を抜け、ジョーは映画の都へ降り立った。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP1_JOE_03": {
+      "zh_CN": "哇哦，这里简直酷毙了！可我的希尔维娅在哪儿？",
+      "en_US": "Whoa, this place is awesome! Wait—where did they take Silvia?",
+      "ja_JP": "すげえ、最高にクールな世界だ！って、シルヴィアはどこだ？",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP1_BLUE_02": {
+      "zh_CN": "年轻人，你很有胆量。想救回她，就收下这枚 V-Watch 吧。",
+      "en_US": "You've got guts, kid. Take this V-Watch if you want to rescue her.",
+      "ja_JP": "度胸があるな若者よ。彼女を救いたいなら、このVウォッチを受け取れ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP1_BLUE_03": {
+      "zh_CN": "喊出那句帅气的口号，唤醒属于你的 VFX 之力！",
+      "en_US": "Shout the phrase with style and awaken your very own VFX powers!",
+      "ja_JP": "カッコよく決め台詞を叫んで、お前だけのVFXパワーを目覚めさせろ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP1_JOE_04": {
+      "zh_CN": "Henshin-a-Go-Go, Baby！红侠乔，帅气登场！",
+      "en_US": "Henshin-a-Go-Go, Baby! Viewtiful Joe makes his grand debut!",
+      "ja_JP": "ヘンシン・ア・ゴー・ゴー、ベイビー！ビューティフル ジョー見参！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP1_TUT_01": {
+      "zh_CN": "按住慢动作键即可放缓时间，看清敌人的攻击轨迹。",
+      "en_US": "Hold Slow to bend time and read every incoming enemy strike.",
+      "ja_JP": "スローを長押しして時間を遅くし、敵の攻撃軌道を見極めろ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP1_TUT_02": {
+      "zh_CN": "在慢动作中出拳威力倍增，还能将迎面飞来的子弹击飞！",
+      "en_US": "Punches hit harder in Slow, and you can bat incoming bullets right back!",
+      "ja_JP": "スロー中のパンチは威力倍増だ。飛んでくる弾丸も打ち返せるぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP1_TUT_03": {
+      "zh_CN": "看准敌人头顶的骷髅预警，向上或向下闪避即可触发眩晕！",
+      "en_US": "Watch the skull warning above enemies and dodge high or low to dizzy them!",
+      "ja_JP": "敵の頭上のドクロ予告を見て、上下にかわせば気絶させられるぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP1_TUT_04": {
+      "zh_CN": "把眩晕的敌人打飞，连锁撞击同伴就能赚取海量 V 点数！",
+      "en_US": "Launch dizzied foes into their pals to rack up massive V-Points!",
+      "ja_JP": "気絶した敵を吹き飛ばして仲間にぶつけ、大量のVポイントを稼げ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP1_TUT_05": {
+      "zh_CN": "留意左上角的 VFX 能量槽，耗尽时会触发能量过载变回常人。",
+      "en_US": "Keep an eye on your VFX gauge—draining it triggers Burnout back to normal Joe.",
+      "ja_JP": "左上のVFXゲージに注意しろ。使い切るとバーンアウトして変身が解けるぞ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP1_CITY_01": {
+      "zh_CN": "街头巡逻的 Jadow 杂兵发现了红侠乔，警报瞬间拉响！",
+      "en_US": "Jadow street grunts spot Viewtiful Joe and sound the alarm!",
+      "ja_JP": "街を巡回するジャドーの雑兵がビューティフル ジョーを発見した！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP1_CITY_02": {
+      "zh_CN": "这架直升机挡在前方，用慢动作反弹它的导弹吧！",
+      "en_US": "That chopper blocks the avenue—use Slow to knock its missiles back!",
+      "ja_JP": "ヘリが道を塞いでいるぞ。スローでミサイルを弾き返せ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP1_CITY_03": {
+      "zh_CN": "太帅了！慢动作下的爆炸火光简直像大片镜头一样！",
+      "en_US": "Viewtiful! Explosions in Slow look straight out of a blockbuster!",
+      "ja_JP": "ビューティフル！スローの爆発シーンはまさに大作映画だぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP1_BLUE_04": {
+      "zh_CN": "干得不错，乔！接下来去追查绑架希尔维娅的幕后黑手吧。",
+      "en_US": "Nice work, Joe! Now track down the mastermind behind Silvia's kidnapping.",
+      "ja_JP": "よくやったな、ジョー！次はシルヴィアをさらった黒幕を追うんだ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP1_JOE_05": {
+      "zh_CN": "包在我身上，蓝队长！主角绝不会让女主角久等！",
+      "en_US": "Leave it to me, Captain Blue! A hero never keeps his leading lady waiting!",
+      "ja_JP": "任せとけ、キャプテン・ブルー！主役はヒロインを待たせないぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP1_CLEAR": {
+      "zh_CN": "第一话杀青！红侠乔的银幕传奇正式拉开序幕！",
+      "en_US": "Episode 1 Wrapped! Viewtiful Joe's silver-screen legend has begun!",
+      "ja_JP": "第1話クランクアップ！ビューティフル ジョーの伝説が今始まる！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_TITLE": {
+      "zh_CN": "第二话：烈焰红侠，热血沸腾",
+      "en_US": "Episode 2: Some Like It Red Hot",
+      "ja_JP": "第2話：お熱いのがお好き",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_NARR_01": {
+      "zh_CN": "霓虹闪烁的复古街区深处，Jadow 的干部正布下重重陷阱。",
+      "en_US": "Deep in the neon-lit retro district, Jadow lieutenants lay deadly traps.",
+      "ja_JP": "ネオン輝くレトロ街の奥で、ジャドーの幹部たちが罠を張っていた。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_MACH_01": {
+      "zh_CN": "蓝队长传授新能力：按住 Mach Speed 键即可进入极速模式！",
+      "en_US": "Captain Blue grants a new power: hold Mach Speed to blitz at blazing velocity!",
+      "ja_JP": "キャプテン・ブルーから新能力！マッハスピードで超高速移動が可能だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_MACH_02": {
+      "zh_CN": "在 Mach Speed 下连续攻击，摩擦生热甚至会让拳头燃起烈焰！",
+      "en_US": "Chain strikes in Mach Speed until friction ignites your fists in red-hot flames!",
+      "ja_JP": "マッハスピードで連続攻撃すれば、摩擦熱で拳に炎が宿るぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_MACH_03": {
+      "zh_CN": "用极速的炽热拳头点燃导火索，炸开锁死的大门吧！",
+      "en_US": "Ignite the fuse with fiery Mach Speed punches to blast open the sealed gate!",
+      "ja_JP": "マッハスピードの炎の拳で導火線に火をつけ、閉ざされた扉を吹き飛ばせ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_SLOT_01": {
+      "zh_CN": "发现电影老虎机开关！用慢动作精准停在目标图案上吧。",
+      "en_US": "A movie slot switch! Use Slow to line up the matching reel icon.",
+      "ja_JP": "スロットスイッチを発見！スローを使って狙った絵柄で止めよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_SLOT_02": {
+      "zh_CN": "图案对齐成功！隐藏通道的闸门缓缓升起。",
+      "en_US": "Reels aligned! The shutter to the secret passage rises smoothly.",
+      "ja_JP": "絵柄が揃った！隠し通路のシャッターがゆっくりと開く。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_CH3_INTRO_01": {
+      "zh_CN": "漆黑的钟楼顶上，身披燕尾服的蝙蝠绅士优雅现身。",
+      "en_US": "Atop the dark bell tower, a tuxedo-clad bat gentleman descends with flair.",
+      "ja_JP": "暗い時計塔の上から、タキシード姿のコウモリ紳士が舞い降りた。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_CH3_01": {
+      "zh_CN": "鄙人乃 Six Majin 之一的查尔斯三世，绝不容许粗鄙的红衣小子撒野！",
+      "en_US": "I am Charles III of the Six Majin—no brash red punk shall ruin my premiere!",
+      "ja_JP": "我輩はSix Majinが一角、チャールズ3世。無粋な小僧は許さんぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_CH3_02": {
+      "zh_CN": "乔：大白天装什么吸血鬼绅士，看我一拳把你打回原形！",
+      "en_US": "Joe: Playing vampire gentleman at this hour? One punch will fix that!",
+      "ja_JP": "ジョー：気取ったコウモリ野郎め、俺のパンチで目を覚まさせてやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_CH3_03": {
+      "zh_CN": "查尔斯三世倒挂在天花板上，正准备发动俯冲奇袭！",
+      "en_US": "Charles III hangs upside down from the ceiling, priming a dive-bomb ambush!",
+      "ja_JP": "チャールズ3世が天井にぶら下がり、急降下奇襲を狙っている！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_CH3_TIP_01": {
+      "zh_CN": "提示：趁查尔斯三世低空掠过时开启慢动作，狠狠将他击落！",
+      "en_US": "Tip: Trigger Slow as Charles III swoops low to knock him out of the sky!",
+      "ja_JP": "ヒント：チャールズ3世の低空飛行をスローで迎撃し、叩き落とせ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_CH3_TIP_02": {
+      "zh_CN": "小心天花板震落的钟乳石与蝙蝠群，善用闪避保存体力！",
+      "en_US": "Watch out for falling stalactites and bat swarms—dodge cleanly to stay healthy!",
+      "ja_JP": "天井から落ちる鍾乳石とコウモリの群れに注意し、華麗に回避しろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_CH3_MID": {
+      "zh_CN": "可恶！我的高顶礼帽竟然被弄皱了！接受蝙蝠风暴的制裁吧！",
+      "en_US": "Blast! You crumpled my top hat! Taste the wrath of my bat storm!",
+      "ja_JP": "おのれ！自慢のシルクハットが台無しだ！コウモリ嵐を食らえ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_CH3_DEFEAT": {
+      "zh_CN": "查尔斯三世：难以置信……我竟败在一个无名小卒手下……",
+      "en_US": "Charles III: Unthinkable... bested by a total nobody...",
+      "ja_JP": "チャールズ3世：信じられん……名もなき小僧に敗れるとは……",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_JOE_01": {
+      "zh_CN": "这就叫主角光环！查尔斯三世，你的戏份到此杀青！",
+      "en_US": "That's star power for ya! Charles III, your scene is officially cut!",
+      "ja_JP": "これが主役の貫禄だぜ！チャールズ3世、お前の出番はここまでだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_SEWER_01": {
+      "zh_CN": "穿过剧场地下通道，远方传来震耳欲聋的引擎轰鸣。",
+      "en_US": "Past the theater underpass, a deafening engine roar shakes the walls.",
+      "ja_JP": "劇場の地下通路を抜けると、遠くから轟音が響いてきた。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_SIL_01": {
+      "zh_CN": "乔，我听见你的声音了！不过这头喷火大犀牛把我关在铁笼里！",
+      "en_US": "Joe, I hear you! This fire-breathing rhino locked me in an iron cage!",
+      "ja_JP": "ジョー、声が聞こえるわ！でも炎を吹く巨大なサイに閉じ込められたの！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_HULK_INTRO": {
+      "zh_CN": "烈焰腾空而起！巨斧狂兽浩克·戴维森踏碎地板登场！",
+      "en_US": "Flames erupt skyward! The axe-wielding juggernaut Hulk Davidson stomps in!",
+      "ja_JP": "炎が舞い上がる！大斧の猛獣ハルク・デビッドソンが床を砕いて登場！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_HULK_01": {
+      "zh_CN": "哈哈哈！Six Majin 浩克·戴维森在此！小子，准备变成烤肉吧！",
+      "en_US": "Bwahaha! Hulk Davidson of the Six Majin is here! Ready to get roasted, shrimp?",
+      "ja_JP": "ガハハ！Six Majinのハルク・デビッドソンだ！丸焼きにしてやるぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_JOE_02": {
+      "zh_CN": "体格越大倒下越响亮！快把希尔维娅还给我！",
+      "en_US": "The bigger they are, the harder they fall! Hand Silvia back right now!",
+      "ja_JP": "デカい奴ほど派手に吹っ飛ぶもんだ！シルヴィアを返してもらうぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_HULK_TIP_01": {
+      "zh_CN": "提示：浩克·戴维森挥斧分高低两段，看清骷髅预警即可精准反击。",
+      "en_US": "Tip: Hulk Davidson swings his axe high and low—read the skull tell to counter.",
+      "ja_JP": "ヒント：ハルク・デビッドソンの斧は上下2段だ。ドクロ予告を見て反撃しろ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_HULK_TIP_02": {
+      "zh_CN": "提示：他发射追踪导弹时开启慢动作，把导弹打回去炸晕他！",
+      "en_US": "Tip: Use Slow when he fires homing missiles and smack them right back at him!",
+      "ja_JP": "ヒント：誘導ミサイルをスローで打ち返せば、大ダメージと気絶を狙えるぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_HULK_TIP_03": {
+      "zh_CN": "提示：若他全身点燃烈火，先用慢动作扑灭火焰再全力输出！",
+      "en_US": "Tip: When he ignites in flames, douse the fire with Slow before rushing in!",
+      "ja_JP": "ヒント：全身に炎をまとったら、スローで火を消してから攻撃を叩き込め！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_HULK_MID": {
+      "zh_CN": "嗷呜！臭小子居然把我的导弹打了回来！尝尝全速冲撞！",
+      "en_US": "Grrrah! You batted my own missile back! Eat a full-throttle charge!",
+      "ja_JP": "グオオ！俺のミサイルを打ち返すとは！全力突進を食らいやがれ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_HULK_DEFEAT": {
+      "zh_CN": "浩克·戴维森：不……不可能……我的无敌巨斧竟然碎了……",
+      "en_US": "Hulk Davidson: No way... my invincible axe actually shattered...",
+      "ja_JP": "ハルク・デビッドソン：馬鹿な……俺の無敵の斧が砕け散るなんて……",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_JOE_03": {
+      "zh_CN": "漂亮！这才是红侠乔的招牌动作大片！",
+      "en_US": "Viewtiful! Now that's a signature Viewtiful Joe action blockbuster!",
+      "ja_JP": "決まったぜ！これぞビューティフル ジョーのアクション大作だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_SIL_02": {
+      "zh_CN": "太好了，乔！但刚才那台飞行器把整个舞台拖向海边了！",
+      "en_US": "Way to go, Joe! Wait—that airship just hauled the stage toward the bay!",
+      "ja_JP": "やったわ、ジョー！でもさっきの飛行船がステージごと海へ運んだわ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_BLUE_01": {
+      "zh_CN": "干得漂亮，乔。你已经掌握了慢动作与 Mach Speed 的精髓。",
+      "en_US": "Well done, Joe. You've mastered the core of both Slow and Mach Speed.",
+      "ja_JP": "見事だ、ジョー。スローとマッハスピードの極意を掴んだようだな。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_BLUE_02": {
+      "zh_CN": "不过 Six Majin 的真正阴谋才刚刚浮出水面，前方是深海基地。",
+      "en_US": "Yet the Six Majin's true plot is only surfacing—their undersea base lies ahead.",
+      "ja_JP": "だがSix Majinの真の陰謀はこれからだ。次は海底基地へ向かえ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_JOE_04": {
+      "zh_CN": "不管是天上还是海底，红侠乔都会一路杀到底！",
+      "en_US": "Sky high or ocean deep, Viewtiful Joe will fight all the way through!",
+      "ja_JP": "空の上でも海の底でも、ビューティフル ジョーは最後まで突き進むぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_NARR_02": {
+      "zh_CN": "击败两名 Six Majin 后，银幕镜头切换至波涛汹涌的深海港口。",
+      "en_US": "With two Six Majin defeated, the camera cuts to a stormy deep-sea harbor.",
+      "ja_JP": "2人のSix Majinを退け、カメラは荒波渦巻く深海の港へ切り替わる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_SHOP_HINT": {
+      "zh_CN": "提示：章节之间可进入 V-Watch 商店，用 V 点数解锁新招式与生命上限！",
+      "en_US": "Tip: Visit the V-Watch Shop between episodes to spend V-Points on new moves!",
+      "ja_JP": "ヒント：チャプター間のVウォッチショップでVポイントを使い新技を習得しよう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_S13_EP2_RANK_HINT": {
+      "zh_CN": "提示：时间、防御与 V 点数全部拿到 V 即可达成 Rainbow-V 评价！",
+      "en_US": "Tip: Earn V ranks in Time, Defense, and V-Points for a Rainbow-V rating!",
+      "ja_JP": "ヒント：タイム・ディフェンス・Vポイント全てV評価でレインボーV達成！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_S13_EP2_ZOOM_TEASE": {
+      "zh_CN": "蓝队长：下一场战斗里，我还会教你让镜头聚焦的终极特写技巧。",
+      "en_US": "Captain Blue: In the next episode, I'll teach you the ultimate Zoom In technique.",
+      "ja_JP": "キャプテン・ブルー：次の舞台ではレンズを寄せる究極のズームインを授けよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP2_CLEAR": {
+      "zh_CN": "第二话杀青！火焰与速度交织的动作美学！",
+      "en_US": "Episode 2 Wrapped! Pure action artistry forged in flame and speed!",
+      "ja_JP": "第2話クランクアップ！炎とスピードが織りなすアクション美学！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_TITLE": {
+      "zh_CN": "第三话：海底两百万里大冒险",
+      "en_US": "Episode 3: 2,000,000 Leagues Under the Sea",
+      "ja_JP": "第3話：海底200万マイル",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_NARR_01": {
+      "zh_CN": "幽蓝色的海底要塞沉睡在暗流之下，潜艇甲板警灯频闪。",
+      "en_US": "A cobalt undersea fortress lurks beneath the currents as submarine alarms flash.",
+      "ja_JP": "蒼い海底要塞が海流の底に潜み、潜水艦の警告灯が点滅していた。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_JOE_01": {
+      "zh_CN": "海底潜艇基地？这场景布置简直跟经典特摄剧一模一样！",
+      "en_US": "An undersea sub base? This set looks straight out of classic tokusatsu!",
+      "ja_JP": "海底潜水艦基地だと？まるで特撮映画のセットそのものじゃないか！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_BLUE_01": {
+      "zh_CN": "乔，现在传授你第三种 VFX 能力：按下特写键施展 Zoom In！",
+      "en_US": "Joe, here is your third VFX power: press Zoom to unleash Zoom In!",
+      "ja_JP": "ジョー、3つ目のVFXパワーを授けよう。ズームボタンでズームインだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_ZOOM_01": {
+      "zh_CN": "开启特写时镜头拉近，所有普通招式都会进化为华丽必杀技！",
+      "en_US": "While Zoom In is active, the camera closes in and upgrades every strike!",
+      "ja_JP": "ズームイン中はカメラが寄り、全ての通常技が華麗な必殺技へ進化する！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_ZOOM_02": {
+      "zh_CN": "在空中配合特写与旋转踢，即可施展大范围的红侠旋风腿！",
+      "en_US": "Combine Zoom In with a midair kick to unleash the sweeping Red Hot Kick!",
+      "ja_JP": "空中でズームインとキックを合わせれば、広範囲のレッドホットキックだ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_ZOOM_03": {
+      "zh_CN": "特写瞬间还能震慑身旁的杂兵，为连招创造绝佳起手！",
+      "en_US": "Triggering Zoom In startles nearby foes, opening them up for stylish combos!",
+      "ja_JP": "ズームインの瞬間に周囲の敵をひるませ、コンボの起点を作れるぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_WATER_01": {
+      "zh_CN": "注意舱室水位上升！在水中跳跃浮力会增大，落点更轻盈。",
+      "en_US": "Watch the rising water level! Buoyancy boosts jump height underwater.",
+      "ja_JP": "水位上昇に注意！水中では浮力が増し、ジャンプの滞空時間が長くなるぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_WATER_02": {
+      "zh_CN": "用慢动作改变水压阀门的流速，就能打开通往下层船舱的闸门。",
+      "en_US": "Use Slow on the pressure valve flow to unlock the lower hull bulkhead.",
+      "ja_JP": "スローで水圧バルブの流れを変えれば、下層ハッチのロックが解除される。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_SUB_01": {
+      "zh_CN": "水下鱼雷来袭！在慢动作中踢飞鱼雷可轰开钢板屏障！",
+      "en_US": "Incoming torpedoes! Kick them in Slow to blast through the steel bulkhead!",
+      "ja_JP": "魚雷が接近中！スロー中に蹴り返して鋼鉄の隔壁を吹き飛ばせ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_SUB_02": {
+      "zh_CN": "金属舱壁轰然倒塌，前方就是潜艇核心动力室。",
+      "en_US": "The steel bulkhead collapses, revealing the submarine's main reactor room.",
+      "ja_JP": "鋼鉄の隔壁が崩れ落ち、潜水艦のメイン動力室が姿を現した。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_SIL_01": {
+      "zh_CN": "乔，我被转移到更深处的秘密基地了，你一定要小心海底的怪物！",
+      "en_US": "Joe, they moved me deeper inside—watch out for the monster patrolling the sea!",
+      "ja_JP": "ジョー、さらに奥の基地へ移されたわ。海に潜む怪物に気をつけて！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_BRUCE_INTRO": {
+      "zh_CN": "海水剧烈翻涌！巨型深海机械鲨格兰·布鲁斯破浪现身！",
+      "en_US": "The sea churns violently! The colossal cyber-shark Gran Bruce breaches the waves!",
+      "ja_JP": "海面が激しく渦巻く！巨大深海サメ、グラン・ブルースが波を割って現れた！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_BRUCE_01": {
+      "zh_CN": "咕噜噜……敢闯进 Six Majin 格兰·布鲁斯的领海，就当我的点心吧！",
+      "en_US": "Grrr... trespass in Gran Bruce's waters of the Six Majin and you're shark bait!",
+      "ja_JP": "グルル……Six Majinグラン・ブルースの縄張りに入ったな、エサにしてやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_JOE_02": {
+      "zh_CN": "一条戴墨镜的大白鲨？不好意思，今天我要拍的是打鲨鱼大片！",
+      "en_US": "A great white wearing shades? Sorry pal, today's feature is shark-slaying!",
+      "ja_JP": "サングラスをかけたサメだと？悪いが今日はサメ退治映画の撮影だぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_BRUCE_TIP_01": {
+      "zh_CN": "提示：格兰·布鲁斯张开巨口冲刺时，先引诱他撞上漂浮水雷！",
+      "en_US": "Tip: When Gran Bruce lunges jaws-wide, lure him straight into a floating sea mine!",
+      "ja_JP": "ヒント：グラン・ブルースが大口で突進してきたら、浮遊機雷へ誘導しろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_BRUCE_TIP_02": {
+      "zh_CN": "提示：他吞下水雷后立刻开启慢动作，引爆威力直接翻倍！",
+      "en_US": "Tip: Trigger Slow the instant he swallows a mine to double the blast impact!",
+      "ja_JP": "ヒント：機雷を飲み込んだ瞬間にスローを使えば、爆発ダメージが倍増するぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_BRUCE_TIP_03": {
+      "zh_CN": "提示：趁他被水雷炸晕时配合特写与慢动作，打出超高倍率连击！",
+      "en_US": "Tip: While he's stunned by the blast, combine Zoom In and Slow for huge damage!",
+      "ja_JP": "ヒント：機雷で気絶した隙にズームイン＋スローで大ダメージを叩き込め！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_BRUCE_MID_01": {
+      "zh_CN": "咳咳！这水雷也太辣喉咙了！我要掀起海底漩涡吞没你！",
+      "en_US": "Gah! That mine burned my throat! Let's see you survive my abyssal maelstrom!",
+      "ja_JP": "ゴホッ！機雷が喉に染みるぜ！深海の大渦で丸呑みにしてやる！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_BRUCE_MID_02": {
+      "zh_CN": "注意漩涡吸力！用 Mach Speed 逆流冲刺即可挣脱拉扯！",
+      "en_US": "Watch the whirlpool suction! Sprint with Mach Speed to break free of the pull!",
+      "ja_JP": "大渦の吸引力に注意！マッハスピードで逆流を駆け抜けて脱出しろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_BRUCE_DEFEAT": {
+      "zh_CN": "格兰·布鲁斯：呜哇……我的深海舰队……居然沉了……",
+      "en_US": "Gran Bruce: Uwaaah... my deep-sea fleet... sunk to the bottom...",
+      "ja_JP": "グラン・ブルース：グワァ……俺の深海艦隊が……沈んでいく……",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_JOE_03": {
+      "zh_CN": "收工！这下连海底两百万里都记住了红侠乔的大名！",
+      "en_US": "Cut and print! Now even two million leagues under the sea knows Viewtiful Joe!",
+      "ja_JP": "カット！これで海底200万マイルにもビューティフル ジョーの名が轟いたな！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_SIX_MCH_01": {
+      "zh_CN": "蓝队长：干得好！我把变形战机 Six Machine 派来接应你了！",
+      "en_US": "Captain Blue: Great job! I've deployed the transforming jet Six Machine to pick you up!",
+      "ja_JP": "キャプテン・ブルー：見事だ！変形マシン、シックスマシンを救援に向かわせたぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_SIX_MCH_02": {
+      "zh_CN": "驾驶 Six Machine 冲出海底隧道，向 Jadow 的空中要塞进发！",
+      "en_US": "Pilot Six Machine out of the undersea tunnel toward Jadow's sky fortress!",
+      "ja_JP": "シックスマシンで海底トンネルを突破し、ジャドーの空中要塞へ向かえ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_SIX_MCH_03": {
+      "zh_CN": "提示：飞行射击段同样可以使用慢动作与极速来躲避弹幕并强化火力！",
+      "en_US": "Tip: Slow and Mach Speed work during shooter segments to dodge and boost firepower!",
+      "ja_JP": "ヒント：シューティング区間でもスローとマッハスピードで弾幕回避＆火力強化！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_VFX_COMBO_01": {
+      "zh_CN": "小贴士：慢动作叠加特写可大幅提升每一击的 V 点数获取！",
+      "en_US": "Tip: Stacking Slow with Zoom In dramatically boosts V-Points per hit!",
+      "ja_JP": "豆知識：スローとズームインを重ねると1撃ごとのVポイントが大幅アップ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_VFX_COMBO_02": {
+      "zh_CN": "小贴士：在空中连续闪避敌人攻击可以迅速延长连击倍率。",
+      "en_US": "Tip: Chaining midair dodges rapidly ramps up your stylish combo multiplier.",
+      "ja_JP": "豆知識：空中回避を連続で決めるとコンボ倍率が素早く伸びるぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_VFX_COMBO_03": {
+      "zh_CN": "小贴士：遇到带护盾的敌人时，先用下段滑铲或炸弹破防！",
+      "en_US": "Tip: Against shielded foes, break their guard with a low slide or Shocking Pink!",
+      "ja_JP": "豆知識：盾持ちの敵にはスライディングやショッキングピンクでガードを崩せ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_NARR_02": {
+      "zh_CN": "潜艇警报渐渐远去，但更神秘的影子正站在下一座片场等候乔。",
+      "en_US": "The submarine alarms fade behind him, yet a mysterious shadow awaits on the next set.",
+      "ja_JP": "潜水艦の警報が遠ざかる中、謎の影が次のスタジオでジョーを待ち受けていた。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_SHADOW_01": {
+      "zh_CN": "神秘身影：哼……冒牌英雄的闹剧该结束了。下一幕由我来主演。",
+      "en_US": "Mysterious Shadow: Hmph... the fake hero's farce ends here. The next reel is mine.",
+      "ja_JP": "謎の影：フン……偽物ヒーローの茶番は終わりだ。次の主役は俺だ。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_JOE_04": {
+      "zh_CN": "那声音听起来怎么这么耳熟？管他是谁，放马过来吧！",
+      "en_US": "Why does that voice sound so familiar? Whoever you are, bring it on!",
+      "ja_JP": "なんだか聞き覚えのある声だな？誰だろうと関係ねえ、かかってこい！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_SIL_02": {
+      "zh_CN": "乔，千万不要大意！我感觉前面有股非常强大的压迫感！",
+      "en_US": "Joe, stay sharp! I sense an overwhelming presence waiting ahead!",
+      "ja_JP": "ジョー、油断しないで！この先からものすごい気配を感じるわ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_BLUE_02": {
+      "zh_CN": "你已经集齐慢动作、极速与特写三大 VFX 能力，真正的考验才刚开始。",
+      "en_US": "You now wield Slow, Mach Speed, and Zoom In—the real test starts now.",
+      "ja_JP": "スロー・マッハスピード・ズームインの3大VFXが揃った。真の試練はこれからだ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_NARR_03": {
+      "zh_CN": "前半部高潮落幕，电影胶片缓缓卷向第四话的惊险逃亡。",
+      "en_US": "Act One concludes as the film reel winds toward Episode 4's daring escape.",
+      "ja_JP": "前半戦が幕を閉じ、フィルムは第4話のスリリングな脱出劇へと回り出す。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_MULTIPAGE": {
+      "zh_CN": "海底基地已全面封锁。<04>抓紧时间搭乘 Six Machine 冲向海面！",
+      "en_US": "The undersea base is on full lockdown.<04>Board Six Machine and blast to the surface!",
+      "ja_JP": "海底基地は完全封鎖された。<04>シックスマシンで急いで海面へ脱出しろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_S13_EP3_CLEAR": {
+      "zh_CN": "第三话杀青！深海霸主伏诛，三大 VFX 能力全数觉醒！",
+      "en_US": "Episode 3 Wrapped! Deep-sea tyrant vanquished and all three VFX powers awakened!",
+      "ja_JP": "第3話クランクアップ！深海の覇者を撃破し、3大VFXパワー完全覚醒！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

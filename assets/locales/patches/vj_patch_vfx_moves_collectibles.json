@@ -1,0 +1,784 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_vfx_moves_collectibles_hydrogen_v1",
+  "game_id": "GVFJ08",
+  "description": "All VFX moves, V-Watch shop upgrades, collectibles, and combat style grades trilingual delta patch",
+  "entries": {
+    "MOVE_SLIDING_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "下推摇杆加踢击发动高速滑铲，可击倒持盾敌人并迅速拉近距离。",
+      "en_US": "Tilt Down + Kick for a swift slide that trips foes and closes distance.",
+      "ja_JP": "下＋キックで高速スライディング！敵の足元を払い一気に間合いを詰める。"
+    },
+    "MOVE_AIR_JOE_DESC": {
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "在空中连续施展拳脚组合技，配合 Slow 可将敌人长时间滞空连打！",
+      "en_US": "Chain punches and kicks mid-air—pair with Slow for extended air juggles!",
+      "ja_JP": "空中でパンチとキックを連続入力！スロー併用で爽快な空中コンボが可能。"
+    },
+    "MOVE_RED_HOT_100_NAME": {
+      "palette": "HeroRed",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "烈焰百裂拳（Red Hot One Hundred）",
+      "en_US": "Red Hot One Hundred",
+      "ja_JP": "レッドホット百烈拳"
+    },
+    "MOVE_RED_HOT_100_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "在 Zoom In 状态下连按拳键，向正前方倾泻疾风骤雨般的百裂重拳！",
+      "en_US": "Tap Punch rapidly during Zoom In to unleash a blistering hundred-fist barrage!",
+      "ja_JP": "ズームイン中にパンチ連打で、前方の敵へ怒涛の百烈拳を叩き込む！"
+    },
+    "MOVE_RED_HOT_KICK_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "在空中发动 Zoom In 加踢击，化作烈焰流星斜向俯冲猛踹敌人！",
+      "en_US": "Press Kick mid-air during Zoom In to dive-kick foes like a blazing meteor!",
+      "ja_JP": "空中ズームイン＋キックで炎の流星となって敵へ急降下キック！"
+    },
+    "MOVE_VIEWTIFUL_FOREVER_DESC": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "完美闪避后发动 Slow + Zoom 摆出英雄绝技，以震屏冲击波横扫四周！",
+      "en_US": "After a dodge, hold Slow + Zoom to pose and blast every foe with a shockwave!",
+      "ja_JP": "回避後にスロー＋ズームで決めポーズ！衝撃波で周囲の敵を一掃する奥義。"
+    },
+    "MOVE_UKEMI_DESC": {
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "被击飞的瞬间按跳跃键优雅空中受身，免受倒地追加伤害！",
+      "en_US": "Press Jump the instant you are knocked back to recover cleanly in mid-air!",
+      "ja_JP": "吹き飛ばされた瞬間にジャンプで華麗に受け身を取り、ダメージを軽減！"
+    },
+    "MOVE_MACH_DODGE_NAME": {
+      "palette": "HeroRed",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "马赫闪避（Mach Speed Dodge）",
+      "en_US": "Mach Speed Dodge",
+      "ja_JP": "マッハスピード回避"
+    },
+    "MOVE_MACH_DODGE_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "发动 Mach Speed 期间自动高速闪避普通攻击，并留下烈焰分身反击！",
+      "en_US": "Automatically evade standard strikes in Mach Speed while leaving fiery decoys!",
+      "ja_JP": "マッハスピード中に攻撃を自動回避し、炎の残像で反撃する！"
+    },
+    "MOVE_V_DODGE_NAME": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "V字闪避反击（V-Dodge）",
+      "en_US": "V-Dodge",
+      "ja_JP": "Vドッジ"
+    },
+    "MOVE_V_DODGE_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "精准闪避敌招后立即反击，必定打出眩晕并大幅提升华丽评分！",
+      "en_US": "Counter immediately after a clean dodge to stun foes and surge your style rank!",
+      "ja_JP": "ジャスト回避からの即座の反撃で敵を気絶させ、評価を大きく引き上げる！"
+    },
+    "MOVE_SHOCKING_PINK_DESC": {
+      "palette": "HeroRed",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "按 B 键投出粉色定时炸弹，配合 Slow 可成倍放大爆炸范围与威力！",
+      "en_US": "Press B to toss a Shocking Pink bomb—use Slow to supercharge its blast radius!",
+      "ja_JP": "Bボタンでショッキングピンク爆弾を投下！スローで爆発範囲と威力が倍増！"
+    },
+    "MOVE_VOOMERANG_DESC": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "投出旋转的 V字回旋镖切割远方敌人，还能顺手拉回远处的电影胶片！",
+      "en_US": "Hurl a spinning Voomerang to slice distant foes and snag out-of-reach Film Reels!",
+      "ja_JP": "V字ブーメランを投げて遠距離の敵を切り裂き、離れたフィルムも回収できる！"
+    },
+    "MOVE_ZOOM_SPIN_NAME": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "特写旋风腿（Zoom Hurricane）",
+      "en_US": "Zoom Hurricane Kick",
+      "ja_JP": "ズームハリケーンキック"
+    },
+    "MOVE_ZOOM_SPIN_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "地面 Zoom In 状态按踢击，施展 360 度旋转旋风腿击退包围之敌！",
+      "en_US": "Press Kick on the ground during Zoom In for a 360-degree crowd-clearing spin kick!",
+      "ja_JP": "地上ズームイン＋キックで周囲の敵を吹き飛ばす360度回転蹴りを放つ！"
+    },
+    "MOVE_SLOW_PUNCH_NAME": {
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "慢动作重拳（Slow Power Punch）",
+      "en_US": "Slow Power Punch",
+      "ja_JP": "スローパワーパンチ"
+    },
+    "MOVE_SLOW_PUNCH_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "在 Slow 状态下挥出蓄力重拳，可将敌人如炮弹般轰向其他目标引发连锁撞击！",
+      "en_US": "Punch foes during Slow to launch them like bowling balls into other enemies!",
+      "ja_JP": "スロー中の強パンチで敵を吹き飛ばし、他の敵へ連鎖激突させる！"
+    },
+    "MOVE_DOUBLE_JUMP_NAME": {
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "红侠二段跳（Double Jump）",
+      "en_US": "Double Jump",
+      "ja_JP": "二段ジャンプ"
+    },
+    "MOVE_DOUBLE_JUMP_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "在空中再次按下 A 键腾空跃起，轻松跨越陷阱并追击高空敌人。",
+      "en_US": "Press A again mid-air to leap higher over hazards and chase aerial enemies.",
+      "ja_JP": "空中で再度Aを押して跳躍！罠を飛び越え、空中の敵へ追撃できる。"
+    },
+    "MOVE_MACH_IGNITE_NAME": {
+      "palette": "HeroRed",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "烈焰缠身（Mach Inferno）",
+      "en_US": "Mach Inferno",
+      "ja_JP": "マッハインフェルノ"
+    },
+    "MOVE_MACH_IGNITE_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "Mach Speed 连击达到巅峰后全身燃起烈焰，可引燃火盆并融化冰障。",
+      "en_US": "Build max speed in Mach Speed to ignite your body, lighting braziers and melting ice.",
+      "ja_JP": "マッハスピードの連打で全身発火！燭台への着火や氷の障害物破壊に有効。"
+    },
+    "MOVE_WALL_KICK_NAME": {
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "踢墙飞跃（Wall Kick）",
+      "en_US": "Wall Kick",
+      "ja_JP": "壁キック"
+    },
+    "MOVE_WALL_KICK_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "紧贴墙面跳跃可借力反蹬升空，探索高处隐藏的黄金电影胶片。",
+      "en_US": "Kick off vertical walls to reach elevated ledges and hidden Golden Film Reels.",
+      "ja_JP": "壁際でジャンプして反動で駆け上がり、高所の隠しフィルムを目指せ。"
+    },
+    "ITEM_LIFE_UP_DESC": {
+      "palette": "HeroRed",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "永久增加 1 格生命心形上限，并立即回满当前生命值！",
+      "en_US": "Permanently adds 1 Heart to your max Life and refills your health!",
+      "ja_JP": "ライフ最大値がハート1個分アップし、さらに体力が全回復する！"
+    },
+    "ITEM_VFX_TURBO_DESC": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "大幅加快 VFX 能量槽自然回复速度，让你更频繁地施展华丽特效！",
+      "en_US": "Greatly boosts VFX meter recharge speed for nonstop cinematic action!",
+      "ja_JP": "VFXゲージの自然回復速度が大幅アップ！思う存分VFXを連発できる！"
+    },
+    "ITEM_TAKE_2_DESC": {
+      "palette": "AlertYellow",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "增加 1 次额外续关机会（Take 2），在强敌环伺的头目战中更有底气！",
+      "en_US": "Grants 1 extra retry (Take 2) for tough boss encounters!",
+      "ja_JP": "コンティニュー回数（テイク2）が1回増加！手強いボス戦の強い味方。"
+    },
+    "ITEM_CHEESEBURGER_DESC": {
+      "palette": "AlertYellow",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "香喷喷的多汁芝士汉堡！立即恢复 3 格生命值。",
+      "en_US": "A juicy, sizzling Cheeseburger! Restores 3 Hearts of Life immediately.",
+      "ja_JP": "アツアツのチーズバーガー！体力をハート3個分回復する。"
+    },
+    "ITEM_MEGA_BURGER_NAME": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "超级双层汉堡（Super Burger）",
+      "en_US": "Super Cheeseburger",
+      "ja_JP": "スーパーチーズバーガー"
+    },
+    "ITEM_MEGA_BURGER_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "影都特供豪华双层芝士汉堡！一口将生命值恢复至全满！",
+      "en_US": "Movieland's deluxe double burger! Restores your Life gauge to full!",
+      "ja_JP": "ムービーランド特製デラックスバーガー！体力を一気に全回復！"
+    },
+    "ITEM_V_WATCH_CHARGER_NAME": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "VFX 充能电池（VFX Charger）",
+      "en_US": "VFX Turbo Charger",
+      "ja_JP": "VFXターボチャージャー"
+    },
+    "ITEM_V_WATCH_CHARGER_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "强化 V-Watch 电容核心，显著提升能量上限与连续变身续航力！",
+      "en_US": "Upgrades the V-Watch core to expand meter capacity and sustain Henshin!",
+      "ja_JP": "Vウォッチの容量を拡張し、変身とVFXの持続力を大きく高める！"
+    },
+    "SHOP_HEADER_MOVES": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "技能招式（MOVES）",
+      "en_US": "SPECIAL MOVES",
+      "ja_JP": "スペシャル技"
+    },
+    "SHOP_HEADER_ITEMS": {
+      "palette": "AlertYellow",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "补给道具（ITEMS）",
+      "en_US": "ITEMS & SUPPLIES",
+      "ja_JP": "アイテム補給"
+    },
+    "SHOP_HEADER_UPGRADES": {
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "能力强化（UPGRADES）",
+      "en_US": "CORE UPGRADES",
+      "ja_JP": "基本能力強化"
+    },
+    "SHOP_INSUFFICIENT_VP": {
+      "palette": "HeroRed",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "V点数不足！多用 VFX 连招赚取更多点数吧！",
+      "en_US": "Not enough V-Points! Pull off stylish VFX combos to earn more!",
+      "ja_JP": "Vポイントが足りない！VFXコンボで派手に稼いでこい！"
+    },
+    "SHOP_PURCHASE_SUCCESS": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "购买成功！新招式已写入你的 V-Watch 战斗手册！",
+      "en_US": "Purchase complete! Your V-Watch move list has been updated!",
+      "ja_JP": "購入完了！新しい技がVウォッチに登録されたぞ！"
+    },
+    "SHOP_MAX_LEVEL": {
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "该强化项目已升至满级。",
+      "en_US": "This upgrade is already at maximum level.",
+      "ja_JP": "この強化項目はすでに最大レベルだ。"
+    },
+    "COL_V_FILM_NAME": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "V 电影胶片（V-Film）",
+      "en_US": "V-Film Reel",
+      "ja_JP": "Vフィルム"
+    },
+    "COL_V_FILM_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "收集 50 卷 V 电影胶片即可自动扩充一格 VFX 能量槽上限！",
+      "en_US": "Collect 50 V-Film Reels to automatically expand your VFX gauge capacity!",
+      "ja_JP": "Vフィルムを50個集めると、VFXゲージの最大値が自動で増える！"
+    },
+    "COL_GOLD_FILM_NAME": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "黄金胶片（Gold V-Film）",
+      "en_US": "Golden V-Film",
+      "ja_JP": "ゴールドVフィルム"
+    },
+    "COL_GOLD_FILM_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "极其稀有的黄金胶片，单卷即价值 5 卷普通胶片并附赠额外 V点数！",
+      "en_US": "A rare golden reel worth 5 standard V-Films plus bonus V-Points!",
+      "ja_JP": "通常5個分の価値があるレアフィルム！ボーナスVポイント付き！"
+    },
+    "COL_V_COIN_NAME": {
+      "palette": "AlertYellow",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "V点数徽章（Viewtiful Coin）",
+      "en_US": "Viewtiful Coin",
+      "ja_JP": "Vコイン"
+    },
+    "COL_V_COIN_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "华丽击倒敌人掉落的闪亮 V点数，可在商店购买强力招式。",
+      "en_US": "Shiny V-Points dropped by stylishly defeated foes—spend them at the shop!",
+      "ja_JP": "華麗な撃破で敵が落とすVポイント。ショップで技の購入に使える。"
+    },
+    "COL_HEART_SMALL_NAME": {
+      "palette": "HeroRed",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "迷你汉堡（Mini Burger）",
+      "en_US": "Mini Cheeseburger",
+      "ja_JP": "ミニバーガー"
+    },
+    "COL_HEART_SMALL_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "恢复 1 格生命值的小点心，激战中不可错过！",
+      "en_US": "A quick bite that restores 1 Heart of Life during heated battles!",
+      "ja_JP": "体力をハート1個分回復するお手軽バーガー。"
+    },
+    "COL_VFX_CAPSULE_NAME": {
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "VFX 充能胶囊",
+      "en_US": "VFX Energy Capsule",
+      "ja_JP": "VFX回復カプセル"
+    },
+    "COL_VFX_CAPSULE_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "瞬间补满当前全部 VFX 能量槽，立刻继续狂飙特效！",
+      "en_US": "Instantly refills your entire VFX meter for nonstop action!",
+      "ja_JP": "VFXゲージを一瞬で満タンまで回復するエネルギーカプセル！"
+    },
+    "COL_KEY_CARD_NAME": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "影城通行密钥",
+      "en_US": "Studio Key Card",
+      "ja_JP": "スタジオキーカード"
+    },
+    "COL_KEY_CARD_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "用于开启封锁片场通道与机关闸门的专属密钥。",
+      "en_US": "Unlocks sealed soundstage doors and security shutters.",
+      "ja_JP": "封鎖されたスタジオの扉やシャッターを開ける専用キー。"
+    },
+    "COL_BOMB_PACK_NAME": {
+      "palette": "HeroRed",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "震撼粉红补给箱",
+      "en_US": "Shocking Pink Pack",
+      "ja_JP": "ショッキングピンク弾薬"
+    },
+    "COL_BOMB_PACK_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "补充 5 枚震撼粉红炸弹，随时炸飞成群敌人！",
+      "en_US": "Restocks 5 Shocking Pink bombs to blast enemy squads!",
+      "ja_JP": "ショッキングピンク爆弾を5発補充する！"
+    },
+    "COL_VOOM_PACK_NAME": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "回旋镖补给箱",
+      "en_US": "Voomerang Pack",
+      "ja_JP": "ブーメラン補充箱"
+    },
+    "COL_VOOM_PACK_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "补充 5 枚 V字回旋镖，远程牵制与收集两不误！",
+      "en_US": "Restocks 5 Voomerangs for ranged strikes and reel pickups!",
+      "ja_JP": "V字ブーメランを5個補充する！"
+    },
+    "COL_TAKE2_PICKUP_NAME": {
+      "palette": "AlertYellow",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "电影场记板（1UP）",
+      "en_US": "Clapperboard (Take 2)",
+      "ja_JP": "カチンコ（テイク2）"
+    },
+    "COL_TAKE2_PICKUP_DESC": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "珍贵的场景隐藏场记板，拾取后立刻增加 1 次续关机会！",
+      "en_US": "A hidden clapperboard that grants an immediate extra Take 2!",
+      "ja_JP": "ステージに隠されたカチンコ。拾うと残りテイク2が1増える！"
+    },
+    "COL_PROGRESS_REELS": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "本关胶片收集进度",
+      "en_US": "Stage V-Films Collected",
+      "ja_JP": "ステージVフィルム回収数"
+    },
+    "COL_TOTAL_VP_EARNED": {
+      "palette": "AlertYellow",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "累计获得 V点数",
+      "en_US": "Total V-Points Earned",
+      "ja_JP": "累計獲得Vポイント"
+    },
+    "COL_SECRET_BOX_OPEN": {
+      "palette": "VfxGold",
+      "scope": "StoryDialogue",
+      "page_tag": "04",
+      "zh_CN": "隐藏箱开启！满满的 V点数倾泻而出！",
+      "en_US": "Secret crate cracked open! A shower of V-Points spills out!",
+      "ja_JP": "隠し箱オープン！大量のVポイントが飛び出した！"
+    },
+    "COL_VFX_UP_NOTICE": {
+      "palette": "VfxGold",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "VFX 能量槽上限提升！现在你可以更持久地驾驭特效！",
+      "en_US": "VFX Gauge Expanded! Sustain your cinematic powers even longer!",
+      "ja_JP": "VFXゲージ最大値アップ！より長くVFXを発動できるぞ！"
+    },
+    "COL_ALL_REELS_CLEAR": {
+      "palette": "VfxGold",
+      "scope": "SystemPrompt",
+      "page_tag": "04",
+      "zh_CN": "本关全部 V 电影胶片收集达成！完美探索！",
+      "en_US": "All V-Film Reels in this episode collected! Flawless exploration!",
+      "ja_JP": "本エピソードのVフィルムを完全制覇！パーフェクト探索！"
+    },
+    "COL_INVENTORY_FULL": {
+      "palette": "AlertYellow",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "该道具携带数量已达上限。",
+      "en_US": "You are already carrying the maximum amount of this item.",
+      "ja_JP": "このアイテムはこれ以上持てない。"
+    },
+    "GRADE_VIEWTIFUL": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "VIEWTIFUL!（绝佳华丽！）",
+      "en_US": "VIEWTIFUL!",
+      "ja_JP": "ビューティフル！"
+    },
+    "GRADE_AWESOME": {
+      "palette": "HeroRed",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "AWESOME!（震撼全场！）",
+      "en_US": "AWESOME!",
+      "ja_JP": "オーサム！"
+    },
+    "GRADE_COOL": {
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "COOL!（帅气利落！）",
+      "en_US": "COOL!",
+      "ja_JP": "クール！"
+    },
+    "GRADE_AMAZING": {
+      "palette": "AlertYellow",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "AMAZING!（惊艳连击！）",
+      "en_US": "AMAZING!",
+      "ja_JP": "アメイジング！"
+    },
+    "GRADE_GOOD": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "GOOD!（干得不错！）",
+      "en_US": "GOOD!",
+      "ja_JP": "グッド！"
+    },
+    "GRADE_RANK_V": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "V 级评价（VIEWTIFUL）",
+      "en_US": "Rank V (Viewtiful)",
+      "ja_JP": "Vランク（ビューティフル）"
+    },
+    "GRADE_RANK_A": {
+      "palette": "HeroRed",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "A 级评价（AWESOME）",
+      "en_US": "Rank A (Awesome)",
+      "ja_JP": "Aランク（オーサム）"
+    },
+    "GRADE_RANK_B": {
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "B 级评价（BRILLIANT）",
+      "en_US": "Rank B (Brilliant)",
+      "ja_JP": "Bランク（ブリリアント）"
+    },
+    "GRADE_RANK_C": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "C 级评价（COOL）",
+      "en_US": "Rank C (Cool)",
+      "ja_JP": "Cランク（クール）"
+    },
+    "GRADE_RANK_D": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "D 级评价（DRAMATIC）",
+      "en_US": "Rank D (Dramatic)",
+      "ja_JP": "Dランク（ドラマチック）"
+    },
+    "GRADE_RAINBOW_V": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "彩虹 V 评价（RAINBOW V）",
+      "en_US": "RAINBOW V!",
+      "ja_JP": "レインボーV！"
+    },
+    "RESULT_VPOINTS_SCORE": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "V点数评价",
+      "en_US": "V-Points Rank",
+      "ja_JP": "Vポイント評価"
+    },
+    "RESULT_TIME_SCORE": {
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "通关速度评价",
+      "en_US": "Clear Time Rank",
+      "ja_JP": "クリアタイム評価"
+    },
+    "RESULT_DAMAGE_SCORE": {
+      "palette": "HeroRed",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "无伤防御评价",
+      "en_US": "Defense Rank",
+      "ja_JP": "ダメージ評価"
+    },
+    "RESULT_NO_DAMAGE_BONUS": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "无伤通关奖励！",
+      "en_US": "No-Damage Clear Bonus!",
+      "ja_JP": "ノーダメージボーナス！"
+    },
+    "RESULT_NO_RETRY_BONUS": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "零续关通关奖励！",
+      "en_US": "No-Continue Bonus!",
+      "ja_JP": "ノーコンティニューボーナス！"
+    },
+    "RESULT_COMBO_MAX": {
+      "palette": "AlertYellow",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "最高连击倍率",
+      "en_US": "Max Combo Multiplier",
+      "ja_JP": "最大コンボ倍率"
+    },
+    "RESULT_ENEMIES_KO": {
+      "palette": "DialogueWhite",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "击倒敌人数",
+      "en_US": "Enemies Defeated",
+      "ja_JP": "撃破した敵の数"
+    },
+    "RESULT_NEXT_EPISODE": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "进入下一话",
+      "en_US": "Next Episode",
+      "ja_JP": "次のエピソードへ"
+    },
+    "RESULT_ENTER_SHOP": {
+      "palette": "AlertYellow",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "前往 V-Watch 商店",
+      "en_US": "Visit V-Watch Shop",
+      "ja_JP": "Vウォッチショップへ"
+    },
+    "CALLOUT_JUST_DODGE": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "华丽闪避！",
+      "en_US": "JUST DODGE!",
+      "ja_JP": "ジャスト回避！"
+    },
+    "CALLOUT_COUNTER_HIT": {
+      "palette": "HeroRed",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "反击命中！",
+      "en_US": "COUNTER!",
+      "ja_JP": "カウンター！"
+    },
+    "CALLOUT_CHAIN_BONUS": {
+      "palette": "AlertYellow",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "连锁击飞！",
+      "en_US": "CHAIN HIT!",
+      "ja_JP": "チェインヒット！"
+    },
+    "CALLOUT_DOUBLE_KO": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "双重击破！",
+      "en_US": "DOUBLE K.O.!",
+      "ja_JP": "ダブルK.O.！"
+    },
+    "CALLOUT_TRIPLE_KO": {
+      "palette": "HeroRed",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "三重击破！",
+      "en_US": "TRIPLE K.O.!",
+      "ja_JP": "トリプルK.O.！"
+    },
+    "CALLOUT_VIEWTIFUL_KO": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "红侠全灭！",
+      "en_US": "VIEWTIFUL K.O.!",
+      "ja_JP": "ビューティフルK.O.！"
+    },
+    "CALLOUT_GUARD_BREAK": {
+      "palette": "AlertYellow",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "破防成功！",
+      "en_US": "GUARD BREAK!",
+      "ja_JP": "ガードブレイク！"
+    },
+    "CALLOUT_MISSILE_RETURN": {
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "飞弹反弹！",
+      "en_US": "MISSILE RETURN!",
+      "ja_JP": "ミサイル返し！"
+    },
+    "CALLOUT_ZOOM_FINISHER": {
+      "palette": "HeroRed",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "特写终结！",
+      "en_US": "ZOOM FINISHER!",
+      "ja_JP": "ズームフィニッシュ！"
+    },
+    "CALLOUT_MACH_FLAME": {
+      "palette": "HeroRed",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "马赫点火！",
+      "en_US": "MACH IGNITION!",
+      "ja_JP": "マッハ発火！"
+    },
+    "CALLOUT_SLOW_STRIKE": {
+      "palette": "SystemCyan",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "慢镜重击！",
+      "en_US": "SLOW IMPACT!",
+      "ja_JP": "スローインパクト！"
+    },
+    "CALLOUT_BOSS_STUN": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "头目眩晕！全力输出！",
+      "en_US": "BOSS STUNNED! GO ALL OUT!",
+      "ja_JP": "ボス気絶！今だ攻めろ！"
+    },
+    "CALLOUT_LOW_HP_WARN": {
+      "palette": "HeroRed",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "生命危急！寻找汉堡或开启 Slow！",
+      "en_US": "LOW LIFE! Find a burger or use Slow!",
+      "ja_JP": "体力ピンチ！回復かスローで凌げ！"
+    },
+    "CALLOUT_VFX_READY": {
+      "palette": "VfxGold",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "VFX 充能完毕！变身出发，宝贝！",
+      "en_US": "VFX Full! Henshin-a-Go-Go, Baby!",
+      "ja_JP": "VFX満タン！ヘンシン・ア・ゴーゴー、ベイビー！"
+    },
+    "CALLOUT_TAKE2_USED": {
+      "palette": "AlertYellow",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "场记板再拍！Take 2 重新开镜！",
+      "en_US": "Take 2! Rolling camera again!",
+      "ja_JP": "テイク2！カメラ再始動！"
+    },
+    "CALLOUT_GAME_OVER": {
+      "palette": "HeroRed",
+      "scope": "FunctionalMenu",
+      "page_tag": "04",
+      "zh_CN": "拍摄中断（GAME OVER）——要重新挑战本场景吗？",
+      "en_US": "CUT! GAME OVER — Retry this scene?",
+      "ja_JP": "カット！ゲームオーバー——リトライしますか？"
+    }
+  }
+}

@@ -1,0 +1,903 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_patch_w6_15_boss_patterns",
+  "game_id": "GVFJ08",
+  "entries": {
+    "W6_BOSS_CHARLES3_INTRO": {
+      "zh_CN": "【查尔斯三世·登场与机制概览】熟悉首领的攻击节奏与场地机关，切忌开场耗光 VFX 槽导致能量过载。",
+      "en_US": "[Charles III - Phase Overview] Study the boss rhythm and arena layout; never burn out your VFX bar early.",
+      "ja_JP": "【チャールズ3世・登場と基本仕様】ボスの行動パターンと地形を把握し、序盤のバーンアウトを避けよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_CHARLES3_PHASE1": {
+      "zh_CN": "【查尔斯三世·第一阶段应对】保持中距离诱发可闪避招式，成功触发眩晕后再切慢动作近身输出。",
+      "en_US": "[Charles III - Phase 1 Strategy] Bait dodgeable openers at mid-range, then punish dizzy frames with Slow.",
+      "ja_JP": "【チャールズ3世・第1段階の攻略】中距離で回避可能な技を誘い、気絶を取ってからスローで反撃しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_CHARLES3_PHASE2": {
+      "zh_CN": "【查尔斯三世·第二阶段狂暴变化】生命降至半血以下时连招加速并追加范围技能，务必留出二段跳与受身空间。",
+      "en_US": "[Charles III - Phase 2 Escalation] Below half health, combos accelerate with area attacks; keep Ukemi ready.",
+      "ja_JP": "【チャールズ3世・第2段階の変化】体力半分以下で連携が高速化し広範囲技が追加。ウケミの準備を怠るな。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_CHARLES3_SHIELD": {
+      "zh_CN": "【查尔斯三世·护盾与霸体破除】首领展开护盾或霸体前摇时切勿盲目连打，需依属性弱点触发破防硬直。",
+      "en_US": "[Charles III - Shield & Armor Break] Do not mash into active shields; exploit elemental or dodge-counter openings.",
+      "ja_JP": "【チャールズ3世・シールド破壊法】シールド展開中の無理攻めは禁物。弱点とカウンターで確実に装甲を崩そう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_CHARLES3_DODGE": {
+      "zh_CN": "【查尔斯三世·慢动作闪避窗口】在首领起手闪光瞬间轻点慢动作，能放慢多段连击节奏并精准上下闪避。",
+      "en_US": "[Charles III - Slow-Dodge Window] Tap Slow at startup flashes to stretch multi-hit strings for clean dodges.",
+      "ja_JP": "【チャールズ3世・スロー回避タイミング】予備動作の閃光に合わせてスローを入れれば、連続攻撃も正確に見切れる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_CHARLES3_PUNISH": {
+      "zh_CN": "【查尔斯三世·最大伤害爆发窗口】首领倒地或护盾碎裂瞬间开启慢动作加特写，衔接炽热百烈拳可迅速削减血条。",
+      "en_US": "[Charles III - Punish Burst] On shield break or stagger, combine Slow and Zoom In with Red Hot One Hundred.",
+      "ja_JP": "【チャールズ3世・最大火力コンボ】ダウンやシールド破壊直後にスロー＋ズームインの百烈拳で一気に削ろう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_CHARLES3_PROJ": {
+      "zh_CN": "【查尔斯三世·投射物反击技巧】首领发射的导弹、雷球或岩块均可在慢动作下击回，直接造成高额反噬伤害。",
+      "en_US": "[Charles III - Projectile Reflect] Slowed missiles, orbs, or debris can be punched back for massive recoil damage.",
+      "ja_JP": "【チャールズ3世・飛び道具の弾返し】ミサイルや雷球はスローで殴り返すことでボス本体へ大ダメージを与えられる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_CHARLES3_HAZARD": {
+      "zh_CN": "【查尔斯三世·场地机关与站位】避免被逼入墙角吃满多段压制，利用滑铲与空中连击迅速换边重整态势。",
+      "en_US": "[Charles III - Arena Positioning] Stay out of corners to avoid wall traps; reposition with Sliding and Air Joe.",
+      "ja_JP": "【チャールズ3世・立ち位置と地形対策】画面端に追い詰められないよう、スライディングとエアジョーで位置を入れ替えよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_CHARLES3_BURNOUT": {
+      "zh_CN": "【查尔斯三世·能量过载保命法】若不慎耗尽 VFX 槽，立刻通过跳跃拉开距离，等待槽位恢复后再重新接战。",
+      "en_US": "[Charles III - Burnout Recovery] If Burnout occurs, disengage with double jumps until your VFX bar refills.",
+      "ja_JP": "【チャールズ3世・バーンアウト時の凌ぎ方】万一バーンアウトしたらジャンプで距離を取り、VFX回復まで回避に専念しよう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_CHARLES3_VFX_MIX": {
+      "zh_CN": "【查尔斯三世·三大特效切换节奏】交替使用慢动作破招与 Mach Speed 清场，可在保持安全的同时冲刺 V 级时间。",
+      "en_US": "[Charles III - VFX Cycling] Alternate Slow counters with Mach Speed bursts to lock in V-Rank clear times.",
+      "ja_JP": "【チャールズ3世・VFX切り替えリズム】スロー反撃とマッハスピードを使い分けることで安全かつ高速に撃破できる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_CHARLES3_RANK_V": {
+      "zh_CN": "【查尔斯三世·无伤与高评要点】全程把握闪避反击加分并避免无谓硬吃伤害，即可稳定拿下首领战 Rainbow-V。",
+      "en_US": "[Charles III - V-Rank Checklist] Stack dodge-counter bonuses while minimizing hits to clinch a Rainbow-V clear.",
+      "ja_JP": "【チャールズ3世・V評価達成のポイント】回避カウンター加点を稼ぎつつ被弾を抑えれば、ボス戦でもレインボーVが狙える。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_CHARLES3_QUOTE": {
+      "zh_CN": "【查尔斯三世·战前角色提示】红侠乔调整好 V-Watch 状态，准备在聚光灯下迎战强敌的华丽演出！",
+      "en_US": "[Charles III - Pre-Battle Cue] Viewtiful Joe checks his V-Watch, ready to steal the spotlight in this showdown!",
+      "ja_JP": "【チャールズ3世・決戦前ヒント】ビューティフル ジョーはVウォッチを構え、スポットライトの下で強敵へ挑む！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_HULK_INTRO": {
+      "zh_CN": "【浩克·戴维森·登场与机制概览】熟悉首领的攻击节奏与场地机关，切忌开场耗光 VFX 槽导致能量过载。",
+      "en_US": "[Hulk Davidson - Phase Overview] Study the boss rhythm and arena layout; never burn out your VFX bar early.",
+      "ja_JP": "【ハルク・デビッドソン・登場と基本仕様】ボスの行動パターンと地形を把握し、序盤のバーンアウトを避けよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_HULK_PHASE1": {
+      "zh_CN": "【浩克·戴维森·第一阶段应对】保持中距离诱发可闪避招式，成功触发眩晕后再切慢动作近身输出。",
+      "en_US": "[Hulk Davidson - Phase 1 Strategy] Bait dodgeable openers at mid-range, then punish dizzy frames with Slow.",
+      "ja_JP": "【ハルク・デビッドソン・第1段階の攻略】中距離で回避可能な技を誘い、気絶を取ってからスローで反撃しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_HULK_PHASE2": {
+      "zh_CN": "【浩克·戴维森·第二阶段狂暴变化】生命降至半血以下时连招加速并追加范围技能，务必留出二段跳与受身空间。",
+      "en_US": "[Hulk Davidson - Phase 2 Escalation] Below half health, combos accelerate with area attacks; keep Ukemi ready.",
+      "ja_JP": "【ハルク・デビッドソン・第2段階の変化】体力半分以下で連携が高速化し広範囲技が追加。ウケミの準備を怠るな。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_HULK_SHIELD": {
+      "zh_CN": "【浩克·戴维森·护盾与霸体破除】首领展开护盾或霸体前摇时切勿盲目连打，需依属性弱点触发破防硬直。",
+      "en_US": "[Hulk Davidson - Shield & Armor Break] Do not mash into active shields; exploit elemental or dodge-counter openings.",
+      "ja_JP": "【ハルク・デビッドソン・シールド破壊法】シールド展開中の無理攻めは禁物。弱点とカウンターで確実に装甲を崩そう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_HULK_DODGE": {
+      "zh_CN": "【浩克·戴维森·慢动作闪避窗口】在首领起手闪光瞬间轻点慢动作，能放慢多段连击节奏并精准上下闪避。",
+      "en_US": "[Hulk Davidson - Slow-Dodge Window] Tap Slow at startup flashes to stretch multi-hit strings for clean dodges.",
+      "ja_JP": "【ハルク・デビッドソン・スロー回避タイミング】予備動作の閃光に合わせてスローを入れれば、連続攻撃も正確に見切れる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_HULK_PUNISH": {
+      "zh_CN": "【浩克·戴维森·最大伤害爆发窗口】首领倒地或护盾碎裂瞬间开启慢动作加特写，衔接炽热百烈拳可迅速削减血条。",
+      "en_US": "[Hulk Davidson - Punish Burst] On shield break or stagger, combine Slow and Zoom In with Red Hot One Hundred.",
+      "ja_JP": "【ハルク・デビッドソン・最大火力コンボ】ダウンやシールド破壊直後にスロー＋ズームインの百烈拳で一気に削ろう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_HULK_PROJ": {
+      "zh_CN": "【浩克·戴维森·投射物反击技巧】首领发射的导弹、雷球或岩块均可在慢动作下击回，直接造成高额反噬伤害。",
+      "en_US": "[Hulk Davidson - Projectile Reflect] Slowed missiles, orbs, or debris can be punched back for massive recoil damage.",
+      "ja_JP": "【ハルク・デビッドソン・飛び道具の弾返し】ミサイルや雷球はスローで殴り返すことでボス本体へ大ダメージを与えられる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_HULK_HAZARD": {
+      "zh_CN": "【浩克·戴维森·场地机关与站位】避免被逼入墙角吃满多段压制，利用滑铲与空中连击迅速换边重整态势。",
+      "en_US": "[Hulk Davidson - Arena Positioning] Stay out of corners to avoid wall traps; reposition with Sliding and Air Joe.",
+      "ja_JP": "【ハルク・デビッドソン・立ち位置と地形対策】画面端に追い詰められないよう、スライディングとエアジョーで位置を入れ替えよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_HULK_BURNOUT": {
+      "zh_CN": "【浩克·戴维森·能量过载保命法】若不慎耗尽 VFX 槽，立刻通过跳跃拉开距离，等待槽位恢复后再重新接战。",
+      "en_US": "[Hulk Davidson - Burnout Recovery] If Burnout occurs, disengage with double jumps until your VFX bar refills.",
+      "ja_JP": "【ハルク・デビッドソン・バーンアウト時の凌ぎ方】万一バーンアウトしたらジャンプで距離を取り、VFX回復まで回避に専念しよう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_HULK_VFX_MIX": {
+      "zh_CN": "【浩克·戴维森·三大特效切换节奏】交替使用慢动作破招与 Mach Speed 清场，可在保持安全的同时冲刺 V 级时间。",
+      "en_US": "[Hulk Davidson - VFX Cycling] Alternate Slow counters with Mach Speed bursts to lock in V-Rank clear times.",
+      "ja_JP": "【ハルク・デビッドソン・VFX切り替えリズム】スロー反撃とマッハスピードを使い分けることで安全かつ高速に撃破できる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_HULK_RANK_V": {
+      "zh_CN": "【浩克·戴维森·无伤与高评要点】全程把握闪避反击加分并避免无谓硬吃伤害，即可稳定拿下首领战 Rainbow-V。",
+      "en_US": "[Hulk Davidson - V-Rank Checklist] Stack dodge-counter bonuses while minimizing hits to clinch a Rainbow-V clear.",
+      "ja_JP": "【ハルク・デビッドソン・V評価達成のポイント】回避カウンター加点を稼ぎつつ被弾を抑えれば、ボス戦でもレインボーVが狙える。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_HULK_QUOTE": {
+      "zh_CN": "【浩克·戴维森·战前角色提示】红侠乔调整好 V-Watch 状态，准备在聚光灯下迎战强敌的华丽演出！",
+      "en_US": "[Hulk Davidson - Pre-Battle Cue] Viewtiful Joe checks his V-Watch, ready to steal the spotlight in this showdown!",
+      "ja_JP": "【ハルク・デビッドソン・決戦前ヒント】ビューティフル ジョーはVウォッチを構え、スポットライトの下で強敵へ挑む！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_GRAN_BRUCE_INTRO": {
+      "zh_CN": "【格兰·布鲁斯·登场与机制概览】熟悉首领的攻击节奏与场地机关，切忌开场耗光 VFX 槽导致能量过载。",
+      "en_US": "[Gran Bruce - Phase Overview] Study the boss rhythm and arena layout; never burn out your VFX bar early.",
+      "ja_JP": "【グラン・ブルース・登場と基本仕様】ボスの行動パターンと地形を把握し、序盤のバーンアウトを避けよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_GRAN_BRUCE_PHASE1": {
+      "zh_CN": "【格兰·布鲁斯·第一阶段应对】保持中距离诱发可闪避招式，成功触发眩晕后再切慢动作近身输出。",
+      "en_US": "[Gran Bruce - Phase 1 Strategy] Bait dodgeable openers at mid-range, then punish dizzy frames with Slow.",
+      "ja_JP": "【グラン・ブルース・第1段階の攻略】中距離で回避可能な技を誘い、気絶を取ってからスローで反撃しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_GRAN_BRUCE_PHASE2": {
+      "zh_CN": "【格兰·布鲁斯·第二阶段狂暴变化】生命降至半血以下时连招加速并追加范围技能，务必留出二段跳与受身空间。",
+      "en_US": "[Gran Bruce - Phase 2 Escalation] Below half health, combos accelerate with area attacks; keep Ukemi ready.",
+      "ja_JP": "【グラン・ブルース・第2段階の変化】体力半分以下で連携が高速化し広範囲技が追加。ウケミの準備を怠るな。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_GRAN_BRUCE_SHIELD": {
+      "zh_CN": "【格兰·布鲁斯·护盾与霸体破除】首领展开护盾或霸体前摇时切勿盲目连打，需依属性弱点触发破防硬直。",
+      "en_US": "[Gran Bruce - Shield & Armor Break] Do not mash into active shields; exploit elemental or dodge-counter openings.",
+      "ja_JP": "【グラン・ブルース・シールド破壊法】シールド展開中の無理攻めは禁物。弱点とカウンターで確実に装甲を崩そう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_GRAN_BRUCE_DODGE": {
+      "zh_CN": "【格兰·布鲁斯·慢动作闪避窗口】在首领起手闪光瞬间轻点慢动作，能放慢多段连击节奏并精准上下闪避。",
+      "en_US": "[Gran Bruce - Slow-Dodge Window] Tap Slow at startup flashes to stretch multi-hit strings for clean dodges.",
+      "ja_JP": "【グラン・ブルース・スロー回避タイミング】予備動作の閃光に合わせてスローを入れれば、連続攻撃も正確に見切れる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_GRAN_BRUCE_PUNISH": {
+      "zh_CN": "【格兰·布鲁斯·最大伤害爆发窗口】首领倒地或护盾碎裂瞬间开启慢动作加特写，衔接炽热百烈拳可迅速削减血条。",
+      "en_US": "[Gran Bruce - Punish Burst] On shield break or stagger, combine Slow and Zoom In with Red Hot One Hundred.",
+      "ja_JP": "【グラン・ブルース・最大火力コンボ】ダウンやシールド破壊直後にスロー＋ズームインの百烈拳で一気に削ろう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_GRAN_BRUCE_PROJ": {
+      "zh_CN": "【格兰·布鲁斯·投射物反击技巧】首领发射的导弹、雷球或岩块均可在慢动作下击回，直接造成高额反噬伤害。",
+      "en_US": "[Gran Bruce - Projectile Reflect] Slowed missiles, orbs, or debris can be punched back for massive recoil damage.",
+      "ja_JP": "【グラン・ブルース・飛び道具の弾返し】ミサイルや雷球はスローで殴り返すことでボス本体へ大ダメージを与えられる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_GRAN_BRUCE_HAZARD": {
+      "zh_CN": "【格兰·布鲁斯·场地机关与站位】避免被逼入墙角吃满多段压制，利用滑铲与空中连击迅速换边重整态势。",
+      "en_US": "[Gran Bruce - Arena Positioning] Stay out of corners to avoid wall traps; reposition with Sliding and Air Joe.",
+      "ja_JP": "【グラン・ブルース・立ち位置と地形対策】画面端に追い詰められないよう、スライディングとエアジョーで位置を入れ替えよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_GRAN_BRUCE_BURNOUT": {
+      "zh_CN": "【格兰·布鲁斯·能量过载保命法】若不慎耗尽 VFX 槽，立刻通过跳跃拉开距离，等待槽位恢复后再重新接战。",
+      "en_US": "[Gran Bruce - Burnout Recovery] If Burnout occurs, disengage with double jumps until your VFX bar refills.",
+      "ja_JP": "【グラン・ブルース・バーンアウト時の凌ぎ方】万一バーンアウトしたらジャンプで距離を取り、VFX回復まで回避に専念しよう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_GRAN_BRUCE_VFX_MIX": {
+      "zh_CN": "【格兰·布鲁斯·三大特效切换节奏】交替使用慢动作破招与 Mach Speed 清场，可在保持安全的同时冲刺 V 级时间。",
+      "en_US": "[Gran Bruce - VFX Cycling] Alternate Slow counters with Mach Speed bursts to lock in V-Rank clear times.",
+      "ja_JP": "【グラン・ブルース・VFX切り替えリズム】スロー反撃とマッハスピードを使い分けることで安全かつ高速に撃破できる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_GRAN_BRUCE_RANK_V": {
+      "zh_CN": "【格兰·布鲁斯·无伤与高评要点】全程把握闪避反击加分并避免无谓硬吃伤害，即可稳定拿下首领战 Rainbow-V。",
+      "en_US": "[Gran Bruce - V-Rank Checklist] Stack dodge-counter bonuses while minimizing hits to clinch a Rainbow-V clear.",
+      "ja_JP": "【グラン・ブルース・V評価達成のポイント】回避カウンター加点を稼ぎつつ被弾を抑えれば、ボス戦でもレインボーVが狙える。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_GRAN_BRUCE_QUOTE": {
+      "zh_CN": "【格兰·布鲁斯·战前角色提示】红侠乔调整好 V-Watch 状态，准备在聚光灯下迎战强敌的华丽演出！",
+      "en_US": "[Gran Bruce - Pre-Battle Cue] Viewtiful Joe checks his V-Watch, ready to steal the spotlight in this showdown!",
+      "ja_JP": "【グラン・ブルース・決戦前ヒント】ビューティフル ジョーはVウォッチを構え、スポットライトの下で強敵へ挑む！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_ANOTHER_JOE_INTRO": {
+      "zh_CN": "【另一位乔·登场与机制概览】熟悉首领的攻击节奏与场地机关，切忌开场耗光 VFX 槽导致能量过载。",
+      "en_US": "[Another Joe - Phase Overview] Study the boss rhythm and arena layout; never burn out your VFX bar early.",
+      "ja_JP": "【アナザージョー・登場と基本仕様】ボスの行動パターンと地形を把握し、序盤のバーンアウトを避けよう。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_ANOTHER_JOE_PHASE1": {
+      "zh_CN": "【另一位乔·第一阶段应对】保持中距离诱发可闪避招式，成功触发眩晕后再切慢动作近身输出。",
+      "en_US": "[Another Joe - Phase 1 Strategy] Bait dodgeable openers at mid-range, then punish dizzy frames with Slow.",
+      "ja_JP": "【アナザージョー・第1段階の攻略】中距離で回避可能な技を誘い、気絶を取ってからスローで反撃しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_ANOTHER_JOE_PHASE2": {
+      "zh_CN": "【另一位乔·第二阶段狂暴变化】生命降至半血以下时连招加速并追加范围技能，务必留出二段跳与受身空间。",
+      "en_US": "[Another Joe - Phase 2 Escalation] Below half health, combos accelerate with area attacks; keep Ukemi ready.",
+      "ja_JP": "【アナザージョー・第2段階の変化】体力半分以下で連携が高速化し広範囲技が追加。ウケミの準備を怠るな。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_ANOTHER_JOE_SHIELD": {
+      "zh_CN": "【另一位乔·护盾与霸体破除】首领展开护盾或霸体前摇时切勿盲目连打，需依属性弱点触发破防硬直。",
+      "en_US": "[Another Joe - Shield & Armor Break] Do not mash into active shields; exploit elemental or dodge-counter openings.",
+      "ja_JP": "【アナザージョー・シールド破壊法】シールド展開中の無理攻めは禁物。弱点とカウンターで確実に装甲を崩そう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_ANOTHER_JOE_DODGE": {
+      "zh_CN": "【另一位乔·慢动作闪避窗口】在首领起手闪光瞬间轻点慢动作，能放慢多段连击节奏并精准上下闪避。",
+      "en_US": "[Another Joe - Slow-Dodge Window] Tap Slow at startup flashes to stretch multi-hit strings for clean dodges.",
+      "ja_JP": "【アナザージョー・スロー回避タイミング】予備動作の閃光に合わせてスローを入れれば、連続攻撃も正確に見切れる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_ANOTHER_JOE_PUNISH": {
+      "zh_CN": "【另一位乔·最大伤害爆发窗口】首领倒地或护盾碎裂瞬间开启慢动作加特写，衔接炽热百烈拳可迅速削减血条。",
+      "en_US": "[Another Joe - Punish Burst] On shield break or stagger, combine Slow and Zoom In with Red Hot One Hundred.",
+      "ja_JP": "【アナザージョー・最大火力コンボ】ダウンやシールド破壊直後にスロー＋ズームインの百烈拳で一気に削ろう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_ANOTHER_JOE_PROJ": {
+      "zh_CN": "【另一位乔·投射物反击技巧】首领发射的导弹、雷球或岩块均可在慢动作下击回，直接造成高额反噬伤害。",
+      "en_US": "[Another Joe - Projectile Reflect] Slowed missiles, orbs, or debris can be punched back for massive recoil damage.",
+      "ja_JP": "【アナザージョー・飛び道具の弾返し】ミサイルや雷球はスローで殴り返すことでボス本体へ大ダメージを与えられる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_ANOTHER_JOE_HAZARD": {
+      "zh_CN": "【另一位乔·场地机关与站位】避免被逼入墙角吃满多段压制，利用滑铲与空中连击迅速换边重整态势。",
+      "en_US": "[Another Joe - Arena Positioning] Stay out of corners to avoid wall traps; reposition with Sliding and Air Joe.",
+      "ja_JP": "【アナザージョー・立ち位置と地形対策】画面端に追い詰められないよう、スライディングとエアジョーで位置を入れ替えよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_ANOTHER_JOE_BURNOUT": {
+      "zh_CN": "【另一位乔·能量过载保命法】若不慎耗尽 VFX 槽，立刻通过跳跃拉开距离，等待槽位恢复后再重新接战。",
+      "en_US": "[Another Joe - Burnout Recovery] If Burnout occurs, disengage with double jumps until your VFX bar refills.",
+      "ja_JP": "【アナザージョー・バーンアウト時の凌ぎ方】万一バーンアウトしたらジャンプで距離を取り、VFX回復まで回避に専念しよう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_ANOTHER_JOE_VFX_MIX": {
+      "zh_CN": "【另一位乔·三大特效切换节奏】交替使用慢动作破招与 Mach Speed 清场，可在保持安全的同时冲刺 V 级时间。",
+      "en_US": "[Another Joe - VFX Cycling] Alternate Slow counters with Mach Speed bursts to lock in V-Rank clear times.",
+      "ja_JP": "【アナザージョー・VFX切り替えリズム】スロー反撃とマッハスピードを使い分けることで安全かつ高速に撃破できる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_ANOTHER_JOE_RANK_V": {
+      "zh_CN": "【另一位乔·无伤与高评要点】全程把握闪避反击加分并避免无谓硬吃伤害，即可稳定拿下首领战 Rainbow-V。",
+      "en_US": "[Another Joe - V-Rank Checklist] Stack dodge-counter bonuses while minimizing hits to clinch a Rainbow-V clear.",
+      "ja_JP": "【アナザージョー・V評価達成のポイント】回避カウンター加点を稼ぎつつ被弾を抑えれば、ボス戦でもレインボーVが狙える。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_ANOTHER_JOE_QUOTE": {
+      "zh_CN": "【另一位乔·战前角色提示】红侠乔调整好 V-Watch 状态，准备在聚光灯下迎战强敌的华丽演出！",
+      "en_US": "[Another Joe - Pre-Battle Cue] Viewtiful Joe checks his V-Watch, ready to steal the spotlight in this showdown!",
+      "ja_JP": "【アナザージョー・決戦前ヒント】ビューティフル ジョーはVウォッチを構え、スポットライトの下で強敵へ挑む！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_FIRE_LEO_INTRO": {
+      "zh_CN": "【烈焰狮子王·登场与机制概览】熟悉首领的攻击节奏与场地机关，切忌开场耗光 VFX 槽导致能量过载。",
+      "en_US": "[Fire Leo - Phase Overview] Study the boss rhythm and arena layout; never burn out your VFX bar early.",
+      "ja_JP": "【ファイヤーレオ・登場と基本仕様】ボスの行動パターンと地形を把握し、序盤のバーンアウトを避けよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_FIRE_LEO_PHASE1": {
+      "zh_CN": "【烈焰狮子王·第一阶段应对】保持中距离诱发可闪避招式，成功触发眩晕后再切慢动作近身输出。",
+      "en_US": "[Fire Leo - Phase 1 Strategy] Bait dodgeable openers at mid-range, then punish dizzy frames with Slow.",
+      "ja_JP": "【ファイヤーレオ・第1段階の攻略】中距離で回避可能な技を誘い、気絶を取ってからスローで反撃しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_FIRE_LEO_PHASE2": {
+      "zh_CN": "【烈焰狮子王·第二阶段狂暴变化】生命降至半血以下时连招加速并追加范围技能，务必留出二段跳与受身空间。",
+      "en_US": "[Fire Leo - Phase 2 Escalation] Below half health, combos accelerate with area attacks; keep Ukemi ready.",
+      "ja_JP": "【ファイヤーレオ・第2段階の変化】体力半分以下で連携が高速化し広範囲技が追加。ウケミの準備を怠るな。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_FIRE_LEO_SHIELD": {
+      "zh_CN": "【烈焰狮子王·护盾与霸体破除】首领展开护盾或霸体前摇时切勿盲目连打，需依属性弱点触发破防硬直。",
+      "en_US": "[Fire Leo - Shield & Armor Break] Do not mash into active shields; exploit elemental or dodge-counter openings.",
+      "ja_JP": "【ファイヤーレオ・シールド破壊法】シールド展開中の無理攻めは禁物。弱点とカウンターで確実に装甲を崩そう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_FIRE_LEO_DODGE": {
+      "zh_CN": "【烈焰狮子王·慢动作闪避窗口】在首领起手闪光瞬间轻点慢动作，能放慢多段连击节奏并精准上下闪避。",
+      "en_US": "[Fire Leo - Slow-Dodge Window] Tap Slow at startup flashes to stretch multi-hit strings for clean dodges.",
+      "ja_JP": "【ファイヤーレオ・スロー回避タイミング】予備動作の閃光に合わせてスローを入れれば、連続攻撃も正確に見切れる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_FIRE_LEO_PUNISH": {
+      "zh_CN": "【烈焰狮子王·最大伤害爆发窗口】首领倒地或护盾碎裂瞬间开启慢动作加特写，衔接炽热百烈拳可迅速削减血条。",
+      "en_US": "[Fire Leo - Punish Burst] On shield break or stagger, combine Slow and Zoom In with Red Hot One Hundred.",
+      "ja_JP": "【ファイヤーレオ・最大火力コンボ】ダウンやシールド破壊直後にスロー＋ズームインの百烈拳で一気に削ろう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_FIRE_LEO_PROJ": {
+      "zh_CN": "【烈焰狮子王·投射物反击技巧】首领发射的导弹、雷球或岩块均可在慢动作下击回，直接造成高额反噬伤害。",
+      "en_US": "[Fire Leo - Projectile Reflect] Slowed missiles, orbs, or debris can be punched back for massive recoil damage.",
+      "ja_JP": "【ファイヤーレオ・飛び道具の弾返し】ミサイルや雷球はスローで殴り返すことでボス本体へ大ダメージを与えられる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_FIRE_LEO_HAZARD": {
+      "zh_CN": "【烈焰狮子王·场地机关与站位】避免被逼入墙角吃满多段压制，利用滑铲与空中连击迅速换边重整态势。",
+      "en_US": "[Fire Leo - Arena Positioning] Stay out of corners to avoid wall traps; reposition with Sliding and Air Joe.",
+      "ja_JP": "【ファイヤーレオ・立ち位置と地形対策】画面端に追い詰められないよう、スライディングとエアジョーで位置を入れ替えよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_FIRE_LEO_BURNOUT": {
+      "zh_CN": "【烈焰狮子王·能量过载保命法】若不慎耗尽 VFX 槽，立刻通过跳跃拉开距离，等待槽位恢复后再重新接战。",
+      "en_US": "[Fire Leo - Burnout Recovery] If Burnout occurs, disengage with double jumps until your VFX bar refills.",
+      "ja_JP": "【ファイヤーレオ・バーンアウト時の凌ぎ方】万一バーンアウトしたらジャンプで距離を取り、VFX回復まで回避に専念しよう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_FIRE_LEO_VFX_MIX": {
+      "zh_CN": "【烈焰狮子王·三大特效切换节奏】交替使用慢动作破招与 Mach Speed 清场，可在保持安全的同时冲刺 V 级时间。",
+      "en_US": "[Fire Leo - VFX Cycling] Alternate Slow counters with Mach Speed bursts to lock in V-Rank clear times.",
+      "ja_JP": "【ファイヤーレオ・VFX切り替えリズム】スロー反撃とマッハスピードを使い分けることで安全かつ高速に撃破できる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_FIRE_LEO_RANK_V": {
+      "zh_CN": "【烈焰狮子王·无伤与高评要点】全程把握闪避反击加分并避免无谓硬吃伤害，即可稳定拿下首领战 Rainbow-V。",
+      "en_US": "[Fire Leo - V-Rank Checklist] Stack dodge-counter bonuses while minimizing hits to clinch a Rainbow-V clear.",
+      "ja_JP": "【ファイヤーレオ・V評価達成のポイント】回避カウンター加点を稼ぎつつ被弾を抑えれば、ボス戦でもレインボーVが狙える。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_FIRE_LEO_QUOTE": {
+      "zh_CN": "【烈焰狮子王·战前角色提示】红侠乔调整好 V-Watch 状态，准备在聚光灯下迎战强敌的华丽演出！",
+      "en_US": "[Fire Leo - Pre-Battle Cue] Viewtiful Joe checks his V-Watch, ready to steal the spotlight in this showdown!",
+      "ja_JP": "【ファイヤーレオ・決戦前ヒント】ビューティフル ジョーはVウォッチを構え、スポットライトの下で強敵へ挑む！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_KING_BLUE_INTRO": {
+      "zh_CN": "【蓝王·登场与机制概览】熟悉首领的攻击节奏与场地机关，切忌开场耗光 VFX 槽导致能量过载。",
+      "en_US": "[King Blue - Phase Overview] Study the boss rhythm and arena layout; never burn out your VFX bar early.",
+      "ja_JP": "【キング・ブルー・登場と基本仕様】ボスの行動パターンと地形を把握し、序盤のバーンアウトを避けよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_KING_BLUE_PHASE1": {
+      "zh_CN": "【蓝王·第一阶段应对】保持中距离诱发可闪避招式，成功触发眩晕后再切慢动作近身输出。",
+      "en_US": "[King Blue - Phase 1 Strategy] Bait dodgeable openers at mid-range, then punish dizzy frames with Slow.",
+      "ja_JP": "【キング・ブルー・第1段階の攻略】中距離で回避可能な技を誘い、気絶を取ってからスローで反撃しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_KING_BLUE_PHASE2": {
+      "zh_CN": "【蓝王·第二阶段狂暴变化】生命降至半血以下时连招加速并追加范围技能，务必留出二段跳与受身空间。",
+      "en_US": "[King Blue - Phase 2 Escalation] Below half health, combos accelerate with area attacks; keep Ukemi ready.",
+      "ja_JP": "【キング・ブルー・第2段階の変化】体力半分以下で連携が高速化し広範囲技が追加。ウケミの準備を怠るな。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_KING_BLUE_SHIELD": {
+      "zh_CN": "【蓝王·护盾与霸体破除】首领展开护盾或霸体前摇时切勿盲目连打，需依属性弱点触发破防硬直。",
+      "en_US": "[King Blue - Shield & Armor Break] Do not mash into active shields; exploit elemental or dodge-counter openings.",
+      "ja_JP": "【キング・ブルー・シールド破壊法】シールド展開中の無理攻めは禁物。弱点とカウンターで確実に装甲を崩そう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_KING_BLUE_DODGE": {
+      "zh_CN": "【蓝王·慢动作闪避窗口】在首领起手闪光瞬间轻点慢动作，能放慢多段连击节奏并精准上下闪避。",
+      "en_US": "[King Blue - Slow-Dodge Window] Tap Slow at startup flashes to stretch multi-hit strings for clean dodges.",
+      "ja_JP": "【キング・ブルー・スロー回避タイミング】予備動作の閃光に合わせてスローを入れれば、連続攻撃も正確に見切れる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_KING_BLUE_PUNISH": {
+      "zh_CN": "【蓝王·最大伤害爆发窗口】首领倒地或护盾碎裂瞬间开启慢动作加特写，衔接炽热百烈拳可迅速削减血条。",
+      "en_US": "[King Blue - Punish Burst] On shield break or stagger, combine Slow and Zoom In with Red Hot One Hundred.",
+      "ja_JP": "【キング・ブルー・最大火力コンボ】ダウンやシールド破壊直後にスロー＋ズームインの百烈拳で一気に削ろう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_KING_BLUE_PROJ": {
+      "zh_CN": "【蓝王·投射物反击技巧】首领发射的导弹、雷球或岩块均可在慢动作下击回，直接造成高额反噬伤害。",
+      "en_US": "[King Blue - Projectile Reflect] Slowed missiles, orbs, or debris can be punched back for massive recoil damage.",
+      "ja_JP": "【キング・ブルー・飛び道具の弾返し】ミサイルや雷球はスローで殴り返すことでボス本体へ大ダメージを与えられる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_KING_BLUE_HAZARD": {
+      "zh_CN": "【蓝王·场地机关与站位】避免被逼入墙角吃满多段压制，利用滑铲与空中连击迅速换边重整态势。",
+      "en_US": "[King Blue - Arena Positioning] Stay out of corners to avoid wall traps; reposition with Sliding and Air Joe.",
+      "ja_JP": "【キング・ブルー・立ち位置と地形対策】画面端に追い詰められないよう、スライディングとエアジョーで位置を入れ替えよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_KING_BLUE_BURNOUT": {
+      "zh_CN": "【蓝王·能量过载保命法】若不慎耗尽 VFX 槽，立刻通过跳跃拉开距离，等待槽位恢复后再重新接战。",
+      "en_US": "[King Blue - Burnout Recovery] If Burnout occurs, disengage with double jumps until your VFX bar refills.",
+      "ja_JP": "【キング・ブルー・バーンアウト時の凌ぎ方】万一バーンアウトしたらジャンプで距離を取り、VFX回復まで回避に専念しよう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_KING_BLUE_VFX_MIX": {
+      "zh_CN": "【蓝王·三大特效切换节奏】交替使用慢动作破招与 Mach Speed 清场，可在保持安全的同时冲刺 V 级时间。",
+      "en_US": "[King Blue - VFX Cycling] Alternate Slow counters with Mach Speed bursts to lock in V-Rank clear times.",
+      "ja_JP": "【キング・ブルー・VFX切り替えリズム】スロー反撃とマッハスピードを使い分けることで安全かつ高速に撃破できる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_KING_BLUE_RANK_V": {
+      "zh_CN": "【蓝王·无伤与高评要点】全程把握闪避反击加分并避免无谓硬吃伤害，即可稳定拿下首领战 Rainbow-V。",
+      "en_US": "[King Blue - V-Rank Checklist] Stack dodge-counter bonuses while minimizing hits to clinch a Rainbow-V clear.",
+      "ja_JP": "【キング・ブルー・V評価達成のポイント】回避カウンター加点を稼ぎつつ被弾を抑えれば、ボス戦でもレインボーVが狙える。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_KING_BLUE_QUOTE": {
+      "zh_CN": "【蓝王·战前角色提示】红侠乔调整好 V-Watch 状态，准备在聚光灯下迎战强敌的华丽演出！",
+      "en_US": "[King Blue - Pre-Battle Cue] Viewtiful Joe checks his V-Watch, ready to steal the spotlight in this showdown!",
+      "ja_JP": "【キング・ブルー・決戦前ヒント】ビューティフル ジョーはVウォッチを構え、スポットライトの下で強敵へ挑む！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_ALASTOR_INTRO": {
+      "zh_CN": "【魔剑阿拉斯托尔·登场与机制概览】熟悉首领的攻击节奏与场地机关，切忌开场耗光 VFX 槽导致能量过载。",
+      "en_US": "[Alastor - Phase Overview] Study the boss rhythm and arena layout; never burn out your VFX bar early.",
+      "ja_JP": "【アラストル・登場と基本仕様】ボスの行動パターンと地形を把握し、序盤のバーンアウトを避けよう。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_ALASTOR_PHASE1": {
+      "zh_CN": "【魔剑阿拉斯托尔·第一阶段应对】保持中距离诱发可闪避招式，成功触发眩晕后再切慢动作近身输出。",
+      "en_US": "[Alastor - Phase 1 Strategy] Bait dodgeable openers at mid-range, then punish dizzy frames with Slow.",
+      "ja_JP": "【アラストル・第1段階の攻略】中距離で回避可能な技を誘い、気絶を取ってからスローで反撃しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_ALASTOR_PHASE2": {
+      "zh_CN": "【魔剑阿拉斯托尔·第二阶段狂暴变化】生命降至半血以下时连招加速并追加范围技能，务必留出二段跳与受身空间。",
+      "en_US": "[Alastor - Phase 2 Escalation] Below half health, combos accelerate with area attacks; keep Ukemi ready.",
+      "ja_JP": "【アラストル・第2段階の変化】体力半分以下で連携が高速化し広範囲技が追加。ウケミの準備を怠るな。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_ALASTOR_SHIELD": {
+      "zh_CN": "【魔剑阿拉斯托尔·护盾与霸体破除】首领展开护盾或霸体前摇时切勿盲目连打，需依属性弱点触发破防硬直。",
+      "en_US": "[Alastor - Shield & Armor Break] Do not mash into active shields; exploit elemental or dodge-counter openings.",
+      "ja_JP": "【アラストル・シールド破壊法】シールド展開中の無理攻めは禁物。弱点とカウンターで確実に装甲を崩そう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_ALASTOR_DODGE": {
+      "zh_CN": "【魔剑阿拉斯托尔·慢动作闪避窗口】在首领起手闪光瞬间轻点慢动作，能放慢多段连击节奏并精准上下闪避。",
+      "en_US": "[Alastor - Slow-Dodge Window] Tap Slow at startup flashes to stretch multi-hit strings for clean dodges.",
+      "ja_JP": "【アラストル・スロー回避タイミング】予備動作の閃光に合わせてスローを入れれば、連続攻撃も正確に見切れる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_ALASTOR_PUNISH": {
+      "zh_CN": "【魔剑阿拉斯托尔·最大伤害爆发窗口】首领倒地或护盾碎裂瞬间开启慢动作加特写，衔接炽热百烈拳可迅速削减血条。",
+      "en_US": "[Alastor - Punish Burst] On shield break or stagger, combine Slow and Zoom In with Red Hot One Hundred.",
+      "ja_JP": "【アラストル・最大火力コンボ】ダウンやシールド破壊直後にスロー＋ズームインの百烈拳で一気に削ろう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_ALASTOR_PROJ": {
+      "zh_CN": "【魔剑阿拉斯托尔·投射物反击技巧】首领发射的导弹、雷球或岩块均可在慢动作下击回，直接造成高额反噬伤害。",
+      "en_US": "[Alastor - Projectile Reflect] Slowed missiles, orbs, or debris can be punched back for massive recoil damage.",
+      "ja_JP": "【アラストル・飛び道具の弾返し】ミサイルや雷球はスローで殴り返すことでボス本体へ大ダメージを与えられる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_ALASTOR_HAZARD": {
+      "zh_CN": "【魔剑阿拉斯托尔·场地机关与站位】避免被逼入墙角吃满多段压制，利用滑铲与空中连击迅速换边重整态势。",
+      "en_US": "[Alastor - Arena Positioning] Stay out of corners to avoid wall traps; reposition with Sliding and Air Joe.",
+      "ja_JP": "【アラストル・立ち位置と地形対策】画面端に追い詰められないよう、スライディングとエアジョーで位置を入れ替えよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_ALASTOR_BURNOUT": {
+      "zh_CN": "【魔剑阿拉斯托尔·能量过载保命法】若不慎耗尽 VFX 槽，立刻通过跳跃拉开距离，等待槽位恢复后再重新接战。",
+      "en_US": "[Alastor - Burnout Recovery] If Burnout occurs, disengage with double jumps until your VFX bar refills.",
+      "ja_JP": "【アラストル・バーンアウト時の凌ぎ方】万一バーンアウトしたらジャンプで距離を取り、VFX回復まで回避に専念しよう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_ALASTOR_VFX_MIX": {
+      "zh_CN": "【魔剑阿拉斯托尔·三大特效切换节奏】交替使用慢动作破招与 Mach Speed 清场，可在保持安全的同时冲刺 V 级时间。",
+      "en_US": "[Alastor - VFX Cycling] Alternate Slow counters with Mach Speed bursts to lock in V-Rank clear times.",
+      "ja_JP": "【アラストル・VFX切り替えリズム】スロー反撃とマッハスピードを使い分けることで安全かつ高速に撃破できる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_ALASTOR_RANK_V": {
+      "zh_CN": "【魔剑阿拉斯托尔·无伤与高评要点】全程把握闪避反击加分并避免无谓硬吃伤害，即可稳定拿下首领战 Rainbow-V。",
+      "en_US": "[Alastor - V-Rank Checklist] Stack dodge-counter bonuses while minimizing hits to clinch a Rainbow-V clear.",
+      "ja_JP": "【アラストル・V評価達成のポイント】回避カウンター加点を稼ぎつつ被弾を抑えれば、ボス戦でもレインボーVが狙える。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_ALASTOR_QUOTE": {
+      "zh_CN": "【魔剑阿拉斯托尔·战前角色提示】红侠乔调整好 V-Watch 状态，准备在聚光灯下迎战强敌的华丽演出！",
+      "en_US": "[Alastor - Pre-Battle Cue] Viewtiful Joe checks his V-Watch, ready to steal the spotlight in this showdown!",
+      "ja_JP": "【アラストル・決戦前ヒント】ビューティフル ジョーはVウォッチを構え、スポットライトの下で強敵へ挑む！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_CAPTAIN_BLUE_INTRO": {
+      "zh_CN": "【蓝队长·登场与机制概览】熟悉首领的攻击节奏与场地机关，切忌开场耗光 VFX 槽导致能量过载。",
+      "en_US": "[Captain Blue - Phase Overview] Study the boss rhythm and arena layout; never burn out your VFX bar early.",
+      "ja_JP": "【キャプテン・ブルー・登場と基本仕様】ボスの行動パターンと地形を把握し、序盤のバーンアウトを避けよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_CAPTAIN_BLUE_PHASE1": {
+      "zh_CN": "【蓝队长·第一阶段应对】保持中距离诱发可闪避招式，成功触发眩晕后再切慢动作近身输出。",
+      "en_US": "[Captain Blue - Phase 1 Strategy] Bait dodgeable openers at mid-range, then punish dizzy frames with Slow.",
+      "ja_JP": "【キャプテン・ブルー・第1段階の攻略】中距離で回避可能な技を誘い、気絶を取ってからスローで反撃しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_CAPTAIN_BLUE_PHASE2": {
+      "zh_CN": "【蓝队长·第二阶段狂暴变化】生命降至半血以下时连招加速并追加范围技能，务必留出二段跳与受身空间。",
+      "en_US": "[Captain Blue - Phase 2 Escalation] Below half health, combos accelerate with area attacks; keep Ukemi ready.",
+      "ja_JP": "【キャプテン・ブルー・第2段階の変化】体力半分以下で連携が高速化し広範囲技が追加。ウケミの準備を怠るな。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_CAPTAIN_BLUE_SHIELD": {
+      "zh_CN": "【蓝队长·护盾与霸体破除】首领展开护盾或霸体前摇时切勿盲目连打，需依属性弱点触发破防硬直。",
+      "en_US": "[Captain Blue - Shield & Armor Break] Do not mash into active shields; exploit elemental or dodge-counter openings.",
+      "ja_JP": "【キャプテン・ブルー・シールド破壊法】シールド展開中の無理攻めは禁物。弱点とカウンターで確実に装甲を崩そう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_CAPTAIN_BLUE_DODGE": {
+      "zh_CN": "【蓝队长·慢动作闪避窗口】在首领起手闪光瞬间轻点慢动作，能放慢多段连击节奏并精准上下闪避。",
+      "en_US": "[Captain Blue - Slow-Dodge Window] Tap Slow at startup flashes to stretch multi-hit strings for clean dodges.",
+      "ja_JP": "【キャプテン・ブルー・スロー回避タイミング】予備動作の閃光に合わせてスローを入れれば、連続攻撃も正確に見切れる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_CAPTAIN_BLUE_PUNISH": {
+      "zh_CN": "【蓝队长·最大伤害爆发窗口】首领倒地或护盾碎裂瞬间开启慢动作加特写，衔接炽热百烈拳可迅速削减血条。",
+      "en_US": "[Captain Blue - Punish Burst] On shield break or stagger, combine Slow and Zoom In with Red Hot One Hundred.",
+      "ja_JP": "【キャプテン・ブルー・最大火力コンボ】ダウンやシールド破壊直後にスロー＋ズームインの百烈拳で一気に削ろう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_CAPTAIN_BLUE_PROJ": {
+      "zh_CN": "【蓝队长·投射物反击技巧】首领发射的导弹、雷球或岩块均可在慢动作下击回，直接造成高额反噬伤害。",
+      "en_US": "[Captain Blue - Projectile Reflect] Slowed missiles, orbs, or debris can be punched back for massive recoil damage.",
+      "ja_JP": "【キャプテン・ブルー・飛び道具の弾返し】ミサイルや雷球はスローで殴り返すことでボス本体へ大ダメージを与えられる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_CAPTAIN_BLUE_HAZARD": {
+      "zh_CN": "【蓝队长·场地机关与站位】避免被逼入墙角吃满多段压制，利用滑铲与空中连击迅速换边重整态势。",
+      "en_US": "[Captain Blue - Arena Positioning] Stay out of corners to avoid wall traps; reposition with Sliding and Air Joe.",
+      "ja_JP": "【キャプテン・ブルー・立ち位置と地形対策】画面端に追い詰められないよう、スライディングとエアジョーで位置を入れ替えよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_CAPTAIN_BLUE_BURNOUT": {
+      "zh_CN": "【蓝队长·能量过载保命法】若不慎耗尽 VFX 槽，立刻通过跳跃拉开距离，等待槽位恢复后再重新接战。",
+      "en_US": "[Captain Blue - Burnout Recovery] If Burnout occurs, disengage with double jumps until your VFX bar refills.",
+      "ja_JP": "【キャプテン・ブルー・バーンアウト時の凌ぎ方】万一バーンアウトしたらジャンプで距離を取り、VFX回復まで回避に専念しよう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_CAPTAIN_BLUE_VFX_MIX": {
+      "zh_CN": "【蓝队长·三大特效切换节奏】交替使用慢动作破招与 Mach Speed 清场，可在保持安全的同时冲刺 V 级时间。",
+      "en_US": "[Captain Blue - VFX Cycling] Alternate Slow counters with Mach Speed bursts to lock in V-Rank clear times.",
+      "ja_JP": "【キャプテン・ブルー・VFX切り替えリズム】スロー反撃とマッハスピードを使い分けることで安全かつ高速に撃破できる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_CAPTAIN_BLUE_RANK_V": {
+      "zh_CN": "【蓝队长·无伤与高评要点】全程把握闪避反击加分并避免无谓硬吃伤害，即可稳定拿下首领战 Rainbow-V。",
+      "en_US": "[Captain Blue - V-Rank Checklist] Stack dodge-counter bonuses while minimizing hits to clinch a Rainbow-V clear.",
+      "ja_JP": "【キャプテン・ブルー・V評価達成のポイント】回避カウンター加点を稼ぎつつ被弾を抑えれば、ボス戦でもレインボーVが狙える。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_CAPTAIN_BLUE_QUOTE": {
+      "zh_CN": "【蓝队长·战前角色提示】红侠乔调整好 V-Watch 状态，准备在聚光灯下迎战强敌的华丽演出！",
+      "en_US": "[Captain Blue - Pre-Battle Cue] Viewtiful Joe checks his V-Watch, ready to steal the spotlight in this showdown!",
+      "ja_JP": "【キャプテン・ブルー・決戦前ヒント】ビューティフル ジョーはVウォッチを構え、スポットライトの下で強敵へ挑む！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_FL_01_FLAME_SHIELD": {
+      "zh_CN": "烈焰狮子王专精：全身缠绕烈焰时无法直接近身，须诱发其爪击连段并完成慢动作闪避。",
+      "en_US": "Fire Leo Focus: His flame aura burns melee hits; bait claw combos to Slow-dodge.",
+      "ja_JP": "ファイヤーレオ特講：炎の鎧中は近接不可。爪連撃を誘いスロー回避で剥がそう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_FL_02_CLAW_COUNT": {
+      "zh_CN": "烈焰狮子王专精：低血量时爪击连段会增至五连上下交替，保持慢动作逐段看清再闪。",
+      "en_US": "Fire Leo Focus: At low health, claw strings reach five alternating strikes; stay in Slow.",
+      "ja_JP": "ファイヤーレオ特講：体力低下時は最大5連撃に増加。スローで1発ずつ見切ろう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_FL_03_EXTINGUISH": {
+      "zh_CN": "烈焰狮子王专精：连续成功闪避整套爪击后火焰会熄灭，此刻立刻发动特写炽热百烈拳！",
+      "en_US": "Fire Leo Focus: Dodging the full claw sequence snuffs his flames for a Zoom RHOH!",
+      "ja_JP": "ファイヤーレオ特講：爪連撃を全て回避すると炎が消え、ズーム百烈拳の好機となる！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_FL_04_METEOR_SLOW": {
+      "zh_CN": "烈焰狮子王专精：岩浆陨石坠落时开启慢动作将巨石击回，同样可直接熄灭火焰护盾。",
+      "en_US": "Fire Leo Focus: Punching slowed magma meteors back also strips his flame shield.",
+      "ja_JP": "ファイヤーレオ特講：落下するマグマ隕石をスローで打ち返しても炎の鎧を解除できる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_FL_05_LAVA_JUMP": {
+      "zh_CN": "烈焰狮子王专精：当其高速绕场冲锋时，跳至空中并用慢动作滞空躲避滚烫冲击波。",
+      "en_US": "Fire Leo Focus: Jump and hover in Slow when he dashes across the magma arena.",
+      "ja_JP": "ファイヤーレオ特講：高速突進時は空中へ逃げ、スロー滞空で衝撃波をやり過ごそう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_FL_06_ROAR_GAP": {
+      "zh_CN": "烈焰狮子王专精：火焰重燃前的咆哮动作附带击退判定，见其仰头请立刻后撤。",
+      "en_US": "Fire Leo Focus: His reignition roar pushes Joe back; retreat as soon as he rears up.",
+      "ja_JP": "ファイヤーレオ特講：炎再点火の咆哮には吹き飛ばし判定あり。頭を上げたら離脱せよ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_KB_01_LIGHTNING_SHIELD": {
+      "zh_CN": "蓝王专精：蓝王展开雷霆护盾时切忌贴脸硬打，等待落雷或雷球出现再反击破盾。",
+      "en_US": "King Blue Focus: Do not rush his thunder shield; wait for lightning orbs to counter.",
+      "ja_JP": "キング・ブルー特講：雷シールド展開中は無理攻めせず、雷球の反撃機会を待とう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_KB_02_ORB_REFLECT": {
+      "zh_CN": "蓝王专精：在慢动作下击回蓝王发射的追踪雷球，命中本体即可瞬间震碎雷霆护盾！",
+      "en_US": "King Blue Focus: Punch slowed homing lightning orbs back to shatter his shield!",
+      "ja_JP": "キング・ブルー特講：追尾雷球をスローで打ち返せば、雷シールドを一撃で粉砕できる！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_KB_03_GROUND_BOLT": {
+      "zh_CN": "蓝王专精：地面出现青色电弧预警时迅速滑铲离位，避免被垂直落雷麻痹连击。",
+      "en_US": "King Blue Focus: Slide away from cyan floor sparks to evade vertical thunderbolts.",
+      "ja_JP": "キング・ブルー特講：床に青い電撃予兆が出たら即座にスライディングで退避しよう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_KB_04_HOVER_CHASE": {
+      "zh_CN": "蓝王专精：蓝王浮空时善用空中连击与回旋镖压低其高度，迫使其露出破绽。",
+      "en_US": "King Blue Focus: Use Air Joe and Voomerang when he hovers to force an opening.",
+      "ja_JP": "キング・ブルー特講：浮遊中はエアジョーとブーメランで高度を崩し隙を作ろう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_KB_05_SHIELD_PUNISH": {
+      "zh_CN": "蓝王专精：护盾破碎后蓝王会短暂坠地硬直，立刻叠满慢动作特写倾泻全部连段。",
+      "en_US": "King Blue Focus: Once his shield breaks, unload a full Slow Zoom combo on the ground.",
+      "ja_JP": "キング・ブルー特講：シールド破壊で墜落した隙にスローズームの最大火力を叩き込め。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_KB_06_MEGA_STORM": {
+      "zh_CN": "蓝王专精：终盘全屏雷暴阶段务必保留受身与半槽 VFX，稳扎稳打切忌贪刀。",
+      "en_US": "King Blue Focus: Save Ukemi and half a VFX bar for his final arena-wide storm phase.",
+      "ja_JP": "キング・ブルー特講：終盤の雷嵐フェーズはウケミとVFXを温存し堅実に立ち回ろう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_AJ_01_CLONE_READ": {
+      "zh_CN": "另一位乔专精：分身同时突袭时开启慢动作，真身往往伴随粉色光晕与更深残影。",
+      "en_US": "Another Joe Focus: Trigger Slow during clone rushes to spot the true body's pink glow.",
+      "ja_JP": "アナザージョー特講：分身突撃時はスローで本物のピンクのオーラを見極めよう。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_GB_01_MINE_KICK": {
+      "zh_CN": "格兰·布鲁斯专精：水下漂浮的水雷可在慢动作下踢向鲨鱼巨口，令其吞雷炸出硬直。",
+      "en_US": "Gran Bruce Focus: Kick slowed sea mines into his open jaws to force a long stagger.",
+      "ja_JP": "グラン・ブルース特講：スローで機雷を口へ蹴り込めば大爆発とともに隙ができる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_HD_01_AXE_COUNTER": {
+      "zh_CN": "浩克·戴维森专精：巨斧劈砍与导弹齐射均可借慢动作反制，击回导弹可瞬间引燃战斧。",
+      "en_US": "Hulk Davidson Focus: Slow-counter his axe swings and knock missiles back at him.",
+      "ja_JP": "ハルク・デビッドソン特講：大斧はスロー回避、ミサイルは打ち返しで確実に崩せる。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BOSS_C3_01_STALACTITE": {
+      "zh_CN": "查尔斯三世专精：当其倒挂洞顶召唤蝙蝠群时，用 Mach Speed 追打或震落钟乳石击坠。",
+      "en_US": "Charles III Focus: Use Mach Speed or drop stalactites to knock him from the ceiling.",
+      "ja_JP": "チャールズ3世特講：天井に張り付いたらマッハスピードか鍾乳石落としで撃墜しよう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

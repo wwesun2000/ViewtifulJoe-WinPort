@@ -1,0 +1,1733 @@
+{
+  "schema_version": "1.1.0",
+  "patch_id": "vj_patch_v3_stage1_tutorials_combat",
+  "game_id": "GVFJ08",
+  "version": "v3-work0003",
+  "description": "Stage 1 interactive tutorials (VJ01/06 to VJ06/06), Free Practice Room, Captain Blue V-Watch transformation dialogue, and Stage 1 live combat system banners.",
+  "locales": {
+    "zh_CN": {
+      "VJV3_TUT_VJ01_HEADER": {
+        "text": "VJ01/06：闪避高段攻击",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ01_SUBTITLE": {
+        "text": "看准骷髅标记，压低身位闪避！",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ01_BODY": {
+        "text": "当敌人头顶出现骷髅标记时，代表即将发动高段攻击。<04>向下推摇杆即可低身灵巧避开。",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_TUT_VJ01_INPUT": {
+        "text": "按住【下】方向（左摇杆或十字键下）闪避高段攻击。",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ01_REWARD": {
+        "text": "精准闪避可让比亚基陷入眩晕，露出破绽！",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ01_RETRY": {
+        "text": "时机稍慢！盯紧上方骷髅提示并立即按【下】。",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ01_DEMO_NOTE": {
+        "text": "观察画面中央乔低身闪避高段直拳的动作节奏。",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ01_CLEAR": {
+        "text": "VJ01/06 通过！已掌握高段闪避！",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ02_HEADER": {
+        "text": "VJ02/06：闪避低段攻击",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ02_SUBTITLE": {
+        "text": "识别下方骷髅提示，轻跃闪开！",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ02_BODY": {
+        "text": "当骷髅标记出现在下方时，敌人将发动下段扫击。<04>向上推摇杆即可轻巧腾空闪避。",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_TUT_VJ02_INPUT": {
+        "text": "按住【上】方向（左摇杆或十字键上）闪避低段攻击。",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ02_REWARD": {
+        "text": "成功跃过低段扫击即可瞬间令敌人眩晕！",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ02_RETRY": {
+        "text": "被扫中了！看清下方骷髅标记并果断按【上】。",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ02_DEMO_NOTE": {
+        "text": "闪避间隙请让摇杆回中，避免误触跳跃。",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ02_CLEAR": {
+        "text": "VJ02/06 通过！已掌握低段闪避！",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ03_HEADER": {
+        "text": "VJ03/06：闪避眩晕反击连段",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ03_SUBTITLE": {
+        "text": "痛击眩晕中的敌人，打出华丽高分连段！",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ03_BODY": {
+        "text": "每次成功闪避后立刻衔接拳脚反击。<04>在敌人眩晕期间持续连击可大幅提升华丽点数。",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_TUT_VJ03_INPUT": {
+        "text": "闪避成功后立即按【X】出拳或【Y】踢击。",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ03_SKULL": {
+        "text": "粉色瞄准图标表示敌人已进入最佳反击破防状态！",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ03_AIR_TIP": {
+        "text": "可将眩晕敌人击飞至空中继续追击连段。",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ03_BONUS": {
+        "text": "同时波及多名敌人可触发双倍华丽连击倍率！",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ03_CLEAR": {
+        "text": "VJ03/06 通过！已掌握眩晕反击！",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ04_HEADER": {
+        "text": "VJ04/06：VFX 能力——慢动作（Slow）",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ04_SUBTITLE": {
+        "text": "放慢时间流速，弹反子弹并强化每一击威力！",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ04_BODY": {
+        "text": "按住【L】键启动慢动作特效，扭转胶片时间。<04>期间乔会自动闪避来袭攻击，且攻击威力倍增！",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_TUT_VJ04_INPUT": {
+        "text": "当 VFX 胶片槽有余量时，按住【L】扳机即可发动慢动作。",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ04_DEFLECT": {
+        "text": "在慢动作中击打飞来的子弹即可将其反震回去！",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ04_GAUGE": {
+        "text": "请在 VFX 能量耗尽前松开【L】键，避免解除变身！",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ04_AUDIO_CUE": {
+        "text": "留意放慢的胶片放映机节奏，精准把握出招时机。",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ04_CLEAR": {
+        "text": "VJ04/06 通过！已掌握慢动作 VFX！",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ05_HEADER": {
+        "text": "VJ05/06：VFX 能力——马赫极速（Mach Speed）",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ05_SUBTITLE": {
+        "text": "化身极速残影燃起烈焰，横扫成群敌人！",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ05_BODY": {
+        "text": "按住【R】键启动马赫极速，高速突破障碍。<04>连续攻击会让乔浑身燃起烈焰并放出残影追击！",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_TUT_VJ05_INPUT": {
+        "text": "按住【R】扳机发动马赫极速 VFX。",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ05_FLAME": {
+        "text": "在马赫极速中持续出拳即可点燃炽热火焰状态！",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ05_PUZZLE": {
+        "text": "极速火焰还能点燃引信并驱动特定机关装置。",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ05_SAFETY": {
+        "text": "极速冲刺时注意脚下荆棘陷阱，及时收势！",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ05_CLEAR": {
+        "text": "VJ05/06 通过！已掌握马赫极速 VFX！",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ06_HEADER": {
+        "text": "VJ06/06：VFX 能力——特写变焦（Zoom In）",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ06_SUBTITLE": {
+        "text": "拉近镜头抢占聚光灯，释放震撼特写必杀技！",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ06_BODY": {
+        "text": "按住【Z】键拉近镜头进入英雄特写模式。<04>特写瞬间可震慑周围敌人，并解锁专属华丽必杀技！",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_TUT_VJ06_INPUT": {
+        "text": "按住【Z】键发动特写变焦 VFX。",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ06_SPIN": {
+        "text": "特写期间按下拳脚即可施展高速回旋连击！",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ06_COMBO": {
+        "text": "同时叠加慢动作与特写变焦，可对首领造成爆发伤害！",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ06_SPOTLIGHT": {
+        "text": "被特写聚光灯照到的敌人会短暂破防硬直。",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ06_CLEAR": {
+        "text": "VJ06/06 通过！已掌握全部核心 VFX 能力！",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_PRACTICE_BANNER": {
+        "text": "自由练习室",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_PRACTICE_EXIT_Z": {
+        "text": "随时按下【Z】键即可退出自由练习室，返回第一关森林。",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_PRACTICE_CONTROLS": {
+        "text": "可在此零惩罚自由练习上下闪避、二段跳与反击连段节奏。",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_PRACTICE_DUMMY": {
+        "text": "观察比亚基的起手动作，反复演练高段与低段闪避。",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_PRACTICE_READY": {
+        "text": "热身完毕了吗？按下【Z】键立刻重返电影世界！",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_PRACTICE_RETURNED": {
+        "text": "正在返回第一关森林实战场景……",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_CBLUE_INTRO": {
+        "text": "蓝队长（Captain Blue）：干得漂亮，小子！准备好成为真正的英雄了吗？",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_CBLUE_VWATCH_GIVE": {
+        "text": "蓝队长（Captain Blue）：收下这枚 V-Watch！把你的热血化作真正的 VFX 之力！",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_JOE_HENSHIN_CALL": {
+        "text": "乔：变身出发，宝贝！！（Henshin-a-Go-Go, Baby!!）",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_VWATCH_ACQUIRED": {
+        "text": "已获得 V-Watch！慢动作（L）、马赫极速（R）与特写变焦（Z）已解锁！",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_VWATCH_GAUGE_TIP": {
+        "text": "松开 VFX 按键后，VFX 胶片能量槽将自动恢复。",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_SYLVIA_OBJECTIVE": {
+        "text": "西尔维娅被困在电影世界深处，立刻前进救出她！",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_COMBAT_LOCKIN_X03": {
+        "text": "放马过来！击败全部 3 名比亚基以解除场景封锁！",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_COMBAT_WAVE_CLEAR": {
+        "text": "封锁区清空！通往蓝队长（Captain Blue）的道路已开启！",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_COMBAT_THORN_WARN": {
+        "text": "小心！战斗中请远离右侧荆棘墙以免持续扣血！",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_COMBAT_CRATE_HINT": {
+        "text": "击碎“？”木箱可获取 V 胶片、回血汉堡与额外加分。",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_COMBAT_VIEWTIFULS": {
+        "text": "华丽连击达成！持续闪避并衔接连招可叠加更高倍率！",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_COMBAT_LOW_LIFE": {
+        "text": "生命值偏低！请优先闪避敌人起手并寻找木箱中的回复道具。",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      }
+    },
+    "en_US": {
+      "VJV3_TUT_VJ01_HEADER": {
+        "text": "VJ01/06: DODGE HIGH ATTACKS",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ01_SUBTITLE": {
+        "text": "Read the skull warning and duck low!",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ01_BODY": {
+        "text": "When a skull appears above an enemy, a high attack is coming.<04>Tilt the stick DOWN to duck cleanly underneath.",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_TUT_VJ01_INPUT": {
+        "text": "HOLD DOWN (Control Stick / D-Pad Down) to dodge high strikes.",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ01_REWARD": {
+        "text": "A clean dodge leaves Bia-ky dizzy and wide open!",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ01_RETRY": {
+        "text": "Timing missed! Watch the upper skull marker and press DOWN.",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ01_DEMO_NOTE": {
+        "text": "Watch Joe duck under the high punch in the center stage.",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ01_CLEAR": {
+        "text": "VJ01/06 CLEAR! High Dodge mastered!",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ02_HEADER": {
+        "text": "VJ02/06: DODGE LOW ATTACKS",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ02_SUBTITLE": {
+        "text": "Spot the low skull warning and hop up!",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ02_BODY": {
+        "text": "When the skull indicator flashes low, a sweep is coming.<04>Tilt the stick UP to vault cleanly over the strike.",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_TUT_VJ02_INPUT": {
+        "text": "HOLD UP (Control Stick / D-Pad Up) to dodge low sweeps.",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ02_REWARD": {
+        "text": "Vaulting over a low sweep dizzies your foe instantly!",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ02_RETRY": {
+        "text": "Hit by the sweep! Watch the lower skull and tilt UP.",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ02_DEMO_NOTE": {
+        "text": "Keep your stick neutral between dodges to avoid accidental jumps.",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ02_CLEAR": {
+        "text": "VJ02/06 CLEAR! Low Dodge mastered!",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ03_HEADER": {
+        "text": "VJ03/06: COUNTER-DIZZY COMBO",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ03_SUBTITLE": {
+        "text": "Strike dizzy foes for explosive Viewtiful combos!",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ03_BODY": {
+        "text": "Follow every successful dodge with fast punches and kicks.<04>Chain hits while enemies are dizzy to earn bonus V-Points.",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_TUT_VJ03_INPUT": {
+        "text": "Press X (Punch) or Y (Kick) right after a dodge.",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ03_SKULL": {
+        "text": "Pink target icons mark enemies ready for a Viewtiful combo!",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ03_AIR_TIP": {
+        "text": "Launch dizzy enemies skyward and juggle them mid-air.",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ03_BONUS": {
+        "text": "Chain multiple enemies together for a 2x Viewtiful multiplier!",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ03_CLEAR": {
+        "text": "VJ03/06 CLEAR! Counter-Dizzy mastered!",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ04_HEADER": {
+        "text": "VJ04/06: VFX POWER - SLOW",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ04_SUBTITLE": {
+        "text": "Slow down time to dodge bullets and amplify every hit!",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ04_BODY": {
+        "text": "Hold L to activate Slow VFX and warp the film reel.<04>Joe auto-dodges incoming strikes and hits with double power!",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_TUT_VJ04_INPUT": {
+        "text": "HOLD L Trigger to engage Slow VFX while VFX Gauge has film.",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ04_DEFLECT": {
+        "text": "Punch incoming bullets in Slow to fire them straight back!",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ04_GAUGE": {
+        "text": "Release L before the VFX Gauge empties to keep your hero form!",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ04_AUDIO_CUE": {
+        "text": "Listen for the slowed film projector reel to time your combo.",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ04_CLEAR": {
+        "text": "VJ04/06 CLEAR! Slow VFX mastered!",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ05_HEADER": {
+        "text": "VJ05/06: VFX POWER - MACH SPEED",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ05_SUBTITLE": {
+        "text": "Ignite with blazing speed and overwhelm crowds!",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ05_BODY": {
+        "text": "Hold R to unleash Mach Speed and sprint past hazards.<04>Rapid strikes ignite Joe in flames and spawn blazing afterimages!",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_TUT_VJ05_INPUT": {
+        "text": "HOLD R Trigger to activate Mach Speed VFX.",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ05_FLAME": {
+        "text": "Keep punching in Mach Speed to burst into Red Hot flames!",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ05_PUZZLE": {
+        "text": "Mach Speed fire can ignite fuses and melt frozen mechanisms.",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ05_SAFETY": {
+        "text": "Watch your footing near thorns while dashing at Mach Speed!",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ05_CLEAR": {
+        "text": "VJ05/06 CLEAR! Mach Speed mastered!",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ06_HEADER": {
+        "text": "VJ06/06: VFX POWER - ZOOM IN",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ06_SUBTITLE": {
+        "text": "Steal the spotlight with dramatic close-up finishers!",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ06_BODY": {
+        "text": "Hold Z to pull the camera in for a heroic close-up.<04>Zooming in stuns nearby foes and unlocks signature special moves!",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_TUT_VJ06_INPUT": {
+        "text": "HOLD Z Button for Zoom-In close-up VFX.",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ06_SPIN": {
+        "text": "Press Punch or Kick during Zoom-In for the Red Hot One Hundred!",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ06_COMBO": {
+        "text": "Combine Slow and Zoom-In together for massive boss damage!",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ06_SPOTLIGHT": {
+        "text": "Enemies caught in the Zoom spotlight briefly drop their guard.",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ06_CLEAR": {
+        "text": "VJ06/06 CLEAR! All core VFX powers mastered!",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_PRACTICE_BANNER": {
+        "text": "FREE PRACTICE ROOM",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_PRACTICE_EXIT_Z": {
+        "text": "Press Z Button at any time to exit Free Practice and return to Stage 1.",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_PRACTICE_CONTROLS": {
+        "text": "Test high/low dodges, jumps, and combo timing freely with zero damage penalty.",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_PRACTICE_DUMMY": {
+        "text": "Watch the Bia-ky attack tell and practice dodging both high and low swings.",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_PRACTICE_READY": {
+        "text": "Ready for action? Hit Z to jump straight back into Movieland!",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_PRACTICE_RETURNED": {
+        "text": "Returning to Stage 1 Forest live gameplay...",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_CBLUE_INTRO": {
+        "text": "Captain Blue: Looking sharp, kid! Ready to earn your own hero stripes?",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_CBLUE_VWATCH_GIVE": {
+        "text": "Captain Blue: Take this V-Watch! Channel your spirit into true VFX power!",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_JOE_HENSHIN_CALL": {
+        "text": "Joe: Henshin-a-Go-Go, Baby!!",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_VWATCH_ACQUIRED": {
+        "text": "V-WATCH ACQUIRED! Slow (L), Mach Speed (R), and Zoom (Z) are now unlocked!",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_VWATCH_GAUGE_TIP": {
+        "text": "VFX Gauge recharges automatically when you pause VFX powers.",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_SYLVIA_OBJECTIVE": {
+        "text": "Sylvia is trapped deeper in Movieland. Push forward and rescue her!",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_COMBAT_LOCKIN_X03": {
+        "text": "JUST GO FOR IT! Defeat all 3 Bia-ky foes to break the lock-in barrier!",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_COMBAT_WAVE_CLEAR": {
+        "text": "ARENA CLEAR! The path to Captain Blue is now open!",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_COMBAT_THORN_WARN": {
+        "text": "Watch out! Stay clear of the right-side thorn wall during combat!",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_COMBAT_CRATE_HINT": {
+        "text": "Smash '?' crates to uncover V-Films, cheeseburgers, and bonus points.",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_COMBAT_VIEWTIFULS": {
+        "text": "VIEWTIFUL COMBO! Keep dodging and chaining attacks for V-Point multipliers!",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_COMBAT_LOW_LIFE": {
+        "text": "LOW LIFE! Dodge enemy tells and look for food crates to recover health.",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      }
+    },
+    "ja_JP": {
+      "VJV3_TUT_VJ01_HEADER": {
+        "text": "VJ01/06：上段攻撃をかわそう",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ01_SUBTITLE": {
+        "text": "ドクロマークを見切って低くかわせ！",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ01_BODY": {
+        "text": "敵の上にドクロが出たら上段攻撃の合図だ。<04>スティックを下に倒して華麗にかわそう。",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_TUT_VJ01_INPUT": {
+        "text": "【下】入力（スティック／十字ボタン下）で上段攻撃を回避。",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ01_REWARD": {
+        "text": "見事に回避するとビアーキーが目を回して無防備になる！",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ01_RETRY": {
+        "text": "タイミングがずれた！上のドクロを見て【下】を押そう。",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ01_DEMO_NOTE": {
+        "text": "画面中央のジョーが上段パンチをかいくぐる動きを見よう。",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ01_CLEAR": {
+        "text": "VJ01/06 クリア！上段回避マスター！",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ02_HEADER": {
+        "text": "VJ02/06：下段攻撃をかわそう",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ02_SUBTITLE": {
+        "text": "下のドクロマークを見極めて跳び上がれ！",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ02_BODY": {
+        "text": "ドクロマークが下に光ったら下段攻撃が来るぞ。<04>スティックを上に倒して軽やかに飛び越えよう。",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_TUT_VJ02_INPUT": {
+        "text": "【上】入力（スティック／十字ボタン上）で下段攻撃を回避。",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ02_REWARD": {
+        "text": "下段攻撃を飛び越えると敵が一瞬でピヨるぞ！",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ02_RETRY": {
+        "text": "足払いを食らった！下のドクロを見て【上】に倒そう。",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ02_DEMO_NOTE": {
+        "text": "回避の合間はスティックを戻して誤ジャンプを防ごう。",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ02_CLEAR": {
+        "text": "VJ02/06 クリア！下段回避マスター！",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ03_HEADER": {
+        "text": "VJ03/06：回避ピヨリ＆カウンター連撃",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ03_SUBTITLE": {
+        "text": "ピヨった敵に反撃を叩き込んで高得点を狙え！",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ03_BODY": {
+        "text": "回避に成功したらすかさずパンチやキックで追撃しよう。<04>ピヨリ中に連撃を繋げるとVポイントが急上昇するぞ。",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_TUT_VJ03_INPUT": {
+        "text": "回避直後に【X】パンチまたは【Y】キックを入力。",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ03_SKULL": {
+        "text": "ピンクのターゲットマークは反撃チャンスの合図だ！",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ03_AIR_TIP": {
+        "text": "ピヨった敵を打ち上げて空中コンボを決めよう。",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ03_BONUS": {
+        "text": "複数の敵を巻き込むとビューティフル倍率が2倍に跳ね上がる！",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ03_CLEAR": {
+        "text": "VJ03/06 クリア！カウンター連撃マスター！",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ04_HEADER": {
+        "text": "VJ04/06：VFXパワー「スロー」",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ04_SUBTITLE": {
+        "text": "時間を遅くして弾丸をかわし、一撃の威力を高めろ！",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ04_BODY": {
+        "text": "【L】ボタン長押しでスロー発動！フィルムの時間が遅くなる。<04>攻撃を自動でかわし、さらに一撃の威力が倍増するぞ！",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_TUT_VJ04_INPUT": {
+        "text": "VFXゲージがある間、【L】トリガー長押しでスロー発動。",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ04_DEFLECT": {
+        "text": "スロー中に飛んでくる弾を殴ればそのまま跳ね返せるぞ！",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ04_GAUGE": {
+        "text": "VFXゲージが尽きる前に【L】を離して変身を維持しよう！",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ04_AUDIO_CUE": {
+        "text": "スロー時の映写機サウンドに合わせて連撃を決めよう。",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ04_CLEAR": {
+        "text": "VJ04/06 クリア！スローVFXマスター！",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ05_HEADER": {
+        "text": "VJ05/06：VFXパワー「マッハスピード」",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ05_SUBTITLE": {
+        "text": "超高速の残像で炎をまとい、敵の群れを蹴散らせ！",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ05_BODY": {
+        "text": "【R】ボタン長押しでマッハスピード発動！高速移動できるぞ。<04>連続攻撃で炎をまとい、分身が周囲の敵へ飛びかかる！",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_TUT_VJ05_INPUT": {
+        "text": "【R】トリガー長押しでマッハスピードを発動。",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ05_FLAME": {
+        "text": "マッハスピード中に連打すると全身が炎に包まれるぞ！",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ05_PUZZLE": {
+        "text": "マッハスピードの炎は導火線やギミック起動にも使えるぞ。",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ05_SAFETY": {
+        "text": "マッハ移動中はトゲの罠に突っ込まないよう注意しよう！",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ05_CLEAR": {
+        "text": "VJ05/06 クリア！マッハスピードマスター！",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ06_HEADER": {
+        "text": "VJ06/06：VFXパワー「ズームイン」",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ06_SUBTITLE": {
+        "text": "カメラを引き寄せてスポットライトを独占！必殺技を決めろ！",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ06_BODY": {
+        "text": "【Z】ボタン長押しでヒーローのドアップ演出「ズームイン」！<04>周囲の敵をひるませ、専用の必殺技が解禁されるぞ！",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_TUT_VJ06_INPUT": {
+        "text": "【Z】ボタン長押しでズームインVFXを発動。",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_TUT_VJ06_SPIN": {
+        "text": "ズーム中にパンチやキックで超連打ワザが炸裂するぞ！",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ06_COMBO": {
+        "text": "スローとズームインを重ねればボスにも大ダメージだ！",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ06_SPOTLIGHT": {
+        "text": "ズームのスポットライトを浴びた敵は一瞬ガードが崩れる。",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_TUT_VJ06_CLEAR": {
+        "text": "VJ06/06 クリア！基本VFXパワーをすべて習得！",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_PRACTICE_BANNER": {
+        "text": "フリープラクティスルーム",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_PRACTICE_EXIT_Z": {
+        "text": "【Z】ボタンを押すといつでも練習を終了してステージ1へ戻れます。",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_PRACTICE_CONTROLS": {
+        "text": "ダメージの心配なく上下回避や二段ジャンプ、コンボを自由に練習できます。",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_PRACTICE_DUMMY": {
+        "text": "ビアーキーの予備動作を見て上段・下段回避を反復練習しよう。",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_PRACTICE_READY": {
+        "text": "準備はいいか？【Z】を押してムービーランドへ飛び込もう！",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_PRACTICE_RETURNED": {
+        "text": "ステージ1・森のライブプレイへ復帰します……",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_CBLUE_INTRO": {
+        "text": "キャプテンブルー：いい動きだ小僧！本物のヒーローになる覚悟はできたか？",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_CBLUE_VWATCH_GIVE": {
+        "text": "キャプテンブルー：このVウォッチを受け取れ！魂を燃やしてVFXパワーを解き放て！",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_JOE_HENSHIN_CALL": {
+        "text": "ジョー：ヘンシン・ア・ゴーゴー・ベイビー！！",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_VWATCH_ACQUIRED": {
+        "text": "Vウォッチを入手！スロー（L）・マッハ（R）・ズーム（Z）が解放された！",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_VWATCH_GAUGE_TIP": {
+        "text": "VFXパワーを止めている間、VFXゲージは自動で回復します。",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_SYLVIA_OBJECTIVE": {
+        "text": "シルヴィアはムービーランドの奥に連れ去られた。突き進んで救い出せ！",
+        "palette": "DialogueWhite",
+        "page_tag": "04",
+        "scope": "StoryDialogue"
+      },
+      "VJV3_COMBAT_LOCKIN_X03": {
+        "text": "JUST GO FOR IT! 3体のビアーキーを倒してロックを解除せよ！",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_COMBAT_WAVE_CLEAR": {
+        "text": "エリアクリア！キャプテンブルーへの道が開かれた！",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_COMBAT_THORN_WARN": {
+        "text": "注意！戦闘中は右端のトゲ壁に近づきすぎないようにしよう！",
+        "palette": "AlertYellow",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_COMBAT_CRATE_HINT": {
+        "text": "「？」木箱を壊すとVフィルムや回復アイテムが手に入るぞ。",
+        "palette": "SystemCyan",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      },
+      "VJV3_COMBAT_VIEWTIFULS": {
+        "text": "ビューティフルコンボ！回避と連撃を繋げて倍率を伸ばそう！",
+        "palette": "VfxGold",
+        "page_tag": "04",
+        "scope": "FunctionalMenu"
+      },
+      "VJV3_COMBAT_LOW_LIFE": {
+        "text": "ライフ低下！敵の攻撃をしっかりかわし、回復アイテムを探そう。",
+        "palette": "HeroRed",
+        "page_tag": "04",
+        "scope": "SystemPrompt"
+      }
+    }
+  },
+  "entries": {
+    "VJV3_TUT_VJ01_HEADER": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "VJ01/06：闪避高段攻击",
+      "en_US": "VJ01/06: DODGE HIGH ATTACKS",
+      "ja_JP": "VJ01/06：上段攻撃をかわそう"
+    },
+    "VJV3_TUT_VJ01_SUBTITLE": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "看准骷髅标记，压低身位闪避！",
+      "en_US": "Read the skull warning and duck low!",
+      "ja_JP": "ドクロマークを見切って低くかわせ！"
+    },
+    "VJV3_TUT_VJ01_BODY": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "当敌人头顶出现骷髅标记时，代表即将发动高段攻击。<04>向下推摇杆即可低身灵巧避开。",
+      "en_US": "When a skull appears above an enemy, a high attack is coming.<04>Tilt the stick DOWN to duck cleanly underneath.",
+      "ja_JP": "敵の上にドクロが出たら上段攻撃の合図だ。<04>スティックを下に倒して華麗にかわそう。"
+    },
+    "VJV3_TUT_VJ01_INPUT": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "按住【下】方向（左摇杆或十字键下）闪避高段攻击。",
+      "en_US": "HOLD DOWN (Control Stick / D-Pad Down) to dodge high strikes.",
+      "ja_JP": "【下】入力（スティック／十字ボタン下）で上段攻撃を回避。"
+    },
+    "VJV3_TUT_VJ01_REWARD": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "精准闪避可让比亚基陷入眩晕，露出破绽！",
+      "en_US": "A clean dodge leaves Bia-ky dizzy and wide open!",
+      "ja_JP": "見事に回避するとビアーキーが目を回して無防備になる！"
+    },
+    "VJV3_TUT_VJ01_RETRY": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "时机稍慢！盯紧上方骷髅提示并立即按【下】。",
+      "en_US": "Timing missed! Watch the upper skull marker and press DOWN.",
+      "ja_JP": "タイミングがずれた！上のドクロを見て【下】を押そう。"
+    },
+    "VJV3_TUT_VJ01_DEMO_NOTE": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "观察画面中央乔低身闪避高段直拳的动作节奏。",
+      "en_US": "Watch Joe duck under the high punch in the center stage.",
+      "ja_JP": "画面中央のジョーが上段パンチをかいくぐる動きを見よう。"
+    },
+    "VJV3_TUT_VJ01_CLEAR": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "VJ01/06 通过！已掌握高段闪避！",
+      "en_US": "VJ01/06 CLEAR! High Dodge mastered!",
+      "ja_JP": "VJ01/06 クリア！上段回避マスター！"
+    },
+    "VJV3_TUT_VJ02_HEADER": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "VJ02/06：闪避低段攻击",
+      "en_US": "VJ02/06: DODGE LOW ATTACKS",
+      "ja_JP": "VJ02/06：下段攻撃をかわそう"
+    },
+    "VJV3_TUT_VJ02_SUBTITLE": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "识别下方骷髅提示，轻跃闪开！",
+      "en_US": "Spot the low skull warning and hop up!",
+      "ja_JP": "下のドクロマークを見極めて跳び上がれ！"
+    },
+    "VJV3_TUT_VJ02_BODY": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "当骷髅标记出现在下方时，敌人将发动下段扫击。<04>向上推摇杆即可轻巧腾空闪避。",
+      "en_US": "When the skull indicator flashes low, a sweep is coming.<04>Tilt the stick UP to vault cleanly over the strike.",
+      "ja_JP": "ドクロマークが下に光ったら下段攻撃が来るぞ。<04>スティックを上に倒して軽やかに飛び越えよう。"
+    },
+    "VJV3_TUT_VJ02_INPUT": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "按住【上】方向（左摇杆或十字键上）闪避低段攻击。",
+      "en_US": "HOLD UP (Control Stick / D-Pad Up) to dodge low sweeps.",
+      "ja_JP": "【上】入力（スティック／十字ボタン上）で下段攻撃を回避。"
+    },
+    "VJV3_TUT_VJ02_REWARD": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "成功跃过低段扫击即可瞬间令敌人眩晕！",
+      "en_US": "Vaulting over a low sweep dizzies your foe instantly!",
+      "ja_JP": "下段攻撃を飛び越えると敵が一瞬でピヨるぞ！"
+    },
+    "VJV3_TUT_VJ02_RETRY": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "被扫中了！看清下方骷髅标记并果断按【上】。",
+      "en_US": "Hit by the sweep! Watch the lower skull and tilt UP.",
+      "ja_JP": "足払いを食らった！下のドクロを見て【上】に倒そう。"
+    },
+    "VJV3_TUT_VJ02_DEMO_NOTE": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "闪避间隙请让摇杆回中，避免误触跳跃。",
+      "en_US": "Keep your stick neutral between dodges to avoid accidental jumps.",
+      "ja_JP": "回避の合間はスティックを戻して誤ジャンプを防ごう。"
+    },
+    "VJV3_TUT_VJ02_CLEAR": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "VJ02/06 通过！已掌握低段闪避！",
+      "en_US": "VJ02/06 CLEAR! Low Dodge mastered!",
+      "ja_JP": "VJ02/06 クリア！下段回避マスター！"
+    },
+    "VJV3_TUT_VJ03_HEADER": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "VJ03/06：闪避眩晕反击连段",
+      "en_US": "VJ03/06: COUNTER-DIZZY COMBO",
+      "ja_JP": "VJ03/06：回避ピヨリ＆カウンター連撃"
+    },
+    "VJV3_TUT_VJ03_SUBTITLE": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "痛击眩晕中的敌人，打出华丽高分连段！",
+      "en_US": "Strike dizzy foes for explosive Viewtiful combos!",
+      "ja_JP": "ピヨった敵に反撃を叩き込んで高得点を狙え！"
+    },
+    "VJV3_TUT_VJ03_BODY": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "每次成功闪避后立刻衔接拳脚反击。<04>在敌人眩晕期间持续连击可大幅提升华丽点数。",
+      "en_US": "Follow every successful dodge with fast punches and kicks.<04>Chain hits while enemies are dizzy to earn bonus V-Points.",
+      "ja_JP": "回避に成功したらすかさずパンチやキックで追撃しよう。<04>ピヨリ中に連撃を繋げるとVポイントが急上昇するぞ。"
+    },
+    "VJV3_TUT_VJ03_INPUT": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "闪避成功后立即按【X】出拳或【Y】踢击。",
+      "en_US": "Press X (Punch) or Y (Kick) right after a dodge.",
+      "ja_JP": "回避直後に【X】パンチまたは【Y】キックを入力。"
+    },
+    "VJV3_TUT_VJ03_SKULL": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "粉色瞄准图标表示敌人已进入最佳反击破防状态！",
+      "en_US": "Pink target icons mark enemies ready for a Viewtiful combo!",
+      "ja_JP": "ピンクのターゲットマークは反撃チャンスの合図だ！"
+    },
+    "VJV3_TUT_VJ03_AIR_TIP": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "可将眩晕敌人击飞至空中继续追击连段。",
+      "en_US": "Launch dizzy enemies skyward and juggle them mid-air.",
+      "ja_JP": "ピヨった敵を打ち上げて空中コンボを決めよう。"
+    },
+    "VJV3_TUT_VJ03_BONUS": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "同时波及多名敌人可触发双倍华丽连击倍率！",
+      "en_US": "Chain multiple enemies together for a 2x Viewtiful multiplier!",
+      "ja_JP": "複数の敵を巻き込むとビューティフル倍率が2倍に跳ね上がる！"
+    },
+    "VJV3_TUT_VJ03_CLEAR": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "VJ03/06 通过！已掌握眩晕反击！",
+      "en_US": "VJ03/06 CLEAR! Counter-Dizzy mastered!",
+      "ja_JP": "VJ03/06 クリア！カウンター連撃マスター！"
+    },
+    "VJV3_TUT_VJ04_HEADER": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "VJ04/06：VFX 能力——慢动作（Slow）",
+      "en_US": "VJ04/06: VFX POWER - SLOW",
+      "ja_JP": "VJ04/06：VFXパワー「スロー」"
+    },
+    "VJV3_TUT_VJ04_SUBTITLE": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "放慢时间流速，弹反子弹并强化每一击威力！",
+      "en_US": "Slow down time to dodge bullets and amplify every hit!",
+      "ja_JP": "時間を遅くして弾丸をかわし、一撃の威力を高めろ！"
+    },
+    "VJV3_TUT_VJ04_BODY": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "按住【L】键启动慢动作特效，扭转胶片时间。<04>期间乔会自动闪避来袭攻击，且攻击威力倍增！",
+      "en_US": "Hold L to activate Slow VFX and warp the film reel.<04>Joe auto-dodges incoming strikes and hits with double power!",
+      "ja_JP": "【L】ボタン長押しでスロー発動！フィルムの時間が遅くなる。<04>攻撃を自動でかわし、さらに一撃の威力が倍増するぞ！"
+    },
+    "VJV3_TUT_VJ04_INPUT": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "当 VFX 胶片槽有余量时，按住【L】扳机即可发动慢动作。",
+      "en_US": "HOLD L Trigger to engage Slow VFX while VFX Gauge has film.",
+      "ja_JP": "VFXゲージがある間、【L】トリガー長押しでスロー発動。"
+    },
+    "VJV3_TUT_VJ04_DEFLECT": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "在慢动作中击打飞来的子弹即可将其反震回去！",
+      "en_US": "Punch incoming bullets in Slow to fire them straight back!",
+      "ja_JP": "スロー中に飛んでくる弾を殴ればそのまま跳ね返せるぞ！"
+    },
+    "VJV3_TUT_VJ04_GAUGE": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "请在 VFX 能量耗尽前松开【L】键，避免解除变身！",
+      "en_US": "Release L before the VFX Gauge empties to keep your hero form!",
+      "ja_JP": "VFXゲージが尽きる前に【L】を離して変身を維持しよう！"
+    },
+    "VJV3_TUT_VJ04_AUDIO_CUE": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "留意放慢的胶片放映机节奏，精准把握出招时机。",
+      "en_US": "Listen for the slowed film projector reel to time your combo.",
+      "ja_JP": "スロー時の映写機サウンドに合わせて連撃を決めよう。"
+    },
+    "VJV3_TUT_VJ04_CLEAR": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "VJ04/06 通过！已掌握慢动作 VFX！",
+      "en_US": "VJ04/06 CLEAR! Slow VFX mastered!",
+      "ja_JP": "VJ04/06 クリア！スローVFXマスター！"
+    },
+    "VJV3_TUT_VJ05_HEADER": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "VJ05/06：VFX 能力——马赫极速（Mach Speed）",
+      "en_US": "VJ05/06: VFX POWER - MACH SPEED",
+      "ja_JP": "VJ05/06：VFXパワー「マッハスピード」"
+    },
+    "VJV3_TUT_VJ05_SUBTITLE": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "化身极速残影燃起烈焰，横扫成群敌人！",
+      "en_US": "Ignite with blazing speed and overwhelm crowds!",
+      "ja_JP": "超高速の残像で炎をまとい、敵の群れを蹴散らせ！"
+    },
+    "VJV3_TUT_VJ05_BODY": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "按住【R】键启动马赫极速，高速突破障碍。<04>连续攻击会让乔浑身燃起烈焰并放出残影追击！",
+      "en_US": "Hold R to unleash Mach Speed and sprint past hazards.<04>Rapid strikes ignite Joe in flames and spawn blazing afterimages!",
+      "ja_JP": "【R】ボタン長押しでマッハスピード発動！高速移動できるぞ。<04>連続攻撃で炎をまとい、分身が周囲の敵へ飛びかかる！"
+    },
+    "VJV3_TUT_VJ05_INPUT": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "按住【R】扳机发动马赫极速 VFX。",
+      "en_US": "HOLD R Trigger to activate Mach Speed VFX.",
+      "ja_JP": "【R】トリガー長押しでマッハスピードを発動。"
+    },
+    "VJV3_TUT_VJ05_FLAME": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "在马赫极速中持续出拳即可点燃炽热火焰状态！",
+      "en_US": "Keep punching in Mach Speed to burst into Red Hot flames!",
+      "ja_JP": "マッハスピード中に連打すると全身が炎に包まれるぞ！"
+    },
+    "VJV3_TUT_VJ05_PUZZLE": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "极速火焰还能点燃引信并驱动特定机关装置。",
+      "en_US": "Mach Speed fire can ignite fuses and melt frozen mechanisms.",
+      "ja_JP": "マッハスピードの炎は導火線やギミック起動にも使えるぞ。"
+    },
+    "VJV3_TUT_VJ05_SAFETY": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "极速冲刺时注意脚下荆棘陷阱，及时收势！",
+      "en_US": "Watch your footing near thorns while dashing at Mach Speed!",
+      "ja_JP": "マッハ移動中はトゲの罠に突っ込まないよう注意しよう！"
+    },
+    "VJV3_TUT_VJ05_CLEAR": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "VJ05/06 通过！已掌握马赫极速 VFX！",
+      "en_US": "VJ05/06 CLEAR! Mach Speed mastered!",
+      "ja_JP": "VJ05/06 クリア！マッハスピードマスター！"
+    },
+    "VJV3_TUT_VJ06_HEADER": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "VJ06/06：VFX 能力——特写变焦（Zoom In）",
+      "en_US": "VJ06/06: VFX POWER - ZOOM IN",
+      "ja_JP": "VJ06/06：VFXパワー「ズームイン」"
+    },
+    "VJV3_TUT_VJ06_SUBTITLE": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "拉近镜头抢占聚光灯，释放震撼特写必杀技！",
+      "en_US": "Steal the spotlight with dramatic close-up finishers!",
+      "ja_JP": "カメラを引き寄せてスポットライトを独占！必殺技を決めろ！"
+    },
+    "VJV3_TUT_VJ06_BODY": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "按住【Z】键拉近镜头进入英雄特写模式。<04>特写瞬间可震慑周围敌人，并解锁专属华丽必杀技！",
+      "en_US": "Hold Z to pull the camera in for a heroic close-up.<04>Zooming in stuns nearby foes and unlocks signature special moves!",
+      "ja_JP": "【Z】ボタン長押しでヒーローのドアップ演出「ズームイン」！<04>周囲の敵をひるませ、専用の必殺技が解禁されるぞ！"
+    },
+    "VJV3_TUT_VJ06_INPUT": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "按住【Z】键发动特写变焦 VFX。",
+      "en_US": "HOLD Z Button for Zoom-In close-up VFX.",
+      "ja_JP": "【Z】ボタン長押しでズームインVFXを発動。"
+    },
+    "VJV3_TUT_VJ06_SPIN": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "特写期间按下拳脚即可施展高速回旋连击！",
+      "en_US": "Press Punch or Kick during Zoom-In for the Red Hot One Hundred!",
+      "ja_JP": "ズーム中にパンチやキックで超連打ワザが炸裂するぞ！"
+    },
+    "VJV3_TUT_VJ06_COMBO": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "同时叠加慢动作与特写变焦，可对首领造成爆发伤害！",
+      "en_US": "Combine Slow and Zoom-In together for massive boss damage!",
+      "ja_JP": "スローとズームインを重ねればボスにも大ダメージだ！"
+    },
+    "VJV3_TUT_VJ06_SPOTLIGHT": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "被特写聚光灯照到的敌人会短暂破防硬直。",
+      "en_US": "Enemies caught in the Zoom spotlight briefly drop their guard.",
+      "ja_JP": "ズームのスポットライトを浴びた敵は一瞬ガードが崩れる。"
+    },
+    "VJV3_TUT_VJ06_CLEAR": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "VJ06/06 通过！已掌握全部核心 VFX 能力！",
+      "en_US": "VJ06/06 CLEAR! All core VFX powers mastered!",
+      "ja_JP": "VJ06/06 クリア！基本VFXパワーをすべて習得！"
+    },
+    "VJV3_PRACTICE_BANNER": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "自由练习室",
+      "en_US": "FREE PRACTICE ROOM",
+      "ja_JP": "フリープラクティスルーム"
+    },
+    "VJV3_PRACTICE_EXIT_Z": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "随时按下【Z】键即可退出自由练习室，返回第一关森林。",
+      "en_US": "Press Z Button at any time to exit Free Practice and return to Stage 1.",
+      "ja_JP": "【Z】ボタンを押すといつでも練習を終了してステージ1へ戻れます。"
+    },
+    "VJV3_PRACTICE_CONTROLS": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "可在此零惩罚自由练习上下闪避、二段跳与反击连段节奏。",
+      "en_US": "Test high/low dodges, jumps, and combo timing freely with zero damage penalty.",
+      "ja_JP": "ダメージの心配なく上下回避や二段ジャンプ、コンボを自由に練習できます。"
+    },
+    "VJV3_PRACTICE_DUMMY": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "观察比亚基的起手动作，反复演练高段与低段闪避。",
+      "en_US": "Watch the Bia-ky attack tell and practice dodging both high and low swings.",
+      "ja_JP": "ビアーキーの予備動作を見て上段・下段回避を反復練習しよう。"
+    },
+    "VJV3_PRACTICE_READY": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "热身完毕了吗？按下【Z】键立刻重返电影世界！",
+      "en_US": "Ready for action? Hit Z to jump straight back into Movieland!",
+      "ja_JP": "準備はいいか？【Z】を押してムービーランドへ飛び込もう！"
+    },
+    "VJV3_PRACTICE_RETURNED": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "正在返回第一关森林实战场景……",
+      "en_US": "Returning to Stage 1 Forest live gameplay...",
+      "ja_JP": "ステージ1・森のライブプレイへ復帰します……"
+    },
+    "VJV3_CBLUE_INTRO": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝队长（Captain Blue）：干得漂亮，小子！准备好成为真正的英雄了吗？",
+      "en_US": "Captain Blue: Looking sharp, kid! Ready to earn your own hero stripes?",
+      "ja_JP": "キャプテンブルー：いい動きだ小僧！本物のヒーローになる覚悟はできたか？"
+    },
+    "VJV3_CBLUE_VWATCH_GIVE": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "蓝队长（Captain Blue）：收下这枚 V-Watch！把你的热血化作真正的 VFX 之力！",
+      "en_US": "Captain Blue: Take this V-Watch! Channel your spirit into true VFX power!",
+      "ja_JP": "キャプテンブルー：このVウォッチを受け取れ！魂を燃やしてVFXパワーを解き放て！"
+    },
+    "VJV3_JOE_HENSHIN_CALL": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "乔：变身出发，宝贝！！（Henshin-a-Go-Go, Baby!!）",
+      "en_US": "Joe: Henshin-a-Go-Go, Baby!!",
+      "ja_JP": "ジョー：ヘンシン・ア・ゴーゴー・ベイビー！！"
+    },
+    "VJV3_VWATCH_ACQUIRED": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "已获得 V-Watch！慢动作（L）、马赫极速（R）与特写变焦（Z）已解锁！",
+      "en_US": "V-WATCH ACQUIRED! Slow (L), Mach Speed (R), and Zoom (Z) are now unlocked!",
+      "ja_JP": "Vウォッチを入手！スロー（L）・マッハ（R）・ズーム（Z）が解放された！"
+    },
+    "VJV3_VWATCH_GAUGE_TIP": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "松开 VFX 按键后，VFX 胶片能量槽将自动恢复。",
+      "en_US": "VFX Gauge recharges automatically when you pause VFX powers.",
+      "ja_JP": "VFXパワーを止めている間、VFXゲージは自動で回復します。"
+    },
+    "VJV3_SYLVIA_OBJECTIVE": {
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue",
+      "zh_CN": "西尔维娅被困在电影世界深处，立刻前进救出她！",
+      "en_US": "Sylvia is trapped deeper in Movieland. Push forward and rescue her!",
+      "ja_JP": "シルヴィアはムービーランドの奥に連れ去られた。突き進んで救い出せ！"
+    },
+    "VJV3_COMBAT_LOCKIN_X03": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "放马过来！击败全部 3 名比亚基以解除场景封锁！",
+      "en_US": "JUST GO FOR IT! Defeat all 3 Bia-ky foes to break the lock-in barrier!",
+      "ja_JP": "JUST GO FOR IT! 3体のビアーキーを倒してロックを解除せよ！"
+    },
+    "VJV3_COMBAT_WAVE_CLEAR": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "封锁区清空！通往蓝队长（Captain Blue）的道路已开启！",
+      "en_US": "ARENA CLEAR! The path to Captain Blue is now open!",
+      "ja_JP": "エリアクリア！キャプテンブルーへの道が開かれた！"
+    },
+    "VJV3_COMBAT_THORN_WARN": {
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "小心！战斗中请远离右侧荆棘墙以免持续扣血！",
+      "en_US": "Watch out! Stay clear of the right-side thorn wall during combat!",
+      "ja_JP": "注意！戦闘中は右端のトゲ壁に近づきすぎないようにしよう！"
+    },
+    "VJV3_COMBAT_CRATE_HINT": {
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "击碎“？”木箱可获取 V 胶片、回血汉堡与额外加分。",
+      "en_US": "Smash '?' crates to uncover V-Films, cheeseburgers, and bonus points.",
+      "ja_JP": "「？」木箱を壊すとVフィルムや回復アイテムが手に入るぞ。"
+    },
+    "VJV3_COMBAT_VIEWTIFULS": {
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu",
+      "zh_CN": "华丽连击达成！持续闪避并衔接连招可叠加更高倍率！",
+      "en_US": "VIEWTIFUL COMBO! Keep dodging and chaining attacks for V-Point multipliers!",
+      "ja_JP": "ビューティフルコンボ！回避と連撃を繋げて倍率を伸ばそう！"
+    },
+    "VJV3_COMBAT_LOW_LIFE": {
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt",
+      "zh_CN": "生命值偏低！请优先闪避敌人起手并寻找木箱中的回复道具。",
+      "en_US": "LOW LIFE! Dodge enemy tells and look for food crates to recover health.",
+      "ja_JP": "ライフ低下！敵の攻撃をしっかりかわし、回復アイテムを探そう。"
+    }
+  }
+}

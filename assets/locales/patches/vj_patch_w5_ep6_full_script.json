@@ -1,0 +1,904 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w5_ep6_full_script_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 112,
+  "entries": {
+    "W5_EP6S_GAUNTLET_INTRO_01": {
+      "zh_CN": "红侠乔：哇哦，Jadow 的轨道空间站居然有五座巨大的竞技场大厅！",
+      "en_US": "Viewtiful Joe: Whoa, Jadow's orbital station has five giant arena halls lined up!",
+      "ja_JP": "ビューティフル ジョー：すげえ、ジャドーの宇宙ステーションに巨大な決闘場が5つも並んでるぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GAUNTLET_INTRO_02": {
+      "zh_CN": "希尔维娅：乔，监听频道传来消息……你之前击败的五大强敌全都在空间站复活了！",
+      "en_US": "Silvia: Joe, I intercepted a transmission—all five bosses you beat are back on this station!",
+      "ja_JP": "シルヴィア：ジョー、通信を傍受したわ……あなたが倒した5人の強敵が全員ここで復活してる！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GAUNTLET_INTRO_03": {
+      "zh_CN": "红侠乔：全明星返场特别篇？哈哈，这正是动作大片最燃的终极连战！",
+      "en_US": "Viewtiful Joe: An all-star encore special? Haha, that's the hypest gauntlet in cinema!",
+      "ja_JP": "ビューティフル ジョー：オールスター再登場スペシャルか？アクション映画最高の連戦だぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GAUNTLET_INTRO_04": {
+      "zh_CN": "蓝队长：切莫轻敌，乔。这是 Six Majin 的最终试炼——华丽五人组车轮战！",
+      "en_US": "Captain Blue: Do not get careless, Joe. This is the Six Majin's trial—the Magnificent Five!",
+      "ja_JP": "キャプテン・ブルー：油断するな、ジョー。Six Majinの最終試練「華麗なる五人衆」の連戦だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GAUNTLET_INTRO_05": {
+      "zh_CN": "提示：每通过一座竞技场，走廊尽头的补给台都会提供回复汉堡与少量 V 点数。",
+      "en_US": "Tip: Between arenas, the corridor station offers a healing burger and bonus V-Points.",
+      "ja_JP": "ヒント：アリーナを突破するたび、通路の補給台で回復バーガーとVポイントが手に入る。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GAUNTLET_INTRO_06": {
+      "zh_CN": "空间站广播：欢迎来到「华丽五人组」试炼廊！请依序踏入五扇暗影之门。",
+      "en_US": "Station PA: Welcome to the Magnificent Five corridor! Enter the five shadow gates in order.",
+      "ja_JP": "ステーション放送：「華麗なる五人衆」試練回廊へようこそ！5つの影の扉を順に突破せよ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GAUNTLET_INTRO_07": {
+      "zh_CN": "红侠乔：一个个来太慢了？不过按片场排期一场场打完也挺讲究的！",
+      "en_US": "Viewtiful Joe: One by one? Fair enough—every star deserves a proper encore scene!",
+      "ja_JP": "ビューティフル ジョー：一人ずつか？まあ大スターの再登場にはちゃんとした出番が必要だよな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GAUNTLET_INTRO_08": {
+      "zh_CN": "暗影档案：Six Majin 乃 Jadow 最高干部集团，由暗黑胶片之力赋予不灭斗志。",
+      "en_US": "Dark Lore: The Six Majin are Jadow's supreme officers, fueled by undying dark film energy.",
+      "ja_JP": "暗黒伝承：Six Majinはジャドー最高幹部集団であり、暗黒フィルムの力で不滅の闘志を得る。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GAUNTLET_INTRO_09": {
+      "zh_CN": "希尔维娅：每赢下一场，通往主控室的封锁印记就会熄灭一枚。加油，乔！",
+      "en_US": "Silvia: Each victory breaks one seal locking the main control room. You've got this, Joe!",
+      "ja_JP": "シルヴィア：1勝するごとに司令室の封印が1つ解けるわ。頑張って、ジョー！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GAUNTLET_INTRO_10": {
+      "zh_CN": "华丽五人组轮战进度：第一门（查尔斯三世）",
+      "en_US": "MAGNIFICENT FIVE: Gate 1 — Charles III",
+      "ja_JP": "華麗なる五人衆：第1の扉（チャールズ3世）",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP6S_GAUNTLET_INTRO_11": {
+      "zh_CN": "华丽五人组轮战进度：第二门（浩克·戴维森）",
+      "en_US": "MAGNIFICENT FIVE: Gate 2 — Hulk Davidson",
+      "ja_JP": "華麗なる五人衆：第2の扉（ハルク・デビッドソン）",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP6S_GAUNTLET_INTRO_12": {
+      "zh_CN": "华丽五人组轮战进度：第三门（格兰·布鲁斯）",
+      "en_US": "MAGNIFICENT FIVE: Gate 3 — Gran Bruce",
+      "ja_JP": "華麗なる五人衆：第3の扉（グラン・ブルース）",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP6S_GAUNTLET_INTRO_13": {
+      "zh_CN": "华丽五人组轮战进度：第四门（另一位乔）",
+      "en_US": "MAGNIFICENT FIVE: Gate 4 — Another Joe",
+      "ja_JP": "華麗なる五人衆：第4の扉（アナザージョー）",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP6S_GAUNTLET_INTRO_14": {
+      "zh_CN": "华丽五人组轮战进度：第五门（烈焰狮子王）",
+      "en_US": "MAGNIFICENT FIVE: Gate 5 — Fire Leo",
+      "ja_JP": "華麗なる五人衆：第5の扉（ファイヤーレオ）",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP6S_GAUNTLET_INTRO_15": {
+      "zh_CN": "蓝队长：稳扎稳打，保存 VFX 能量与生命值，真正的幕后黑手就在五门之后。",
+      "en_US": "Captain Blue: Pace yourself and conserve VFX—the true mastermind waits beyond Gate 5.",
+      "ja_JP": "キャプテン・ブルー：ペースを保ちVFXを温存しろ。真の黒幕は5つの扉の先にいる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GAUNTLET_INTRO_16": {
+      "zh_CN": "已保存临时检查点：华丽五人组试炼廊入口。",
+      "en_US": "Checkpoint reached: Magnificent Five Trial Corridor Entrance.",
+      "ja_JP": "チェックポイント到達：華麗なる五人衆・試練回廊入口。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE1_PRE_01": {
+      "zh_CN": "查尔斯三世：久违了，红侠乔。古堡那一夜的失礼，今晚就在星海之下加倍奉还！",
+      "en_US": "Charles III: Long time no see, Viewtiful Joe. Tonight I repay your rudeness under the stars!",
+      "ja_JP": "チャールズ3世：お久しぶりですな、ビューティフル ジョー。古城の無礼、星空の下で返しますぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE1_PRE_02": {
+      "zh_CN": "红侠乔：查尔斯三世？你的燕尾服干洗得挺快啊，不过马上又要起皱了！",
+      "en_US": "Viewtiful Joe: Charles III? Fast dry-cleaning on that tuxedo—too bad it's about to wrinkle!",
+      "ja_JP": "ビューティフル ジョー：チャールズ3世！礼服のクリーニングが早いな、またシワだらけにしてやるぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE1_PRE_03": {
+      "zh_CN": "查尔斯三世：哼，在暗黑胶片的增幅下，我的音速蝠翼比古堡时期锋利十倍！",
+      "en_US": "Charles III: Amplified by dark film, my sonic wings strike far sharper than in the castle!",
+      "ja_JP": "チャールズ3世：暗黒フィルムの力で、私の音波の翼は古城の時より遥かに鋭いのです！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE1_PRE_04": {
+      "zh_CN": "提示：空间站穹顶依然可供查尔斯三世倒挂，准备好空中特写踢击将其击落！",
+      "en_US": "Tip: Charles III still clings to the dome—ready aerial Zoom In kicks to drop him!",
+      "ja_JP": "ヒント：ドーム天井に張り付くチャールズ3世を空中ズームインキックで撃ち落とせ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE1_PRE_05": {
+      "zh_CN": "红侠乔：第一场返场秀开演！Henshin-a-Go-Go, Baby！",
+      "en_US": "Viewtiful Joe: Encore Match One—action! Henshin-a-Go-Go, Baby!",
+      "ja_JP": "ビューティフル ジョー：再戦第1幕、アクション！ヘンシン・ア・ゴー・ゴー、ベイビー！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE1_POST_01": {
+      "zh_CN": "查尔斯三世：唔……优雅的贵族竟然二度败于同一招……真是令人汗颜……",
+      "en_US": "Charles III: Ngh... Bested twice by the same fiery flair... How utterly mortifying...",
+      "ja_JP": "チャールズ3世：ぐっ……同じ熱き拳に二度も敗れるとは……貴族の名折れですな……",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE1_POST_02": {
+      "zh_CN": "红侠乔：一胜到手！下次记得换套耐打点的运动服再来客串吧，伯爵！",
+      "en_US": "Viewtiful Joe: One down! Try a tougher tracksuit for your next cameo, Count!",
+      "ja_JP": "ビューティフル ジョー：まず1勝！次は動きやすいジャージでゲスト出演しな、伯爵！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE1_POST_03": {
+      "zh_CN": "第一枚暗影印记熄灭！通往第二门的重力走廊已解除封锁。",
+      "en_US": "First shadow seal broken! The corridor leading to Gate 2 is now unlocked.",
+      "ja_JP": "1つ目の影の封印が消滅！第2の扉へ続く通路が開放された。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE1_POST_04": {
+      "zh_CN": "希尔维娅：漂亮的首胜，乔！前面第二门传来震耳欲聋的战斧摩擦声！",
+      "en_US": "Silvia: Clean opener, Joe! I can hear a roaring battleaxe scraping behind Gate 2!",
+      "ja_JP": "シルヴィア：見事な1勝目よ、ジョー！第2の扉の奥から戦斧の凄まじい音が聞こえるわ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE1_POST_05": {
+      "zh_CN": "蓝队长：别忘了拾取走廊补给，调整呼吸迎接浩克·戴维森的猛攻。",
+      "en_US": "Captain Blue: Grab the corridor supplies and catch your breath before Hulk Davidson.",
+      "ja_JP": "キャプテン・ブルー：通路の補給を忘れずに回収し、ハルク・デビッドソン戦に備えろ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE1_LORE_01": {
+      "zh_CN": "暗影档案：查尔斯三世原为暗黑剧场的首席编舞，最擅长以华尔兹节奏支配空中战。",
+      "en_US": "Dark Lore: Charles III once choreographed the Dark Theater, turning aerial duels into waltzes.",
+      "ja_JP": "暗黒伝承：チャールズ3世は暗黒劇場の首席振付師で、空中戦をワルツのように支配する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE1_LORE_02": {
+      "zh_CN": "暗影档案：其蝠翼披风由高密度暗影纤维织成，唯有慢动作重击可彻底撕裂防御。",
+      "en_US": "Dark Lore: Woven from dense shadow fibers, his cape yields only to Slow-boosted heavy strikes.",
+      "ja_JP": "暗黒伝承：高密度の影繊維で織られたマントはスロー強化の強打でのみ貫ける。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE1_LORE_03": {
+      "zh_CN": "战绩记录：第一门查尔斯三世返场战圆满落幕！",
+      "en_US": "Record: Gate 1 Charles III encore victory logged!",
+      "ja_JP": "戦績記録：第1の扉チャールズ3世との再戦に勝利！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE1_LORE_04": {
+      "zh_CN": "连战激励：剩余四门，保持巅峰手感继续前进！",
+      "en_US": "Gauntlet Boost: Four gates remain—keep that peak combo rhythm rolling!",
+      "ja_JP": "連戦ボーナス：残り4つの扉、最高の調子で突き進め！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE2_PRE_01": {
+      "zh_CN": "浩克·戴维森：嗷哈哈！红衣小鬼，三番战终于轮到本大爷登场啦！",
+      "en_US": "Hulk Davidson: Gwahaha! Red runt, round three is finally mine to smash!",
+      "ja_JP": "ハルク・デビッドソン：ガハハハ！赤い小僧、3度目の正直は俺様の出番だぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE2_PRE_02": {
+      "zh_CN": "红侠乔：又是你啊，浩克·戴维森！连战三场都不腻，你真是敬业的头号反派龙套！",
+      "en_US": "Viewtiful Joe: You again, Hulk Davidson? Three rematches—talk about a dedicated villain!",
+      "ja_JP": "ビューティフル ジョー：またお前かハルク・デビッドソン！3回連続とは熱心な悪役だな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE2_PRE_03": {
+      "zh_CN": "浩克·戴维森：少废话！今天把你连同这座金属大厅一起劈成两半！",
+      "en_US": "Hulk Davidson: Less lip! Today I split you and this steel arena clean in two!",
+      "ja_JP": "ハルク・デビッドソン：減らず口はいい！この鋼鉄アリーナごと真っ二つにしてやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE2_PRE_04": {
+      "zh_CN": "提示：依旧善用慢动作反弹追踪导弹，在火焰护甲熄灭时倾泻全力输出！",
+      "en_US": "Tip: Deflect homing missiles in Slow and unload maximum damage while his flames fade!",
+      "ja_JP": "ヒント：追尾ミサイルをスローで蹴り返し、炎装甲が消えた隙に最大火力を叩き込め！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE2_PRE_05": {
+      "zh_CN": "红侠乔：来吧大块头，让我给你颁发「三连败纪念奖杯」！",
+      "en_US": "Viewtiful Joe: Come on big guy—time to hand you your three-peat defeat trophy!",
+      "ja_JP": "ビューティフル ジョー：来いよデカブツ、3連敗記念トロフィーを贈呈してやるぜ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE2_POST_01": {
+      "zh_CN": "浩克·戴维森：呜哇啊……怎么又飞出去了……本大爷的战斧居然又输了……",
+      "en_US": "Hulk Davidson: Gwaaah... Flying again... My trusty battleaxe let me down thrice...",
+      "ja_JP": "ハルク・デビッドソン：うわああ……また吹き飛ばされた……俺の戦斧が3度も負けるとは……",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE2_POST_02": {
+      "zh_CN": "红侠乔：两胜到手！力量再大，打不中红侠乔也是白搭！",
+      "en_US": "Viewtiful Joe: Two down! All that muscle means nothing if you can't tag Viewtiful Joe!",
+      "ja_JP": "ビューティフル ジョー：これで2勝！いくら怪力でも当たらなきゃ意味がないぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE2_POST_03": {
+      "zh_CN": "第二枚暗影印记熄灭！通往第三门的水幕通道开启。",
+      "en_US": "Second shadow seal broken! The hydro corridor to Gate 3 opens.",
+      "ja_JP": "2つ目の影の封印が消滅！第3の扉へ続く水幕通路が開いた。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE2_POST_04": {
+      "zh_CN": "希尔维娅：连下两城！下一间大厅充满了海水气息，格兰·布鲁斯肯定在里面！",
+      "en_US": "Silvia: Two straight wins! Saltwater fills the next hall—Gran Bruce is definitely inside!",
+      "ja_JP": "シルヴィア：2連勝よ！次のホールは潮の匂いがするわ、グラン・ブルースが待ち構えてる！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE2_POST_05": {
+      "zh_CN": "蓝队长：注意调整节奏，水下战斗的浮力与地面略有不同。",
+      "en_US": "Captain Blue: Adjust your timing—underwater buoyancy shifts your jump arc.",
+      "ja_JP": "キャプテン・ブルー：リズムを切り替えろ。水中戦の浮力は地上とは感覚が異なるぞ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE2_LORE_01": {
+      "zh_CN": "暗影档案：浩克·戴维森曾是暴走片场的重装替身，被 Jadow 改造成火焰犀牛怪人。",
+      "en_US": "Dark Lore: Once a heavy stunt bruiser, Jadow rebuilt Hulk Davidson into a blazing rhino.",
+      "ja_JP": "暗黒伝承：かつて重装スタントマンだったハルク・デビッドソンはジャドーに改造された。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE2_LORE_02": {
+      "zh_CN": "暗影档案：尽管屡败屡战，他在 Six Majin 中仍以惊人的耐力与豪爽性格著称。",
+      "en_US": "Dark Lore: Despite repeated losses, he remains famed among the Six Majin for sheer grit.",
+      "ja_JP": "暗黒伝承：敗れても立ち上がる頑丈さと豪快さでSix Majin内でも一目置かれている。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE2_LORE_03": {
+      "zh_CN": "战绩记录：第二门浩克·戴维森三番战彻底告捷！",
+      "en_US": "Record: Gate 2 Hulk Davidson trilogy showdown cleared!",
+      "ja_JP": "戦績記録：第2の扉ハルク・デビッドソン三番勝負に完勝！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE2_LORE_04": {
+      "zh_CN": "连战激励：已过近半，补充体力迈向深海竞技场！",
+      "en_US": "Gauntlet Boost: Nearly halfway—grab supplies and dive into the aqua arena!",
+      "ja_JP": "連戦ボーナス：折り返し目前だ！体力を整えて深海アリーナへ進め！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE3_PRE_01": {
+      "zh_CN": "格兰·布鲁斯：嗷呜哈哈！小鱼儿又自己游进水池了，这次可没有潜艇给你逃跑！",
+      "en_US": "Gran Bruce: Gwahaha! The little fish swam right back—no submarine escape this time!",
+      "ja_JP": "グラン・ブルース：ガハハハ！小魚がまた飛び込んできたな、今回は逃げ場なんてねえぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE3_PRE_02": {
+      "zh_CN": "红侠乔：居然在太空站里建了个巨型水族馆？好啊，我来请你再吃一顿水雷大餐！",
+      "en_US": "Viewtiful Joe: A giant aquarium in space? Sweet—let me serve you another mine buffet!",
+      "ja_JP": "ビューティフル ジョー：宇宙に巨大水族館を作ったのか？なら機雷フルコースをおかわりだ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE3_PRE_03": {
+      "zh_CN": "格兰·布鲁斯：哼！这回的水雷威力翻倍，看你还能不能把它们踢进本大爷嘴里！",
+      "en_US": "Gran Bruce: Hmph! These mines pack double punch—try kicking 'em into my jaws now!",
+      "ja_JP": "グラン・ブルース：ふん！今回の機雷は威力倍増だ、俺の口に蹴り込めるか試してみな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE3_PRE_04": {
+      "zh_CN": "提示：水雷引爆时机依旧受慢动作控制，耐心等待巨鲨扑咬瞬间反击！",
+      "en_US": "Tip: Slow still controls mine detonation—wait for his open-jaw lunge to counter!",
+      "ja_JP": "ヒント：機雷の起爆はスローで制御できる。大口で突進する瞬間を冷静に狙え！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE3_PRE_05": {
+      "zh_CN": "红侠乔：第三场返场秀，深海巨鲨准备接招！",
+      "en_US": "Viewtiful Joe: Encore Match Three—deep-sea shark, brace for impact!",
+      "ja_JP": "ビューティフル ジョー：再戦第3幕、深海ザメ覚悟しな！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE3_POST_01": {
+      "zh_CN": "格兰·布鲁斯：咕噜噜……可恶……又吞了一肚子水雷……这红衣小子太邪门了……",
+      "en_US": "Gran Bruce: Glub... Curse you... Swallowed mines again... This red kid is unreal...",
+      "ja_JP": "グラン・ブルース：ゴボボ……くそっ……また機雷を飲まされた……化け物め……",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE3_POST_02": {
+      "zh_CN": "红侠乔：三连胜达成！深海霸王也得乖乖给红侠乔让道！",
+      "en_US": "Viewtiful Joe: Three in a row! Even the terror of the deep steps aside for Viewtiful Joe!",
+      "ja_JP": "ビューティフル ジョー：3連勝達成！深海の覇王も俺の前には道を譲るしかないぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE3_POST_03": {
+      "zh_CN": "第三枚暗影印记熄灭！通往第四门的霓虹走廊点亮。",
+      "en_US": "Third shadow seal broken! The neon corridor to Gate 4 illuminates.",
+      "ja_JP": "3つ目の影の封印が消滅！第4の扉へ続くネオン回廊が点灯した。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE3_POST_04": {
+      "zh_CN": "希尔维娅：只剩最后两扇门了，乔！下一位是速度最快的另一位乔！",
+      "en_US": "Silvia: Only two gates left, Joe! Up next is the lightning-fast Another Joe!",
+      "ja_JP": "シルヴィア：残りあと2つよ、ジョー！次は最速のライバル、アナザージョーだわ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE3_POST_05": {
+      "zh_CN": "蓝队长：面对镜像对手切记保持冷静，看清分身后再用慢动作锁定本体。",
+      "en_US": "Captain Blue: Keep calm against your mirror—read the decoys in Slow before striking.",
+      "ja_JP": "キャプテン・ブルー：鏡の宿敵には冷静さが命だ。スローで本体を見極めてから叩け。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE3_LORE_01": {
+      "zh_CN": "暗影档案：格兰·布鲁斯统治着电影世界的暗流海域，对深海潜艇舰队拥有绝对指挥权。",
+      "en_US": "Dark Lore: Gran Bruce ruled Movieland's abyssal trenches and commanded Jadow's sub fleet.",
+      "ja_JP": "暗黒伝承：グラン・ブルースは映画世界の深海を支配し、ジャドー潜水艦隊を率いていた。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE3_LORE_02": {
+      "zh_CN": "暗影档案：他的巨齿能咬碎战舰装甲，却偏偏抵挡不住慢动作加速后的水雷内爆。",
+      "en_US": "Dark Lore: His jaws crush warship hulls, yet cannot withstand Slow-boosted internal blasts.",
+      "ja_JP": "暗黒伝承：戦艦装甲をも噛み砕く顎も、口内で炸裂する機雷の衝撃には耐えられない。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE3_LORE_03": {
+      "zh_CN": "战绩记录：第三门格兰·布鲁斯返场战大获全胜！",
+      "en_US": "Record: Gate 3 Gran Bruce encore battle conquered!",
+      "ja_JP": "戦績記録：第3の扉グラン・ブルースとの再戦を制覇！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE3_LORE_04": {
+      "zh_CN": "连战激励：三连胜气势如虹，直奔第四门镜像大厅！",
+      "en_US": "Gauntlet Boost: Three straight wins—charge into the Gate 4 mirror arena!",
+      "ja_JP": "連戦ボーナス：3連勝の勢いのまま第4の扉・鏡のアリーナへ突入せよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE4_PRE_01": {
+      "zh_CN": "另一位乔：哼，果然走到这里了啊。在蓝色港口留下的遗憾，就在这里了结吧。",
+      "en_US": "Another Joe: Hmph, knew you'd make it here. Let's finish what we started at Blue Harbor.",
+      "ja_JP": "アナザージョー：ふん、やはりここまで来たか。青い港の決着をここでつけようぜ。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE4_PRE_02": {
+      "zh_CN": "红侠乔：正合我意，另一位乔！咱们再来一场酣畅淋漓的极速对决！",
+      "en_US": "Viewtiful Joe: Right back at you, Another Joe! Let's run an all-out speed rematch!",
+      "ja_JP": "ビューティフル ジョー：望むところだ、アナザージョー！最高のスピード再戦をやろうぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE4_PRE_03": {
+      "zh_CN": "另一位乔：这一次我不会再保留任何实力——暗影连斩与暗黑战机，全数接下吧！",
+      "en_US": "Another Joe: No holding back this time—take my shadow blitz and dark fighter together!",
+      "ja_JP": "アナザージョー：今度は一切手加減なしだ——影の連撃も暗黒戦機もすべて受け止めてみろ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE4_PRE_04": {
+      "zh_CN": "提示：用慢动作观察分身光晕，同时留神高空掠过的暗黑战机光束！",
+      "en_US": "Tip: Spot the real body's aura in Slow while watching overhead for dark jet beams!",
+      "ja_JP": "ヒント：スローで本体のオーラを見抜きつつ、上空の暗黒戦機ビームにも警戒しろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE4_PRE_05": {
+      "zh_CN": "红侠乔：第四场返场秀，真假红侠巅峰再战！",
+      "en_US": "Viewtiful Joe: Encore Match Four—the ultimate mirror clash begins!",
+      "ja_JP": "ビューティフル ジョー：再戦第4幕、真偽紅侠の頂上対決だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE4_POST_01": {
+      "zh_CN": "另一位乔：呵……终究还是输给你半分。去吧，烈焰狮子王和那位大人就在前方等你。",
+      "en_US": "Another Joe: Heh... Still half a step behind you. Go on—Fire Leo and the master wait ahead.",
+      "ja_JP": "アナザージョー：フッ……やはり一歩及ばないか。行け、ファイヤーレオとあの方が待っている。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE4_POST_02": {
+      "zh_CN": "红侠乔：谢了，伙计！等你下次不再替 Jadow 干活，咱们再堂堂正正比试一场！",
+      "en_US": "Viewtiful Joe: Thanks, pal! Next time you're off Jadow's payroll, let's spar for fun!",
+      "ja_JP": "ビューティフル ジョー：ありがとよ！次にジャドーを抜けたら正々堂々と手合わせしようぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE4_POST_03": {
+      "zh_CN": "第四枚暗影印记熄灭！最后一扇门后传来炽热的岩浆咆哮。",
+      "en_US": "Fourth shadow seal broken! A blazing magma roar echoes behind the final gate.",
+      "ja_JP": "4つ目の影の封印が消滅！最後の扉の奥から灼熱の咆哮が響き渡る。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE4_POST_04": {
+      "zh_CN": "希尔维娅：四连胜了！最后一道门就是烈焰狮子王，过了他就能直面幕后黑手！",
+      "en_US": "Silvia: Four straight! Fire Leo guards the last gate—beat him to reach the mastermind!",
+      "ja_JP": "シルヴィア：4連勝よ！最後の扉はファイヤーレオ、倒せばいよいよ黒幕の元へ辿り着くわ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE4_POST_05": {
+      "zh_CN": "蓝队长：把补给品全部用上，乔！拿出你最完美的五连闪避征服烈焰狮子王！",
+      "en_US": "Captain Blue: Use your corridor supplies well, Joe! Conquer Fire Leo with flawless dodges!",
+      "ja_JP": "キャプテン・ブルー：補給を万全にしろ、ジョー！完璧な連続回避でファイヤーレオを制圧せよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE4_LORE_01": {
+      "zh_CN": "暗影档案：另一位乔虽诞生于暗黑胶片，却在交锋中逐渐认同了红侠乔的英雄信念。",
+      "en_US": "Dark Lore: Born of dark film, Another Joe came to respect Viewtiful Joe's hero creed.",
+      "ja_JP": "暗黒伝承：暗黒フィルムから生まれたアナザージョーは戦いの中でジョーの信念を認めた。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE4_LORE_02": {
+      "zh_CN": "暗影档案：他所驾驭的暗黑 Six Machine 具备高速巡航与精准激光压制火力。",
+      "en_US": "Dark Lore: His Dark Six Machine delivers supersonic passes and pinpoint laser barrages.",
+      "ja_JP": "暗黒伝承：彼が操るダーク・シックスマシンは超音速巡航と精密レーザー砲撃を誇る。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE4_LORE_03": {
+      "zh_CN": "战绩记录：第四门另一位乔镜像再战完胜！",
+      "en_US": "Record: Gate 4 Another Joe mirror rematch conquered!",
+      "ja_JP": "戦績記録：第4の扉アナザージョーとの宿敵再戦に勝利！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE4_LORE_04": {
+      "zh_CN": "连战激励：仅剩最后一门，胜利就在咫尺之间！",
+      "en_US": "Gauntlet Boost: One final gate remains—victory is within reach!",
+      "ja_JP": "連戦ボーナス：残る扉はあと一つ！完全制覇は目の前だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE5_PRE_01": {
+      "zh_CN": "烈焰狮子王：吼哈哈哈！红侠乔，能一路连破四门来到本王面前，果然名不虚传！",
+      "en_US": "Fire Leo: Gwahaha! Clearing four gates to stand before me—you live up to the legend!",
+      "ja_JP": "ファイヤーレオ：ガハハハ！4つの扉を破り俺の前に立つとは、さすがの腕前だ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE5_PRE_02": {
+      "zh_CN": "红侠乔：压轴出场当然得是最燃的对手！烈焰狮子王，让我再一次熄灭你的怒火吧！",
+      "en_US": "Viewtiful Joe: Saved the hottest fight for last! Fire Leo, let's douse those flames again!",
+      "ja_JP": "ビューティフル ジョー：トリを飾るのは一番熱い相手だよな！もう一度その炎を消してやるぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE5_PRE_03": {
+      "zh_CN": "烈焰狮子王：很好！作为华丽五人组的最终守门人，本王将倾尽全部熔岩之力！",
+      "en_US": "Fire Leo: Splendid! As final guardian of the Magnificent Five, I unleash full magma fury!",
+      "ja_JP": "ファイヤーレオ：よかろう！華麗なる五人衆の最終番人として、全マグマの力を解き放つ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE5_PRE_04": {
+      "zh_CN": "提示：切记先用慢动作完整闪避连爪熄灭火焰护盾，再发动特写连击终结对手！",
+      "en_US": "Tip: Dodge his full claw flurry in Slow to drop the flame shield before Zoom In combos!",
+      "ja_JP": "ヒント：スローで連続爪撃を完全回避して炎バリアを消し、ズームイン連撃で決めろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE5_PRE_05": {
+      "zh_CN": "红侠乔：华丽五人组最终战！Henshin-a-Go-Go, Baby！",
+      "en_US": "Viewtiful Joe: Final gate of the Magnificent Five! Henshin-a-Go-Go, Baby!",
+      "ja_JP": "ビューティフル ジョー：華麗なる五人衆・最終戦！ヘンシン・ア・ゴー・ゴー、ベイビー！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE5_POST_01": {
+      "zh_CN": "烈焰狮子王：哈哈哈……真是一场无悔的激战！红侠乔，你有资格直面 Six Majin 的顶点！",
+      "en_US": "Fire Leo: Hahaha... A battle with no regrets! You've earned the right to face our summit!",
+      "ja_JP": "ファイヤーレオ：ハハハ……悔いのない激闘だった！お前にはSix Majinの頂へ挑む資格がある！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE5_POST_02": {
+      "zh_CN": "红侠乔：五连胜制霸！谢啦，狮子王！现在谁也挡不住我去救希尔维娅了！",
+      "en_US": "Viewtiful Joe: Five-for-five sweep! Thanks, Leo—nothing stops me from saving Silvia now!",
+      "ja_JP": "ビューティフル ジョー：5連勝完全制覇！ありがとよレオ、もう誰も俺を止められねえ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE5_POST_03": {
+      "zh_CN": "全部五枚暗影印记悉数粉碎！通往空间站核心王座的大门轰然洞开！",
+      "en_US": "All five shadow seals shattered! The grand doors to the station's core throne swing wide!",
+      "ja_JP": "5つの影の封印がすべて砕け散った！ステーション中枢の玉座へ続く大扉が開く！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE5_POST_04": {
+      "zh_CN": "希尔维娅：太厉害了，乔！你真的打穿了华丽五人组！我就在核心王座大厅里！",
+      "en_US": "Silvia: Unbelievable, Joe! You beat all five! I'm right inside the core throne hall!",
+      "ja_JP": "シルヴィア：すごすぎるわ、ジョー！本当に5人全員倒したのね！私は玉座ホールにいるわ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_GATE5_POST_05": {
+      "zh_CN": "蓝队长：乔……推开最后那扇门之前，你必须做好面对残酷真相的心理准备。",
+      "en_US": "Captain Blue: Joe... Before opening that final door, steel yourself for a shocking truth.",
+      "ja_JP": "キャプテン・ブルー：ジョー……最後の扉を開ける前に、衝撃の真実へ立ち向かう覚悟を決めろ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_DARK_LORE_01": {
+      "zh_CN": "暗黑 Six Majin 秘录：六魔人象征着银幕反派的六大原型——暗夜、暴焰、深渊、镜像、烈阳与雷霆。",
+      "en_US": "Dark Six Majin Lore: The Six Majin embody six cinema archetypes—Night, Flame, Abyss, Mirror, Sun, and Thunder.",
+      "ja_JP": "暗黒Six Majin秘録：六魔人は銀幕の悪役の6つの象徴——闇夜、暴炎、深淵、鏡像、烈陽、雷霆を体現する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_DARK_LORE_02": {
+      "zh_CN": "暗黑 Six Majin 秘录：前五位皆已倒在红侠乔的拳下，唯有第六位「蓝王」仍隐身于王座雷云之中。",
+      "en_US": "Dark Six Majin Lore: Five have fallen to Viewtiful Joe; only the sixth, King Blue, waits in thunderclouds.",
+      "ja_JP": "暗黒Six Majin秘録：五人はジョーに敗れ、残る六人目「キング・ブルー」のみが玉座の雷雲に潜む。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_DARK_LORE_03": {
+      "zh_CN": "暗黑 Six Majin 秘录：蓝王掌控着与 V-Watch 同源的雷霆 VFX，能扭曲现实与电影世界的边界。",
+      "en_US": "Dark Six Majin Lore: King Blue wields thunder VFX from the same source as the V-Watch, bending reality.",
+      "ja_JP": "暗黒Six Majin秘録：キング・ブルーはVウォッチと同源の雷霆VFXを操り、現実と映画の境界を歪める。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_DARK_LORE_04": {
+      "zh_CN": "暗黑 Six Majin 秘录：Jadow 企图借希尔维娅的生命能量贯通银幕裂隙，将全宇宙改写为暗黑片场。",
+      "en_US": "Dark Six Majin Lore: Jadow seeks Silvia's life force to breach the screen and remake reality into a dark set.",
+      "ja_JP": "暗黒Six Majin秘録：ジャドーはシルヴィアの力で銀幕の壁を破り、現実世界を暗黒映画へ塗り替えようとした。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_DARK_LORE_05": {
+      "zh_CN": "暗黑 Six Majin 秘录：唯有集齐慢动作、Mach Speed 与特写镜头奥义的真红英雄，方能终结这场浩劫。",
+      "en_US": "Dark Six Majin Lore: Only a crimson hero mastering Slow, Mach Speed, and Zoom In can end this crisis.",
+      "ja_JP": "暗黒Six Majin秘録：スロー、マッハスピード、ズームインを極めた真紅の英雄のみが危機を終わらせられる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_DARK_LORE_06": {
+      "zh_CN": "王座低语：来吧，红侠乔……让我亲自见证你是否配得上「Viewtiful」之名！",
+      "en_US": "Throne Voice: Come, Viewtiful Joe... Prove to me you truly deserve the name Viewtiful!",
+      "ja_JP": "玉座の声：来るがいい、ビューティフル ジョー……「Viewtiful」の名に相応しいか見極めよう！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_DARK_LORE_07": {
+      "zh_CN": "红侠乔：这声音……怎么听着有点耳熟？不管你是谁，放开希尔维娅！",
+      "en_US": "Viewtiful Joe: That voice... Why does it sound familiar? Whoever you are, let Silvia go!",
+      "ja_JP": "ビューティフル ジョー：この声……どこか聞き覚えがあるな？誰だろうとシルヴィアを返せ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_DARK_LORE_08": {
+      "zh_CN": "第 6 集「The Magnificent Five」全五连战通关！最终决战近在眼前！",
+      "en_US": "Episode 6 'The Magnificent Five' Gauntlet Clear! The grand finale awaits!",
+      "ja_JP": "エピソード6「The Magnificent Five」五連戦クリア！最終決戦がいよいよ幕を開ける！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_DARK_LORE_09": {
+      "zh_CN": "解锁隐藏秘录：暗黑 Six Majin 全六席完整档案已收录至剧集资料库。",
+      "en_US": "Lore Unlocked: Complete Dark Six Majin six-seat dossier added to the Episode Archive.",
+      "ja_JP": "秘録解放：暗黒Six Majin全6席の完全アーカイブが資料室に登録された。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_DARK_LORE_10": {
+      "zh_CN": "蓝队长寄语：前方的雷霆王座将是你最难忘的一幕，全力以赴吧，红侠乔！",
+      "en_US": "Captain Blue's Note: The thunder throne ahead will be your greatest scene—give it all, Joe!",
+      "ja_JP": "キャプテン・ブルーの言葉：先の雷霆玉座は最高の名場面になる。全力を出し切れ、ジョー！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP6S_EP6_SHOP_TIP_01": {
+      "zh_CN": "商店建议：最终集面对蓝王与终极首领前，请补满 Take 2 与生命上限！",
+      "en_US": "Shop Tip: Max out Take 2 and Life Up before facing King Blue in the grand finale!",
+      "ja_JP": "ショップ助言：最終決戦のキング・ブルー戦に備え、テイク2とライフアップを最大まで揃えよう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP6S_EP6_SHOP_TIP_02": {
+      "zh_CN": "商店建议：善用炽热百烈拳与慢动作组合，可大幅缩短终局多阶段战斗耗时。",
+      "en_US": "Shop Tip: Combine Red Hot One Hundred with Slow to shred multi-phase finale bosses.",
+      "ja_JP": "ショップ助言：レッドホットワンハンドレッドとスローの組み合わせで最終戦を短期決着させよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP6S_EP6_SHOP_TIP_03": {
+      "zh_CN": "商店建议：粉红冲击炸弹与回旋镖在牵制高速雷电攻击时非常有效。",
+      "en_US": "Shop Tip: Shocking Pink and Voomerang help control space against rapid thunder strikes.",
+      "ja_JP": "ショップ助言：ショッキングピンクとブーメランは高速な雷撃戦での牽制に大活躍する。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP6S_EP6_SHOP_TIP_04": {
+      "zh_CN": "商店建议：开启 VFX 涡轮充能器满级强化，确保高潮连战零能量断档。",
+      "en_US": "Shop Tip: Max VFX Turbo Charger keeps your gauge topped off during marathon duels.",
+      "ja_JP": "ショップ助言：VFXターボチャージャーを最大強化し、長期戦でのゲージ枯渇を防ごう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP6S_EP6_RANK_RAINBOW": {
+      "zh_CN": "评价 Rainbow-V：五大强敌无伤通杀！红侠乔登顶动作游戏殿堂！",
+      "en_US": "Rank Rainbow-V: Flawless sweep of the Magnificent Five! Action hall-of-fame glory!",
+      "ja_JP": "ランク レインボーV：五人衆をノーミス完全制覇！アクション史に残る伝説だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP6S_EP6_RANK_V": {
+      "zh_CN": "评价 V：气势如虹的五连胜，每一场首领战都宛如黄金胶片名场面！",
+      "en_US": "Rank V: Roaring five-boss streak—every duel played like a golden reel highlight!",
+      "ja_JP": "ランクV：圧巻の5連勝！すべてのボス戦が黄金フィルム級の名場面だったぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP6S_EP6_RANK_A": {
+      "zh_CN": "评价 A：出色的五人组连战表现，优化单场通关时间即可问鼎 V 评价。",
+      "en_US": "Rank A: Strong gauntlet clear! Tighten individual boss times to clinch Rank V.",
+      "ja_JP": "ランクA：見事な五連戦攻略だ。各戦のタイムを縮めればランクVに届くぞ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP6S_EP6_RANK_B": {
+      "zh_CN": "评价 B：稳扎稳打连克五大首领，已具备挑战最终幕的实力！",
+      "en_US": "Rank B: Steady gauntlet victory over all five bosses—ready for the grand finale!",
+      "ja_JP": "ランクB：堅実に五大ボスを撃破！最終決戦へ挑む実力は十分だ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP6S_EP6_RANK_C": {
+      "zh_CN": "评价 C：五连战消耗巨大，记住每战间及时利用补给汉堡恢复状态。",
+      "en_US": "Rank C: Marathon gauntlet took a toll—always grab corridor burgers between rounds.",
+      "ja_JP": "ランクC：五連戦は消耗が激しい。合間の回復バーガーを必ず活用して挑もう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP6S_EP6_STAT_HEADER": {
+      "zh_CN": "第 6 集片场结算：华丽五人组连战与暗黑六魔人试炼记录",
+      "en_US": "Episode 6 Stage Results: Magnificent Five Gauntlet Record",
+      "ja_JP": "エピソード6 リザルト：華麗なる五人衆・五連戦の記録",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP6S_EP6_RETRY_GAUNTLET": {
+      "zh_CN": "要重新挑战当前华丽五人组竞技场对决吗？",
+      "en_US": "Retry the current Magnificent Five arena battle?",
+      "ja_JP": "現在の華麗なる五人衆アリーナ戦に再挑戦しますか？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_EP6S_EP6_SAVE_PROMPT": {
+      "zh_CN": "是否将第 6 集通关进度保存至记忆卡插槽 A？",
+      "en_US": "Save Episode 6 clear progress to Memory Card Slot A?",
+      "ja_JP": "エピソード6のクリアデータをメモリーカード スロットAに保存しますか？",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_EP6S_EP6_NEXT_EPISODE": {
+      "zh_CN": "最终集预告：第 7 集「The Viewtiful Escape」终极决战即将开拍！",
+      "en_US": "Final Episode: Episode 7 'The Viewtiful Escape' grand finale begins!",
+      "ja_JP": "最終回予告：エピソード7「The Viewtiful Escape」最終決戦が開演！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP6S_EP6_HUD_SEAL_1": {
+      "zh_CN": "暗影封印解除进度：1 / 5",
+      "en_US": "SHADOW SEALS BROKEN: 1 / 5",
+      "ja_JP": "影の封印解除：1 / 5",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP6S_EP6_HUD_SEAL_2": {
+      "zh_CN": "暗影封印解除进度：2 / 5",
+      "en_US": "SHADOW SEALS BROKEN: 2 / 5",
+      "ja_JP": "影の封印解除：2 / 5",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP6S_EP6_HUD_SEAL_3": {
+      "zh_CN": "暗影封印解除进度：3 / 5",
+      "en_US": "SHADOW SEALS BROKEN: 3 / 5",
+      "ja_JP": "影の封印解除：3 / 5",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP6S_EP6_HUD_SEAL_4": {
+      "zh_CN": "暗影封印解除进度：4 / 5",
+      "en_US": "SHADOW SEALS BROKEN: 4 / 5",
+      "ja_JP": "影の封印解除：4 / 5",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP6S_EP6_HUD_SEAL_5": {
+      "zh_CN": "暗影封印全部解除：5 / 5（王座开启）",
+      "en_US": "ALL SHADOW SEALS BROKEN: 5 / 5 (THRONE OPEN)",
+      "ja_JP": "全封印解除：5 / 5（玉座開放）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP6S_EP6_HUD_SUPPLY_READY": {
+      "zh_CN": "走廊补给台就绪：可领取回复汉堡",
+      "en_US": "CORRIDOR SUPPLY READY: Healing Burger Available",
+      "ja_JP": "回廊補給台準備完了：回復バーガー入手可能",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP6S_EP6_HUD_FINAL_DOOR": {
+      "zh_CN": "核心王座大门已敞开：直面最终真相",
+      "en_US": "CORE THRONE GATE OPEN: Face the Final Truth",
+      "ja_JP": "中枢玉座の扉開放：最終決戦へ",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    }
+  }
+}

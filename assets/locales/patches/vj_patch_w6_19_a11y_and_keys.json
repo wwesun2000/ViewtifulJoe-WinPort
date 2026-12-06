@@ -1,0 +1,903 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_patch_w6_19_a11y_and_keys",
+  "game_id": "GVFJ08",
+  "entries": {
+    "W6_A11Y_HEADER": {
+      "zh_CN": "无障碍与辅助功能设置",
+      "en_US": "Accessibility and Keybind Settings",
+      "ja_JP": "アクセシビリティ・キー設定",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_HC_ENABLE": {
+      "zh_CN": "启用高对比度漫画主题",
+      "en_US": "Enable High-Contrast Comic Theme",
+      "ja_JP": "ハイコントラストコミック表示を有効化",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_HC_ENABLE_TIP": {
+      "zh_CN": "增强文字描边与对话底框反差，在复杂战斗特效下保持清晰可读。",
+      "en_US": "Boosts text stroke and backdrop contrast so captions stay legible over dense VFX.",
+      "ja_JP": "文字の縁取りと背景のコントラストを強め、激しいVFX中でも読みやすくします。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_HC_BG_DARK": {
+      "zh_CN": "纯黑不透明字幕底框",
+      "en_US": "Solid Dark Caption Backdrop",
+      "ja_JP": "不透明ダーク字幕背景",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_HC_BG_SEMI": {
+      "zh_CN": "半透明烟熏字幕底框",
+      "en_US": "Semi-Opaque Smoked Backdrop",
+      "ja_JP": "半透明スモーク字幕背景",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_HC_BG_PAPER": {
+      "zh_CN": "暖白漫画纸高反差底框",
+      "en_US": "Warm Comic-Paper High-Contrast Box",
+      "ja_JP": "暖色コミック紙ハイコントラスト枠",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_HC_TEXT_SCALE_SM": {
+      "zh_CN": "字幕缩放：标准（100 percent）",
+      "en_US": "Caption Scale: Standard (100 percent)",
+      "ja_JP": "字幕サイズ：標準（100パーセント）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_HC_TEXT_SCALE_MD": {
+      "zh_CN": "字幕缩放：大号（125 percent）",
+      "en_US": "Caption Scale: Large (125 percent)",
+      "ja_JP": "字幕サイズ：大（125パーセント）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_HC_TEXT_SCALE_LG": {
+      "zh_CN": "字幕缩放：超大（150 percent）",
+      "en_US": "Caption Scale: Extra Large (150 percent)",
+      "ja_JP": "字幕サイズ：特大（150パーセント）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_HC_STROKE_THICK": {
+      "zh_CN": "加粗漫画文字外描边",
+      "en_US": "Bold Comic Text Outline",
+      "ja_JP": "太字コミック文字フチ取り",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_HC_CB_NONE": {
+      "zh_CN": "色觉模式：标准全彩",
+      "en_US": "Colorblind Filter: Off (Standard)",
+      "ja_JP": "色覚補正：オフ（標準）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_HC_CB_PROT": {
+      "zh_CN": "色觉辅助：红色弱优化（Protanopia）",
+      "en_US": "Colorblind Assist: Protanopia",
+      "ja_JP": "色覚補助：1型色覚（P型）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_HC_CB_DEUT": {
+      "zh_CN": "色觉辅助：绿色弱优化（Deuteranopia）",
+      "en_US": "Colorblind Assist: Deuteranopia",
+      "ja_JP": "色覚補助：2型色覚（D型）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_HC_CB_TRIT": {
+      "zh_CN": "色觉辅助：蓝色弱优化（Tritanopia）",
+      "en_US": "Colorblind Assist: Tritanopia",
+      "ja_JP": "色覚補助：3型色覚（T型）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_HC_SKULL_ICON": {
+      "zh_CN": "高对比度闪避骷髅标记",
+      "en_US": "High-Contrast Dodge Skull Icons",
+      "ja_JP": "ハイコントラスト回避ドクロ表示",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_HC_SKULL_TIP": {
+      "zh_CN": "为高段与低段闪避骷髅附加方向箭头，无需仅凭颜色区分攻击高度。",
+      "en_US": "Adds directional arrows to high and low dodge skulls so color alone is never required.",
+      "ja_JP": "上段・下段の回避ドクロに矢印を追加し、色だけに頼らず見分けられます。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_HC_VFX_BAR": {
+      "zh_CN": "VFX 能量槽分段刻度显示",
+      "en_US": "Segmented VFX Gauge Markers",
+      "ja_JP": "VFXゲージ目盛り表示",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_HC_VFX_BAR_TIP": {
+      "zh_CN": "在能量槽下方显示清晰刻度与濒临过载警告文字。",
+      "en_US": "Displays crisp tick marks and a low-gauge Burnout text warning under the VFX bar.",
+      "ja_JP": "VFXゲージ下部に明確な目盛りとバーンアウト警告文字を表示します。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_HC_BOSS_HP": {
+      "zh_CN": "首领体力条高对比度边框",
+      "en_US": "High-Contrast Boss Health Frame",
+      "ja_JP": "ボス体力ゲージ高コントラスト枠",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_HC_SFX_CAPTIONS": {
+      "zh_CN": "启用战斗音效文字字幕",
+      "en_US": "Enable Combat SFX Closed Captions",
+      "ja_JP": "戦闘SEクローズドキャプションを有効化",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_HC_SFX_SLOW": {
+      "zh_CN": "【音效】慢动作时间减速启动",
+      "en_US": "[SFX] Slow VFX time dilation active",
+      "ja_JP": "【SE】スローVFX発動",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_A11Y_HC_SFX_MACH": {
+      "zh_CN": "【音效】Mach Speed 火焰引燃",
+      "en_US": "[SFX] Mach Speed fire ignition",
+      "ja_JP": "【SE】マッハスピード着火",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_A11Y_HC_SFX_ZOOM": {
+      "zh_CN": "【音效】特写镜头聚焦冲击",
+      "en_US": "[SFX] Zoom In focus impact",
+      "ja_JP": "【SE】ズームイン集中ヒット",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_A11Y_HC_SFX_SKULL_HI": {
+      "zh_CN": "【警告】敌人高段攻击即将命中",
+      "en_US": "[WARN] High enemy attack incoming",
+      "ja_JP": "【警告】敵の上段攻撃が接近",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_A11Y_HC_SFX_SKULL_LO": {
+      "zh_CN": "【警告】敌人低段攻击即将命中",
+      "en_US": "[WARN] Low enemy attack incoming",
+      "ja_JP": "【警告】敵の下段攻撃が接近",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_A11Y_HC_SFX_BURNOUT": {
+      "zh_CN": "【警告】VFX 能量过载，暂时解除变身",
+      "en_US": "[WARN] VFX Burnout triggered",
+      "ja_JP": "【警告】VFXバーンアウト発生",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_A11Y_HC_SFX_UKEMI": {
+      "zh_CN": "【音效】受身稳妥落地",
+      "en_US": "[SFX] Ukemi recovery landed",
+      "ja_JP": "【SE】ウケミ着地成功",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_A11Y_HC_SFX_BOMB": {
+      "zh_CN": "【音效】粉红冲击炸弹倒计时引爆",
+      "en_US": "[SFX] Shocking Pink detonation",
+      "ja_JP": "【SE】ショッキングピンク爆発",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_A11Y_HC_SFX_VOOM": {
+      "zh_CN": "【音效】回旋镖（Voomerang）高速回旋",
+      "en_US": "[SFX] Voomerang spinning strike",
+      "ja_JP": "【SE】ブーメラン旋回ヒット",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_A11Y_HC_SFX_BOSS_STUN": {
+      "zh_CN": "【提示】Six Majin 首领进入眩晕状态",
+      "en_US": "[CUE] Six Majin boss stunned",
+      "ja_JP": "【合図】Six Majinボスが気絶",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_A11Y_HC_MONO_AUDIO": {
+      "zh_CN": "单声道音频混音合并",
+      "en_US": "Mono Audio Downmix",
+      "ja_JP": "モノラル音声ダウンミックス",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_HC_MONO_TIP": {
+      "zh_CN": "将左右声道均匀合并输出，便于单耳听觉玩家完整接收语音与提示音。",
+      "en_US": "Blends left and right channels evenly so single-ear listeners hear every audio cue.",
+      "ja_JP": "左右チャンネルを均等に合成し、片耳でもすべての音声と合図を聞き取れます。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_HC_SPEAKER_TAG": {
+      "zh_CN": "对话字幕显示角色名牌",
+      "en_US": "Show Speaker Nameplates on Captions",
+      "ja_JP": "字幕に話者名プレートを表示",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_HC_SPEAKER_JOE": {
+      "zh_CN": "红侠乔",
+      "en_US": "Viewtiful Joe",
+      "ja_JP": "ビューティフル ジョー",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_A11Y_HC_SPEAKER_SILVIA": {
+      "zh_CN": "希尔维娅",
+      "en_US": "Silvia",
+      "ja_JP": "シルヴィア",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_A11Y_HC_SPEAKER_BLUE": {
+      "zh_CN": "蓝队长",
+      "en_US": "Captain Blue",
+      "ja_JP": "キャプテン・ブルー",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_A11Y_STROBE_TITLE": {
+      "zh_CN": "光敏安全与频闪减弱保护",
+      "en_US": "Photosensitivity and Strobe Safety",
+      "ja_JP": "光過敏対策・フラッシュ軽減設定",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_A11Y_STROBE_NOTICE_1": {
+      "zh_CN": "安全提示：红侠乔包含高速打击闪光、电影胶片频闪与 Mach Speed 火焰特效。",
+      "en_US": "Safety Notice: Viewtiful Joe features hit flashes, film flicker, and Mach Speed fire effects.",
+      "ja_JP": "安全上の注意：本作には打撃フラッシュやフィルム点滅、マッハスピード演出が含まれます。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_A11Y_STROBE_NOTICE_2": {
+      "zh_CN": "如您对强光闪烁敏感，建议在开玩前开启下方频闪减弱模式。",
+      "en_US": "If you are sensitive to bright flashing lights, enable Reduced Strobe Mode before playing.",
+      "ja_JP": "強い光の点滅に敏感な方は、プレイ前にフラッシュ軽減モードを有効にしてください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_A11Y_STROBE_SAFE_MODE": {
+      "zh_CN": "一键启用安全护眼预设",
+      "en_US": "Enable Safe-Eye Strobe Preset",
+      "ja_JP": "安心フラッシュ軽減プリセットを有効化",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_SAFE_TIP": {
+      "zh_CN": "同步抑制全屏白闪、Hit-Stop 频闪与慢动作胶片颗粒闪烁。",
+      "en_US": "Simultaneously softens fullscreen white flashes, hit-stop strobes, and Slow film flicker.",
+      "ja_JP": "全画面の白フラッシュ、ヒットストップ点滅、スロー時のちらつきを一括抑制します。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_HITFLASH_OFF": {
+      "zh_CN": "减弱打击全屏白闪",
+      "en_US": "Soften Hit-Stop White Flash",
+      "ja_JP": "ヒットストップ白フラッシュ軽減",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_HITFLASH_TIP": {
+      "zh_CN": "将致命一击的全屏高亮闪烁替换为柔和暖黄边缘光晕。",
+      "en_US": "Replaces full-screen bright impact flashes with a gentle warm edge highlight.",
+      "ja_JP": "強打撃時の全画面白フラッシュを穏やかな暖色エッジ発光へ置き換えます。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_SLOW_FLICKER": {
+      "zh_CN": "关闭慢动作电影胶片频闪",
+      "en_US": "Disable Slow VFX Film Flicker",
+      "ja_JP": "スロー時のフィルム点滅を無効化",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_SLOW_TIP": {
+      "zh_CN": "保留慢动作怀旧暖色调，但移除周期性画面明暗抖动。",
+      "en_US": "Keeps the warm Slow film tint while removing rhythmic brightness flicker.",
+      "ja_JP": "スローの暖色トーンを維持しつつ、周期的な明滅ちらつきを除去します。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_MACH_GLOW": {
+      "zh_CN": "降低 Mach Speed 烈焰脉冲强度",
+      "en_US": "Clamp Mach Speed Flame Pulse",
+      "ja_JP": "マッハスピード炎パルスの抑制",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_MACH_TIP": {
+      "zh_CN": "限制红侠乔高速引燃时的频闪亮度峰值，缓解视觉疲劳。",
+      "en_US": "Caps peak luminance pulses during Mach Speed ignition to reduce eye strain.",
+      "ja_JP": "マッハスピード着火時の輝度ピークを制限し、目の負担を軽減します。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_ZOOM_VIGNETTE": {
+      "zh_CN": "柔和特写聚焦暗角过渡",
+      "en_US": "Soften Zoom In Vignette Transition",
+      "ja_JP": "ズームイン暗角演出の緩和",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_LIGHTNING": {
+      "zh_CN": "抑制蓝王与魔剑阿拉斯托尔雷电闪烁",
+      "en_US": "Soften King Blue and Alastor Lightning",
+      "ja_JP": "キング・ブルーとアラストルの雷点滅軽減",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_FIRELEO": {
+      "zh_CN": "抑制烈焰狮子王熔岩强光爆发",
+      "en_US": "Soften Fire Leo Magma Flash",
+      "ja_JP": "ファイヤーレオ溶岩フラッシュ軽減",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_EXPLOSION": {
+      "zh_CN": "限制炸弹与直升机爆炸闪白峰值",
+      "en_US": "Clamp Explosion Whiteout Peaks",
+      "ja_JP": "爆発時のホワイトアウト上限設定",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_SHAKE_SCALE": {
+      "zh_CN": "镜头震动强度缩放",
+      "en_US": "Camera Screen-Shake Scale",
+      "ja_JP": "画面揺れ強度スケール",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_SHAKE_OFF": {
+      "zh_CN": "镜头震动：关闭（0 percent）",
+      "en_US": "Screen Shake: Off (0 percent)",
+      "ja_JP": "画面揺れ：オフ（0パーセント）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_SHAKE_HALF": {
+      "zh_CN": "镜头震动：柔和（50 percent）",
+      "en_US": "Screen Shake: Reduced (50 percent)",
+      "ja_JP": "画面揺れ：弱（50パーセント）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_SHAKE_FULL": {
+      "zh_CN": "镜头震动：原版（100 percent）",
+      "en_US": "Screen Shake: Original (100 percent)",
+      "ja_JP": "画面揺れ：標準（100パーセント）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_MOTION_BLUR": {
+      "zh_CN": "禁用动态残影模糊",
+      "en_US": "Disable Motion Blur Trails",
+      "ja_JP": "モーションブラー残像を無効化",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_BG_DIM": {
+      "zh_CN": "战斗背景亮度压低（护眼）",
+      "en_US": "Dim Busy Combat Backgrounds",
+      "ja_JP": "戦闘背景の輝度を抑制",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_UI_STATIC": {
+      "zh_CN": "启动器与覆盖层已锁定零频闪静态模式。",
+      "en_US": "Launcher and overlays are locked to zero-strobe static rendering.",
+      "ja_JP": "ランチャーと字幕オーバーレイは完全な静的ノンフラッシュ表示です。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_A11Y_STROBE_CHECK_PASS": {
+      "zh_CN": "当前画质配置符合低频闪安全建议。",
+      "en_US": "Current visual profile meets reduced-strobe comfort guidelines.",
+      "ja_JP": "現在の映像設定は低フラッシュ安全基準を満たしています。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_A11Y_STROBE_CHECK_WARN": {
+      "zh_CN": "检测到高强度闪光仍开启，若感不适请随时在暂停菜单切换。",
+      "en_US": "High-intensity flashes remain active; toggle anytime from the Pause Menu.",
+      "ja_JP": "強いフラッシュ演出が有効です。違和感があればポーズメニューで変更できます。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_A11Y_STROBE_PAUSE_HINT": {
+      "zh_CN": "游玩期间随时按 Start 键即可调整护眼与字幕选项。",
+      "en_US": "Press Start at any time during gameplay to adjust comfort and caption options.",
+      "ja_JP": "プレイ中はいつでもStartボタンから快適設定と字幕を調整できます。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_A11Y_STROBE_LUM_CAP": {
+      "zh_CN": "最大瞬时亮度变化上限",
+      "en_US": "Max Instant Luminance Delta Cap",
+      "ja_JP": "最大瞬間輝度変化の上限",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_LUM_STRICT": {
+      "zh_CN": "严格护眼上限（推荐光敏玩家）",
+      "en_US": "Strict Comfort Cap (Recommended)",
+      "ja_JP": "厳格な輝度制限（推奨）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_LUM_BALANCED": {
+      "zh_CN": "平衡漫画上限",
+      "en_US": "Balanced Comic Cap",
+      "ja_JP": "バランス型コミック上限",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_LUM_RAW": {
+      "zh_CN": "原版无限制峰值",
+      "en_US": "Unclamped Original Peaks",
+      "ja_JP": "原版オリジナル輝度",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_HENSHIN_SOFT": {
+      "zh_CN": "柔和变身闪光演出",
+      "en_US": "Soften Henshin Transformation Flash",
+      "ja_JP": "変身フラッシュ演出を緩和",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_RANK_SOFT": {
+      "zh_CN": "关闭结算界面彩虹频闪动画",
+      "en_US": "Static Rainbow-V Result Banner",
+      "ja_JP": "リザルト画面のレインボー点滅停止",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_CUTSCENE_WARN": {
+      "zh_CN": "即将进入高亮度闪电过场，护眼滤波器已自动生效。",
+      "en_US": "Entering bright lightning cutscene; comfort filter active.",
+      "ja_JP": "強い稲妻演出のムービーに入ります。軽減フィルターが有効です。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_A11Y_STROBE_PREVIEW_NOTE": {
+      "zh_CN": "预览样本采用静态高对比度画面，不会触发闪烁。",
+      "en_US": "Preview samples stay completely static and never strobe.",
+      "ja_JP": "プレビューは静止画で表示され、点滅は発生しません。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_STROBE_RESTORE_NOTE": {
+      "zh_CN": "已恢复原版标准光照与特效强度。",
+      "en_US": "Original lighting and VFX flash intensity restored.",
+      "ja_JP": "原版標準のライティングとフラッシュ強度へ戻しました。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_A11Y_STROBE_SAVED_OK": {
+      "zh_CN": "光敏护眼设置已保存并立即生效。",
+      "en_US": "Photosensitivity comfort settings saved and applied.",
+      "ja_JP": "光過敏対策設定を保存し即時適用しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_A11Y_STROBE_HELP_LINK": {
+      "zh_CN": "在暂停菜单可随时开关所有光敏保护项。",
+      "en_US": "All strobe-safety switches remain accessible inside the Pause Menu.",
+      "ja_JP": "すべてのフラッシュ保護項目はポーズメニューから随時変更できます。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_VFX_MODE_SECTION": {
+      "zh_CN": "VFX 按住与切换操作模式",
+      "en_US": "VFX Hold-vs-Toggle Controls",
+      "ja_JP": "VFX長押し・切替モード設定",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_VFX_SLOW_HOLD": {
+      "zh_CN": "慢动作（L）：按住生效（原版）",
+      "en_US": "Slow (L): Hold to Activate (Original)",
+      "ja_JP": "スロー（L）：長押しで発動（原版）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_VFX_SLOW_TOGGLE": {
+      "zh_CN": "慢动作（L）：单击开关切换",
+      "en_US": "Slow (L): Single-Press Toggle",
+      "ja_JP": "スロー（L）：1回押しでオン・オフ切替",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_VFX_SLOW_TOGGLE_TIP": {
+      "zh_CN": "减轻长时间按住扳机的手指疲劳，能量过载前再次按下即可关闭。",
+      "en_US": "Reduces finger fatigue from holding triggers; press again anytime to cancel.",
+      "ja_JP": "トリガー長押しの負担を軽減します。再度押すことでいつでも解除できます。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_VFX_MACH_HOLD": {
+      "zh_CN": "Mach Speed（R）：按住生效（原版）",
+      "en_US": "Mach Speed (R): Hold to Activate (Original)",
+      "ja_JP": "マッハスピード（R）：長押し（原版）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_VFX_MACH_TOGGLE": {
+      "zh_CN": "Mach Speed（R）：单击开关切换",
+      "en_US": "Mach Speed (R): Single-Press Toggle",
+      "ja_JP": "マッハスピード（R）：切替トグル",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_VFX_ZOOM_HOLD": {
+      "zh_CN": "特写镜头（Z）：按住生效（原版）",
+      "en_US": "Zoom In (Z): Hold to Activate (Original)",
+      "ja_JP": "ズームイン（Z）：長押し（原版）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_VFX_ZOOM_TOGGLE": {
+      "zh_CN": "特写镜头（Z）：单击开关切换",
+      "en_US": "Zoom In (Z): Single-Press Toggle",
+      "ja_JP": "ズームイン（Z）：切替トグル",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_VFX_AUTO_RELEASE": {
+      "zh_CN": "低能量自动退出切换模式",
+      "en_US": "Auto-Cancel Toggle Before Burnout",
+      "ja_JP": "バーンアウト直前にトグル自動解除",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_VFX_AUTO_REL_TIP": {
+      "zh_CN": "当 VFX 槽低于 15 percent 时自动关闭切换态，防止意外能量过载。",
+      "en_US": "Cancels toggled VFX below 15 percent gauge to prevent accidental Burnout.",
+      "ja_JP": "VFXゲージが15パーセント未満になるとトグルを自動解除し過負荷を防ぎます。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_VFX_COMBO_LOCK": {
+      "zh_CN": "允许慢动作与特写同步切换组合",
+      "en_US": "Allow Simultaneous Slow and Zoom In Toggle",
+      "ja_JP": "スローとズームインの同時トグルを許可",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_ASSIST_RAPID_PUNCH": {
+      "zh_CN": "按住拳击自动连打（辅助）",
+      "en_US": "Hold Punch for Auto-Rapid Flurry",
+      "ja_JP": "パンチ長押しで自動連打（補助）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_ASSIST_RAPID_TIP": {
+      "zh_CN": "减轻炽热百烈拳高频按键负担，不影响正常单点出拳节奏。",
+      "en_US": "Eases rapid-tap strain during Red Hot One Hundred without altering single punches.",
+      "ja_JP": "レッドホットワンハンドレッドの連打負担を軽減します。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_ASSIST_UKEMI_WIN": {
+      "zh_CN": "放宽空中受身按键判定窗口",
+      "en_US": "Extended Air Ukemi Input Window",
+      "ja_JP": "空中ウケミ受付時間の緩和",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_ASSIST_DODGE_BTN": {
+      "zh_CN": "独立闪避快捷键映射",
+      "en_US": "Dedicated Dodge Shortcut Key",
+      "ja_JP": "専用回避ショートカット設定",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_KEY_SECTION": {
+      "zh_CN": "键盘与自定义按键绑定",
+      "en_US": "Keyboard and Custom Keybinds",
+      "ja_JP": "キーボード・カスタムキー割り当て",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_KEY_MOVE_UP": {
+      "zh_CN": "向上移动 / 高段闪避",
+      "en_US": "Move Up / High Dodge",
+      "ja_JP": "上移動・上段回避",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_KEY_MOVE_DOWN": {
+      "zh_CN": "向下蹲伏 / 低段闪避",
+      "en_US": "Crouch / Low Dodge",
+      "ja_JP": "しゃがみ・下段回避",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_KEY_MOVE_LEFT": {
+      "zh_CN": "向左移动",
+      "en_US": "Move Left",
+      "ja_JP": "左移動",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_KEY_MOVE_RIGHT": {
+      "zh_CN": "向右移动",
+      "en_US": "Move Right",
+      "ja_JP": "右移動",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_KEY_PUNCH": {
+      "zh_CN": "拳击攻击",
+      "en_US": "Punch Attack",
+      "ja_JP": "パンチ攻撃",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_KEY_KICK": {
+      "zh_CN": "踢击攻击",
+      "en_US": "Kick Attack",
+      "ja_JP": "キック攻撃",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_KEY_JUMP": {
+      "zh_CN": "跳跃 / 二段跳",
+      "en_US": "Jump / Double Jump",
+      "ja_JP": "ジャンプ・二段跳び",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_KEY_VFX_ITEM": {
+      "zh_CN": "投掷 VFX 道具",
+      "en_US": "Use VFX Item",
+      "ja_JP": "VFXアイテム使用",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_KEY_SLOW": {
+      "zh_CN": "触发慢动作 VFX",
+      "en_US": "Activate Slow VFX",
+      "ja_JP": "スローVFX発動",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_KEY_MACH": {
+      "zh_CN": "触发 Mach Speed",
+      "en_US": "Activate Mach Speed",
+      "ja_JP": "マッハスピード発動",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_KEY_ZOOM": {
+      "zh_CN": "触发特写镜头",
+      "en_US": "Activate Zoom In",
+      "ja_JP": "ズームイン発動",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_KEY_PAUSE": {
+      "zh_CN": "打开暂停菜单",
+      "en_US": "Open Pause Menu",
+      "ja_JP": "ポーズメニューを開く",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_KEY_QUICK_SAVE_SLOT": {
+      "zh_CN": "切换道具：回旋镖 / 炸弹",
+      "en_US": "Cycle Item: Voomerang / Bomb",
+      "ja_JP": "アイテム切替：ブーメラン・爆弾",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_KEY_HUD_TOGGLE": {
+      "zh_CN": "切换字幕与速通面板显示",
+      "en_US": "Toggle Captions and Split HUD",
+      "ja_JP": "字幕・タイマーHUD切替",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_KEY_LISTEN_PROMPT": {
+      "zh_CN": "请按下要绑定的新按键，或按 Esc 取消。",
+      "en_US": "Press any new key to bind, or press Esc to cancel.",
+      "ja_JP": "割り当てるキーを押してください（Escでキャンセル）。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_A11Y_KEY_UNBOUND": {
+      "zh_CN": "未绑定",
+      "en_US": "Unbound",
+      "ja_JP": "未設定",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_KEY_RESET_ONE": {
+      "zh_CN": "恢复此键默认绑定",
+      "en_US": "Reset Single Binding",
+      "ja_JP": "このキーを既定に戻す",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_KEY_RESET_ALL": {
+      "zh_CN": "重置全部键盘绑定",
+      "en_US": "Reset All Keybinds",
+      "ja_JP": "全キー設定を初期化",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_KEY_CONFLICT_MSG": {
+      "zh_CN": "该按键已被其他动作占用，已自动交换绑定。",
+      "en_US": "That key was already assigned; bindings have been swapped.",
+      "ja_JP": "そのキーは使用中だったため、割り当てを入れ替えました。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_A11Y_KEY_LEFT_HAND": {
+      "zh_CN": "左手键盘预设（方向键优先）",
+      "en_US": "Left-Handed Arrow-Key Preset",
+      "ja_JP": "左手用カーソルキー優先プリセット",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_KEY_ONE_HAND": {
+      "zh_CN": "单手辅助键盘布局",
+      "en_US": "One-Handed Assist Keyboard Layout",
+      "ja_JP": "片手操作補助キーボード配置",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_KEY_PROFILE_EXPORT": {
+      "zh_CN": "导出按键与无障碍配置",
+      "en_US": "Export Keybind and Accessibility Profile",
+      "ja_JP": "キー・アクセシビリティ設定を書き出し",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_KEY_PROFILE_IMPORT": {
+      "zh_CN": "导入按键与无障碍配置",
+      "en_US": "Import Keybind and Accessibility Profile",
+      "ja_JP": "キー・アクセシビリティ設定を読み込み",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_A11Y_KEY_SAVED_OK": {
+      "zh_CN": "所有按键绑定与无障碍选项已保存。",
+      "en_US": "All keybinds and accessibility options saved.",
+      "ja_JP": "すべてのキー割り当てと補助設定を保存しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    }
+  }
+}

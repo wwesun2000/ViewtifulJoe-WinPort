@@ -1,0 +1,59 @@
+1
+00:00:00,000 --> 00:00:09,500
+二十年前，GameCube 经典漫画动作神作《红侠乔伊：重燃》用电影特效惊艳了无数玩家。
+Twenty years ago, Viewtiful Joe: Revival stunned GameCube players with cinematic VFX action.
+
+2
+00:00:09,800 --> 00:00:19,800
+如今它以零版权原生 Windows x64 C++20 静态重编译前端重返高清银幕——挂载你自己的合法镜像即可开镜！
+Now it returns as a zero-copyright native Windows x64 C++20 frontend—just mount your legal disc image!
+
+3
+00:00:20,200 --> 00:00:34,500
+遵循 DEC-004 零动效规范的 960x600 原生 Win32 静态启动器，高 DPI 锐利绘制，告别卡顿动画。
+Boot into our DEC-004 zero-motion 960x600 native Win32 launcher with crisp High-DPI rendering.
+
+4
+00:00:34,800 --> 00:00:49,800
+拖放 .iso/.gcm 立即自动探测 GVFJ08 与甜蜜模式，支持简中、英、日三语瞬切与 Ctrl+S 一键保存。
+Drag and drop your .iso/.gcm to auto-detect GVFJ08 and Sweet Mode, switch 3 languages, and save with Ctrl+S.
+
+5
+00:00:50,200 --> 00:01:08,000
+Vulkan 1.3 与 Direct3D 11 双后端实现 GX 管线对等，16:9 真宽屏让 3D 视锥向两侧自然延展。
+Vulkan 1.3 and Direct3D 11 deliver GX parity, expanding the 3D frustum naturally in 16:9 true widescreen.
+
+6
+00:01:08,400 --> 00:01:22,000
+与此同时，2D 徽标与 .h4m 过场影片严格锁定居中 4:3 安全框，彻底告别拉伸与穿帮。
+Meanwhile, 2D HUD badges and .h4m cutscenes stay locked inside a centered 4:3 safe box with zero stretching.
+
+7
+00:01:22,400 --> 00:01:34,800
+老显卡用户可无缝切换 Direct3D 11 后端，呈现与 Vulkan 1.3 一致的像素级对等画质。
+Older GPUs can switch seamlessly to Direct3D 11 with pixel-accurate parity against Vulkan 1.3.
+
+8
+00:01:35,200 --> 00:01:54,000
+本地化坚持非侵入式高清覆层：通过 StylizedArtSkip 原汁原味保留经典 3D 标题艺术字。
+Localization uses non-invasive HD overlays: StylizedArtSkip keeps iconic 3D title logos untouched.
+
+9
+00:01:54,400 --> 00:02:14,800
+在逐行扫描、商店、菜单与剧情处实时拦截 Shift-JIS，以外置三语词库与原版漫画配色清晰呈现。
+Live Shift-JIS menus, shops, and dialogues render crisply via external trilingual JSON packs and comic palettes.
+
+10
+00:02:15,200 --> 00:02:31,000
+实机战斗中，Slow、Mach Speed 与 Zoom 特效搭配 64 路变调音频与高清粒子，张力十足。
+In live gameplay, Slow, Mach Speed, and Zoom combine with 64-voice pitch-shifted AX audio and HD particles.
+
+11
+00:02:31,400 --> 00:02:44,800
+内嵌式 --mcp-stdio 自调试协议与自动化回归测试套件，让每一帧与每次提交都有据可查。
+An embedded --mcp-stdio debug server and automated regression suites verify every frame and commit.
+
+12
+00:02:45,200 --> 00:03:00,000
+Henshin-a-Go-Go, Baby！欢迎查阅 README 与双语指南，共赴原生高清 PC 移植之旅！
+Henshin-a-Go-Go, Baby! Explore README and the bilingual guides to join our native HD PC port journey!

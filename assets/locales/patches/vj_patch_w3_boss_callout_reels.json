@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w3_boss_callout_reels_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 96,
+  "entries": {
+    "W3_BOSS_CHARLES_NAME": {
+      "zh_CN": "查尔斯三世",
+      "en_US": "Charles III",
+      "ja_JP": "チャールズ3世",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_CHARLES_TITLE": {
+      "zh_CN": "深红夜翼的假面伯爵",
+      "en_US": "Crimson Winged Phantom Count",
+      "ja_JP": "深紅の翼を持つ仮面伯爵",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_CHARLES_INTRO_1": {
+      "zh_CN": "哼哼，欢迎来到我的夜幕剧场，无名小卒。",
+      "en_US": "Heh, welcome to my midnight theater, little rookie.",
+      "ja_JP": "フッ、我が真夜中の劇場へようこそ、名もなき新入りよ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_CHARLES_INTRO_2": {
+      "zh_CN": "凭你这点三脚猫功夫，也想救走希尔维娅？",
+      "en_US": "With those amateur moves, you think you can rescue Silvia?",
+      "ja_JP": "その程度の芸当で、シルヴィアを救えるつもりか？",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_CHARLES_TAUNT_1": {
+      "zh_CN": "看清我的残影了吗？太慢了，英雄！",
+      "en_US": "Can you track my afterimage? Far too slow, hero!",
+      "ja_JP": "我が残像が見えるか？遅すぎるぞ、ヒーロー！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_CHARLES_TAUNT_2": {
+      "zh_CN": "在蝙蝠群的尖啸中颤抖吧！",
+      "en_US": "Tremble before the shriek of my crimson swarm!",
+      "ja_JP": "コウモリたちの咆哮に震えるがいい！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_CHARLES_PHASE2": {
+      "zh_CN": "有点意思……那我就动真格的了！",
+      "en_US": "Not bad... Time to drop the curtain and get serious!",
+      "ja_JP": "ほう、やるな……ならば本気を見せてやろう！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_CHARLES_CEILING": {
+      "zh_CN": "躲在天花板上的时候，抓准他俯冲的瞬间闪避！",
+      "en_US": "While he hangs from the ceiling, dodge right as he dives!",
+      "ja_JP": "天井に張り付いている時は、急降下の瞬間を見極めて回避だ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_CHARLES_COUNTER": {
+      "zh_CN": "用慢放看穿骷髅标记，一记上勾拳把他击落！",
+      "en_US": "Read the skull marker in Slow and knock him down with an uppercut!",
+      "ja_JP": "スローでドクロマークを見切り、アッパーで叩き落とせ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_CHARLES_SWARM": {
+      "zh_CN": "快用 Mach Speed 吹散蝙蝠群，别被包围了！",
+      "en_US": "Scatter the bat swarm with Mach Speed before they surround you!",
+      "ja_JP": "マッハスピードでコウモリの群れを吹き飛ばせ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_CHARLES_STUNNED": {
+      "zh_CN": "破绽出现了！趁现在拉近镜头全力追击！",
+      "en_US": "He is wide open! Zoom In now for maximum impact!",
+      "ja_JP": "隙ができたぞ！今こそズームインで一気に畳みかけろ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_CHARLES_RAGE": {
+      "zh_CN": "可恶……竟然弄皱了我的披风！",
+      "en_US": "Curse you... You wrinkled my royal cape!",
+      "ja_JP": "おのれ……我がマントに傷をつけるとは！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_CHARLES_DEFEAT": {
+      "zh_CN": "不可能……我的华丽谢幕竟会如此狼狈……",
+      "en_US": "Impossible... How could my grand finale end like this...",
+      "ja_JP": "馬鹿な……我が華麗なる幕引きが、こんな形で……",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_CHARLES_CLEAR": {
+      "zh_CN": "干得漂亮！第一只魔人已经退场！",
+      "en_US": "Viewtiful finish! The first Majin is out of the picture!",
+      "ja_JP": "お見事！最初の魔人を撃破したぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_HULK_NAME": {
+      "zh_CN": "浩克·戴维森",
+      "en_US": "Hulk Davidson",
+      "ja_JP": "ハルク・デビッドソン",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_HULK_TITLE": {
+      "zh_CN": "暴走钢甲的烈焰犀牛",
+      "en_US": "Blazing Armored Rhino",
+      "ja_JP": "爆走鋼鉄の烈火サイ",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_HULK_INTRO_1": {
+      "zh_CN": "吼哈哈！谁敢挡住本大爷的引擎轰鸣！",
+      "en_US": "Bwaha! Who dares block the roar of my iron engine!",
+      "ja_JP": "ガハハ！俺様のエンジン音を邪魔するヤツは誰だ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_HULK_INTRO_2": {
+      "zh_CN": "把你连同这间放映厅一起撞个粉碎！",
+      "en_US": "I will smash you and this whole theater to scrap!",
+      "ja_JP": "テメエごとこの映写室を木っ端微塵にしてやるぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_HULK_CHARGE": {
+      "zh_CN": "看招！烈焰冲锋！",
+      "en_US": "Eat this! Blazing Rhino Charge!",
+      "ja_JP": "くらえ！ブレイジング・チャージ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_HULK_AXE": {
+      "zh_CN": "巨斧横扫来了，注意上下段闪避！",
+      "en_US": "Giant axe swing incoming! Watch the high and low markers!",
+      "ja_JP": "巨大アックスのなぎ払いだ！上下の攻撃マークに注意しろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_HULK_MISSILE": {
+      "zh_CN": "他发射导弹了！发动慢放一脚踢回去！",
+      "en_US": "He fired a missile! Trigger Slow and kick it right back!",
+      "ja_JP": "ミサイル発射だ！スローを使って蹴り返せ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_HULK_FIRE": {
+      "zh_CN": "火焰柱喷发了！快用慢放缩小火势再反击！",
+      "en_US": "Flame pillar erupting! Use Slow to dampen the fire before countering!",
+      "ja_JP": "炎の柱だ！スローで火勢を抑えてから反撃しろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_HULK_PHASE2": {
+      "zh_CN": "居然把我的导弹踢回来了？气煞我也！",
+      "en_US": "You kicked my own missile back at me? Now I am furious!",
+      "ja_JP": "俺のミサイルを蹴り返しただと！？許さねえぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_HULK_TIRED": {
+      "zh_CN": "他撞墙晕头转向了，快上前连续攻击！",
+      "en_US": "He crashed into the wall and is dizzy! Move in for a combo!",
+      "ja_JP": "壁に激突して目を回しているぞ！今のうちに連撃だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_HULK_TAUNT": {
+      "zh_CN": "就这点力气？给我挠痒痒都不够！",
+      "en_US": "Is that all your punch? Barely scratches my armor!",
+      "ja_JP": "その程度のパンチか？装甲のかすり傷にもならねえぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_HULK_BREAK": {
+      "zh_CN": "装甲出现裂痕了！继续保持 VFX 压制！",
+      "en_US": "His armor is cracking! Keep up the VFX pressure!",
+      "ja_JP": "装甲にヒビが入ったぞ！VFXで一気に押し切れ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_HULK_DEFEAT": {
+      "zh_CN": "唔呃……我的重型引擎彻底熄火了……",
+      "en_US": "Gah... My heavy engine completely stalled out...",
+      "ja_JP": "ぐわっ……俺の重装エンジンが完全にエンストだ……",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_HULK_CLEAR": {
+      "zh_CN": "暴走钢甲停转！这记反击太帅了！",
+      "en_US": "The iron beast is down! What a Viewtiful counter!",
+      "ja_JP": "暴走装甲が停止した！最高にビューティフルな反撃だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_BRUCE_NAME": {
+      "zh_CN": "格兰·布鲁斯",
+      "en_US": "Gran Bruce",
+      "ja_JP": "グラン・ブルース",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_BRUCE_TITLE": {
+      "zh_CN": "深海霸主巨齿狂鲨",
+      "en_US": "Abyssal Jaws Sovereign",
+      "ja_JP": "深海の覇王・巨歯の狂鮫",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_BRUCE_INTRO_1": {
+      "zh_CN": "嘿嘿，今天的主菜是个穿红紧身衣的新鲜点心啊！",
+      "en_US": "Heh, today's main course is a fresh snack in red spandex!",
+      "ja_JP": "ヘヘッ、今日のメインディッシュは赤いタイツの新鮮な獲物だな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_BRUCE_INTRO_2": {
+      "zh_CN": "在这片深海舞台里，没人逃得出我的血盆大口！",
+      "en_US": "In this deep-sea arena, nobody escapes my iron jaws!",
+      "ja_JP": "この深海ステージで、俺の大顎から逃げられるヤツはいねえ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_BRUCE_BITE": {
+      "zh_CN": "当心突进撕咬！看到闪光立刻向上或向下闪避！",
+      "en_US": "Watch out for the lunge bite! Dodge up or down on the flash!",
+      "ja_JP": "突進噛みつきだ！閃光に合わせて上下へ回避しろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_BRUCE_MINE": {
+      "zh_CN": "水雷飘过来了！用慢放把水雷震到他嘴边！",
+      "en_US": "Depth mines floating in! Use Slow to blast one toward his jaws!",
+      "ja_JP": "機雷が流れてきたぞ！スローでヤツの口元へ叩き込め！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_BRUCE_BUBBLE": {
+      "zh_CN": "别被气泡困住，连按攻击键迅速挣脱！",
+      "en_US": "Do not get trapped in the bubble! Mash attack to break free!",
+      "ja_JP": "泡に閉じ込められるな！攻撃連打ですぐに脱出しろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_BRUCE_SWALLOW": {
+      "zh_CN": "他吞下水雷了！趁肚皮爆炸硬直时猛攻！",
+      "en_US": "He swallowed the mine! Strike hard while he reels from the blast!",
+      "ja_JP": "機雷を飲み込んだぞ！爆発の隙に全力で叩き込め！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_BRUCE_PHASE2": {
+      "zh_CN": "牙口好痛！你们这些陆地小虫竟敢戏弄我！",
+      "en_US": "My jaws ache! How dare a land-dweller play tricks on me!",
+      "ja_JP": "歯がいてえ！陸の小虫ごときが俺をコケにしやがって！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_BRUCE_DIVE": {
+      "zh_CN": "水面下出现高速水纹，准备迎接冲天跃击！",
+      "en_US": "Fast ripples below! Brace for a breaching ambush!",
+      "ja_JP": "水面に高速の波紋だ！飛び出し強襲に備えろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_BRUCE_TAUNT": {
+      "zh_CN": "水下行动变慢了吧？这里可是我的主场！",
+      "en_US": "Feeling sluggish underwater? This ocean belongs to me!",
+      "ja_JP": "水中では動きが鈍るだろ？ここは俺のホームグラウンドだ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_BRUCE_MACH": {
+      "zh_CN": "水下也能用 Mach Speed 制造旋涡反制他！",
+      "en_US": "Even underwater, Mach Speed creates a vortex to turn the tide!",
+      "ja_JP": "水中でもマッハスピードの渦で形勢逆転できるぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_BRUCE_DEFEAT": {
+      "zh_CN": "咕噜噜……我堂堂深海霸主竟然翻肚皮了……",
+      "en_US": "Glub... How did the king of the deep end up belly-up...",
+      "ja_JP": "ゴボボ……深海の覇王たる俺が腹を見せちまうとは……",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_BRUCE_CLEAR": {
+      "zh_CN": "深海危机解除！下一幕正在等着你！",
+      "en_US": "Deep-sea menace cleared! The next act awaits!",
+      "ja_JP": "深海の脅威を排除！次の幕が待っているぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_AJOE_NAME": {
+      "zh_CN": "另一个乔",
+      "en_US": "Another Joe",
+      "ja_JP": "アナザージョー",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_AJOE_TITLE": {
+      "zh_CN": "暗影镜像的宿命劲敌",
+      "en_US": "Shadow Mirror Rival",
+      "ja_JP": "影の鏡像・宿命のライバル",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_AJOE_INTRO_1": {
+      "zh_CN": "哼，你就是那个冒牌主角？让我看看你有几分本事。",
+      "en_US": "Hmph, so you are the wannabe star? Show me what you have got.",
+      "ja_JP": "フン、お前が偽物の主役か？どれほどの腕前か見せてもらおう。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_AJOE_INTRO_2": {
+      "zh_CN": "英雄只有一个，而聚光灯只属于最强者！",
+      "en_US": "There is only room for one hero, and the spotlight belongs to the strongest!",
+      "ja_JP": "ヒーローは一人で十分だ。スポットライトは最強の者が奪う！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_AJOE_CLONE": {
+      "zh_CN": "他分身成六个残影了！找出本体立刻打断！",
+      "en_US": "He split into six phantom clones! Spot the real one and strike!",
+      "ja_JP": "6体の分身を展開したぞ！本体を見抜いて攻撃を叩き込め！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_AJOE_SIXMACHINE": {
+      "zh_CN": "小心六号机从高空扫射，立刻闪到掩体下方！",
+      "en_US": "Watch out for Six Machine strafing from above! Dodge clear!",
+      "ja_JP": "シックスマシンの上空掃射だ！軌道を外して回避しろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_AJOE_SHOCK": {
+      "zh_CN": "紫色电球袭来！发动慢放将其原路打回！",
+      "en_US": "Violet shock orb incoming! Use Slow to deflect it right back!",
+      "ja_JP": "紫の電撃弾だ！スローでそのまま打ち返せ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_AJOE_CLASH": {
+      "zh_CN": "势均力敌的 VFX 对撞！别松开节奏！",
+      "en_US": "An even VFX clash! Hold your rhythm and break his guard!",
+      "ja_JP": "互角のVFX激突だ！リズムを崩さず押し勝て！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_AJOE_PHASE2": {
+      "zh_CN": "好身手……但真正的变身对决现在才开始！",
+      "en_US": "Sharp reflexes... Yet the true Henshin showdown starts now!",
+      "ja_JP": "見事な身のこなしだ……だが真の変身対決はこれからだ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_AJOE_SPEED": {
+      "zh_CN": "他的速度提升了！用慢放捕捉落点再反击！",
+      "en_US": "His speed just spiked! Track his landing in Slow to counter!",
+      "ja_JP": "スピードが上がったぞ！スローで着地点を見極めて反撃だ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_AJOE_TAUNT": {
+      "zh_CN": "动作太僵硬了！这样怎么配站在镜头正中央？",
+      "en_US": "Too stiff! How do you expect to hold center frame like that?",
+      "ja_JP": "動きが硬いぞ！そんな調子でセンターを張れるものか！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_AJOE_RESPECT": {
+      "zh_CN": "唔……你的气势确实不像普通影迷。",
+      "en_US": "Tch... Your spirit really is no ordinary movie fan's.",
+      "ja_JP": "くっ……その気迫、ただの映画ファンではなさそうだな。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_AJOE_DEFEAT": {
+      "zh_CN": "是我输了……下次再分高下吧，真正的英雄。",
+      "en_US": "You win this round... Until our rematch, true hero.",
+      "ja_JP": "俺の負けだ……次は必ず決着をつけるぞ、本物のヒーローよ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_AJOE_CLEAR": {
+      "zh_CN": "宿命对决落幕！你赢得了对手的认可！",
+      "en_US": "Rival showdown complete! You earned his respect!",
+      "ja_JP": "宿命の対決が決着！ライバルの敬意を勝ち取ったぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_LEO_NAME": {
+      "zh_CN": "烈焰雷欧",
+      "en_US": "Fire Leo",
+      "ja_JP": "ファイヤーレオ",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_LEO_TITLE": {
+      "zh_CN": "熔岩王座的炽炎狮王",
+      "en_US": "Molten Throne Flame Lion",
+      "ja_JP": "溶岩王座の熾炎獅子王",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_LEO_INTRO_1": {
+      "zh_CN": "吼——！敢踏入熔岩神殿的挑战者，报上名来！",
+      "en_US": "Roar! Challenger who dares enter the Molten Temple, state your name!",
+      "ja_JP": "ガオオオ！溶岩神殿へ踏み込む挑戦者よ、名を名乗れ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_LEO_INTRO_2": {
+      "zh_CN": "若无法承受我的烈火试炼，就在此化作灰烬吧！",
+      "en_US": "If you cannot endure my trial of fire, turn to ashes here!",
+      "ja_JP": "我が烈火の試練に耐えられぬなら、ここで灰となるがいい！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_LEO_SHIELD": {
+      "zh_CN": "他周身裹着烈焰护盾！直接攻击会被灼伤！",
+      "en_US": "He is cloaked in a flame barrier! Direct hits will burn you!",
+      "ja_JP": "全身が炎のバリアに包まれている！直接攻撃は危険だ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_LEO_COOL": {
+      "zh_CN": "先用慢放熄灭护盾，再贴身破防！",
+      "en_US": "Extinguish his flame cloak with Slow before moving in!",
+      "ja_JP": "まずスローで炎の衣を鎮めてから懐へ飛び込め！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_LEO_METEOR": {
+      "zh_CN": "炙热陨石坠落！看准落点连续闪避！",
+      "en_US": "Blazing meteors falling! Read the impact zones and keep dodging!",
+      "ja_JP": "灼熱の隕石が降り注ぐ！落下点を見極めて連続回避だ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_LEO_CLAW": {
+      "zh_CN": "五连爪击速度极快，保持冷静依次闪开！",
+      "en_US": "A blazing five-hit claw rush! Stay calm and dodge each swipe!",
+      "ja_JP": "超高速の五連爪撃だ！冷静に一撃ずつ見切って回避しろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_LEO_DIZZY": {
+      "zh_CN": "火焰熄灭并陷入眩晕！趁现在全力连击！",
+      "en_US": "His flames are out and he is stunned! Unleash everything now!",
+      "ja_JP": "炎が消えて気絶したぞ！今こそ全力コンボを叩き込め！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_LEO_PHASE2": {
+      "zh_CN": "好烫的斗志！那就让你见识狮王的真正怒火！",
+      "en_US": "Blazing spirit! Now witness the true wrath of the Flame Lion!",
+      "ja_JP": "熱い闘志だ！ならば獅子王の真の怒りを見せてやろう！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_LEO_PILLAR": {
+      "zh_CN": "地面喷出熔岩柱，跳向空中并用慢放滞空躲避！",
+      "en_US": "Magma pillars erupting! Leap and hover with Slow to stay safe!",
+      "ja_JP": "地面からマグマ柱が噴き上がる！ジャンプとスローでやり過ごせ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_LEO_TAUNT": {
+      "zh_CN": "连这点热浪都受不了吗？拿出你的全部力量！",
+      "en_US": "Cannot even handle this heat? Give me everything you have!",
+      "ja_JP": "この程度の熱波で怯むな！お前の全力をぶつけてこい！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_LEO_DEFEAT": {
+      "zh_CN": "痛快……真是场令血液沸腾的巅峰对决……",
+      "en_US": "Magnificent... What a blood-boiling battle worthy of a hero...",
+      "ja_JP": "見事だ……血が滾るような最高の決戦だったぞ……",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_LEO_CLEAR": {
+      "zh_CN": "烈焰狮王折服！最终决战的舞台已经开启！",
+      "en_US": "Fire Leo bows in defeat! The final stage now opens!",
+      "ja_JP": "ファイヤーレオ撃破！最終決戦の幕が上がる！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_KBLUE_NAME": {
+      "zh_CN": "蓝王",
+      "en_US": "King Blue",
+      "ja_JP": "キングブルー",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_KBLUE_TITLE": {
+      "zh_CN": "驾驭巨神兵的昔日英雄",
+      "en_US": "Former Hero Atop the Colossal Mech",
+      "ja_JP": "巨神兵を駆るかつての英雄",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_KBLUE_INTRO_1": {
+      "zh_CN": "乔，你终于走到这一步了……让我亲自检验你的觉悟！",
+      "en_US": "Joe, you have come this far... Let me test your resolve myself!",
+      "ja_JP": "ジョー、よくぞここまで来た……お前の覚悟、この手で確かめる！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_KBLUE_INTRO_2": {
+      "zh_CN": "哪怕对手是昔日偶像蓝队长，我也绝不会退缩！",
+      "en_US": "Even if my idol Captain Blue stands before me, I will not back down!",
+      "ja_JP": "たとえ憧れのキャプテンブルーが相手でも、俺は引かない！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_KBLUE_LIGHTNING": {
+      "zh_CN": "高压雷击落下！留意脚下电光纹路！",
+      "en_US": "High-voltage lightning incoming! Watch the floor sparks!",
+      "ja_JP": "高圧雷撃が落ちるぞ！足元の放電サインに注意しろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_KBLUE_FIST": {
+      "zh_CN": "巨神兵铁拳砸下！发动慢放反弹冲击波！",
+      "en_US": "Colossal iron fist slamming down! Trigger Slow to counter the shockwave!",
+      "ja_JP": "巨神兵の鉄拳だ！スローで衝撃波を跳ね返せ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_KBLUE_LASER": {
+      "zh_CN": "核心激光蓄力中，快跳至安全高台！",
+      "en_US": "Core laser charging! Jump to the safe upper platform!",
+      "ja_JP": "コアレーザーがチャージ中だ！安全な高台へ飛び移れ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_KBLUE_PHASE2": {
+      "zh_CN": "好样的，小子！那我也把蓝队长的绝招全部拿出来！",
+      "en_US": "Well done, kid! Now face Captain Blue's full arsenal!",
+      "ja_JP": "やるな、坊主！ならばキャプテンブルーの全奥義を見せてやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_KBLUE_CORE": {
+      "zh_CN": "胸口反应炉暴露了！拉近镜头瞄准核心强攻！",
+      "en_US": "The chest reactor is exposed! Zoom In and strike the core!",
+      "ja_JP": "胸部のリアクターが露出したぞ！ズームインで中枢を狙え！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_KBLUE_DEFEAT": {
+      "zh_CN": "哈哈……看来新时代的英雄确实诞生了啊。",
+      "en_US": "Haha... It seems a hero for a new era has truly arrived.",
+      "ja_JP": "ハハ……どうやら新時代のヒーローが本当に誕生したようだな。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_JADOW_NAME": {
+      "zh_CN": "贾多军团",
+      "en_US": "Jadow Syndicate",
+      "ja_JP": "ジャドー軍団",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_JADOW_TITLE": {
+      "zh_CN": "潜伏银幕深处的黑影帝国",
+      "en_US": "Shadow Empire Lurking Behind the Silver Screen",
+      "ja_JP": "銀幕の深淵に潜む黒影帝国",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_JADOW_INTRO_1": {
+      "zh_CN": "一切电影世界终将归于混沌，谁也无法阻止贾多！",
+      "en_US": "All Movie Land shall fall to chaos! None can stop Jadow!",
+      "ja_JP": "すべてのムービーランドは混沌へ還る！ジャドーは止められぬ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_JADOW_INTRO_2": {
+      "zh_CN": "只要胶片还在转动，英雄就永远不会认输！",
+      "en_US": "As long as the reel keeps spinning, a hero never surrenders!",
+      "ja_JP": "フィルムが回り続ける限り、ヒーローは決して諦めない！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_JADOW_GAUNTLET": {
+      "zh_CN": "首领车轮战开始！保持体力并合理分配 VFX 槽！",
+      "en_US": "Boss gauntlet begins! Conserve health and manage your VFX Gauge!",
+      "ja_JP": "ボスラッシュ開始だ！体力とVFXゲージの配分に気をつけろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_JADOW_WAVE_CLEAR": {
+      "zh_CN": "强敌退散！趁间隙拾取补给迎接下一位首领！",
+      "en_US": "Enemy down! Grab supplies before the next boss arrives!",
+      "ja_JP": "強敵を撃破！補給アイテムを回収して次のボスに備えろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_JADOW_DARK_WAVE": {
+      "zh_CN": "暗影冲击波席卷全场，配合跳跃与慢放穿越缝隙！",
+      "en_US": "Shadow shockwave sweeping the arena! Combine Jump and Slow to slip through!",
+      "ja_JP": "暗黒衝撃波が迫る！ジャンプとスローで隙間を抜けろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_JADOW_SUMMON": {
+      "zh_CN": "贾多召唤了机械杂兵，先清理场地避免腹背受敌！",
+      "en_US": "Jadow summoned minions! Clear the deck so you are not flanked!",
+      "ja_JP": "ジャドーが増援を呼び出した！囲まれる前に蹴散らせ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_JADOW_VFX_WARN": {
+      "zh_CN": "警告：VFX 槽即将见底，切勿强行透支导致变身解除！",
+      "en_US": "Warning: VFX Gauge nearly empty! Avoid burnout or Henshin will drop!",
+      "ja_JP": "警告：VFXゲージが残りわずか！使い切ると変身が解除されるぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_BOSS_JADOW_FINISHER": {
+      "zh_CN": "就是现在！用最华丽的一击为这部电影画上句号！",
+      "en_US": "This is it! End this film with the most Viewtiful strike!",
+      "ja_JP": "今だ！最高にビューティフルな一撃で物語に終止符を打て！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_JADOW_DEFEAT": {
+      "zh_CN": "不可能……光明竟然驱散了我们的暗影剧本……",
+      "en_US": "Impossible... Light has shattered our shadow script...",
+      "ja_JP": "あり得ぬ……光が我らの暗黒脚本を打ち砕くとは……",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_JADOW_VICTORY": {
+      "zh_CN": "全员安全！电影世界重新恢复了耀眼光芒！",
+      "en_US": "Everyone is safe! Movie Land shines bright once more!",
+      "ja_JP": "全員無事だ！ムービーランドにまばゆい光が戻ったぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_RANK_RAINBOW": {
+      "zh_CN": "首领战评价：彩虹 V！堪称银幕传奇！",
+      "en_US": "Boss Rank: Rainbow-V! A true silver screen legend!",
+      "ja_JP": "ボス戦評価：レインボーV！まさに銀幕の伝説だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W3_BOSS_NO_DAMAGE": {
+      "zh_CN": "无伤击败首领！额外奖励大量 V 点数！",
+      "en_US": "No-damage boss victory! Massive bonus V-Points awarded!",
+      "ja_JP": "ノーダメージでボス撃破！大量のVポイントボーナス獲得！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_BOSS_RETRY_TIP": {
+      "zh_CN": "提示：观察首领起手闪光与音效，是完美闪避的关键。",
+      "en_US": "Tip: Watch boss startup flashes and audio cues to master dodge timing.",
+      "ja_JP": "ヒント：ボスの予備動作の閃光と効果音を見極めるのが回避の鍵だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_BOSS_ENCORE": {
+      "zh_CN": "首领演武模式已解锁，随时重温经典巅峰对决！",
+      "en_US": "Boss Encore unlocked! Revisit classic showdowns anytime!",
+      "ja_JP": "ボス再戦モード解放！名勝負をいつでも再体験できます！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    }
+  }
+}

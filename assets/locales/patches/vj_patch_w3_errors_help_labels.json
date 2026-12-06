@@ -1,0 +1,648 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w3_errors_help_labels_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 80,
+  "entries": {
+    "W3_ERR_ISO_MISSING": {
+      "zh_CN": "未指定游戏光盘镜像，请在启动器中选择合法自备镜像。",
+      "en_US": "No game disc image selected. Please choose your legal backup image in the launcher.",
+      "ja_JP": "ゲームディスクイメージが未指定です。ランチャーから選択してください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_ISO_NOT_FOUND": {
+      "zh_CN": "无法找到指定的光盘镜像文件，请确认路径未被移动或删除。",
+      "en_US": "The selected disc image file could not be found. Verify the file path.",
+      "ja_JP": "指定されたディスクイメージが見つかりません。パスを確認してください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_ISO_BAD_MAGIC": {
+      "zh_CN": "无效的 GameCube 光盘魔数，该文件不是受支持的 NGC 镜像。",
+      "en_US": "Invalid GameCube DVD magic word. This file is not a supported NGC image.",
+      "ja_JP": "無効なGameCubeディスクマジックです。対応NGCイメージではありません。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_ISO_UNSUPPORTED_ID": {
+      "zh_CN": "不支持的游戏编号，仅支持红侠乔日版、美版与欧版镜像。",
+      "en_US": "Unsupported GameID. Only Viewtiful Joe JP, US, and PAL images are supported.",
+      "ja_JP": "非対応のゲームIDです。ビューティフル ジョー日米欧版のみ対応します。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_ISO_TRUNCATED": {
+      "zh_CN": "光盘镜像体积异常偏小或已损坏，无法读取完整文件表。",
+      "en_US": "The disc image is truncated or damaged and its file table cannot be read.",
+      "ja_JP": "ディスクイメージが破損または不完全でファイル表を読み込めません。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_ISO_READ_IO": {
+      "zh_CN": "读取光盘镜像时发生磁盘访问错误，请检查存储设备状态。",
+      "en_US": "Disk I/O error while reading the disc image. Check your storage drive.",
+      "ja_JP": "ディスクイメージの読み込み中にI/Oエラーが発生しました。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_ISO_DOL_MISSING": {
+      "zh_CN": "镜像中未找到主执行程序入口，启动流程已安全中止。",
+      "en_US": "Main executable entry missing from disc image. Boot aborted safely.",
+      "ja_JP": "メイン実行プログラムが見つかりません。起動を安全に中止しました。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_ISO_FST_CORRUPT": {
+      "zh_CN": "光盘文件系统目录损坏，请重新校验镜像完整性。",
+      "en_US": "Disc file system table is corrupted. Please verify your image integrity.",
+      "ja_JP": "ディスクのファイルシステムが破損しています。整合性を確認してください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_GFX_VK_UNAVAIL": {
+      "zh_CN": "当前系统未检测到可用的 Vulkan 1.3 驱动，已自动回退至 Direct3D 11。",
+      "en_US": "Vulkan 1.3 driver unavailable. Automatically falling back to Direct3D 11.",
+      "ja_JP": "Vulkan 1.3ドライバが利用不可のためDirect3D 11へ自動切替しました。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_GFX_D3D_INIT": {
+      "zh_CN": "Direct3D 11 渲染设备初始化失败，请更新显卡驱动程序。",
+      "en_US": "Direct3D 11 device initialization failed. Please update your GPU drivers.",
+      "ja_JP": "Direct3D 11デバイスの初期化に失敗しました。GPUドライバを更新してください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_GFX_SWAPCHAIN": {
+      "zh_CN": "交换链创建失败，已自动降级为窗口模式以确保画面输出。",
+      "en_US": "Swapchain creation failed. Falling back to windowed mode for display output.",
+      "ja_JP": "スワップチェーン作成に失敗したためウィンドウモードへ切り替えます。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_GFX_SHADER_CACHE": {
+      "zh_CN": "着色器磁盘缓存版本不匹配，正在重新编译本地管线缓存。",
+      "en_US": "Shader disk cache version mismatch. Rebuilding local pipeline cache.",
+      "ja_JP": "シェーダーキャッシュのバージョン不一致のため再構築を行います。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_GFX_VRAM_LOW": {
+      "zh_CN": "显存可用空间不足，建议将内部渲染倍率调低或关闭部分高清纹理。",
+      "en_US": "Available VRAM is low. Consider lowering internal scale or HD texture packs.",
+      "ja_JP": "VRAM残量が不足しています。内部解像度倍率やHDテクスチャを調整してください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_GFX_MSAA_UNSUP": {
+      "zh_CN": "当前显卡不支持所选 MSAA 采样级别，已回退至 FXAA 抗锯齿。",
+      "en_US": "Selected MSAA sample count unsupported on this GPU. Falling back to FXAA.",
+      "ja_JP": "選択したMSAA倍率は非対応のためFXAAへフォールバックしました。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_GFX_DEVICE_LOST": {
+      "zh_CN": "检测到显卡设备重置，正在尝试安全恢复渲染上下文。",
+      "en_US": "Graphics device reset detected. Attempting safe render context recovery.",
+      "ja_JP": "グラフィックデバイスのリセットを検知しました。安全に復旧を試みます。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_CARD_NO_CARD": {
+      "zh_CN": "记忆卡插槽 A 未检测到虚拟记忆卡，无法保存当前进度。",
+      "en_US": "No virtual Memory Card detected in Slot A. Progress cannot be saved.",
+      "ja_JP": "スロットAに仮想メモリーカードがありません。セーブできません。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_CARD_CORRUPT": {
+      "zh_CN": "记忆卡头部校验失败，是否立即尝试从备份块恢复？",
+      "en_US": "Memory Card header checksum failed. Attempt recovery from mirror block?",
+      "ja_JP": "メモリーカードのヘッダ破損を検知しました。バックアップから復旧しますか？",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_CARD_RECOVERED": {
+      "zh_CN": "已成功从镜像备份扇区恢复记忆卡目录与存档数据。",
+      "en_US": "Memory Card directory and save data were recovered from backup sectors.",
+      "ja_JP": "バックアップセクタからメモリーカードのデータ復旧に成功しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_CARD_FORMAT_REQ": {
+      "zh_CN": "记忆卡尚未格式化，继续操作将初始化为空白 251 格虚拟记忆卡。",
+      "en_US": "Memory Card is unformatted. Proceed to format a fresh 251-block card?",
+      "ja_JP": "未フォーマットのメモリーカードです。251ブロックで初期化しますか？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_CARD_NO_SPACE": {
+      "zh_CN": "记忆卡剩余空间不足，请清理旧存档或切换至插槽 B。",
+      "en_US": "Insufficient free blocks on Memory Card. Free space or switch to Slot B.",
+      "ja_JP": "メモリーカードの空きブロックが不足しています。スロットBも確認してください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_CARD_WRITE_FAIL": {
+      "zh_CN": "存档写入失败，请确认 saves 目录具有读写权限。",
+      "en_US": "Save write failed. Verify that the saves directory is writable.",
+      "ja_JP": "セーブデータの書き込みに失敗しました。savesフォルダの権限を確認してください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_CARD_BAD_BLOCK": {
+      "zh_CN": "检测到虚拟记忆卡坏块标记，已自动跳过并分配健康扇区。",
+      "en_US": "Bad block marker detected on virtual card. Allocated healthy sector instead.",
+      "ja_JP": "不良ブロックを検知したため健全なセクタへ自動再割り当てしました。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_CARD_REGION_MIS": {
+      "zh_CN": "记忆卡编码区域与当前游戏版本不匹配，已隔离到独立子目录。",
+      "en_US": "Memory Card region encoding differs from active disc. Isolated by GameID.",
+      "ja_JP": "メモリーカードのリージョンが異なるためゲームID別フォルダに隔離しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_SAVE_BACKUP_USED": {
+      "zh_CN": "主存档校验异常，已自动加载最近的完好备份存档。",
+      "en_US": "Primary save checksum mismatch. Automatically loaded the latest valid backup.",
+      "ja_JP": "メインセーブの整合性異常により最新の正常バックアップを読み込みました。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_AUDIO_INIT": {
+      "zh_CN": "音频输出设备初始化失败，游戏将以静音模式继续运行。",
+      "en_US": "Audio device initialization failed. Running in muted mode.",
+      "ja_JP": "オーディオデバイスの初期化に失敗したためミュート状態で続行します。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_AUDIO_UNDERRUN": {
+      "zh_CN": "检测到音频缓冲区欠载，已自动扩展混音队列延迟。",
+      "en_US": "Audio buffer underrun detected. Mixer latency queue expanded automatically.",
+      "ja_JP": "オーディオバッファ不足を検知したためミキサー遅延を自動調整しました。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_PAD_DISCONNECT": {
+      "zh_CN": "1 号手柄连接已断开，请重新连接控制器或按键盘任意键继续。",
+      "en_US": "Controller 1 disconnected. Reconnect your gamepad or press any key.",
+      "ja_JP": "コントローラー1の接続が切れました。再接続するかキーを押してください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_PAD_CONFLICT": {
+      "zh_CN": "检测到重复的按键映射冲突，请先修正标红的键位后再保存。",
+      "en_US": "Duplicate button mapping conflict detected. Resolve conflicts before saving.",
+      "ja_JP": "ボタン割り当ての重複が検出されました。競合を解消してから保存してください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_L10N_LOAD_FAIL": {
+      "zh_CN": "外部语言词典解析失败，已自动回退至内置英文基准文本。",
+      "en_US": "Failed to parse external locale dictionary. Falling back to base English.",
+      "ja_JP": "外部言語辞書の読み込みに失敗しました。英語ベーステキストへ戻します。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_L10N_BOM_FOUND": {
+      "zh_CN": "语言补丁文件包含非法 UTF-8 BOM 头，已被合规校验器跳过。",
+      "en_US": "Locale patch file contains a forbidden UTF-8 BOM and was skipped.",
+      "ja_JP": "言語パッチに不正なUTF-8 BOMが含まれているためスキップされました。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_MOD_MANIFEST": {
+      "zh_CN": "Mod 清单 mod.json 缺少必填字段，该扩展包已跳过加载。",
+      "en_US": "Mod manifest mod.json is missing required fields and was skipped.",
+      "ja_JP": "mod.jsonの必須項目が不足しているためこのModはスキップされました。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_MOD_TRAVERSAL": {
+      "zh_CN": "检测到非法的相对路径越界访问，安全策略已拦截该 Mod。",
+      "en_US": "Blocked unsafe path traversal attempt inside mod manifest.",
+      "ja_JP": "不正なディレクトリトラバーサルを検知したためModをブロックしました。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_MOD_REGION_SKIP": {
+      "zh_CN": "该 Mod 不支持当前游戏区域编号，已自动跳过。",
+      "en_US": "This mod does not target the active GameID and was skipped.",
+      "ja_JP": "このModは現在のゲームIDに非対応のためスキップされました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_HD_PACK_INVALID": {
+      "zh_CN": "高清纹理包结构校验未通过，请确认文件名符合 Dolphin 哈希规范。",
+      "en_US": "HD texture pack validation failed. Check Dolphin hash naming rules.",
+      "ja_JP": "HDテクスチャパックの検証に失敗しました。命名規則を確認してください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_HD_FORBIDDEN": {
+      "zh_CN": "纹理包内检测到受版权保护的二进制扩展名，已拒绝挂载。",
+      "en_US": "Forbidden copyrighted binary extension detected in HD pack. Mount refused.",
+      "ja_JP": "著作権保護対象の拡張子が検出されたためHDパックのマウントを拒否しました。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_CFG_TEMPLATE": {
+      "zh_CN": "配置模板校验失败：受版本追踪的模板文件必须保持 iso_path 为空。",
+      "en_US": "Template guard failed: tracked config template must keep iso_path empty.",
+      "ja_JP": "テンプレート検証失敗：追跡設定ファイルはiso_pathを空にする必要があります。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_CFG_SAVE_FAIL": {
+      "zh_CN": "保存游戏配置文件失败，请检查 config 目录权限。",
+      "en_US": "Unable to write game settings file. Check permissions on the config folder.",
+      "ja_JP": "設定ファイルの保存に失敗しました。configフォルダの権限を確認してください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_MCP_BIND_FAIL": {
+      "zh_CN": "MCP 调试通道初始化失败，请确认标准输入输出未被占用。",
+      "en_US": "MCP debug transport failed to initialize. Verify stdio availability.",
+      "ja_JP": "MCPデバッグ通信の初期化に失敗しました。標準入出力を確認してください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_REL_LOAD_FAIL": {
+      "zh_CN": "动态关卡模块加载失败，请检查镜像数据是否完整。",
+      "en_US": "Dynamic stage module load failed. Verify disc image integrity.",
+      "ja_JP": "動的ステージモジュールの読み込みに失敗しました。イメージを確認してください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_ERR_FATAL_RECOVERY": {
+      "zh_CN": "发生未预期运行异常，诊断日志已自动写入 logs 目录。",
+      "en_US": "An unexpected runtime error occurred. Diagnostic logs saved to logs folder.",
+      "ja_JP": "予期しない実行エラーが発生しました。診断ログをlogsフォルダへ保存しました。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W3_HELP_BACKEND_VK": {
+      "zh_CN": "推荐首选 Vulkan 1.3 后端，可提供更低的帧延迟与更稳定的着色器编译。",
+      "en_US": "Recommended: Vulkan 1.3 offers lower frame latency and smooth shader compilation.",
+      "ja_JP": "推奨：Vulkan 1.3は低遅延かつ安定したシェーダーコンパイルを実現します。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_BACKEND_D3D": {
+      "zh_CN": "Direct3D 11 兼容性极佳，适合老旧显卡或作为 Vulkan 异常时的备选方案。",
+      "en_US": "Direct3D 11 provides broad GPU compatibility as a reliable fallback backend.",
+      "ja_JP": "Direct3D 11は幅広いGPUで安定動作する互換性重視のバックエンドです。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_EFB_SCALE": {
+      "zh_CN": "内部渲染倍率支持 1x（原生 480p）至 6x（超清 4K+），并自动校准漫画墨线粗细。",
+      "en_US": "Internal scale supports 1x (native 480p) up to 6x (4K+) with adaptive ink lines.",
+      "ja_JP": "内部解像度倍率は1x〜6xに対応し、セル調の輪郭線幅も自動補正されます。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_ASPECT_43": {
+      "zh_CN": "4:3 原版比例：完整保留 GameCube 经典构图与电影胶片边框。",
+      "en_US": "4:3 Original: Preserves classic GameCube framing and film borders.",
+      "ja_JP": "4:3オリジナル：GameCube本来の構図とフィルム枠を忠実に再現します。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_ASPECT_169": {
+      "zh_CN": "16:9 真宽屏：自动扩宽 3D 透视视野，同时保持 2D 界面与过场动画不变形。",
+      "en_US": "16:9 True Widescreen: Expands 3D FOV while keeping 2D HUD and FMVs unstretched.",
+      "ja_JP": "16:9真ワイド：3D視野のみ拡張し、2D UIとムービーの縦横比を正しく維持します。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_ASPECT_219": {
+      "zh_CN": "21:9 带鱼屏：超宽视野探索片场，对话气泡与界面自动锁定在中央安全区。",
+      "en_US": "21:9 Ultrawide: Expands scenic view while clamping bubbles to the center safe zone.",
+      "ja_JP": "21:9ウルトラワイド：広大な視野を確保しつつUIを中央安全領域に配置します。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_WINDOW_MODE": {
+      "zh_CN": "无边框全屏可实现瞬时切屏与低延迟呈现，推荐使用。",
+      "en_US": "Borderless Fullscreen enables instant alt-tabbing with crisp presentation.",
+      "ja_JP": "ボーダレス全画面は瞬時の切替と安定した表示を両立するため推奨です。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_MSAA": {
+      "zh_CN": "多重采样抗锯齿可显著平滑赛璐珞角色边缘，4x 兼顾画质与性能。",
+      "en_US": "MSAA smooths cel-shaded silhouettes; 4x balances sharpness and GPU load.",
+      "ja_JP": "MSAAはセル調キャラクターの輪郭を滑らかにします。4xが性能との好バランスです。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_FXAA": {
+      "zh_CN": "快速近似抗锯齿用于柔化墨线细微锯齿，可与 MSAA 搭配启用。",
+      "en_US": "FXAA softens fine ink-edge aliasing and pairs cleanly with MSAA.",
+      "ja_JP": "FXAAは細かな輪郭ジャギーを軽減し、MSAAとの併用も可能です。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_ANISO": {
+      "zh_CN": "各向异性过滤可让倾斜视角下的片场地面与海报纹理保持清晰锐利。",
+      "en_US": "Anisotropic filtering keeps angled set floors and posters crisp.",
+      "ja_JP": "異方性フィルタリングにより斜め視点の床やポスターが鮮明に表示されます。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_VSYNC": {
+      "zh_CN": "垂直同步可消除画面撕裂；若显示器支持 VRR 可视偏好关闭以进一步降低延迟。",
+      "en_US": "VSync eliminates screen tearing; disable on VRR displays for minimal latency.",
+      "ja_JP": "垂直同期はティアリングを防ぎます。VRR対応モニタではオフも選択可能です。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_FPS_LOCK": {
+      "zh_CN": "开启 60Hz 帧率步调可将游戏锁定在精准的 59.94Hz NTSC 节奏，防止物理加速。",
+      "en_US": "Enable 60Hz pacing to lock gameplay to authentic 59.94Hz NTSC timing.",
+      "ja_JP": "60Hzフレーム制御により正確な59.94Hz NTSCリズムで物理挙動を安定させます。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_CINESCO": {
+      "zh_CN": "移除原版上下黑边遮幅，让宽屏画面获得更开阔的动作视野。",
+      "en_US": "Removes original top/bottom cinescope bars for a fuller widescreen view.",
+      "ja_JP": "上下のシネスコ黒帯を除去し、ワイド画面いっぱいにアクションを表示します。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_DEFLICKER": {
+      "zh_CN": "禁用原版隔行防闪烁滤镜，呈现更加锐利通透的现代逐行画质。",
+      "en_US": "Disables legacy interlaced deflicker blur for sharper progressive visuals.",
+      "ja_JP": "旧来のデフリッカーぼかしを無効化し、くっきりとした鮮明な画質にします。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_BRIGHTNESS": {
+      "zh_CN": "微调画面整体亮度（50% 至 200%），适配不同显示器的伽马曲线。",
+      "en_US": "Adjust overall display brightness (50-200 percent) for your monitor.",
+      "ja_JP": "モニタ環境に合わせて画面の明るさを50%〜200%の範囲で調整します。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_ISO_BROWSE": {
+      "zh_CN": "点击浏览或直接将合法自备的 .iso/.gcm 镜像拖入启动器窗口即可自动识别区域。",
+      "en_US": "Browse or drag-and-drop your legal .iso/.gcm disc image for automatic region detection.",
+      "ja_JP": "参照またはウィンドウへのドラッグ＆ドロップでディスク領域を自動判別します。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_SWEET_BADGE": {
+      "zh_CN": "检测到日版 Revival（GVFJ08）镜像时将点亮 Sweet Mode 专属徽章。",
+      "en_US": "Lights up the Sweet Mode badge automatically when GVFJ08 Revival is detected.",
+      "ja_JP": "日本版Revival（GVFJ08）を検知するとSweet Mode対応バッジが表示されます。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_LOCALE_SEL": {
+      "zh_CN": "支持简体中文、英文与日文三语实时切换，并按回退链保障无缺失文本。",
+      "en_US": "Switch cleanly between zh_CN, en_US, and ja_JP with full fallback protection.",
+      "ja_JP": "簡体字中国語・英語・日本語を切替可能。フォールバックで欠落を防ぎます。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_HD_FONT": {
+      "zh_CN": "启用高清漫画字体叠层，在 4K 画面下依然保持锐利黑边与硬朗投影。",
+      "en_US": "Enables HD comic typography with crisp ink outlines and shadows up to 4K.",
+      "ja_JP": "4K解像度でも鮮明な輪郭と影を保つHDコミックフォントを有効化します。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_ART_SKIP": {
+      "zh_CN": "默认保留原版标题与难度艺术字贴图，仅对剧情对话、菜单与系统提示进行本地化。",
+      "en_US": "Preserves original stylized title logos while translating dialogue and menus.",
+      "ja_JP": "タイトル等の装飾ロゴは原画を維持し、会話やメニューのみ丁寧に翻訳します。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_VOLUME": {
+      "zh_CN": "调节主音频输出音量，支持 Dolby Pro Logic II 环绕声下混至立体声。",
+      "en_US": "Adjust master audio volume with Dolby Pro Logic II stereo downmix support.",
+      "ja_JP": "マスター音量を調整します。ドルビープロロジックIIのステレオ変換に対応。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_XINPUT": {
+      "zh_CN": "即插即用支持 Xbox/XInput 协议手柄，自动映射摇杆八角钳位与扳机阈值。",
+      "en_US": "Plug-and-play XInput gamepad support with authentic octagonal stick clamping.",
+      "ja_JP": "XInputコントローラーに即対応し、八角スティック補正とトリガー閾値を最適化。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_VIBRATION": {
+      "zh_CN": "在慢动作重击、闪避反击与爆炸场景中提供清脆的触觉震动反馈。",
+      "en_US": "Delivers crisp rumble feedback on Slow impacts, counters, and explosions.",
+      "ja_JP": "スロー重撃や回避反撃、爆発演出に合わせて臨場感ある振動を返します。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_DEADZONE": {
+      "zh_CN": "增大摇杆死区可消除老化手柄的轻微漂移，默认 15% 适合大多数控制器。",
+      "en_US": "Increase stick deadzone to eliminate minor thumbstick drift (default 15%).",
+      "ja_JP": "スティックのデッドゾーンを調整して微細なドリフトを防ぎます（初期値15%）。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_PRESET": {
+      "zh_CN": "内置经典 GameCube 布局与现代动作布局两套手柄预设，亦可逐键自定义。",
+      "en_US": "Choose between classic GameCube or modern action presets, or remap freely.",
+      "ja_JP": "クラシックGC配置とモダン配置の2種類に加え、個別リマップも可能です。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_MOD_ORDER": {
+      "zh_CN": "列表顶部的 Mod 拥有更高优先级；点击上移或下移即可即时调整覆盖顺序。",
+      "en_US": "Mods near the top have higher priority; move items up or down to reorder.",
+      "ja_JP": "リスト上部のModほど優先度が高く、上下ボタンで即座に適用順を変更できます。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_HD_PACKS": {
+      "zh_CN": "挂载社区制作的 Dolphin 规范 PNG/DDS 高清纹理包，原盘数据保持只读不改。",
+      "en_US": "Mount community Dolphin-format PNG/DDS HD packs without modifying disc data.",
+      "ja_JP": "コミュニティ製HDテクスチャパックを非破壊でマウントできます。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_MEMCARD_SLOT": {
+      "zh_CN": "双虚拟记忆卡槽按游戏编号自动隔离保存，避免日美欧三区存档互相覆盖。",
+      "en_US": "Dual virtual Memory Card slots isolate saves by GameID across JP/US/PAL.",
+      "ja_JP": "仮想メモリーカードはゲームID別に自動分離され、各リージョンで競合しません。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_STATIC_UI": {
+      "zh_CN": "启动器遵循零动效静态漫画界面规范，点击与切页即刻响应，无闪烁过渡。",
+      "en_US": "The launcher follows zero-motion static comic UI rules for instant clarity.",
+      "ja_JP": "ランチャーはゼロモーション静的UI仕様により、点滅や遅延なく即座に応答します。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_SHORTCUT_SAVE": {
+      "zh_CN": "快捷键 Ctrl+S 可随时保存当前全部设置到 config/game_settings.json。",
+      "en_US": "Press Ctrl+S anytime to save all settings to config/game_settings.json.",
+      "ja_JP": "ショートカットCtrl+Sで現在の設定をいつでもJSONへ保存できます。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_SHORTCUT_PROBE": {
+      "zh_CN": "快捷键 F5 可重新扫描所选光盘镜像与本地 Mod 目录。",
+      "en_US": "Press F5 to re-probe the selected disc image and refresh local mods.",
+      "ja_JP": "ショートカットF5でディスクイメージとローカルMod一覧を再スキャンします。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_SHORTCUT_ESC": {
+      "zh_CN": "快捷键 Esc 可取消本次更改并安全退出启动器窗口。",
+      "en_US": "Press Esc to cancel pending edits and close the launcher safely.",
+      "ja_JP": "ショートカットEscで変更を取り消してランチャーを安全に終了します。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_TAB_NAV": {
+      "zh_CN": "支持使用 Tab、Shift+Tab 与方向键在全静态控件间无障碍导航。",
+      "en_US": "Use Tab, Shift+Tab, and arrow keys for full keyboard accessibility navigation.",
+      "ja_JP": "Tab・Shift+Tab・方向キーで全ての静的コントロールを快適に操作できます。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_CHEATS_WARN": {
+      "zh_CN": "可选强化开关（无限生命/无限 VFX）仅用于练习，启用时不会破坏原版存档格式。",
+      "en_US": "Optional practice toggles never corrupt standard save file compatibility.",
+      "ja_JP": "練習用の補助スイッチは標準セーブデータの互換性を損なわずに利用できます。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_SKIP_GUI": {
+      "zh_CN": "勾选后下次启动将直接跳过启动器界面，按上次保存的配置直入游戏。",
+      "en_US": "When enabled, future launches skip this window and boot straight into the game.",
+      "ja_JP": "有効にすると次回からランチャーを省略し、保存済み設定で直接起動します。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_RESET_BTN": {
+      "zh_CN": "点击恢复默认可将画质、音频与键位一键还原至推荐安全配置。",
+      "en_US": "Click Reset Defaults to restore recommended graphics, audio, and bindings.",
+      "ja_JP": "初期設定に戻すボタンで映像・音声・操作を推奨安全値へ一括リセットします。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_LOG_ROTATE": {
+      "zh_CN": "运行日志会自动按体积轮转清理，防止长时间游玩占用过多磁盘空间。",
+      "en_US": "Diagnostic logs rotate automatically by size to keep disk usage bounded.",
+      "ja_JP": "診断ログは容量に応じて自動ローテーションされディスク圧迫を防ぎます。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_PAL_60": {
+      "zh_CN": "使用欧版（GVFP08）镜像时推荐启用 PAL60，以获得丝滑的 59.94Hz 帧率体验。",
+      "en_US": "For PAL (GVFP08) discs, PAL60 is recommended for smooth 59.94Hz gameplay.",
+      "ja_JP": "欧州版（GVFP08）では滑らかな59.94Hz動作のためPAL60の有効化を推奨します。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_MULTIPAGE_TIP": {
+      "zh_CN": "启动器全部设置均以纯文本 JSON 存储。<04>随时可备份 config 目录以便迁移！",
+      "en_US": "All launcher settings live in plain-text JSON.<04>Back up config/ anytime to migrate!",
+      "ja_JP": "設定は全て純テキストJSONで保存されます。<04>configフォルダのバックアップで簡単移行！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W3_HELP_LAUNCH_READY": {
+      "zh_CN": "一切就绪！点击启动游戏按钮即可进入高清重编译的电影世界！",
+      "en_US": "All set! Click Launch Game to jump into HD recompiled Movieland!",
+      "ja_JP": "準備完了！ゲーム起動ボタンでHDムービーランドへ飛び込もう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    }
+  }
+}

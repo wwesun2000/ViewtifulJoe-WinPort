@@ -1,0 +1,903 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_patch_w6_07_ep6_magnificent5",
+  "game_id": "GVFJ08",
+  "entries": {
+    "W6_EP6A_EP6_TITLE_CARD": {
+      "zh_CN": "第六集：豪勇五杰",
+      "en_US": "Episode 6: The Magnificent Five",
+      "ja_JP": "エピソード6：荒野の五人",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_EP6_SUBTITLE_BANNER": {
+      "zh_CN": "黑夜银幕下的五重死斗，现在开拍！",
+      "en_US": "Five rematches under the midnight reel. Action!",
+      "ja_JP": "真夜中の銀幕に響く五連戦、アクション！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_EP6_INTRO_JOE_01": {
+      "zh_CN": "一路打到电影城的深处，终于到了高潮戏码！",
+      "en_US": "All the way to the heart of Movieland. Showtime!",
+      "ja_JP": "ムービーランドの最深部、いよいよクライマックスだぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_EP6_INTRO_JOE_02": {
+      "zh_CN": "不管来几个宿敌，红侠乔都会一并接招！",
+      "en_US": "Bring on every rival you have. Viewtiful Joe is ready!",
+      "ja_JP": "宿敵が何人来ようと、ビューティフル ジョーが受けて立つ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_EP6_INTRO_SILVIA_01": {
+      "zh_CN": "乔，前面那扇胶片巨门后面散发着好强的压迫感！",
+      "en_US": "Joe, the film gate ahead is radiating serious pressure!",
+      "ja_JP": "ジョー、あの巨大なフィルム扉の奥からすごい気配がするよ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_EP6_INTRO_SILVIA_02": {
+      "zh_CN": "希尔维娅会一直守在放映室频道为你加油的！",
+      "en_US": "Silvia will stay on the booth channel cheering you on!",
+      "ja_JP": "シルヴィアが映写室チャンネルからずっと応援してるからね！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_EP6_INTRO_BLUE_01": {
+      "zh_CN": "这五道关卡，是检验真正英雄成色的终极试镜。",
+      "en_US": "These five bouts are the ultimate audition for a true hero.",
+      "ja_JP": "この五つの試練こそ、真のヒーローを測る最終オーディションだ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_EP6_INTRO_BLUE_02": {
+      "zh_CN": "蓝队长当年也是踩着无数片场胶片走到今天的。",
+      "en_US": "Captain Blue earned his stripes on these very soundstages.",
+      "ja_JP": "キャプテン・ブルーも幾多の撮影現場を乗り越えてきたのだ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_EP6_CORRIDOR_SIGN": {
+      "zh_CN": "警告：前方为 Six Majin 精锐片场，严禁闲杂人等入内。",
+      "en_US": "Warning: Six Majin elite soundstage ahead. Authorized cast only.",
+      "ja_JP": "警告：この先、Six Majin精鋭スタジオにつき関係者以外立入禁止。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP6A_EP6_GAUNTLET_BRIEF": {
+      "zh_CN": "连续迎战五位强敌，并在幕间善用 V-Watch 商店补给。<04>保持 VFX 槽余量是取胜关键。",
+      "en_US": "Face five rivals back to back and restock at the V-Watch Shop.<04>Watch your VFX gauge.",
+      "ja_JP": "五人の強敵との連戦だ。合間にVウォッチショップで補給しよう。<04>VFXゲージの管理が鍵だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP6A_CHARLES_INTRO_01": {
+      "zh_CN": "哼哼，欢迎回到我的午夜礼堂，红侠乔！",
+      "en_US": "Heh heh, welcome back to my midnight hall, Viewtiful Joe!",
+      "ja_JP": "フフフ、我が真夜中の礼堂へようこそ、ビューティフル ジョー！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_CHARLES_INTRO_02": {
+      "zh_CN": "查尔斯三世可不会在同一个镜头里跌倒两次。",
+      "en_US": "Charles III never stumbles twice in the same scene.",
+      "ja_JP": "チャールズ3世は同じカットで二度も転ばぬぞ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_CHARLES_INTRO_03": {
+      "zh_CN": "看好了，这才是贵族蝙蝠最优雅的俯冲轨迹！",
+      "en_US": "Behold the finest aerial dive of a noble bat!",
+      "ja_JP": "見るがよい、高貴なる蝙蝠の優雅な急降下を！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_CHARLES_JOE_REPLY": {
+      "zh_CN": "还敢自称绅士？先吃我一记空中连击再说！",
+      "en_US": "Still calling yourself a gentleman? Eat an Air Joe first!",
+      "ja_JP": "紳士気取りかよ？まずはエアジョーを食らいな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_CHARLES_PHASE2_TAUNT": {
+      "zh_CN": "区区慢动作也想追上我的残影？太天真了！",
+      "en_US": "Think Slow can catch my afterimages? How naive!",
+      "ja_JP": "スローごときで我が残像を捉える気か？甘いな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_CHARLES_STALACTITE_WARN": {
+      "zh_CN": "天花板的钟乳石正在震动，立刻准备闪避！",
+      "en_US": "The ceiling stalactites are shaking. Ready your dodge!",
+      "ja_JP": "天井の鍾乳石が揺れている、すぐ回避に備えろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP6A_CHARLES_SONIC_WAVE": {
+      "zh_CN": "尝尝这记撕裂银幕的超音波回响吧！",
+      "en_US": "Taste this ultrasonic echo that shreds the silver screen!",
+      "ja_JP": "銀幕を引き裂く超音波エコーを味わうがよい！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_CHARLES_BAT_SWARM": {
+      "zh_CN": "出来吧，我的黑翼剧组！把镜头全部占满！",
+      "en_US": "Come forth, my dark-winged crew! Fill the entire frame!",
+      "ja_JP": "出でよ、我が黒翼の劇団員よ！画面を埋め尽くせ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_CHARLES_GUARD_TIP": {
+      "zh_CN": "当查尔斯三世收拢披风时，用特写配重拳击破防御。",
+      "en_US": "When Charles III folds his cape, break his guard with Zoom In.",
+      "ja_JP": "チャールズ3世がマントを閉じたら、ズームイン強撃で崩せ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP6A_CHARLES_COUNTER_CALL": {
+      "zh_CN": "抓住俯冲落地的破绽！现在反击正是时候！",
+      "en_US": "Catch his dive recovery! Now is the time to counter!",
+      "ja_JP": "急降下の着地隙を突け！今が反撃の好機だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP6A_CHARLES_LOW_HP": {
+      "zh_CN": "不可能……我的礼服竟然沾上了片场灰尘！",
+      "en_US": "Impossible... dust on my pristine evening coat!",
+      "ja_JP": "馬鹿な……我がタキシードにスタジオの埃が！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_CHARLES_DEFEAT_01": {
+      "zh_CN": "优雅谢幕……红侠乔，你的动作确实更有镜头感了。",
+      "en_US": "A graceful curtain call... Your choreography has improved, Joe.",
+      "ja_JP": "優雅な閉幕だ……ジョー、貴様の殺陣は確かに洗練されたな。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_CHARLES_DEFEAT_02": {
+      "zh_CN": "不过下一位等待你的，可不会讲究半点礼仪。",
+      "en_US": "Yet the next rival waiting ahead knows no manners at all.",
+      "ja_JP": "だが次に待つ男に、礼儀作法など期待せぬことだ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_CHARLES_CLEAR_BONUS": {
+      "zh_CN": "查尔斯三世再战突破！获得额外 V 点数奖励。",
+      "en_US": "Charles III rematch cleared! Bonus V-Points awarded.",
+      "ja_JP": "チャールズ3世再戦突破！ボーナスVポイントを獲得。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP6A_HULK_INTRO_01": {
+      "zh_CN": "哈哈哈哈！终于轮到本大爷浩克·戴维森登场啦！",
+      "en_US": "Bwahahaha! Finally time for Hulk Davidson to steal the show!",
+      "ja_JP": "ガハハハ！いよいよ俺様ハルク・デビッドソンの出番だぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_HULK_INTRO_02": {
+      "zh_CN": "上次那点擦伤不算数，今天连同战斧一起加倍奉还！",
+      "en_US": "Last time was just a scratch. Today my axe pays double!",
+      "ja_JP": "前回の傷はノーカンだ、今日は戦斧で倍返しにしてやる！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_HULK_INTRO_03": {
+      "zh_CN": "全片场最炽热的爆裂硬汉，可不是浪得虚名！",
+      "en_US": "The hottest explosive bruiser on set is no hollow title!",
+      "ja_JP": "スタジオ一熱い爆裂漢の名は伊達じゃねえぞ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_HULK_JOE_REPLY": {
+      "zh_CN": "光会挥大斧可当不了主角，看我的极速回旋！",
+      "en_US": "Swinging a big axe does not make you the lead. Watch Mach Speed!",
+      "ja_JP": "大斧を振り回すだけじゃ主役は張れねえぜ、マッハスピードだ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_HULK_AXE_SWEEP": {
+      "zh_CN": "接招吧！这记回旋炎斧能把整排摄影机削平！",
+      "en_US": "Take this! This flaming axe sweep levels every camera!",
+      "ja_JP": "食らえ！カメラごと薙ぎ払う炎の回転斧だ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_HULK_MISSILE_WARN": {
+      "zh_CN": "烈焰导弹已锁定！用慢动作踢回可造成巨额硬直。",
+      "en_US": "Flame missiles locked! Kick them back in Slow for heavy stun.",
+      "ja_JP": "火炎ミサイル発射！スローで蹴り返せば大ダウンを奪える。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP6A_HULK_CHARGE_ROAR": {
+      "zh_CN": "挡我者统统撞飞！全速冲锋！",
+      "en_US": "Out of my way, everyone! Full-throttle stampede!",
+      "ja_JP": "邪魔する奴は全員吹き飛ばす！全力突進だ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_HULK_FIRE_ARMOR": {
+      "zh_CN": "全身燃起剧场烈焰，看你还能往哪儿打！",
+      "en_US": "Blazing in stage fire now. Try hitting me through this!",
+      "ja_JP": "全身に炎を纏ったぜ、どこからでもかかってきな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_HULK_TACTIC_TIP": {
+      "zh_CN": "趁浩克·戴维森喘息换弹时，用 Mach Speed 点燃连击。",
+      "en_US": "While Hulk Davidson reloads, ignite a combo with Mach Speed.",
+      "ja_JP": "ハルク・デビッドソンの息継ぎにマッハスピードで畳み掛けろ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP6A_HULK_PARRY_CALL": {
+      "zh_CN": "完美弹反烈焰战斧！追击窗口已开启！",
+      "en_US": "Clean deflect on the flaming axe! Punish window open!",
+      "ja_JP": "炎の戦斧を見事に弾いた！追撃チャンスだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP6A_HULK_LOW_HP": {
+      "zh_CN": "唔呃……这小子的拳头怎么比导弹还沉！",
+      "en_US": "Grrgh... how does this kid hit heavier than my missiles!",
+      "ja_JP": "ぐぬぬ……こいつの拳、ミサイルより重てえじゃねえか！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_HULK_DEFEAT_01": {
+      "zh_CN": "痛快！真是场能让票房爆棚的硬派打戏！",
+      "en_US": "What a brawl! Now that is a box-office action scene!",
+      "ja_JP": "痛快だ！興行収入ぶっちぎりの熱血アクションだったぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_HULK_DEFEAT_02": {
+      "zh_CN": "可别在后面的深海片场把火气浇灭了啊，乔！",
+      "en_US": "Do not let the deep-sea stage cool your fire, Joe!",
+      "ja_JP": "次の深海スタジオでその熱さを冷ますなよ、ジョー！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_HULK_CLEAR_BONUS": {
+      "zh_CN": "浩克·戴维森再战突破！斗志高涨，VFX 恢复加快。",
+      "en_US": "Hulk Davidson rematch cleared! Fighting spirit boosts VFX regen.",
+      "ja_JP": "ハルク・デビッドソン再戦突破！闘志がVFX回復を高める。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP6A_BRUCE_INTRO_01": {
+      "zh_CN": "咕噜噜……好久不见啦，红彤彤的小鱼饵！",
+      "en_US": "Glub glub... long time no see, little red snack!",
+      "ja_JP": "ゴボボ……久しぶりだな、真っ赤な小魚ちゃんよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_BRUCE_INTRO_02": {
+      "zh_CN": "格兰·布鲁斯已经把整座蓄水片场改造成了捕猎场！",
+      "en_US": "Gran Bruce turned the whole water tank into a hunting ground!",
+      "ja_JP": "グラン・ブルース様が水槽スタジオごと狩場に変えてやったぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_BRUCE_INTRO_03": {
+      "zh_CN": "水雷、铁颚、漩涡，你想先尝哪一道大餐？",
+      "en_US": "Sea mines, steel jaws, or whirlpools. Which course first?",
+      "ja_JP": "機雷、鉄の顎、大渦巻き、どのメニューから味わう？",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_BRUCE_JOE_REPLY": {
+      "zh_CN": "不管在水上还是水下，红侠乔的拳头都不打折！",
+      "en_US": "Above or below the waves, Viewtiful Joe hits full strength!",
+      "ja_JP": "水上でも水中でも、ビューティフル ジョーの拳は鈍らねえ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_BRUCE_MINE_DROP": {
+      "zh_CN": "水雷阵铺开！踩中一下可就要变成烤红侠了！",
+      "en_US": "Minefield deployed! One step wrong and you are toast!",
+      "ja_JP": "機雷陣を展開だ！踏んだら丸焦げだぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_BRUCE_BITE_WARN": {
+      "zh_CN": "注意巨颚突袭！看准骷髅标记向上闪避。",
+      "en_US": "Watch the jaw lunge! Dodge upward on the skull cue.",
+      "ja_JP": "大顎の突進に注意！ドクロ合図に合わせて上へ回避せよ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP6A_BRUCE_TIDAL_WAVE": {
+      "zh_CN": "掀起百米巨浪！把你的特效统统冲走！",
+      "en_US": "Rise, tidal wave! Wash away all your flashy effects!",
+      "ja_JP": "大津波よ巻き起これ！派手なエフェクトごと流し去れ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_BRUCE_WHIRLPOOL_TIP": {
+      "zh_CN": "将浮雷打向格兰·布鲁斯张开的大口即可造成眩晕。",
+      "en_US": "Knock floating mines into Gran Bruce's open jaws to stun him.",
+      "ja_JP": "浮遊機雷をグラン・ブルースの開いた口へ打ち込み気絶させろ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP6A_BRUCE_FIN_DASH": {
+      "zh_CN": "水面下的背鳍越来越快了，盯紧浪花方向！",
+      "en_US": "The dorsal fin is accelerating beneath the waves. Track the spray!",
+      "ja_JP": "水面下の背びれが加速している、水しぶきの方向を追え！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP6A_BRUCE_STUN_CALL": {
+      "zh_CN": "巨鲨陷入眩晕！立刻开启慢动作配特写猛攻！",
+      "en_US": "The shark is stunned! Unleash Slow and Zoom In right now!",
+      "ja_JP": "巨鮫が気絶した！スローとズームインで一気に攻めろ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP6A_BRUCE_LOW_HP": {
+      "zh_CN": "呜哇！我的牙齿都快被你震松啦！",
+      "en_US": "Gwah! You are rattling every tooth in my jaw!",
+      "ja_JP": "ぐわっ！自慢の歯が全部ガタガタじゃねえか！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_BRUCE_DEFEAT_01": {
+      "zh_CN": "咕噜……早知道就多装两排备用假牙再上场了……",
+      "en_US": "Glub... should have packed two spare rows of dentures...",
+      "ja_JP": "ゴボ……予備の入れ歯を二列持ってくりゃよかったぜ……",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_BRUCE_DEFEAT_02": {
+      "zh_CN": "深海片场收工，前面等着你的是影子的试炼！",
+      "en_US": "Water stage wrapped. A trial of shadows awaits ahead!",
+      "ja_JP": "深海スタジオ撮了だ。この先は影の試練が待ってるぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_BRUCE_CLEAR_BONUS": {
+      "zh_CN": "格兰·布鲁斯再战突破！水下连击评价提升。",
+      "en_US": "Gran Bruce rematch cleared! Aquatic combo rating boosted.",
+      "ja_JP": "グラン・ブルース再戦突破！水中コンボ評価が上昇。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP6A_AJOE_INTRO_01": {
+      "zh_CN": "又见面了，冒牌货。真正的银幕主角只能有一位。",
+      "en_US": "We meet again, impostor. The screen only fits one lead.",
+      "ja_JP": "また会ったな、偽物め。銀幕の主役は一人で十分だ。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_AJOE_INTRO_02": {
+      "zh_CN": "另一位乔早已看穿你所有的慢动作与极速节奏。",
+      "en_US": "Another Joe already read every Slow and Mach Speed beat you have.",
+      "ja_JP": "アナザージョーは貴様の全スローとマッハスピードを見切った。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_AJOE_INTRO_03": {
+      "zh_CN": "你的每一招，我都会用更凌厉的影分身还给你！",
+      "en_US": "Every move you throw returns sharper through my shadow clones!",
+      "ja_JP": "貴様の技はすべて、より鋭い影分身で返してやろう！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_AJOE_JOE_REPLY": {
+      "zh_CN": "想当主角光靠模仿可不够，得有炙热的英雄之心！",
+      "en_US": "Copying moves does not make a hero. You need burning spirit!",
+      "ja_JP": "真似事だけじゃヒーローは名乗れねえ、熱い魂が要るんだ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_AJOE_CLONE_FORM": {
+      "zh_CN": "三体分身列阵！猜猜哪一道才是真身吧！",
+      "en_US": "Three shadow decoys aligned! Guess which one is real!",
+      "ja_JP": "三体の分身展開！どれが本物か見抜けるか？",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_AJOE_DECOY_TIP": {
+      "zh_CN": "真身出招前会有细微红光，用慢动作观察分身动作。",
+      "en_US": "The real rival glints red before striking. Inspect clones in Slow.",
+      "ja_JP": "本物は攻撃前に微かな紅光を放つ。スローで見極めろ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP6A_AJOE_VOOMERANG": {
+      "zh_CN": "接住这记黑影回旋镖，别眨眼！",
+      "en_US": "Catch this shadow Voomerang. Do not blink!",
+      "ja_JP": "影のブーメランを受け止めろ、瞬き厳禁だ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_AJOE_BLITZ_WARN": {
+      "zh_CN": "影分身高速连斩来袭！保持受身与上下闪避节奏。",
+      "en_US": "Shadow blitz incoming! Stay sharp on Ukemi and dodge timing.",
+      "ja_JP": "影分身の高速連撃が来る！受身と上下回避を保て。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP6A_AJOE_CLASH_CALL": {
+      "zh_CN": "双红侠对拳！极限连打夺下镜头主导权！",
+      "en_US": "Twin hero clash! Mash rapidly to seize the spotlight!",
+      "ja_JP": "ダブルヒーロー激突！連打で主役の座を奪い取れ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP6A_AJOE_BOMB_TRAP": {
+      "zh_CN": "送你一颗影版粉红冲击炸弹，记得看清引信！",
+      "en_US": "Have a shadow Shocking Pink. Keep an eye on the fuse!",
+      "ja_JP": "影仕様のショッキングピンクだ、導火線をよく見ろ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_AJOE_LOW_HP": {
+      "zh_CN": "啧……为何你的 VFX 越到绝境反而越耀眼！",
+      "en_US": "Tch... why does your VFX shine brighter at the brink!",
+      "ja_JP": "チッ……なぜ追い詰められるほど貴様のVFXは輝くのだ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_AJOE_DEFEAT_01": {
+      "zh_CN": "好吧……这一次，镜头确实完全属于你，红侠乔。",
+      "en_US": "Fine... this reel truly belongs to you, Viewtiful Joe.",
+      "ja_JP": "認めよう……このフィルムの主役は間違いなく貴様だ、ジョー。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_AJOE_DEFEAT_02": {
+      "zh_CN": "前方熔岩大厅的王者，绝不会像我一样留情。",
+      "en_US": "The monarch in the magma hall ahead will show zero mercy.",
+      "ja_JP": "先の溶岩広間に待つ王は、俺のように甘くはないぞ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_AJOE_CLEAR_BONUS": {
+      "zh_CN": "另一位乔再战突破！镜像对决成就达成。",
+      "en_US": "Another Joe rematch cleared! Mirror duel milestone achieved.",
+      "ja_JP": "アナザージョー再戦突破！ミラー決闘の実績を達成。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP6A_FLEO_INTRO_01": {
+      "zh_CN": "吼噢噢噢！竟敢踏入烈焰狮子王的炽热斗技场！",
+      "en_US": "Roooar! You dare step into Fire Leo's blazing arena!",
+      "ja_JP": "グォォォ！烈炎の闘技場へ踏み込むとは大した度胸だ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_FLEO_INTRO_02": {
+      "zh_CN": "我的鬃毛由万年地火铸就，凡铁之拳休想靠近！",
+      "en_US": "My mane burns with eternal magma. Mortal fists dare not approach!",
+      "ja_JP": "我が鬣は万年溶岩の炎、並の拳など寄せ付けぬ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_FLEO_INTRO_03": {
+      "zh_CN": "能在烈火中站到最后的，才配挑战六魔人的顶点！",
+      "en_US": "Only one who outlasts the blaze deserves the Six Majin summit!",
+      "ja_JP": "この業火を耐え抜いた者のみが、Six Majinの頂に挑める！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_FLEO_JOE_REPLY": {
+      "zh_CN": "正好！我这身红衣最不怕的就是高温特写！",
+      "en_US": "Perfect! This red suit was made for blazing close-ups!",
+      "ja_JP": "上等だ！この赤いスーツは灼熱のズームインが一番映えるぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_FLEO_SHIELD_UP": {
+      "zh_CN": "烈焰护盾展开！在护火熄灭前，常规拳脚均会弹开。",
+      "en_US": "Flame shield active! Standard strikes bounce until extinguished.",
+      "ja_JP": "炎の障壁を展開！炎を消すまで通常打撃は弾かれる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP6A_FLEO_SHIELD_TIP": {
+      "zh_CN": "连闪五连抓击或用 Mach Speed 制造强风，即可扑灭护火。",
+      "en_US": "Dodge the five-claw rush or fan wind with Mach Speed to douse flames.",
+      "ja_JP": "五連爪を連続回避するか、マッハスピードの風で炎を消せ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP6A_FLEO_METEOR_RAIN": {
+      "zh_CN": "仰望苍穹吧！炽热流星雨降临片场！",
+      "en_US": "Look to the skies! A scorching meteor shower rains on set!",
+      "ja_JP": "天を仰げ！灼熱の流星群がスタジオへ降り注ぐ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_FLEO_MAGMA_SPIN": {
+      "zh_CN": "化作火焰陀螺席卷全场！无处可逃！",
+      "en_US": "Spinning like a blazing cyclone across the floor! Nowhere to run!",
+      "ja_JP": "炎の竜巻と化して全土を焼き払う！逃げ場はないぞ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_FLEO_DOUSE_CALL": {
+      "zh_CN": "烈焰护盾熄灭！烈焰狮子王露出致命破绽！",
+      "en_US": "Flame shield extinguished! Fire Leo is wide open!",
+      "ja_JP": "炎の障壁が消えた！ファイヤーレオに最大の隙だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP6A_FLEO_CLAW_COMBO": {
+      "zh_CN": "接下这五段狂狮裂爪，看看你的反应有多快！",
+      "en_US": "Survive this five-hit lion claw flurry if your reflexes hold!",
+      "ja_JP": "五連の猛獅裂爪、貴様の反射神経で捌き切れるか！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_FLEO_LOW_HP": {
+      "zh_CN": "吼……居然用炽热斗志压过了我的地心之火！",
+      "en_US": "Grr... your fiery resolve rivals the molten core itself!",
+      "ja_JP": "グゥ……貴様の闘志、地底の業火すら凌駕するか！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_FLEO_DEFEAT_01": {
+      "zh_CN": "干得漂亮，红侠乔！你已经拥有正面抗衡王者的实力。",
+      "en_US": "Well fought, Viewtiful Joe! You now stand ready for the throne.",
+      "ja_JP": "見事だ、ビューティフル ジョー！王に挑む資格は示したな。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_FLEO_DEFEAT_02": {
+      "zh_CN": "跨过这片余烬，去揭开黑暗六魔人背后的真相吧。",
+      "en_US": "Cross these embers and uncover the truth behind the Dark Six Majin.",
+      "ja_JP": "この残り火を越え、闇のSix Majinの真実を暴くがよい。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_FLEO_CLEAR_BONUS": {
+      "zh_CN": "烈焰狮子王再战突破！豪勇五杰连战全胜达成！",
+      "en_US": "Fire Leo rematch cleared! The Magnificent Five gauntlet complete!",
+      "ja_JP": "ファイヤーレオ再戦突破！荒野の五人連戦を完全制覇！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP6A_LORE_MAJIN_01": {
+      "zh_CN": "档案一：Six Majin 最初并非怪物，而是由未上映胶片孕育的银幕化身。",
+      "en_US": "Archive 1: The Six Majin were born from unreleased film reels in Movieland.",
+      "ja_JP": "記録1：Six Majinは未公開フィルムから生まれた銀幕の化身だった。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_LORE_MAJIN_02": {
+      "zh_CN": "档案二：每当现实世界遗忘一部经典特摄，Jadow 便会汲取那份失落。",
+      "en_US": "Archive 2: Whenever reality forgets a classic tokusatsu, Jadow feeds on it.",
+      "ja_JP": "記録2：現実が名作特撮を忘れるたび、ジャドーはその喪失を糧とする。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_LORE_MAJIN_03": {
+      "zh_CN": "档案三：黑暗六魔人议会掌控着从剧院到轨道电梯的七重片场。",
+      "en_US": "Archive 3: The Dark Six Majin council governs seven soundstages to orbit.",
+      "ja_JP": "記録3：闇のSix Majin評議会は劇場から軌道エレベーターまで七領域を統べる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_LORE_MAJIN_04": {
+      "zh_CN": "档案四：查尔斯三世象征古典怪奇片的魅影与哥特美学。",
+      "en_US": "Archive 4: Charles III embodies classic gothic horror cinema.",
+      "ja_JP": "記録4：チャールズ3世は古典怪奇映画の美学を体現する存在だ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_LORE_MAJIN_05": {
+      "zh_CN": "档案五：浩克·戴维森代表八十年代硬派爆破动作片的狂热灵魂。",
+      "en_US": "Archive 5: Hulk Davidson channels explosive retro action flicks.",
+      "ja_JP": "記録5：ハルク・デビッドソンは爆破アクション映画の魂を宿す。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_LORE_MAJIN_06": {
+      "zh_CN": "档案六：格兰·布鲁斯源自深海怪兽灾难片，最擅操控水压与声呐。",
+      "en_US": "Archive 6: Gran Bruce hails from deep-sea monster disaster reels.",
+      "ja_JP": "記録6：グラン・ブルースは深海パニック映画から生まれた怪人だ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_LORE_MAJIN_07": {
+      "zh_CN": "档案七：另一位乔是主角光环投射出的镜像，只为验证英雄信念。",
+      "en_US": "Archive 7: Another Joe is a mirror cast by the hero spotlight itself.",
+      "ja_JP": "記録7：アナザージョーは主役の光が生み出した鏡像のライバルだ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_LORE_MAJIN_08": {
+      "zh_CN": "档案八：烈焰狮子王守护熔岩神殿，是六魔人中最纯粹的武者。",
+      "en_US": "Archive 8: Fire Leo guards the magma shrine as the purest warrior.",
+      "ja_JP": "記録8：ファイヤーレオは溶岩神殿を守る最も純粋な武人である。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_LORE_MAJIN_09": {
+      "zh_CN": "档案九：而立于六魔人顶点的蓝王，曾是无数影迷心中的传奇英雄。",
+      "en_US": "Archive 9: Standing atop the Six Majin, King Blue was once a legend.",
+      "ja_JP": "記録9：そしてSix Majinの頂点に立つキング・ブルーはかつての伝説だった。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_LORE_MAJIN_10": {
+      "zh_CN": "档案十：V-Watch 的真正核心，是把观众的热爱转化为 VFX 能量。",
+      "en_US": "Archive 10: The V-Watch core converts audience passion into VFX energy.",
+      "ja_JP": "記録10：Vウォッチの真髄は観客の情熱をVFXエネルギーへ変える力だ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_LORE_MAJIN_11": {
+      "zh_CN": "档案十一：当两枚 V-Watch 共鸣时，胶片与现实的边界便会开启。",
+      "en_US": "Archive 11: When two V-Watches resonate, film and reality converge.",
+      "ja_JP": "記録11：二つのVウォッチが共鳴する時、映画と現実の境界が開く。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_LORE_MAJIN_12": {
+      "zh_CN": "档案十二：黑影胶片室记录了蓝队长拍摄最终未完名作时的手稿。",
+      "en_US": "Archive 12: The shadow vault stores Captain Blue's unfinished final script.",
+      "ja_JP": "記録12：暗室にはキャプテン・ブルー未完の最終脚本が残されている。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_LORE_MAJIN_13": {
+      "zh_CN": "档案十三：Jadow 军团企图借强行同步信号，让银幕反客为主。",
+      "en_US": "Archive 13: Jadow seeks to invert the projector and overtake reality.",
+      "ja_JP": "記録13：ジャドー軍団は映写信号を逆転させ現実の乗っ取りを企む。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_LORE_MAJIN_14": {
+      "zh_CN": "档案十四：唯有在五连战中不失英雄风度，方能唤醒最终的合体机神。",
+      "en_US": "Archive 14: Only unwavering hero style across five bouts wakes the mecha.",
+      "ja_JP": "記録14：五連戦でヒーローの誇りを保ち抜く者のみが最終機神を呼ぶ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_LORE_MAJIN_15": {
+      "zh_CN": "档案十五：暗黑六魔人封印石碑已全部解读完毕。",
+      "en_US": "Archive 15: All Dark Six Majin lore tablets have been decoded.",
+      "ja_JP": "記録15：闇のSix Majin石碑アーカイブをすべて解読完了した。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP6A_LORE_MAJIN_16": {
+      "zh_CN": "胶片秘录提示：集齐全部档案后可随时在暂停菜单回看幕后设定。",
+      "en_US": "Reel Archive Tip: Review unlocked lore anytime from the Pause Menu.",
+      "ja_JP": "フィルム秘録ヒント：解放した記録はポーズメニューからいつでも閲覧可能。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP6A_ALASTOR_INTRO_01": {
+      "zh_CN": "久等了，红侠乔。这一剑，是魔剑阿拉斯托尔亲自送上的祝贺。",
+      "en_US": "Long time no see, Viewtiful Joe. Alastor brings a blade to celebrate.",
+      "ja_JP": "待たせたな、ビューティフル ジョー。アラストルが祝いの剣を贈ろう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_ALASTOR_INTRO_02": {
+      "zh_CN": "刚赢下五位强敌就想喘口气？真正的紫电试炼才刚开始！",
+      "en_US": "Catching your breath after five bouts? The violet lightning trial begins!",
+      "ja_JP": "五連戦の後で一息つく気か？真の紫電試練はこれからだ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_ALASTOR_INTRO_03": {
+      "zh_CN": "让我亲眼见识一下，被蓝队长选中的继承者究竟有几分锋芒！",
+      "en_US": "Show me the edge of the successor chosen by Captain Blue!",
+      "ja_JP": "キャプテン・ブルーに選ばれし後継者の切れ味、見せてみろ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_ALASTOR_JOE_REPLY": {
+      "zh_CN": "魔剑阿拉斯托尔！不管你带多少雷电，我都用特写把你拍进镜头！",
+      "en_US": "Alastor! Bring all the lightning you want, I will frame you in Zoom In!",
+      "ja_JP": "アラストル！雷を纏おうと、俺のズームインで画面に収めてやるぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_ALASTOR_VORTEX_CALL": {
+      "zh_CN": "疾驰吧，魔人漩涡！在紫雷之中化作银幕尘埃！",
+      "en_US": "Surge forth, Devil Vortex! Turn to reel dust in violet thunder!",
+      "ja_JP": "吹き荒れろ、デビルボルテックス！紫電の中で塵となれ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_ALASTOR_CLONE_WARN": {
+      "zh_CN": "魔剑阿拉斯托尔召唤了雷电分身！优先击散分身以消除夹击。",
+      "en_US": "Alastor summoned a thunder clone! Dispel it first to stop crossfire.",
+      "ja_JP": "アラストルが雷の分身を召喚！挟撃を防ぐため分身を先に撃破せよ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP6A_ALASTOR_AIR_RAID": {
+      "zh_CN": "空中雷枪齐射！用慢动作精准穿梭弹幕间隙。",
+      "en_US": "Air Raid thunder lances! Weave through the volley using Slow.",
+      "ja_JP": "空中雷槍の一斉射撃！スローで弾幕の隙間を正確に抜けろ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP6A_ALASTOR_SWORD_CLASH": {
+      "zh_CN": "叮当！拳锋与魔剑擦出夺目火花，攻防就在毫秒之间！",
+      "en_US": "Clang! Fist and demon blade spark in a split-second duel!",
+      "ja_JP": "キンッ！拳と魔剣が火花を散らす、コンマ一秒の攻防だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP6A_ALASTOR_TAUNT_MID": {
+      "zh_CN": "还不赖嘛，红侠乔！连我的音速突刺都能硬接下来！",
+      "en_US": "Not bad, Viewtiful Joe! You even parried my sonic thrust!",
+      "ja_JP": "やるじゃないか、ジョー！俺の音速突きまで捌くとはな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_ALASTOR_VFX_WARNING": {
+      "zh_CN": "警告：切勿在魔剑阿拉斯托尔反击瞬间耗尽 VFX 能量！",
+      "en_US": "Warning: Do not trigger Burnout during Alastor's counter stance!",
+      "ja_JP": "警告：アラストルの反撃構え中にバーンアウトを起こすな！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP6A_ALASTOR_FINISHER_TIP": {
+      "zh_CN": "趁雷电障壁瓦解的瞬间，施展炽热百烈拳终结对决！",
+      "en_US": "When the thunder barrier drops, finish with Red Hot One Hundred!",
+      "ja_JP": "雷の障壁が崩れた瞬間に、レッドホットワンハンドレッドを叩き込め！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_EP6A_ALASTOR_LOW_HP": {
+      "zh_CN": "哈哈！久违地感受到了刀刃发烫的快感，真是一场好戏！",
+      "en_US": "Haha! My blade has not burned like this in ages. What a duel!",
+      "ja_JP": "ハハッ！刃がここまで熱くなるのは久しぶりだ、最高の芝居だぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_ALASTOR_DEFEAT_01": {
+      "zh_CN": "收剑！红侠乔，你的确配得上这台聚光灯下的头号交椅。",
+      "en_US": "Blade sheathed! Viewtiful Joe, the lead spotlight is truly yours.",
+      "ja_JP": "剣を収めよう！ビューティフル ジョー、主役の座は確かに貴様のものだ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_ALASTOR_DEFEAT_02": {
+      "zh_CN": "抬头看吧，通往云端轨道的最终舞台已经亮起灯火。",
+      "en_US": "Look up. The final orbital stage above the clouds is now lit.",
+      "ja_JP": "見上げろ、雲上の軌道へ続く最終ステージの照明が点いたぞ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_EP6A_ALASTOR_EP6_CLEAR": {
+      "zh_CN": "第六集通关！豪勇五杰与魔剑对决全部完美收官！",
+      "en_US": "Episode 6 Clear! The Magnificent Five and Alastor duel complete!",
+      "ja_JP": "エピソード6クリア！荒野の五人とアラストル決闘を完全制覇！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_EP6A_ALASTOR_NEXT_TEASE": {
+      "zh_CN": "下集预告：第七集《好戏必须上演》，向太空轨道全速进发！",
+      "en_US": "Next Time: Episode 7, The Show Must Go On. Full speed to orbit!",
+      "ja_JP": "次回予告：エピソード7『ザ・ショー・マスト・ゴー・オン』、軌道へ発進！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

@@ -1,0 +1,903 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_patch_w6_12_sweet_kids_adult",
+  "game_id": "GVFJ08",
+  "entries": {
+    "W6_DIFF_SWEET_BRIEF": {
+      "zh_CN": "【Sweet Mode（复活版专属）·模式简报】为复活版新增的友好模式，敌人伤害减半且 VFX 槽自然恢复更快。",
+      "en_US": "[Sweet Mode - Mode Briefing] Revival exclusive mode with halved enemy damage and faster VFX recovery.",
+      "ja_JP": "【Sweet Mode・モード概要】リバイバル版専用モード。敵のダメージが半減し、VFXゲージの回復が速い。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_SWEET_DMG_IN": {
+      "zh_CN": "【Sweet Mode（复活版专属）·受击倍率】敌人单次命中造成的生命扣减会随难度阶梯调整，切忌在能量过载时硬吃连段。",
+      "en_US": "[Sweet Mode - Incoming Damage] Enemy hit damage scales by tier, so avoid taking combos during Burnout.",
+      "ja_JP": "【Sweet Mode・被ダメージ倍率】敵の攻撃による被ダメージは難易度ごとに変化。バーンアウト中は特に注意。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_SWEET_VFX_DRAIN": {
+      "zh_CN": "【Sweet Mode（复活版专属）·VFX 消耗速率】持续开启慢动作或 Mach Speed 会按比例消耗 VFX 槽，短点按更利于续航。",
+      "en_US": "[Sweet Mode - VFX Drain Rate] Sustaining Slow or Mach Speed drains VFX steadily; short bursts save gauge.",
+      "ja_JP": "【Sweet Mode・VFX消費速度】スローやマッハスピードの連続使用はVFXを消費。小刻みな発動が有効だ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_SWEET_VFX_REGEN": {
+      "zh_CN": "【Sweet Mode（复活版专属）·VFX 恢复机制】解除 VFX 后能量槽会自动回充，装备 VFX 涡轮充能器可显著缩短等待时间。",
+      "en_US": "[Sweet Mode - VFX Recovery] Releasing VFX refills the gauge automatically, boosted by VFX Turbo Charger.",
+      "ja_JP": "【Sweet Mode・VFX回復仕様】VFX解除後に自動回復する。VFXターボチャージャー装備で速度が上がる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_SWEET_SKULL_WARN": {
+      "zh_CN": "【Sweet Mode（复活版专属）·骷髅预警提示】高低段攻击的骷髅图标帮助判断上下闪避方向，高难模式下需依靠音效与起手动作。",
+      "en_US": "[Sweet Mode - Skull Warning Cues] High and low skull cues signal dodge direction; top tiers rely on visual tells.",
+      "ja_JP": "【Sweet Mode・ドクロ警告表示】上下段のドクロ表示で回避方向を判断。最高難度では敵のモーションを読む。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_SWEET_ENEMY_AI": {
+      "zh_CN": "【Sweet Mode（复活版专属）·敌兵进攻频率】小队成员会交替压迫红侠乔的站位，优先击破远程枪手可大幅降低夹击压力。",
+      "en_US": "[Sweet Mode - Enemy Aggression] Squad members coordinate flanks; eliminating ranged units first eases pressure.",
+      "ja_JP": "【Sweet Mode・敵AIの攻撃頻度】敵小隊は連携して挟み撃ちを狙う。遠距離攻撃の敵から優先的に倒そう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_SWEET_DROP_RATE": {
+      "zh_CN": "【Sweet Mode（复活版专属）·补给与汉堡掉落】击破精英杂兵或打破场景木箱可获得汉堡与 V 点数胶片，高难下补给更珍贵。",
+      "en_US": "[Sweet Mode - Cheeseburger Drops] Elite foes and crates yield cheeseburgers and V-Film, scarcer on higher tiers.",
+      "ja_JP": "【Sweet Mode・回復ドロップ率】強敵撃破や木箱破壊で回復やVポイントが出現。高難度ほど貴重になる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_SWEET_VPOINT_MULT": {
+      "zh_CN": "【Sweet Mode（复活版专属）·V 点数评价系数】通过闪避反击触发眩晕后再用特写镜头连击，可叠出高额 Viewtiful 倍率。",
+      "en_US": "[Sweet Mode - V-Point Multiplier] Dodge-counter stuns followed by Zoom In combos stack huge Viewtiful bonuses.",
+      "ja_JP": "【Sweet Mode・Vポイント倍率】回避カウンターの気絶中にズームイン連撃を決めるとVポイントが急増する。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_SWEET_RANK_TIME": {
+      "zh_CN": "【Sweet Mode（复活版专属）·通关时间评分】各场战斗的计时决定时间评价，活用 Mach Speed 清场能稳定拿到 V 级时间。",
+      "en_US": "[Sweet Mode - Clear Time Rank] Stage fight timers govern Time Rank; Mach Speed sweeps lock in V-Rank pace.",
+      "ja_JP": "【Sweet Mode・クリアタイム評価】各バトルの所要時間がタイム評価に直結。マッハスピードで素早く制圧しよう。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_SWEET_RANK_DEF": {
+      "zh_CN": "【Sweet Mode（复活版专属）·防御无伤评分】单场战斗减少受击次数即可保住防御 V 评，受身翻滚能及时脱离倒地追击。",
+      "en_US": "[Sweet Mode - Defense Rank] Minimizing hits preserves Defense V-Rank; Ukemi rolls prevent ground follow-ups.",
+      "ja_JP": "【Sweet Mode・ディフェンス評価】被弾を抑えればディフェンスV評価を維持可能。ウケミで追撃を回避しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_SWEET_RAINBOW_V": {
+      "zh_CN": "【Sweet Mode（复活版专属）·Rainbow-V 条件】在时间、防御与 V 点数三项全部取得 V 评价，即可赢得最高荣誉 Rainbow-V。",
+      "en_US": "[Sweet Mode - Rainbow-V Criteria] Earn V in Time, Defense, and V-Points simultaneously to claim Rainbow-V.",
+      "ja_JP": "【Sweet Mode・レインボーV達成条件】タイム・ディフェンス・Vポイントの全てでV評価を取るとレインボーVを獲得。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_SWEET_CHECKPOINT": {
+      "zh_CN": "【Sweet Mode（复活版专属）·存档与续关规则】耗尽生命后可选择从当前幕布重开，购买 Take 2 能保留更稳妥的容错空间。",
+      "en_US": "[Sweet Mode - Checkpoint & Continue] Depleting lives restarts the scene; Take 2 adds a reliable safety margin.",
+      "ja_JP": "【Sweet Mode・チェックポイント仕様】ライフが尽きると幕の最初から再開。テイク2の購入で安定感が増す。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_SWEET_SHOP_ECON": {
+      "zh_CN": "【Sweet Mode（复活版专属）·V-Watch 商店节奏】幕间进入 V-Watch 商店优先补足生命上限提升与核心招式，可平稳应对后半程。",
+      "en_US": "[Sweet Mode - V-Watch Shop Pacing] Prioritize Life Up and core moves at the V-Watch Shop before late episodes.",
+      "ja_JP": "【Sweet Mode・Vウォッチショップ活用】幕間のVウォッチショップでライフアップと主力技を優先的に強化しよう。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_SWEET_BOSS_SCALE": {
+      "zh_CN": "【Sweet Mode（复活版专属）·首领阶段强化】查尔斯三世至蓝王的招式衔接随难度加快，观察红光与火焰护盾变化再出手。",
+      "en_US": "[Sweet Mode - Boss Phase Scaling] Boss chains from Charles III to King Blue speed up; watch aura cues first.",
+      "ja_JP": "【Sweet Mode・ボス段階強化】チャールズ3世からキング・ブルーまで連携が高速化。予兆を見て反撃しよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_SWEET_SILVIA_NOTE": {
+      "zh_CN": "【Sweet Mode（复活版专属）·希尔维娅支援提示】希尔维娅提醒红侠乔善用地形机关与粉红冲击炸弹，不要只靠蛮力硬拼。",
+      "en_US": "[Sweet Mode - Silvia Support Note] Silvia reminds Viewtiful Joe to use stage traps and Shocking Pink wisely.",
+      "ja_JP": "【Sweet Mode・シルヴィアの助言】シルヴィアはジョーに地形ギミックとショッキングピンクの活用を助言する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_SWEET_BLUE_NOTE": {
+      "zh_CN": "【Sweet Mode（复活版专属）·蓝队长教导笔记】蓝队长强调真正的英雄懂得控制镜头节奏，慢动作蓄力能将危机转为胜机。",
+      "en_US": "[Sweet Mode - Captain Blue Guidance] Captain Blue teaches that timing Slow turns enemy pressure into openings.",
+      "ja_JP": "【Sweet Mode・キャプテン・ブルーの教え】キャプテン・ブルーはスローの緩急こそがピンチを好機に変えると説く。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_SWEET_UNLOCK_PATH": {
+      "zh_CN": "【Sweet Mode（复活版专属）·解锁与继承说明】完成当前难度周目后可在新周目继承部分商店招式，并逐步开启更高挑战。",
+      "en_US": "[Sweet Mode - Unlock Progression] Clearing a tier unlocks higher challenges and carries over select progress.",
+      "ja_JP": "【Sweet Mode・解放条件と引き継ぎ】現難易度をクリアすると上位モードが解放され、新たな挑戦が可能になる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_SWEET_HAZARD_RULE": {
+      "zh_CN": "【Sweet Mode（复活版专属）·环境陷阱伤害】尖刺、电流与滚石不受普通防御减免，开启慢动作穿越机关是最稳妥的解法。",
+      "en_US": "[Sweet Mode - Stage Hazard Rule] Spikes, voltage, and boulders pierce guard; Slow makes traversal safe.",
+      "ja_JP": "【Sweet Mode・ステージ罠の仕様】トゲや電流は通常ガード不可。スロー発動でタイミングを合わせるのが安全。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_SWEET_BURNOUT_PEN": {
+      "zh_CN": "【Sweet Mode（复活版专属）·能量过载惩罚】VFX 槽归零后会退回普通形态，此时防反收益下降，务必立即拉开身位等待恢复。",
+      "en_US": "[Sweet Mode - Burnout Penalty] Zero VFX reverts Joe to normal form; disengage until the gauge recovers.",
+      "ja_JP": "【Sweet Mode・バーンアウトペナルティ】VFXが尽きると通常形態に戻ってしまう。回復まで距離を取って凌ごう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_SWEET_TAUNT_BONUS": {
+      "zh_CN": "【Sweet Mode（复活版专属）·挑衅与镜头加分】在安全空档发动特写镜头摆出招牌动作，能额外吸引聚光灯并提升 V 点数。",
+      "en_US": "[Sweet Mode - Stylish Pose Bonus] Striking a Zoom In pose in safe openings draws spotlights for bonus V-Points.",
+      "ja_JP": "【Sweet Mode・ポーズとカメラ加点】安全な隙にズームインで決めポーズを取るとボーナスVポイントが入る。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_KIDS_BRIEF": {
+      "zh_CN": "【Kids（休闲）·模式简报】面向初学者的标准入门难度，保留完整骷髅提示与充裕的补给掉落。",
+      "en_US": "[Kids Mode - Mode Briefing] Beginner-friendly difficulty with full skull warnings and generous drops.",
+      "ja_JP": "【Kidsモード・モード概要】初心者向けの標準入門難易度。ドクロ警告と豊富な回復アイテムが出現する。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_KIDS_DMG_IN": {
+      "zh_CN": "【Kids（休闲）·受击倍率】敌人单次命中造成的生命扣减会随难度阶梯调整，切忌在能量过载时硬吃连段。",
+      "en_US": "[Kids Mode - Incoming Damage] Enemy hit damage scales by tier, so avoid taking combos during Burnout.",
+      "ja_JP": "【Kidsモード・被ダメージ倍率】敵の攻撃による被ダメージは難易度ごとに変化。バーンアウト中は特に注意。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_KIDS_VFX_DRAIN": {
+      "zh_CN": "【Kids（休闲）·VFX 消耗速率】持续开启慢动作或 Mach Speed 会按比例消耗 VFX 槽，短点按更利于续航。",
+      "en_US": "[Kids Mode - VFX Drain Rate] Sustaining Slow or Mach Speed drains VFX steadily; short bursts save gauge.",
+      "ja_JP": "【Kidsモード・VFX消費速度】スローやマッハスピードの連続使用はVFXを消費。小刻みな発動が有効だ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_KIDS_VFX_REGEN": {
+      "zh_CN": "【Kids（休闲）·VFX 恢复机制】解除 VFX 后能量槽会自动回充，装备 VFX 涡轮充能器可显著缩短等待时间。",
+      "en_US": "[Kids Mode - VFX Recovery] Releasing VFX refills the gauge automatically, boosted by VFX Turbo Charger.",
+      "ja_JP": "【Kidsモード・VFX回復仕様】VFX解除後に自動回復する。VFXターボチャージャー装備で速度が上がる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_KIDS_SKULL_WARN": {
+      "zh_CN": "【Kids（休闲）·骷髅预警提示】高低段攻击的骷髅图标帮助判断上下闪避方向，高难模式下需依靠音效与起手动作。",
+      "en_US": "[Kids Mode - Skull Warning Cues] High and low skull cues signal dodge direction; top tiers rely on visual tells.",
+      "ja_JP": "【Kidsモード・ドクロ警告表示】上下段のドクロ表示で回避方向を判断。最高難度では敵のモーションを読む。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_KIDS_ENEMY_AI": {
+      "zh_CN": "【Kids（休闲）·敌兵进攻频率】小队成员会交替压迫红侠乔的站位，优先击破远程枪手可大幅降低夹击压力。",
+      "en_US": "[Kids Mode - Enemy Aggression] Squad members coordinate flanks; eliminating ranged units first eases pressure.",
+      "ja_JP": "【Kidsモード・敵AIの攻撃頻度】敵小隊は連携して挟み撃ちを狙う。遠距離攻撃の敵から優先的に倒そう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_KIDS_DROP_RATE": {
+      "zh_CN": "【Kids（休闲）·补给与汉堡掉落】击破精英杂兵或打破场景木箱可获得汉堡与 V 点数胶片，高难下补给更珍贵。",
+      "en_US": "[Kids Mode - Cheeseburger Drops] Elite foes and crates yield cheeseburgers and V-Film, scarcer on higher tiers.",
+      "ja_JP": "【Kidsモード・回復ドロップ率】強敵撃破や木箱破壊で回復やVポイントが出現。高難度ほど貴重になる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_KIDS_VPOINT_MULT": {
+      "zh_CN": "【Kids（休闲）·V 点数评价系数】通过闪避反击触发眩晕后再用特写镜头连击，可叠出高额 Viewtiful 倍率。",
+      "en_US": "[Kids Mode - V-Point Multiplier] Dodge-counter stuns followed by Zoom In combos stack huge Viewtiful bonuses.",
+      "ja_JP": "【Kidsモード・Vポイント倍率】回避カウンターの気絶中にズームイン連撃を決めるとVポイントが急増する。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_KIDS_RANK_TIME": {
+      "zh_CN": "【Kids（休闲）·通关时间评分】各场战斗的计时决定时间评价，活用 Mach Speed 清场能稳定拿到 V 级时间。",
+      "en_US": "[Kids Mode - Clear Time Rank] Stage fight timers govern Time Rank; Mach Speed sweeps lock in V-Rank pace.",
+      "ja_JP": "【Kidsモード・クリアタイム評価】各バトルの所要時間がタイム評価に直結。マッハスピードで素早く制圧しよう。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_KIDS_RANK_DEF": {
+      "zh_CN": "【Kids（休闲）·防御无伤评分】单场战斗减少受击次数即可保住防御 V 评，受身翻滚能及时脱离倒地追击。",
+      "en_US": "[Kids Mode - Defense Rank] Minimizing hits preserves Defense V-Rank; Ukemi rolls prevent ground follow-ups.",
+      "ja_JP": "【Kidsモード・ディフェンス評価】被弾を抑えればディフェンスV評価を維持可能。ウケミで追撃を回避しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_KIDS_RAINBOW_V": {
+      "zh_CN": "【Kids（休闲）·Rainbow-V 条件】在时间、防御与 V 点数三项全部取得 V 评价，即可赢得最高荣誉 Rainbow-V。",
+      "en_US": "[Kids Mode - Rainbow-V Criteria] Earn V in Time, Defense, and V-Points simultaneously to claim Rainbow-V.",
+      "ja_JP": "【Kidsモード・レインボーV達成条件】タイム・ディフェンス・Vポイントの全てでV評価を取るとレインボーVを獲得。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_KIDS_CHECKPOINT": {
+      "zh_CN": "【Kids（休闲）·存档与续关规则】耗尽生命后可选择从当前幕布重开，购买 Take 2 能保留更稳妥的容错空间。",
+      "en_US": "[Kids Mode - Checkpoint & Continue] Depleting lives restarts the scene; Take 2 adds a reliable safety margin.",
+      "ja_JP": "【Kidsモード・チェックポイント仕様】ライフが尽きると幕の最初から再開。テイク2の購入で安定感が増す。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_KIDS_SHOP_ECON": {
+      "zh_CN": "【Kids（休闲）·V-Watch 商店节奏】幕间进入 V-Watch 商店优先补足生命上限提升与核心招式，可平稳应对后半程。",
+      "en_US": "[Kids Mode - V-Watch Shop Pacing] Prioritize Life Up and core moves at the V-Watch Shop before late episodes.",
+      "ja_JP": "【Kidsモード・Vウォッチショップ活用】幕間のVウォッチショップでライフアップと主力技を優先的に強化しよう。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_KIDS_BOSS_SCALE": {
+      "zh_CN": "【Kids（休闲）·首领阶段强化】查尔斯三世至蓝王的招式衔接随难度加快，观察红光与火焰护盾变化再出手。",
+      "en_US": "[Kids Mode - Boss Phase Scaling] Boss chains from Charles III to King Blue speed up; watch aura cues first.",
+      "ja_JP": "【Kidsモード・ボス段階強化】チャールズ3世からキング・ブルーまで連携が高速化。予兆を見て反撃しよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_KIDS_SILVIA_NOTE": {
+      "zh_CN": "【Kids（休闲）·希尔维娅支援提示】希尔维娅提醒红侠乔善用地形机关与粉红冲击炸弹，不要只靠蛮力硬拼。",
+      "en_US": "[Kids Mode - Silvia Support Note] Silvia reminds Viewtiful Joe to use stage traps and Shocking Pink wisely.",
+      "ja_JP": "【Kidsモード・シルヴィアの助言】シルヴィアはジョーに地形ギミックとショッキングピンクの活用を助言する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_KIDS_BLUE_NOTE": {
+      "zh_CN": "【Kids（休闲）·蓝队长教导笔记】蓝队长强调真正的英雄懂得控制镜头节奏，慢动作蓄力能将危机转为胜机。",
+      "en_US": "[Kids Mode - Captain Blue Guidance] Captain Blue teaches that timing Slow turns enemy pressure into openings.",
+      "ja_JP": "【Kidsモード・キャプテン・ブルーの教え】キャプテン・ブルーはスローの緩急こそがピンチを好機に変えると説く。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_KIDS_UNLOCK_PATH": {
+      "zh_CN": "【Kids（休闲）·解锁与继承说明】完成当前难度周目后可在新周目继承部分商店招式，并逐步开启更高挑战。",
+      "en_US": "[Kids Mode - Unlock Progression] Clearing a tier unlocks higher challenges and carries over select progress.",
+      "ja_JP": "【Kidsモード・解放条件と引き継ぎ】現難易度をクリアすると上位モードが解放され、新たな挑戦が可能になる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_KIDS_HAZARD_RULE": {
+      "zh_CN": "【Kids（休闲）·环境陷阱伤害】尖刺、电流与滚石不受普通防御减免，开启慢动作穿越机关是最稳妥的解法。",
+      "en_US": "[Kids Mode - Stage Hazard Rule] Spikes, voltage, and boulders pierce guard; Slow makes traversal safe.",
+      "ja_JP": "【Kidsモード・ステージ罠の仕様】トゲや電流は通常ガード不可。スロー発動でタイミングを合わせるのが安全。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_KIDS_BURNOUT_PEN": {
+      "zh_CN": "【Kids（休闲）·能量过载惩罚】VFX 槽归零后会退回普通形态，此时防反收益下降，务必立即拉开身位等待恢复。",
+      "en_US": "[Kids Mode - Burnout Penalty] Zero VFX reverts Joe to normal form; disengage until the gauge recovers.",
+      "ja_JP": "【Kidsモード・バーンアウトペナルティ】VFXが尽きると通常形態に戻ってしまう。回復まで距離を取って凌ごう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_KIDS_TAUNT_BONUS": {
+      "zh_CN": "【Kids（休闲）·挑衅与镜头加分】在安全空档发动特写镜头摆出招牌动作，能额外吸引聚光灯并提升 V 点数。",
+      "en_US": "[Kids Mode - Stylish Pose Bonus] Striking a Zoom In pose in safe openings draws spotlights for bonus V-Points.",
+      "ja_JP": "【Kidsモード・ポーズとカメラ加点】安全な隙にズームインで決めポーズを取るとボーナスVポイントが入る。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ADULT_BRIEF": {
+      "zh_CN": "【Adult（标准）·模式简报】街机原味挑战难度，敌人连击更积极，需善用慢动作与闪避反击。",
+      "en_US": "[Adult Mode - Mode Briefing] Arcade standard challenge with aggressive squads demanding Slow counters.",
+      "ja_JP": "【Adultモード・モード概要】アーケード本来の標準難易度。敵の連携が激しく、スロー反撃が重要になる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ADULT_DMG_IN": {
+      "zh_CN": "【Adult（标准）·受击倍率】敌人单次命中造成的生命扣减会随难度阶梯调整，切忌在能量过载时硬吃连段。",
+      "en_US": "[Adult Mode - Incoming Damage] Enemy hit damage scales by tier, so avoid taking combos during Burnout.",
+      "ja_JP": "【Adultモード・被ダメージ倍率】敵の攻撃による被ダメージは難易度ごとに変化。バーンアウト中は特に注意。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ADULT_VFX_DRAIN": {
+      "zh_CN": "【Adult（标准）·VFX 消耗速率】持续开启慢动作或 Mach Speed 会按比例消耗 VFX 槽，短点按更利于续航。",
+      "en_US": "[Adult Mode - VFX Drain Rate] Sustaining Slow or Mach Speed drains VFX steadily; short bursts save gauge.",
+      "ja_JP": "【Adultモード・VFX消費速度】スローやマッハスピードの連続使用はVFXを消費。小刻みな発動が有効だ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ADULT_VFX_REGEN": {
+      "zh_CN": "【Adult（标准）·VFX 恢复机制】解除 VFX 后能量槽会自动回充，装备 VFX 涡轮充能器可显著缩短等待时间。",
+      "en_US": "[Adult Mode - VFX Recovery] Releasing VFX refills the gauge automatically, boosted by VFX Turbo Charger.",
+      "ja_JP": "【Adultモード・VFX回復仕様】VFX解除後に自動回復する。VFXターボチャージャー装備で速度が上がる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ADULT_SKULL_WARN": {
+      "zh_CN": "【Adult（标准）·骷髅预警提示】高低段攻击的骷髅图标帮助判断上下闪避方向，高难模式下需依靠音效与起手动作。",
+      "en_US": "[Adult Mode - Skull Warning Cues] High and low skull cues signal dodge direction; top tiers rely on visual tells.",
+      "ja_JP": "【Adultモード・ドクロ警告表示】上下段のドクロ表示で回避方向を判断。最高難度では敵のモーションを読む。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ADULT_ENEMY_AI": {
+      "zh_CN": "【Adult（标准）·敌兵进攻频率】小队成员会交替压迫红侠乔的站位，优先击破远程枪手可大幅降低夹击压力。",
+      "en_US": "[Adult Mode - Enemy Aggression] Squad members coordinate flanks; eliminating ranged units first eases pressure.",
+      "ja_JP": "【Adultモード・敵AIの攻撃頻度】敵小隊は連携して挟み撃ちを狙う。遠距離攻撃の敵から優先的に倒そう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ADULT_DROP_RATE": {
+      "zh_CN": "【Adult（标准）·补给与汉堡掉落】击破精英杂兵或打破场景木箱可获得汉堡与 V 点数胶片，高难下补给更珍贵。",
+      "en_US": "[Adult Mode - Cheeseburger Drops] Elite foes and crates yield cheeseburgers and V-Film, scarcer on higher tiers.",
+      "ja_JP": "【Adultモード・回復ドロップ率】強敵撃破や木箱破壊で回復やVポイントが出現。高難度ほど貴重になる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ADULT_VPOINT_MULT": {
+      "zh_CN": "【Adult（标准）·V 点数评价系数】通过闪避反击触发眩晕后再用特写镜头连击，可叠出高额 Viewtiful 倍率。",
+      "en_US": "[Adult Mode - V-Point Multiplier] Dodge-counter stuns followed by Zoom In combos stack huge Viewtiful bonuses.",
+      "ja_JP": "【Adultモード・Vポイント倍率】回避カウンターの気絶中にズームイン連撃を決めるとVポイントが急増する。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ADULT_RANK_TIME": {
+      "zh_CN": "【Adult（标准）·通关时间评分】各场战斗的计时决定时间评价，活用 Mach Speed 清场能稳定拿到 V 级时间。",
+      "en_US": "[Adult Mode - Clear Time Rank] Stage fight timers govern Time Rank; Mach Speed sweeps lock in V-Rank pace.",
+      "ja_JP": "【Adultモード・クリアタイム評価】各バトルの所要時間がタイム評価に直結。マッハスピードで素早く制圧しよう。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ADULT_RANK_DEF": {
+      "zh_CN": "【Adult（标准）·防御无伤评分】单场战斗减少受击次数即可保住防御 V 评，受身翻滚能及时脱离倒地追击。",
+      "en_US": "[Adult Mode - Defense Rank] Minimizing hits preserves Defense V-Rank; Ukemi rolls prevent ground follow-ups.",
+      "ja_JP": "【Adultモード・ディフェンス評価】被弾を抑えればディフェンスV評価を維持可能。ウケミで追撃を回避しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ADULT_RAINBOW_V": {
+      "zh_CN": "【Adult（标准）·Rainbow-V 条件】在时间、防御与 V 点数三项全部取得 V 评价，即可赢得最高荣誉 Rainbow-V。",
+      "en_US": "[Adult Mode - Rainbow-V Criteria] Earn V in Time, Defense, and V-Points simultaneously to claim Rainbow-V.",
+      "ja_JP": "【Adultモード・レインボーV達成条件】タイム・ディフェンス・Vポイントの全てでV評価を取るとレインボーVを獲得。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ADULT_CHECKPOINT": {
+      "zh_CN": "【Adult（标准）·存档与续关规则】耗尽生命后可选择从当前幕布重开，购买 Take 2 能保留更稳妥的容错空间。",
+      "en_US": "[Adult Mode - Checkpoint & Continue] Depleting lives restarts the scene; Take 2 adds a reliable safety margin.",
+      "ja_JP": "【Adultモード・チェックポイント仕様】ライフが尽きると幕の最初から再開。テイク2の購入で安定感が増す。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ADULT_SHOP_ECON": {
+      "zh_CN": "【Adult（标准）·V-Watch 商店节奏】幕间进入 V-Watch 商店优先补足生命上限提升与核心招式，可平稳应对后半程。",
+      "en_US": "[Adult Mode - V-Watch Shop Pacing] Prioritize Life Up and core moves at the V-Watch Shop before late episodes.",
+      "ja_JP": "【Adultモード・Vウォッチショップ活用】幕間のVウォッチショップでライフアップと主力技を優先的に強化しよう。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ADULT_BOSS_SCALE": {
+      "zh_CN": "【Adult（标准）·首领阶段强化】查尔斯三世至蓝王的招式衔接随难度加快，观察红光与火焰护盾变化再出手。",
+      "en_US": "[Adult Mode - Boss Phase Scaling] Boss chains from Charles III to King Blue speed up; watch aura cues first.",
+      "ja_JP": "【Adultモード・ボス段階強化】チャールズ3世からキング・ブルーまで連携が高速化。予兆を見て反撃しよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ADULT_SILVIA_NOTE": {
+      "zh_CN": "【Adult（标准）·希尔维娅支援提示】希尔维娅提醒红侠乔善用地形机关与粉红冲击炸弹，不要只靠蛮力硬拼。",
+      "en_US": "[Adult Mode - Silvia Support Note] Silvia reminds Viewtiful Joe to use stage traps and Shocking Pink wisely.",
+      "ja_JP": "【Adultモード・シルヴィアの助言】シルヴィアはジョーに地形ギミックとショッキングピンクの活用を助言する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ADULT_BLUE_NOTE": {
+      "zh_CN": "【Adult（标准）·蓝队长教导笔记】蓝队长强调真正的英雄懂得控制镜头节奏，慢动作蓄力能将危机转为胜机。",
+      "en_US": "[Adult Mode - Captain Blue Guidance] Captain Blue teaches that timing Slow turns enemy pressure into openings.",
+      "ja_JP": "【Adultモード・キャプテン・ブルーの教え】キャプテン・ブルーはスローの緩急こそがピンチを好機に変えると説く。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ADULT_UNLOCK_PATH": {
+      "zh_CN": "【Adult（标准）·解锁与继承说明】完成当前难度周目后可在新周目继承部分商店招式，并逐步开启更高挑战。",
+      "en_US": "[Adult Mode - Unlock Progression] Clearing a tier unlocks higher challenges and carries over select progress.",
+      "ja_JP": "【Adultモード・解放条件と引き継ぎ】現難易度をクリアすると上位モードが解放され、新たな挑戦が可能になる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ADULT_HAZARD_RULE": {
+      "zh_CN": "【Adult（标准）·环境陷阱伤害】尖刺、电流与滚石不受普通防御减免，开启慢动作穿越机关是最稳妥的解法。",
+      "en_US": "[Adult Mode - Stage Hazard Rule] Spikes, voltage, and boulders pierce guard; Slow makes traversal safe.",
+      "ja_JP": "【Adultモード・ステージ罠の仕様】トゲや電流は通常ガード不可。スロー発動でタイミングを合わせるのが安全。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ADULT_BURNOUT_PEN": {
+      "zh_CN": "【Adult（标准）·能量过载惩罚】VFX 槽归零后会退回普通形态，此时防反收益下降，务必立即拉开身位等待恢复。",
+      "en_US": "[Adult Mode - Burnout Penalty] Zero VFX reverts Joe to normal form; disengage until the gauge recovers.",
+      "ja_JP": "【Adultモード・バーンアウトペナルティ】VFXが尽きると通常形態に戻ってしまう。回復まで距離を取って凌ごう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ADULT_TAUNT_BONUS": {
+      "zh_CN": "【Adult（标准）·挑衅与镜头加分】在安全空档发动特写镜头摆出招牌动作，能额外吸引聚光灯并提升 V 点数。",
+      "en_US": "[Adult Mode - Stylish Pose Bonus] Striking a Zoom In pose in safe openings draws spotlights for bonus V-Points.",
+      "ja_JP": "【Adultモード・ポーズとカメラ加点】安全な隙にズームインで決めポーズを取るとボーナスVポイントが入る。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_VRATED_BRIEF": {
+      "zh_CN": "【V-Rated（高难）·模式简报】通关 Adult 后解锁的高难模式，敌人血量与攻击力大幅提升且反击窗口更紧凑。",
+      "en_US": "[V-Rated Mode - Mode Briefing] High difficulty unlocked after Adult, boosting enemy vitality and aggression.",
+      "ja_JP": "【V-Ratedモード・モード概要】Adultクリア後に解放される高難易度。敵の耐久力と攻撃力が大幅に強化される。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_VRATED_DMG_IN": {
+      "zh_CN": "【V-Rated（高难）·受击倍率】敌人单次命中造成的生命扣减会随难度阶梯调整，切忌在能量过载时硬吃连段。",
+      "en_US": "[V-Rated Mode - Incoming Damage] Enemy hit damage scales by tier, so avoid taking combos during Burnout.",
+      "ja_JP": "【V-Ratedモード・被ダメージ倍率】敵の攻撃による被ダメージは難易度ごとに変化。バーンアウト中は特に注意。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_VRATED_VFX_DRAIN": {
+      "zh_CN": "【V-Rated（高难）·VFX 消耗速率】持续开启慢动作或 Mach Speed 会按比例消耗 VFX 槽，短点按更利于续航。",
+      "en_US": "[V-Rated Mode - VFX Drain Rate] Sustaining Slow or Mach Speed drains VFX steadily; short bursts save gauge.",
+      "ja_JP": "【V-Ratedモード・VFX消費速度】スローやマッハスピードの連続使用はVFXを消費。小刻みな発動が有効だ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_VRATED_VFX_REGEN": {
+      "zh_CN": "【V-Rated（高难）·VFX 恢复机制】解除 VFX 后能量槽会自动回充，装备 VFX 涡轮充能器可显著缩短等待时间。",
+      "en_US": "[V-Rated Mode - VFX Recovery] Releasing VFX refills the gauge automatically, boosted by VFX Turbo Charger.",
+      "ja_JP": "【V-Ratedモード・VFX回復仕様】VFX解除後に自動回復する。VFXターボチャージャー装備で速度が上がる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_VRATED_SKULL_WARN": {
+      "zh_CN": "【V-Rated（高难）·骷髅预警提示】高低段攻击的骷髅图标帮助判断上下闪避方向，高难模式下需依靠音效与起手动作。",
+      "en_US": "[V-Rated Mode - Skull Warning Cues] High and low skull cues signal dodge direction; top tiers rely on visual tells.",
+      "ja_JP": "【V-Ratedモード・ドクロ警告表示】上下段のドクロ表示で回避方向を判断。最高難度では敵のモーションを読む。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_VRATED_ENEMY_AI": {
+      "zh_CN": "【V-Rated（高难）·敌兵进攻频率】小队成员会交替压迫红侠乔的站位，优先击破远程枪手可大幅降低夹击压力。",
+      "en_US": "[V-Rated Mode - Enemy Aggression] Squad members coordinate flanks; eliminating ranged units first eases pressure.",
+      "ja_JP": "【V-Ratedモード・敵AIの攻撃頻度】敵小隊は連携して挟み撃ちを狙う。遠距離攻撃の敵から優先的に倒そう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_VRATED_DROP_RATE": {
+      "zh_CN": "【V-Rated（高难）·补给与汉堡掉落】击破精英杂兵或打破场景木箱可获得汉堡与 V 点数胶片，高难下补给更珍贵。",
+      "en_US": "[V-Rated Mode - Cheeseburger Drops] Elite foes and crates yield cheeseburgers and V-Film, scarcer on higher tiers.",
+      "ja_JP": "【V-Ratedモード・回復ドロップ率】強敵撃破や木箱破壊で回復やVポイントが出現。高難度ほど貴重になる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_VRATED_VPOINT_MULT": {
+      "zh_CN": "【V-Rated（高难）·V 点数评价系数】通过闪避反击触发眩晕后再用特写镜头连击，可叠出高额 Viewtiful 倍率。",
+      "en_US": "[V-Rated Mode - V-Point Multiplier] Dodge-counter stuns followed by Zoom In combos stack huge Viewtiful bonuses.",
+      "ja_JP": "【V-Ratedモード・Vポイント倍率】回避カウンターの気絶中にズームイン連撃を決めるとVポイントが急増する。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_VRATED_RANK_TIME": {
+      "zh_CN": "【V-Rated（高难）·通关时间评分】各场战斗的计时决定时间评价，活用 Mach Speed 清场能稳定拿到 V 级时间。",
+      "en_US": "[V-Rated Mode - Clear Time Rank] Stage fight timers govern Time Rank; Mach Speed sweeps lock in V-Rank pace.",
+      "ja_JP": "【V-Ratedモード・クリアタイム評価】各バトルの所要時間がタイム評価に直結。マッハスピードで素早く制圧しよう。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_VRATED_RANK_DEF": {
+      "zh_CN": "【V-Rated（高难）·防御无伤评分】单场战斗减少受击次数即可保住防御 V 评，受身翻滚能及时脱离倒地追击。",
+      "en_US": "[V-Rated Mode - Defense Rank] Minimizing hits preserves Defense V-Rank; Ukemi rolls prevent ground follow-ups.",
+      "ja_JP": "【V-Ratedモード・ディフェンス評価】被弾を抑えればディフェンスV評価を維持可能。ウケミで追撃を回避しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_VRATED_RAINBOW_V": {
+      "zh_CN": "【V-Rated（高难）·Rainbow-V 条件】在时间、防御与 V 点数三项全部取得 V 评价，即可赢得最高荣誉 Rainbow-V。",
+      "en_US": "[V-Rated Mode - Rainbow-V Criteria] Earn V in Time, Defense, and V-Points simultaneously to claim Rainbow-V.",
+      "ja_JP": "【V-Ratedモード・レインボーV達成条件】タイム・ディフェンス・Vポイントの全てでV評価を取るとレインボーVを獲得。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_VRATED_CHECKPOINT": {
+      "zh_CN": "【V-Rated（高难）·存档与续关规则】耗尽生命后可选择从当前幕布重开，购买 Take 2 能保留更稳妥的容错空间。",
+      "en_US": "[V-Rated Mode - Checkpoint & Continue] Depleting lives restarts the scene; Take 2 adds a reliable safety margin.",
+      "ja_JP": "【V-Ratedモード・チェックポイント仕様】ライフが尽きると幕の最初から再開。テイク2の購入で安定感が増す。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_VRATED_SHOP_ECON": {
+      "zh_CN": "【V-Rated（高难）·V-Watch 商店节奏】幕间进入 V-Watch 商店优先补足生命上限提升与核心招式，可平稳应对后半程。",
+      "en_US": "[V-Rated Mode - V-Watch Shop Pacing] Prioritize Life Up and core moves at the V-Watch Shop before late episodes.",
+      "ja_JP": "【V-Ratedモード・Vウォッチショップ活用】幕間のVウォッチショップでライフアップと主力技を優先的に強化しよう。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_VRATED_BOSS_SCALE": {
+      "zh_CN": "【V-Rated（高难）·首领阶段强化】查尔斯三世至蓝王的招式衔接随难度加快，观察红光与火焰护盾变化再出手。",
+      "en_US": "[V-Rated Mode - Boss Phase Scaling] Boss chains from Charles III to King Blue speed up; watch aura cues first.",
+      "ja_JP": "【V-Ratedモード・ボス段階強化】チャールズ3世からキング・ブルーまで連携が高速化。予兆を見て反撃しよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_VRATED_SILVIA_NOTE": {
+      "zh_CN": "【V-Rated（高难）·希尔维娅支援提示】希尔维娅提醒红侠乔善用地形机关与粉红冲击炸弹，不要只靠蛮力硬拼。",
+      "en_US": "[V-Rated Mode - Silvia Support Note] Silvia reminds Viewtiful Joe to use stage traps and Shocking Pink wisely.",
+      "ja_JP": "【V-Ratedモード・シルヴィアの助言】シルヴィアはジョーに地形ギミックとショッキングピンクの活用を助言する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_VRATED_BLUE_NOTE": {
+      "zh_CN": "【V-Rated（高难）·蓝队长教导笔记】蓝队长强调真正的英雄懂得控制镜头节奏，慢动作蓄力能将危机转为胜机。",
+      "en_US": "[V-Rated Mode - Captain Blue Guidance] Captain Blue teaches that timing Slow turns enemy pressure into openings.",
+      "ja_JP": "【V-Ratedモード・キャプテン・ブルーの教え】キャプテン・ブルーはスローの緩急こそがピンチを好機に変えると説く。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_VRATED_UNLOCK_PATH": {
+      "zh_CN": "【V-Rated（高难）·解锁与继承说明】完成当前难度周目后可在新周目继承部分商店招式，并逐步开启更高挑战。",
+      "en_US": "[V-Rated Mode - Unlock Progression] Clearing a tier unlocks higher challenges and carries over select progress.",
+      "ja_JP": "【V-Ratedモード・解放条件と引き継ぎ】現難易度をクリアすると上位モードが解放され、新たな挑戦が可能になる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_VRATED_HAZARD_RULE": {
+      "zh_CN": "【V-Rated（高难）·环境陷阱伤害】尖刺、电流与滚石不受普通防御减免，开启慢动作穿越机关是最稳妥的解法。",
+      "en_US": "[V-Rated Mode - Stage Hazard Rule] Spikes, voltage, and boulders pierce guard; Slow makes traversal safe.",
+      "ja_JP": "【V-Ratedモード・ステージ罠の仕様】トゲや電流は通常ガード不可。スロー発動でタイミングを合わせるのが安全。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_VRATED_BURNOUT_PEN": {
+      "zh_CN": "【V-Rated（高难）·能量过载惩罚】VFX 槽归零后会退回普通形态，此时防反收益下降，务必立即拉开身位等待恢复。",
+      "en_US": "[V-Rated Mode - Burnout Penalty] Zero VFX reverts Joe to normal form; disengage until the gauge recovers.",
+      "ja_JP": "【V-Ratedモード・バーンアウトペナルティ】VFXが尽きると通常形態に戻ってしまう。回復まで距離を取って凌ごう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_VRATED_TAUNT_BONUS": {
+      "zh_CN": "【V-Rated（高难）·挑衅与镜头加分】在安全空档发动特写镜头摆出招牌动作，能额外吸引聚光灯并提升 V 点数。",
+      "en_US": "[V-Rated Mode - Stylish Pose Bonus] Striking a Zoom In pose in safe openings draws spotlights for bonus V-Points.",
+      "ja_JP": "【V-Ratedモード・ポーズとカメラ加点】安全な隙にズームインで決めポーズを取るとボーナスVポイントが入る。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ULTRA_BRIEF": {
+      "zh_CN": "【Ultra V-Rated（终极）·模式简报】终极难度模式，取消全部骷髅预警标识，要求玩家凭动作前摇精准闪避。",
+      "en_US": "[Ultra V-Rated Mode - Mode Briefing] Ultimate tier removing all skull warnings so players must read raw animations.",
+      "ja_JP": "【Ultra V-Ratedモード・モード概要】ドクロ警告が完全に消える究極難易度。敵の予備動作を見切る精度が求められる。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ULTRA_DMG_IN": {
+      "zh_CN": "【Ultra V-Rated（终极）·受击倍率】敌人单次命中造成的生命扣减会随难度阶梯调整，切忌在能量过载时硬吃连段。",
+      "en_US": "[Ultra V-Rated Mode - Incoming Damage] Enemy hit damage scales by tier, so avoid taking combos during Burnout.",
+      "ja_JP": "【Ultra V-Ratedモード・被ダメージ倍率】敵の攻撃による被ダメージは難易度ごとに変化。バーンアウト中は特に注意。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ULTRA_VFX_DRAIN": {
+      "zh_CN": "【Ultra V-Rated（终极）·VFX 消耗速率】持续开启慢动作或 Mach Speed 会按比例消耗 VFX 槽，短点按更利于续航。",
+      "en_US": "[Ultra V-Rated Mode - VFX Drain Rate] Sustaining Slow or Mach Speed drains VFX steadily; short bursts save gauge.",
+      "ja_JP": "【Ultra V-Ratedモード・VFX消費速度】スローやマッハスピードの連続使用はVFXを消費。小刻みな発動が有効だ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ULTRA_VFX_REGEN": {
+      "zh_CN": "【Ultra V-Rated（终极）·VFX 恢复机制】解除 VFX 后能量槽会自动回充，装备 VFX 涡轮充能器可显著缩短等待时间。",
+      "en_US": "[Ultra V-Rated Mode - VFX Recovery] Releasing VFX refills the gauge automatically, boosted by VFX Turbo Charger.",
+      "ja_JP": "【Ultra V-Ratedモード・VFX回復仕様】VFX解除後に自動回復する。VFXターボチャージャー装備で速度が上がる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ULTRA_SKULL_WARN": {
+      "zh_CN": "【Ultra V-Rated（终极）·骷髅预警提示】高低段攻击的骷髅图标帮助判断上下闪避方向，高难模式下需依靠音效与起手动作。",
+      "en_US": "[Ultra V-Rated Mode - Skull Warning Cues] High and low skull cues signal dodge direction; top tiers rely on visual tells.",
+      "ja_JP": "【Ultra V-Ratedモード・ドクロ警告表示】上下段のドクロ表示で回避方向を判断。最高難度では敵のモーションを読む。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ULTRA_ENEMY_AI": {
+      "zh_CN": "【Ultra V-Rated（终极）·敌兵进攻频率】小队成员会交替压迫红侠乔的站位，优先击破远程枪手可大幅降低夹击压力。",
+      "en_US": "[Ultra V-Rated Mode - Enemy Aggression] Squad members coordinate flanks; eliminating ranged units first eases pressure.",
+      "ja_JP": "【Ultra V-Ratedモード・敵AIの攻撃頻度】敵小隊は連携して挟み撃ちを狙う。遠距離攻撃の敵から優先的に倒そう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ULTRA_DROP_RATE": {
+      "zh_CN": "【Ultra V-Rated（终极）·补给与汉堡掉落】击破精英杂兵或打破场景木箱可获得汉堡与 V 点数胶片，高难下补给更珍贵。",
+      "en_US": "[Ultra V-Rated Mode - Cheeseburger Drops] Elite foes and crates yield cheeseburgers and V-Film, scarcer on higher tiers.",
+      "ja_JP": "【Ultra V-Ratedモード・回復ドロップ率】強敵撃破や木箱破壊で回復やVポイントが出現。高難度ほど貴重になる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ULTRA_VPOINT_MULT": {
+      "zh_CN": "【Ultra V-Rated（终极）·V 点数评价系数】通过闪避反击触发眩晕后再用特写镜头连击，可叠出高额 Viewtiful 倍率。",
+      "en_US": "[Ultra V-Rated Mode - V-Point Multiplier] Dodge-counter stuns followed by Zoom In combos stack huge Viewtiful bonuses.",
+      "ja_JP": "【Ultra V-Ratedモード・Vポイント倍率】回避カウンターの気絶中にズームイン連撃を決めるとVポイントが急増する。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ULTRA_RANK_TIME": {
+      "zh_CN": "【Ultra V-Rated（终极）·通关时间评分】各场战斗的计时决定时间评价，活用 Mach Speed 清场能稳定拿到 V 级时间。",
+      "en_US": "[Ultra V-Rated Mode - Clear Time Rank] Stage fight timers govern Time Rank; Mach Speed sweeps lock in V-Rank pace.",
+      "ja_JP": "【Ultra V-Ratedモード・クリアタイム評価】各バトルの所要時間がタイム評価に直結。マッハスピードで素早く制圧しよう。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ULTRA_RANK_DEF": {
+      "zh_CN": "【Ultra V-Rated（终极）·防御无伤评分】单场战斗减少受击次数即可保住防御 V 评，受身翻滚能及时脱离倒地追击。",
+      "en_US": "[Ultra V-Rated Mode - Defense Rank] Minimizing hits preserves Defense V-Rank; Ukemi rolls prevent ground follow-ups.",
+      "ja_JP": "【Ultra V-Ratedモード・ディフェンス評価】被弾を抑えればディフェンスV評価を維持可能。ウケミで追撃を回避しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ULTRA_RAINBOW_V": {
+      "zh_CN": "【Ultra V-Rated（终极）·Rainbow-V 条件】在时间、防御与 V 点数三项全部取得 V 评价，即可赢得最高荣誉 Rainbow-V。",
+      "en_US": "[Ultra V-Rated Mode - Rainbow-V Criteria] Earn V in Time, Defense, and V-Points simultaneously to claim Rainbow-V.",
+      "ja_JP": "【Ultra V-Ratedモード・レインボーV達成条件】タイム・ディフェンス・Vポイントの全てでV評価を取るとレインボーVを獲得。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ULTRA_CHECKPOINT": {
+      "zh_CN": "【Ultra V-Rated（终极）·存档与续关规则】耗尽生命后可选择从当前幕布重开，购买 Take 2 能保留更稳妥的容错空间。",
+      "en_US": "[Ultra V-Rated Mode - Checkpoint & Continue] Depleting lives restarts the scene; Take 2 adds a reliable safety margin.",
+      "ja_JP": "【Ultra V-Ratedモード・チェックポイント仕様】ライフが尽きると幕の最初から再開。テイク2の購入で安定感が増す。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ULTRA_SHOP_ECON": {
+      "zh_CN": "【Ultra V-Rated（终极）·V-Watch 商店节奏】幕间进入 V-Watch 商店优先补足生命上限提升与核心招式，可平稳应对后半程。",
+      "en_US": "[Ultra V-Rated Mode - V-Watch Shop Pacing] Prioritize Life Up and core moves at the V-Watch Shop before late episodes.",
+      "ja_JP": "【Ultra V-Ratedモード・Vウォッチショップ活用】幕間のVウォッチショップでライフアップと主力技を優先的に強化しよう。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ULTRA_BOSS_SCALE": {
+      "zh_CN": "【Ultra V-Rated（终极）·首领阶段强化】查尔斯三世至蓝王的招式衔接随难度加快，观察红光与火焰护盾变化再出手。",
+      "en_US": "[Ultra V-Rated Mode - Boss Phase Scaling] Boss chains from Charles III to King Blue speed up; watch aura cues first.",
+      "ja_JP": "【Ultra V-Ratedモード・ボス段階強化】チャールズ3世からキング・ブルーまで連携が高速化。予兆を見て反撃しよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ULTRA_SILVIA_NOTE": {
+      "zh_CN": "【Ultra V-Rated（终极）·希尔维娅支援提示】希尔维娅提醒红侠乔善用地形机关与粉红冲击炸弹，不要只靠蛮力硬拼。",
+      "en_US": "[Ultra V-Rated Mode - Silvia Support Note] Silvia reminds Viewtiful Joe to use stage traps and Shocking Pink wisely.",
+      "ja_JP": "【Ultra V-Ratedモード・シルヴィアの助言】シルヴィアはジョーに地形ギミックとショッキングピンクの活用を助言する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ULTRA_BLUE_NOTE": {
+      "zh_CN": "【Ultra V-Rated（终极）·蓝队长教导笔记】蓝队长强调真正的英雄懂得控制镜头节奏，慢动作蓄力能将危机转为胜机。",
+      "en_US": "[Ultra V-Rated Mode - Captain Blue Guidance] Captain Blue teaches that timing Slow turns enemy pressure into openings.",
+      "ja_JP": "【Ultra V-Ratedモード・キャプテン・ブルーの教え】キャプテン・ブルーはスローの緩急こそがピンチを好機に変えると説く。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ULTRA_UNLOCK_PATH": {
+      "zh_CN": "【Ultra V-Rated（终极）·解锁与继承说明】完成当前难度周目后可在新周目继承部分商店招式，并逐步开启更高挑战。",
+      "en_US": "[Ultra V-Rated Mode - Unlock Progression] Clearing a tier unlocks higher challenges and carries over select progress.",
+      "ja_JP": "【Ultra V-Ratedモード・解放条件と引き継ぎ】現難易度をクリアすると上位モードが解放され、新たな挑戦が可能になる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ULTRA_HAZARD_RULE": {
+      "zh_CN": "【Ultra V-Rated（终极）·环境陷阱伤害】尖刺、电流与滚石不受普通防御减免，开启慢动作穿越机关是最稳妥的解法。",
+      "en_US": "[Ultra V-Rated Mode - Stage Hazard Rule] Spikes, voltage, and boulders pierce guard; Slow makes traversal safe.",
+      "ja_JP": "【Ultra V-Ratedモード・ステージ罠の仕様】トゲや電流は通常ガード不可。スロー発動でタイミングを合わせるのが安全。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ULTRA_BURNOUT_PEN": {
+      "zh_CN": "【Ultra V-Rated（终极）·能量过载惩罚】VFX 槽归零后会退回普通形态，此时防反收益下降，务必立即拉开身位等待恢复。",
+      "en_US": "[Ultra V-Rated Mode - Burnout Penalty] Zero VFX reverts Joe to normal form; disengage until the gauge recovers.",
+      "ja_JP": "【Ultra V-Ratedモード・バーンアウトペナルティ】VFXが尽きると通常形態に戻ってしまう。回復まで距離を取って凌ごう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_ULTRA_TAUNT_BONUS": {
+      "zh_CN": "【Ultra V-Rated（终极）·挑衅与镜头加分】在安全空档发动特写镜头摆出招牌动作，能额外吸引聚光灯并提升 V 点数。",
+      "en_US": "[Ultra V-Rated Mode - Stylish Pose Bonus] Striking a Zoom In pose in safe openings draws spotlights for bonus V-Points.",
+      "ja_JP": "【Ultra V-Ratedモード・ポーズとカメラ加点】安全な隙にズームインで決めポーズを取るとボーナスVポイントが入る。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_MOD_01_REVIVAL_DIFF": {
+      "zh_CN": "复活版专属：Sweet Mode 在标题界面与开局即提供额外生命上限与加速恢复。",
+      "en_US": "Revival Exclusive: Sweet Mode grants extra starting vitality and fast recovery.",
+      "ja_JP": "リバイバル版限定：Sweet Modeは開始時から体力余裕と高速回復を備える。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_DIFF_MOD_02_NO_SKULL_TIP": {
+      "zh_CN": "Ultra V-Rated 进阶：关闭骷髅提示后，请重点观察敌兵武器举起高度以区分上下段。",
+      "en_US": "Ultra V-Rated Tip: Without skull icons, watch weapon height to read high or low.",
+      "ja_JP": "Ultra V-Rated心得：ドクロ非表示時は敵の武器の高さで上下段を見極めよう。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_MOD_03_SWEET_VFX": {
+      "zh_CN": "Sweet Mode 下 VFX 槽充能速度提升约 50 percent，适合熟悉慢动作与极速切换。",
+      "en_US": "Sweet Mode boosts VFX recharge by 50 percent, ideal for learning VFX swaps.",
+      "ja_JP": "Sweet ModeはVFX回復速度が50パーセント向上し、操作練習に最適だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_DIFF_MOD_04_ADULT_GATE": {
+      "zh_CN": "通关 Adult 模式后即可解锁 V-Rated 难度，并开放更多画廊隐藏收藏。",
+      "en_US": "Clearing Adult Mode unlocks V-Rated difficulty and additional Gallery rewards.",
+      "ja_JP": "AdultモードをクリアするとV-Rated難易度と新たなギャラリー要素が解放される。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_DIFF_MOD_05_VRATED_GATE": {
+      "zh_CN": "征服 V-Rated 全七幕后将解锁 Ultra V-Rated 与传奇角色奖励。",
+      "en_US": "Conquering all seven episodes on V-Rated unlocks Ultra V-Rated and bonus cast.",
+      "ja_JP": "V-Rated全7話を制覇するとUltra V-Ratedと特別な隠し要素が解放される。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_DIFF_MOD_06_ALASTOR_RUN": {
+      "zh_CN": "使用魔剑阿拉斯托尔挑战高难模式时，闪电连段在慢动作下具备极强破防效果。",
+      "en_US": "Playing Alastor on high tiers turns Slow lightning combos into guard breakers.",
+      "ja_JP": "アラストルで高難度に挑む場合、スロー雷撃コンボが強力な崩しになる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_MOD_07_SILVIA_RUN": {
+      "zh_CN": "使用希尔维娅通关时，回放特效可令单次命中重复结算伤害，但受击更为脆弱。",
+      "en_US": "Silvia's Replay power multiplies hit damage, though her defense is fragile.",
+      "ja_JP": "シルヴィアのリプレイは火力が非常に高いが、被ダメージには細心の注意が必要。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_MOD_08_BLUE_RUN": {
+      "zh_CN": "蓝队长可自由悬浮在空中发动雷霆轰击，在 Ultra V-Rated 空中战优势明显。",
+      "en_US": "Captain Blue hovers freely to rain thunder, excelling in Ultra V-Rated aerials.",
+      "ja_JP": "キャプテン・ブルーは空中浮遊からの雷撃でUltra V-Ratedでも優位に戦える。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_DIFF_MOD_09_NO_CONTINUE": {
+      "zh_CN": "全关卡无续关通关将在结算画面授予额外 V 点数嘉奖。",
+      "en_US": "Completing an episode without continues awards an extra V-Points bonus.",
+      "ja_JP": "ノーコンティニューでエピソードを突破すると追加Vポイントが授与される。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_DIFF_MOD_10_RAINBOW_ALL": {
+      "zh_CN": "全部七幕均取得 Rainbow-V 将解锁最高英雄称号与终极结算徽章。",
+      "en_US": "Achieving Rainbow-V across all seven episodes unlocks the supreme hero emblem.",
+      "ja_JP": "全7話でレインボーVを達成すると最高位のヒーロー称号と紋章が解放される。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_DIFF_MOD_11_MEMCARD_SYNC": {
+      "zh_CN": "各难度通关记录会同步保存至记忆卡插槽 A，切换周目时请注意核对档位。",
+      "en_US": "Clear records for every tier save to Memory Card Slot A; verify slot on load.",
+      "ja_JP": "各難易度のクリア記録はメモリーカード スロットAに保存される。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_DIFF_MOD_12_HENSHIN_MOTTO": {
+      "zh_CN": "无论何种难度，红侠乔的信条始终不变：Henshin-a-Go-Go, Baby！",
+      "en_US": "On every tier, Viewtiful Joe lives by one creed: Henshin-a-Go-Go, Baby!",
+      "ja_JP": "どの難易度でもジョーの合言葉は変わらない：ヘンシン・ア・ゴー・ゴー、ベイビー！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

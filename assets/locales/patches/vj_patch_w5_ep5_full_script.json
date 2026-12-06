@@ -1,0 +1,904 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w5_ep5_full_script_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 112,
+  "entries": {
+    "W5_EP5S_ELEV_BANTER_01": {
+      "zh_CN": "红侠乔：好家伙，这就是「午夜雷霆号」？整座大楼就像一枚随时起飞的巨型火箭！",
+      "en_US": "Viewtiful Joe: Whoa, this is Midnight Thunderboy? The whole tower's a giant rocket!",
+      "ja_JP": "ビューティフル ジョー：すげえ、ここがミッドナイト・サンダーボーイか！塔丸ごと巨大ロケットだな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_ELEV_BANTER_02": {
+      "zh_CN": "希尔维娅：乔，你赶上了！发射井主电梯就在前方，但警卫把每层都设了埋伏！",
+      "en_US": "Silvia: You made it, Joe! The main gantry lift is ahead, with ambushes on every floor!",
+      "ja_JP": "シルヴィア：間に合ったわね、ジョー！発射塔のエレベーターはすぐ先だけど各階に伏兵がいるわ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_ELEV_BANTER_03": {
+      "zh_CN": "红侠乔：坐电梯打群架？哈哈，这桥段我在老港片和特摄剧里看过一百遍了！",
+      "en_US": "Viewtiful Joe: An elevator brawl? Haha, I've seen that classic trope a hundred times!",
+      "ja_JP": "ビューティフル ジョー：エレベーターで乱闘か？ハハッ、特撮映画の定番シーンじゃねえか！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_ELEV_BANTER_04": {
+      "zh_CN": "蓝队长：发射井电梯空间狭小，善用特写镜头震开围攻，别让自己陷入包围。",
+      "en_US": "Captain Blue: The lift is tight—use Zoom In shockwaves to break encirclements fast.",
+      "ja_JP": "キャプテン・ブルー：エレベーター内は狭い。ズームインの衝撃波で包囲を崩すんだ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_ELEV_BANTER_05": {
+      "zh_CN": "电梯广播：正在前往第 20 层燃料舱，请勿在轿厢内使用明火与爆炸物。",
+      "en_US": "Elevator PA: Ascending to Floor 20 Fuel Deck. No open flames or explosives inside.",
+      "ja_JP": "エレベーター放送：20階燃料デッキへ上昇中。車内での火気・爆発物の使用はご遠慮ください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_ELEV_BANTER_06": {
+      "zh_CN": "红侠乔：禁止明火？那待会儿我开 Mach Speed 擦出火花算不算违规啊？",
+      "en_US": "Viewtiful Joe: No open flames? Guess my Mach Speed friction sparks break the house rules!",
+      "ja_JP": "ビューティフル ジョー：火気厳禁だと？俺のマッハスピードの摩擦炎はルール違反かな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_ELEV_BANTER_07": {
+      "zh_CN": "电梯突击兵：发现红衣入侵者！立刻切断钢缆，别让他升到发射平台！",
+      "en_US": "Lift Trooper: Red intruder on board! Cut the cables—don't let him reach the launchpad!",
+      "ja_JP": "突撃兵：赤い侵入者を確認！ケーブルを切断しろ、発射台へ行かせるな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_ELEV_BANTER_08": {
+      "zh_CN": "警报：电梯制动器受损！击败本层全部敌人并启动应急电机恢复上升！",
+      "en_US": "Warning: Lift brakes damaged! Clear all foes on this deck and restart the emergency motor!",
+      "ja_JP": "警告：エレベーターのブレーキ損傷！敵を全滅させて非常モーターを再起動せよ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_ELEV_BANTER_09": {
+      "zh_CN": "应急电机轰鸣重启！发射井电梯加速冲向第 50 层控制平台！",
+      "en_US": "Emergency motor roars back! The gantry lift accelerates toward Floor 50 Control Deck!",
+      "ja_JP": "非常モーター再起動！エレベーターが50階管制デッキへ向けて急上昇する！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_ELEV_BANTER_10": {
+      "zh_CN": "希尔维娅：干得漂亮，乔！顺便一提，电梯里的爵士背景音乐还挺带感的嘛。",
+      "en_US": "Silvia: Nice going, Joe! By the way, that jazzy elevator music is surprisingly catchy.",
+      "ja_JP": "シルヴィア：やるわね、ジョー！それにしてもエレベーターのBGM、意外とノリがいいわね。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_ELEV_BANTER_11": {
+      "zh_CN": "红侠乔：等我把这批杂兵打飞，正好踩着鼓点摆个帅气的收尾动作！",
+      "en_US": "Viewtiful Joe: Watch me launch these goons right on the beat and stick the landing!",
+      "ja_JP": "ビューティフル ジョー：こいつらをビートに合わせて吹き飛ばし、キメポーズを決めてやるぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_ELEV_BANTER_12": {
+      "zh_CN": "电梯广播：第 50 层已到达，前方检测到高热燃料泄漏，请立即规避火柱！",
+      "en_US": "Elevator PA: Floor 50 reached. High-temp fuel leak detected—evade flame pillars!",
+      "ja_JP": "エレベーター放送：50階到着。高温燃料漏れを検知、炎柱を回避してください！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_ELEV_BANTER_13": {
+      "zh_CN": "机关线索：开启慢动作可放缓火焰喷口的喷射频率，抓住间隙冲过燃料通道。",
+      "en_US": "Puzzle Clue: Activate Slow to space out flame vent bursts and dash across the fuel hall.",
+      "ja_JP": "仕掛けヒント：スローで炎ノズルの噴射間隔を緩め、合間を縫って燃料通路を抜けよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_ELEV_BANTER_14": {
+      "zh_CN": "红侠乔：热浪扑面而来……这股灼热感，难道烈焰狮子王已经近在咫尺了？",
+      "en_US": "Viewtiful Joe: Feel that heatwave... Fire Leo must be waiting just around the corner!",
+      "ja_JP": "ビューティフル ジョー：すごい熱波だ……この灼熱、ファイヤーレオがすぐ近くにいるな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_ELEV_BANTER_15": {
+      "zh_CN": "发射塔广播：全体注意！午夜雷霆号火箭发射倒计时正式启动！",
+      "en_US": "Launch PA: Attention all units! Midnight Thunderboy launch countdown has begun!",
+      "ja_JP": "発射塔放送：全員に告ぐ！ミッドナイト・サンダーボーイ発射カウントダウンを開始する！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_ELEV_BANTER_16": {
+      "zh_CN": "希尔维娅：不好了，乔！火箭开始点火预热了，你必须在发射前赶到顶层平台！",
+      "en_US": "Silvia: Hurry, Joe! Rocket ignition is priming—reach the top gantry before liftoff!",
+      "ja_JP": "シルヴィア：急いで、ジョー！ロケットの点火準備が始まったわ、発射前に頂上へ来て！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_ELEV_BANTER_17": {
+      "zh_CN": "火箭发射倒计时：T-05:00（燃料注入中）",
+      "en_US": "LAUNCH COUNTDOWN: T-05:00 (Fueling Active)",
+      "ja_JP": "発射カウントダウン：T-05:00（燃料注入中）",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP5S_ELEV_BANTER_18": {
+      "zh_CN": "火箭发射倒计时：T-03:00（辅助推进器就绪）",
+      "en_US": "LAUNCH COUNTDOWN: T-03:00 (Boosters Armed)",
+      "ja_JP": "発射カウントダウン：T-03:00（補助ブースター準備完了）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP5S_ELEV_BANTER_19": {
+      "zh_CN": "火箭发射倒计时：T-01:00（主引擎点火倒数）",
+      "en_US": "LAUNCH COUNTDOWN: T-01:00 (Main Engine Ignition)",
+      "ja_JP": "発射カウントダウン：T-01:00（メインエンジン点火直前）",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP5S_ELEV_BANTER_20": {
+      "zh_CN": "蓝队长：利用电梯外侧的冷却阀门压低热浪，切勿在火焰中硬闯！",
+      "en_US": "Captain Blue: Hit the cooling valves outside the lift to douse the heat—never rush blind!",
+      "ja_JP": "キャプテン・ブルー：エレベーター外の冷却バルブで炎を抑えろ、無謀に突っ込むな！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_ELEV_BANTER_21": {
+      "zh_CN": "冷却阀门开启！液氮白雾瞬间扑灭通道烈火，顶层发射台近在眼前！",
+      "en_US": "Cooling valve opened! Liquid nitrogen mist douses the flames—the launchpad is right ahead!",
+      "ja_JP": "冷却バルブ開放！白煙が通路の炎を鎮火し、最上階発射台が目の前に迫った！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_ELEV_BANTER_22": {
+      "zh_CN": "红侠乔：呼……总算凉快了一点！接下来就是直面火焰猛兽的压轴大战！",
+      "en_US": "Viewtiful Joe: Phew... That cooled things down! Now for the fiery main event!",
+      "ja_JP": "ビューティフル ジョー：ふう……少し涼しくなったぜ！さあ、灼熱のメインイベントだ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_ELEV_BANTER_23": {
+      "zh_CN": "警报：顶层发射台温度突破极限，检测到 Six Majin 最高阶热能反应！",
+      "en_US": "Warning: Launchpad temperature critical! Peak Six Majin thermal signature detected!",
+      "ja_JP": "警告：最上階発射台の温度が限界突破！Six Majin最高位の熱エネルギー反応を検知！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_ELEV_BANTER_24": {
+      "zh_CN": "已保存临时检查点：午夜雷霆号顶层发射台。",
+      "en_US": "Checkpoint reached: Midnight Thunderboy Summit Launchpad.",
+      "ja_JP": "チェックポイント到達：ミッドナイト・サンダーボーイ最上階発射台。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_INTRO_01": {
+      "zh_CN": "烈焰狮子王：吼哈哈哈哈！区区蝼蚁竟然能爬上火箭发射台，勇气可嘉！",
+      "en_US": "Fire Leo: Gwahaha! A tiny ant climbed all the way up the launch tower? Bold indeed!",
+      "ja_JP": "ファイヤーレオ：ガハハハ！ちっぽけな蟻が発射台まで登ってくるとは、度胸だけは認めよう！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_INTRO_02": {
+      "zh_CN": "红侠乔：好大一头着火的狮子！你就是 Six Majin 的烈焰狮子王吧！",
+      "en_US": "Viewtiful Joe: Talk about a flaming lion! You must be Fire Leo of the Six Majin!",
+      "ja_JP": "ビューティフル ジョー：燃え盛るデカいライオンだな！あんたがSix Majinのファイヤーレオか！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_INTRO_03": {
+      "zh_CN": "烈焰狮子王：正是本王！火箭发射前正好缺一场热血沸腾的祭典，拿你开刀再合适不过！",
+      "en_US": "Fire Leo: Indeed I am! What better warm-up before liftoff than roasting a red hero!",
+      "ja_JP": "ファイヤーレオ：いかにも！ロケット発射前の景気づけに貴様を丸焼きにしてやろう！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_INTRO_04": {
+      "zh_CN": "希尔维娅：乔，绝对不能直接碰他身上的火焰护盾！先想办法扑灭他的烈焰！",
+      "en_US": "Silvia: Joe, never touch his flame shield directly! Find a way to extinguish the fire first!",
+      "ja_JP": "シルヴィア：ジョー、炎のバリアに直接触っちゃダメ！まずあの炎を消す方法を見つけて！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_INTRO_05": {
+      "zh_CN": "蓝队长：记住，乔！烈焰狮子王冲刺或喷火后会出现破绽，避开连爪即可熄灭护盾！",
+      "en_US": "Captain Blue: Listen, Joe! Dodge his full claw combo cleanly to snuff out his flame shield!",
+      "ja_JP": "キャプテン・ブルー：よく聞け、ジョー！連続爪撃をすべて回避すれば炎の鎧が消えるぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_INTRO_06": {
+      "zh_CN": "红侠乔：先闪避再破盾，听起来刺激极了！Henshin-a-Go-Go, Baby！",
+      "en_US": "Viewtiful Joe: Dodge the flurry, break the flame shield—sounds thrilling! Henshin-a-Go-Go, Baby!",
+      "ja_JP": "ビューティフル ジョー：全部かわして鎧を消すってか、燃えてきたぜ！ヘンシン・ア・ゴー・ゴー、ベイビー！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_INTRO_07": {
+      "zh_CN": "首领战：烈焰狮子王（Six Majin 熔岩狂狮）",
+      "en_US": "BOSS BATTLE: Fire Leo (Six Majin Magma Beast)",
+      "ja_JP": "ボス戦：ファイヤーレオ（Six Majin・灼熱獅子王）",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP5S_FLEO_FIGHT_01": {
+      "zh_CN": "战术提示：烈焰护盾激活期间禁止近身盲攻，先用慢动作看清爪击上下段连续闪避！",
+      "en_US": "Tactical Tip: Do not strike his active flame shield! Read high/low claws in Slow and dodge!",
+      "ja_JP": "戦術ヒント：炎バリア展開中は迂闊に殴るな！スローで爪撃の上下を見極めて連続回避せよ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_FIGHT_02": {
+      "zh_CN": "烈焰狮子王：尝尝熔岩流星雨吧！整座发射台都将成为你的火葬场！",
+      "en_US": "Fire Leo: Taste my Magma Meteor Shower! This launchpad shall be your furnace!",
+      "ja_JP": "ファイヤーレオ：マグマ流星雨を食らえ！この発射台ごと貴様を灰にしてくれる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_FIGHT_03": {
+      "zh_CN": "警报：烈焰狮子王召唤熔岩陨石砸落！可用慢动作把陨石踢回去削弱火焰护盾！",
+      "en_US": "Warning: Magma meteors incoming! Kick them back in Slow to crack his flame shield!",
+      "ja_JP": "警告：マグマ隕石が降り注ぐ！スローで蹴り返せば炎バリアを削ることができるぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_FIGHT_04": {
+      "zh_CN": "完美连闪！烈焰狮子王的火焰护盾彻底熄灭，快用特写镜头全力猛攻！",
+      "en_US": "Flawless dodge chain! Fire Leo's flame shield is extinguished—unleash Zoom In fury!",
+      "ja_JP": "完全回避成功！ファイヤーレオの炎バリアが消滅した、今すぐズームインで畳み掛けろ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_FIGHT_05": {
+      "zh_CN": "烈焰狮子王：呜吼？！你这小子的身法怎么如此鬼魅，连本王的烈焰连爪都摸不到你！",
+      "en_US": "Fire Leo: Grrr?! How is a mortal dodging every swipe of my blazing claws?!",
+      "ja_JP": "ファイヤーレオ：グォッ！？なぜ俺の烈火の連撃をすべて見切れるのだ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_FIGHT_06": {
+      "zh_CN": "红侠乔：大猫咪，发脾气也要讲究节拍！看我给你梳一梳这身着火的鬃毛！",
+      "en_US": "Viewtiful Joe: Easy kitty, fight with rhythm! Let me trim that fiery mane for you!",
+      "ja_JP": "ビューティフル ジョー：デカ猫ちゃん、リズムが大事だぜ！燃えるタテガミを整えてやるよ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_FIGHT_07": {
+      "zh_CN": "烈焰狮子王：竟敢叫本王大猫咪？！让你见识熔岩地狱冲刺的真正恐怖！",
+      "en_US": "Fire Leo: Did you just call me kitty?! Witness the terror of my Magma Hell Rush!",
+      "ja_JP": "ファイヤーレオ：デカ猫だと！？マグマヘル・ラッシュの真の恐怖を刻み込んでやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_FIGHT_08": {
+      "zh_CN": "警报：烈焰狮子王高速冲刺留下火焰尾迹！起跳滞空并开启慢动作避开烈火地面！",
+      "en_US": "Warning: Blazing dash leaves a fire trail! Stay airborne with Slow above the flames!",
+      "ja_JP": "警告：高速突進が炎の軌跡を残す！ジャンプとスローで燃える床をやり過ごせ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_FIGHT_09": {
+      "zh_CN": "希尔维娅：发射倒计时只剩最后几十秒了！乔，一定要赶在点火前打倒他！",
+      "en_US": "Silvia: Final seconds on the countdown! Joe, bring him down before ignition!",
+      "ja_JP": "シルヴィア：カウントダウンが残りわずかよ！ジョー、点火前に絶対に倒して！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_FIGHT_10": {
+      "zh_CN": "蓝队长：别慌，乔！越是关键时刻越要稳住闪避节奏，你的每一次反击都在重创他！",
+      "en_US": "Captain Blue: Stay steady, Joe! Keep your dodge rhythm crisp—every counter hurts him badly!",
+      "ja_JP": "キャプテン・ブルー：焦るな、ジョー！回避のリズムを保て、お前の反撃は確実に効いている！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_FIGHT_11": {
+      "zh_CN": "烈焰狮子王：吼啊啊啊！火箭引擎正在轰鸣，宇宙之门即将向 Jadow 敞开！",
+      "en_US": "Fire Leo: Rraaagh! The rocket engines roar—the gate to space opens for Jadow!",
+      "ja_JP": "ファイヤーレオ：グオオオ！ロケットエンジンが唸る、宇宙への扉はジャドーのものだ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_FIGHT_12": {
+      "zh_CN": "红侠乔：想抛下我独自上太空？没门！这张宇宙船票我红侠乔收下了！",
+      "en_US": "Viewtiful Joe: Leaving for space without me? No chance—I'm punching my own ticket!",
+      "ja_JP": "ビューティフル ジョー：俺を置いて宇宙へ行く気か？そうはさせねえ、切符は俺がいただくぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_FIGHT_13": {
+      "zh_CN": "最终阶段：烈焰狮子王火焰护盾重燃，连爪速度提升！连续闪避五次即可破防！",
+      "en_US": "Final Phase: Flame shield reignites with faster claws! Dodge five swipes to break him!",
+      "ja_JP": "最終フェーズ：炎バリア再点火、爪撃がさらに加速！5連続回避でガードを崩せ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_FIGHT_14": {
+      "zh_CN": "五连闪避达成！烈焰狮子王陷入力竭眩晕，送上终结一击吧！",
+      "en_US": "Five-hit dodge complete! Fire Leo is exhausted and stunned—deliver the finisher!",
+      "ja_JP": "5連続回避達成！ファイヤーレオが力尽きて気絶した、トドメを叩き込め！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_FIGHT_15": {
+      "zh_CN": "烈焰狮子王：不可思议……本王的烈焰竟被这股炽热的红侠之魂彻底压制……",
+      "en_US": "Fire Leo: Unbelievable... My magma flames extinguished by a hero's blazing spirit...",
+      "ja_JP": "ファイヤーレオ：信じられん……俺の灼熱の炎が、貴様の赤い魂に焼き尽くされるとは……",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_FIGHT_16": {
+      "zh_CN": "红侠乔：这一幕完美杀青！Viewtiful！",
+      "en_US": "Viewtiful Joe: Cut and print! Viewtiful!",
+      "ja_JP": "ビューティフル ジョー：これで完全クランクアップだ！Viewtiful！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_FIGHT_17": {
+      "zh_CN": "烈焰狮子王：哈哈哈……真痛快！记住，在宇宙站深处，昔日败将正等待着最终轮战……",
+      "en_US": "Fire Leo: Hahaha... Glorious fight! Beyond the stars, the gauntlet of five awaits you...",
+      "ja_JP": "ファイヤーレオ：ハハハ……痛快だったぞ！宇宙の果てで五人の猛者が再び貴様を待つ……",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_FIGHT_18": {
+      "zh_CN": "烈焰狮子王已被击败！午夜雷霆号主火箭解除锁定，轰然点火升空！",
+      "en_US": "Fire Leo defeated! Midnight Thunderboy's main rocket unlocks and blasts skyward!",
+      "ja_JP": "ファイヤーレオを撃破！ミッドナイト・サンダーボーイのロケットが轟音と共に発射された！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_FIGHT_19": {
+      "zh_CN": "红侠乔：哇啊！火箭真的起飞了！抓稳机身外框，我要顺风搭车去宇宙！",
+      "en_US": "Viewtiful Joe: Whoa, liftoff! Grabbing onto the hull—hitching a ride straight to space!",
+      "ja_JP": "ビューティフル ジョー：うわっ、本当に飛び立ったぜ！外殻に掴まって宇宙まで相乗りだ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_FIGHT_20": {
+      "zh_CN": "希尔维娅：乔，你居然挂在火箭外面？！快从气闸舱爬进来，外面太危险了！",
+      "en_US": "Silvia: Joe, you're clinging to the outside of the rocket?! Climb in through the airlock!",
+      "ja_JP": "シルヴィア：ジョー、ロケットの外に掴まってるの！？危ないから早くエアロックから入って！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_FIGHT_21": {
+      "zh_CN": "红侠乔：哈哈，这视角看星星真壮观！马上就进舱，宇宙终章我们来了！",
+      "en_US": "Viewtiful Joe: Haha, what a view of the stars! Climbing in—next stop, the space finale!",
+      "ja_JP": "ビューティフル ジョー：ハハッ、星空が絶景だぜ！今入るぞ、宇宙決戦へ出発だ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_FIGHT_22": {
+      "zh_CN": "蓝队长：干得漂亮，乔！突破大气层后就是 Six Majin 的最终试炼——华丽五人组！",
+      "en_US": "Captain Blue: Splendid work, Joe! Beyond the atmosphere lies the Magnificent Five gauntlet!",
+      "ja_JP": "キャプテン・ブルー：見事だ、ジョー！大気圏を抜ければ最終試練「華麗なる五人衆」が待つ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_FIGHT_23": {
+      "zh_CN": "午夜雷霆号已突破大气层，正高速驶向 Jadow 轨道空间站。",
+      "en_US": "Midnight Thunderboy clears the atmosphere, bound for Jadow's orbital space station.",
+      "ja_JP": "ミッドナイト・サンダーボーイは大気圏を突破し、ジャドー軌道ステーションへ突入した。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_FLEO_FIGHT_24": {
+      "zh_CN": "第 5 集「The Midnight Thunderboy」通关！准备迎接宇宙连战！",
+      "en_US": "Episode 5 'The Midnight Thunderboy' Clear! Brace for the orbital boss gauntlet!",
+      "ja_JP": "エピソード5「The Midnight Thunderboy」クリア！宇宙連戦に備えよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_EP5_HUD_HEAT_HIGH": {
+      "zh_CN": "发射台热能警报：高温区域",
+      "en_US": "THERMAL ALERT: Extreme Heat Zone",
+      "ja_JP": "高温警報：灼熱エリア",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP5S_EP5_HUD_SHIELD_ON": {
+      "zh_CN": "烈焰护盾激活：需先闪避破盾",
+      "en_US": "FLAME SHIELD ACTIVE: Dodge to Extinguish",
+      "ja_JP": "炎バリア展開中：回避で消火せよ",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP5S_EP5_HUD_SHIELD_OFF": {
+      "zh_CN": "烈焰护盾熄灭：攻击窗口开启！",
+      "en_US": "FLAME SHIELD DOWN: Attack Window Open!",
+      "ja_JP": "炎バリア消滅：攻撃チャンス！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP5S_EP5_HUD_VALVE_COOL": {
+      "zh_CN": "冷却系统启动：火焰已压制",
+      "en_US": "COOLING ACTIVE: Flames Suppressed",
+      "ja_JP": "冷却システム稼働：炎を鎮圧",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP5S_EP5_HUD_ELEV_FLOOR": {
+      "zh_CN": "发射井电梯状态：全速上升中",
+      "en_US": "GANTRY LIFT STATUS: Ascending",
+      "ja_JP": "発射塔リフト：全速上昇中",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP5S_EP5_SHOP_TIP_01": {
+      "zh_CN": "商店建议：第 6 集将连续迎战五位首领，请务必买齐生命上限与回复道具！",
+      "en_US": "Shop Tip: Episode 6 features a five-boss gauntlet—max out Life Up and healing items!",
+      "ja_JP": "ショップ助言：エピソード6は5連続ボス戦だ。ライフアップと回復アイテムを万全に整えよう！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP5S_EP5_SHOP_TIP_02": {
+      "zh_CN": "商店建议：升级 VFX 涡轮充能器，确保高强度连战中能量持续充沛。",
+      "en_US": "Shop Tip: Upgrade VFX Turbo Charger to keep energy flowing through back-to-back bosses.",
+      "ja_JP": "ショップ助言：VFXターボチャージャーを最大強化し、連戦中のゲージ切れを防ごう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP5S_EP5_SHOP_TIP_03": {
+      "zh_CN": "商店建议：携带多份粉红冲击炸弹，可在首领破防瞬间叠加爆炸连击。",
+      "en_US": "Shop Tip: Stock Shocking Pink bombs to stack burst damage during boss stun windows.",
+      "ja_JP": "ショップ助言：ショッキングピンクを複数持参し、ボス気絶時の追撃に活かそう。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP5S_EP5_SHOP_TIP_04": {
+      "zh_CN": "商店建议：受身（Ukemi）与滑铲在对抗烈焰冲刺及陨石时极具价值。",
+      "en_US": "Shop Tip: Ukemi and Sliding shine against magma rushes and falling meteors.",
+      "ja_JP": "ショップ助言：ウケミとスライディングはマグマ突進や隕石回避に絶大な効果を発揮する。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP5S_EP5_RANK_RAINBOW": {
+      "zh_CN": "评价 Rainbow-V：烈焰中起舞的无敌红侠！完美熄灭狮子王怒火！",
+      "en_US": "Rank Rainbow-V: Untouchable in the flames! You tamed Fire Leo with pure perfection!",
+      "ja_JP": "ランク レインボーV：炎の中で舞う無敵のヒーロー！ファイヤーレオを完全制圧！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP5S_EP5_RANK_V": {
+      "zh_CN": "评价 V：冷静沉着的五连闪避与极速登顶，堪称动作游戏巅峰！",
+      "en_US": "Rank V: Ice-cold dodges and blazing ascent speed—peak action performance!",
+      "ja_JP": "ランクV：冷静な連続回避と最速登頂！アクションの頂点を極めたぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP5S_EP5_RANK_A": {
+      "zh_CN": "评价 A：热血沸腾的发射塔突围，减少受击次数即可冲击 V 评价。",
+      "en_US": "Rank A: Blistering tower climb! Take fewer hits to lock in Rank V.",
+      "ja_JP": "ランクA：熱い発射塔突破だ。被弾を抑えればランクVに届くぞ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP5S_EP5_RANK_B": {
+      "zh_CN": "评价 B：在倒计时结束前击退烈焰狮子王，干得相当稳健！",
+      "en_US": "Rank B: Defeated Fire Leo before liftoff—a gutsy, solid clear!",
+      "ja_JP": "ランクB：カウントダウン内にファイヤーレオを撃破、見事な粘り勝ちだ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP5S_EP5_RANK_C": {
+      "zh_CN": "评价 C：烈焰狮子王攻势猛烈，记住切勿直接殴打火焰护盾。",
+      "en_US": "Rank C: Fire Leo hits hard—remember never to punch his active flame shield.",
+      "ja_JP": "ランクC：ファイヤーレオの猛攻は激しい。炎バリア展開中は絶対に殴らないよう注意しよう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP5S_EP5_STAT_HEADER": {
+      "zh_CN": "第 5 集片场结算：午夜雷霆号突围与烈焰狮子王对决记录",
+      "en_US": "Episode 5 Stage Results: Midnight Thunderboy & Fire Leo Duel",
+      "ja_JP": "エピソード5 リザルト：ミッドナイト・サンダーボーイ＆ファイヤーレオ戦の記録",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP5S_EP5_RETRY_FLEO": {
+      "zh_CN": "要重新挑战烈焰狮子王的火箭发射台决战吗？",
+      "en_US": "Retry the summit launchpad showdown against Fire Leo?",
+      "ja_JP": "ファイヤーレオとの発射台決戦に再挑戦しますか？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_EP5S_EP5_SAVE_PROMPT": {
+      "zh_CN": "是否将第 5 集通关进度保存至记忆卡插槽 A？",
+      "en_US": "Save Episode 5 clear progress to Memory Card Slot A?",
+      "ja_JP": "エピソード5のクリアデータをメモリーカード スロットAに保存しますか？",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_EP5S_EP5_NEXT_EPISODE": {
+      "zh_CN": "下一集预告：第 6 集「The Magnificent Five」五大强敌轮战即将开拍！",
+      "en_US": "Next Episode: Episode 6 'The Magnificent Five' boss gauntlet begins!",
+      "ja_JP": "次回予告：エピソード6「The Magnificent Five」五大強敵連戦が開演！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP5S_EP5_ARCHIVE_01": {
+      "zh_CN": "发射塔档案：午夜雷霆号是 Jadow 为向轨道基地输送能量而建造的巨型运载火箭。",
+      "en_US": "Tower Archive: Midnight Thunderboy is Jadow's massive heavy-lift rocket to orbit.",
+      "ja_JP": "発射塔アーカイブ：ミッドナイト・サンダーボーイはジャドーの軌道輸送用巨大ロケットだ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_EP5_ARCHIVE_02": {
+      "zh_CN": "发射塔档案：烈焰狮子王浑身覆盖熔岩护盾，唯有看破其连爪并连续闪避方能破防。",
+      "en_US": "Tower Archive: Fire Leo's magma shield only drops after dodging his full claw flurry.",
+      "ja_JP": "発射塔アーカイブ：ファイヤーレオの炎バリアは連続爪撃を完全回避して初めて消滅する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_EP5_ARCHIVE_03": {
+      "zh_CN": "发射塔档案：电梯井共设三道防爆闸门，每突破一层都可获得补给品奖励。",
+      "en_US": "Tower Archive: Three blast decks divide the elevator shaft, each rewarding supplies.",
+      "ja_JP": "発射塔アーカイブ：エレベーターには3つの防爆デッキがあり、突破ごとに補給品が手に入る。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_EP5_ARCHIVE_04": {
+      "zh_CN": "发射塔档案：液氮冷却阀不仅能扑灭走廊火柱，还能暂时降低敌兵攻击欲望。",
+      "en_US": "Tower Archive: Liquid nitrogen valves douse hallway jets and cool down nearby foes.",
+      "ja_JP": "発射塔アーカイブ：液体窒素バルブは炎柱を消すだけでなく周囲の敵の勢いも弱める。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_EP5_COMMS_01": {
+      "zh_CN": "希尔维娅：电梯井风声好大！乔，抓稳栏杆，别让飞弹把你震下去了！",
+      "en_US": "Silvia: The wind in the shaft is wild! Hold tight, Joe—don't get blown off by missiles!",
+      "ja_JP": "シルヴィア：シャフトの風がすごいわ！ジョー、ミサイルで吹き飛ばされないようにね！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_EP5_COMMS_02": {
+      "zh_CN": "红侠乔：飞弹对我来说只是免费跳板！借着冲击波还能跳得更高！",
+      "en_US": "Viewtiful Joe: Missiles are just free springboards—I'll ride the blast even higher!",
+      "ja_JP": "ビューティフル ジョー：ミサイルなんて無料の踏み台さ！爆風に乗ってさらに高く飛ぶぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_EP5_COMMS_03": {
+      "zh_CN": "提示：在电梯遭遇火焰兵时，可用 Mach Speed 的气浪将其吹离平台边缘。",
+      "en_US": "Tip: Blow flame troopers off the lift edge using Mach Speed gusts.",
+      "ja_JP": "ヒント：エレベーターの火炎兵はマッハスピードの風圧で端から吹き飛ばせる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_EP5_COMMS_04": {
+      "zh_CN": "连击奖励！电梯全层无伤制霸，额外获得大量 V 点数！",
+      "en_US": "Combo Bonus! Flawless elevator deck clear awards extra V-Points!",
+      "ja_JP": "コンボボーナス！エレベーター区画をノーダメージ制圧、追加Vポイント獲得！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_EP5_COMMS_05": {
+      "zh_CN": "红侠乔：这电梯坐得真过瘾，可惜没有直达宇宙顶层的VIP按钮！",
+      "en_US": "Viewtiful Joe: What a ride! Too bad there isn't an express VIP button straight to orbit!",
+      "ja_JP": "ビューティフル ジョー：最高の乗り心地だぜ！宇宙直通のVIPボタンがないのが惜しいな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_EP5_COMMS_06": {
+      "zh_CN": "发射塔广播：燃料压力达到临界值，所有非战斗人员立刻撤离发射台！",
+      "en_US": "Launch PA: Fuel pressure critical! All non-combat staff evacuate the launchpad!",
+      "ja_JP": "発射塔放送：燃料圧力が臨界点に到達！非戦闘員は直ちに発射台から退避せよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_EP5_COMMS_07": {
+      "zh_CN": "提示：倒计时归零前只需稳扎稳打，时间足够完成整场首领战。",
+      "en_US": "Tip: Stay composed—there is plenty of time on the clock to defeat Fire Leo cleanly.",
+      "ja_JP": "ヒント：焦らず確実に戦えば、カウントダウン内に十分ファイヤーレオを撃破できる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_EP5_COMMS_08": {
+      "zh_CN": "红侠乔：听见那引擎轰鸣了吗？那就是为红侠乔奏响的胜利交响曲！",
+      "en_US": "Viewtiful Joe: Hear those engines roar? That's the victory fanfare for Viewtiful Joe!",
+      "ja_JP": "ビューティフル ジョー：エンジンの轟音が聞こえるか？俺の勝利を祝うファンファーレだぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_EP5_COMMS_09": {
+      "zh_CN": "警报：火焰陨石落点会出现亮红色光圈，迅速向侧方滑铲避开！",
+      "en_US": "Warning: Bright red rings mark meteor impacts—slide sideways immediately!",
+      "ja_JP": "警告：隕石の落下地点に赤い光輪が出る。即座に横へスライディング回避しろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_EP5_COMMS_10": {
+      "zh_CN": "陨石反弹暴击！烈焰狮子王发出怒吼，火焰护盾出现裂痕！",
+      "en_US": "Meteor counter crit! Fire Leo roars as cracks spread across his flame shield!",
+      "ja_JP": "隕石カウンター炸裂！ファイヤーレオが咆哮し、炎バリアに亀裂が走った！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_EP5_COMMS_11": {
+      "zh_CN": "希尔维娅：太棒了，乔！火箭已经稳定进入轨道，我们离真相只有一步之遥！",
+      "en_US": "Silvia: Amazing, Joe! The rocket is in stable orbit—we're one step from the truth!",
+      "ja_JP": "シルヴィア：やったわ、ジョー！ロケットは安定軌道に乗ったわ、真実までもう一歩よ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_EP5_COMMS_12": {
+      "zh_CN": "蓝队长寄语：踏上轨道空间站，做好迎战 Six Majin 全体精锐的觉悟吧！",
+      "en_US": "Captain Blue's Note: Step onto the station and brace for the elite of the Six Majin!",
+      "ja_JP": "キャプテン・ブルーの言葉：軌道ステーションへ踏み出し、Six Majin精鋭との決戦に備えろ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_EP5_COMMS_13": {
+      "zh_CN": "红侠乔：不管是谁挡在前面，我都会一路打到片尾字幕滚完为止！",
+      "en_US": "Viewtiful Joe: Whoever stands in my way, I'll fight straight through to the end credits!",
+      "ja_JP": "ビューティフル ジョー：誰が立ち塞がろうと、エンドロールまで突き進んでやるぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_EP5_COMMS_14": {
+      "zh_CN": "轨道导航：已锁定 Jadow 空间站对接端口，准备进入第 6 集。",
+      "en_US": "Orbital Nav: Jadow station docking port locked. Preparing for Episode 6.",
+      "ja_JP": "軌道ナビ：ジャドー宇宙ステーションのドッキングポートを捕捉。エピソード6へ移行。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_EP5_COMMS_15": {
+      "zh_CN": "解锁画廊彩蛋：午夜雷霆号发射瞬间与烈焰狮子王特写剧照。",
+      "en_US": "Gallery Unlocked: Midnight Thunderboy liftoff and Fire Leo close-up stills.",
+      "ja_JP": "ギャラリー解放：ミッドナイト・サンダーボーイ発射とファイヤーレオの名場面スチル。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_EP5_COMMS_16": {
+      "zh_CN": "红侠乔：宇宙大片开拍啦！观众朋友们，系好安全带！",
+      "en_US": "Viewtiful Joe: Space blockbuster rolling! Folks in the seats, buckle up!",
+      "ja_JP": "ビューティフル ジョー：宇宙大作クランクインだ！観客のみんな、シートベルトを締めな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_EP5_COMMS_17": {
+      "zh_CN": "提示：轨道站内重力环境与地面一致，可尽情发挥全部地面与空中连击。",
+      "en_US": "Tip: Artificial gravity inside the station matches ground play—use every combo freely.",
+      "ja_JP": "ヒント：ステーション内は人工重力で地上と同じ操作感だ。全コンボを存分に叩き込め！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_EP5_COMMS_18": {
+      "zh_CN": "蓝队长：下一幕是决定胜负的五连战，愿红侠之火永不熄灭！",
+      "en_US": "Captain Blue: Next comes the decisive five-boss gauntlet—may the crimson flame burn bright!",
+      "ja_JP": "キャプテン・ブルー：次は運命の五連戦だ。紅の炎よ、永遠に燃え続けろ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_TOWER_EXTRA_01": {
+      "zh_CN": "红侠乔：火箭燃料槽咕嘟咕嘟响个不停，看来发射时间真的所剩无几了！",
+      "en_US": "Viewtiful Joe: Those fuel tanks are rumbling loud—liftoff really is minutes away!",
+      "ja_JP": "ビューティフル ジョー：燃料タンクが凄まじく唸ってるな、発射まで本当に時間がないぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_TOWER_EXTRA_02": {
+      "zh_CN": "警报：燃料泵压力激增！请避开泄压阀喷出的高温蒸汽束！",
+      "en_US": "Warning: Fuel pump pressure surging! Evade superheated steam jets from relief valves!",
+      "ja_JP": "警告：燃料ポンプ圧力が急上昇！安全弁から噴き出す高熱蒸気を回避せよ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_TOWER_EXTRA_03": {
+      "zh_CN": "希尔维娅：乔，你经过的第 35 层控制台里藏着通往冷却室的捷径开关！",
+      "en_US": "Silvia: Joe, the Floor 35 console holds a shortcut switch into the cooling chamber!",
+      "ja_JP": "シルヴィア：ジョー、35階の制御盤に冷却室への近道スイッチが隠されているわ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_TOWER_EXTRA_04": {
+      "zh_CN": "捷径开关启动！发射井外侧的高速维修梯已向你敞开！",
+      "en_US": "Shortcut switch triggered! The exterior express maintenance lift is now open!",
+      "ja_JP": "近道スイッチ起動！発射塔外側の高速メンテリフトが開放された！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_TOWER_EXTRA_05": {
+      "zh_CN": "红侠乔：捷径到手！看我搭着高速维修梯一口气冲上火箭鼻锥！",
+      "en_US": "Viewtiful Joe: Shortcut secured! Riding the express lift straight to the nose cone!",
+      "ja_JP": "ビューティフル ジョー：近道ゲットだ！高速リフトで一気にロケット頂上まで駆け上がるぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_TOWER_EXTRA_06": {
+      "zh_CN": "发射塔守卫：绝不能让他破坏点火程序！全员开启重型火力封锁走廊！",
+      "en_US": "Tower Guard: Do not let him halt ignition! Heavy weapons teams, seal the walkway!",
+      "ja_JP": "発射塔守備兵：点火シークエンスを邪魔させるな！重火器部隊で通路を封鎖せよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_TOWER_EXTRA_07": {
+      "zh_CN": "提示：将火箭兵射出的追踪飞弹用慢动作踢回，可瞬间清光整排守卫！",
+      "en_US": "Tip: Kick homing rockets back in Slow to wipe out entire guard squads at once!",
+      "ja_JP": "ヒント：ロケット兵の追尾弾をスローで蹴り返せば守備隊を一網打尽にできる！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_TOWER_EXTRA_08": {
+      "zh_CN": "飞弹连锁清场！走廊重装防线瞬间瓦解！",
+      "en_US": "Rocket chain clear! The corridor's heavy defense line collapses instantly!",
+      "ja_JP": "ロケット連鎖で一掃！通路の重装防衛線が一瞬で崩壊した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_TOWER_EXTRA_09": {
+      "zh_CN": "红侠乔：飞弹加慢动作，这爆破特效简直值回票价！",
+      "en_US": "Viewtiful Joe: Rockets plus Slow—those pyrotechnics are worth the ticket price!",
+      "ja_JP": "ビューティフル ジョー：ミサイルとスローの爆破演出、チケット代以上の価値があるぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_TOWER_EXTRA_10": {
+      "zh_CN": "希尔维娅：外面风速越来越大了，乔！你马上就要走出电梯井踏上露天发射台！",
+      "en_US": "Silvia: Winds are howling outside, Joe! You're stepping onto the open launchpad next!",
+      "ja_JP": "シルヴィア：外の風が凄いわ、ジョー！もうすぐエレベーターを抜けて屋外発射台よ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_TOWER_EXTRA_11": {
+      "zh_CN": "蓝队长：烈焰狮子王的熔岩冲击波覆盖地面，善用二段跳与空中慢动作滞空规避。",
+      "en_US": "Captain Blue: Fire Leo's magma waves hug the floor—use double-jumps and aerial Slow.",
+      "ja_JP": "キャプテン・ブルー：ファイヤーレオのマグマ波は地面を這う。二段ジャンプと空中スローで避けろ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_TOWER_EXTRA_12": {
+      "zh_CN": "烈焰狮子王：来吧，红侠乔！在熊熊烈焰与火箭轰鸣中与本王一决雌雄！",
+      "en_US": "Fire Leo: Come, Viewtiful Joe! Clash with me amid roaring rockets and blazing magma!",
+      "ja_JP": "ファイヤーレオ：来い、ビューティフル ジョー！轟音と烈火の中で雌雄を決しようぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_TOWER_EXTRA_13": {
+      "zh_CN": "红侠乔：这舞台够大、火光够亮！红侠乔绝不辜负这场世纪对决！",
+      "en_US": "Viewtiful Joe: Huge stage, blinding flames—Viewtiful Joe never disappoints!",
+      "ja_JP": "ビューティフル ジョー：最高の舞台に眩しい炎だ！世紀の対決、期待に応えてやるぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_TOWER_EXTRA_14": {
+      "zh_CN": "战术提示：烈焰狮子王跃起蓄力砸地前会有明显嘶吼，提前拉开身位躲开熔岩波！",
+      "en_US": "Tactical Tip: Fire Leo roars before his magma slam—back off early to clear the wave!",
+      "ja_JP": "戦術ヒント：マグマ叩きつけの前に咆哮が響く。早めに距離を取って衝撃波を避けろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_TOWER_EXTRA_15": {
+      "zh_CN": "熔岩护盾再度粉碎！趁烈焰狮子王喘息之际发动炽热百烈拳！",
+      "en_US": "Magma shield shattered again! Unleash Red Hot One Hundred while he catches his breath!",
+      "ja_JP": "炎バリア再び粉砕！ファイヤーレオが息を整える隙にレッドホットワンハンドレッドを叩き込め！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP5S_TOWER_EXTRA_16": {
+      "zh_CN": "火箭主引擎点火倒计时：即将升空！",
+      "en_US": "MAIN ENGINE IGNITION: LIFTOFF IMMINENT!",
+      "ja_JP": "メインエンジン点火：まもなく発射！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP5S_TOWER_EXTRA_17": {
+      "zh_CN": "午夜雷霆号已进入预定近地轨道",
+      "en_US": "MIDNIGHT THUNDERBOY IN LOW ORBIT",
+      "ja_JP": "ミッドナイト・サンダーボーイ軌道投入完了",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    }
+  }
+}

@@ -1,0 +1,903 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_patch_w6_20_save_memcard_sys",
+  "game_id": "GVFJ08",
+  "entries": {
+    "W6_SAVE_HEADER": {
+      "zh_CN": "虚拟记忆卡与存档管理",
+      "en_US": "Virtual Memory Card and Save Manager",
+      "ja_JP": "仮想メモリーカード・セーブ管理",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_SLOT_A_NAME": {
+      "zh_CN": "记忆卡插槽 A（主存档）",
+      "en_US": "Memory Card Slot A (Primary)",
+      "ja_JP": "メモリーカード スロットA（主）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_SLOT_B_NAME": {
+      "zh_CN": "记忆卡插槽 B（备用槽）",
+      "en_US": "Memory Card Slot B (Secondary)",
+      "ja_JP": "メモリーカード スロットB（予備）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_MOUNT_OK_A": {
+      "zh_CN": "记忆卡插槽 A 已成功挂载，文件系统校验正常。",
+      "en_US": "Memory Card Slot A mounted cleanly; directory verified.",
+      "ja_JP": "メモリーカード スロットAを正常にマウントしました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_MOUNT_OK_B": {
+      "zh_CN": "记忆卡插槽 B 已成功挂载，可用于备份与双槽复制。",
+      "en_US": "Memory Card Slot B mounted cleanly for backup and slot copy.",
+      "ja_JP": "メモリーカード スロットBをマウントしました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_MOUNT_MISSING_A": {
+      "zh_CN": "未检测到记忆卡插槽 A，正在自动创建虚拟记忆卡镜像。",
+      "en_US": "Memory Card Slot A not found; creating a new virtual card image.",
+      "ja_JP": "スロットAの仮想カードが見つからないため新規作成します。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_MOUNT_MISSING_B": {
+      "zh_CN": "记忆卡插槽 B 当前未插入虚拟记忆卡。",
+      "en_US": "No virtual memory card is inserted in Slot B.",
+      "ja_JP": "スロットBには仮想メモリーカードが挿入されていません。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_UNMOUNT_OK": {
+      "zh_CN": "已安全卸载虚拟记忆卡，所有缓存写入已落盘。",
+      "en_US": "Virtual memory card unmounted safely with all writes flushed.",
+      "ja_JP": "仮想メモリーカードを安全に取り外しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_UNMOUNT_BUSY": {
+      "zh_CN": "正在写入存档数据，请勿在保存期间卸载记忆卡或关闭程序。",
+      "en_US": "Save write in progress; do not unmount or close the application.",
+      "ja_JP": "セーブ書き込み中です。取り外しや終了を行わないでください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_FREE_BLOCKS": {
+      "zh_CN": "剩余可用块数",
+      "en_US": "Available Free Blocks",
+      "ja_JP": "空きブロック数",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_NEED_BLOCKS": {
+      "zh_CN": "红侠乔存档所需空间：至少 3 个记忆卡区块。",
+      "en_US": "Viewtiful Joe save requires at least 3 free memory card blocks.",
+      "ja_JP": "ビューティフル ジョーのセーブには3ブロック以上の空きが必要です。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_NO_SPACE_ERR": {
+      "zh_CN": "记忆卡插槽 A 剩余空间不足，无法创建新存档。",
+      "en_US": "Insufficient free blocks in Memory Card Slot A to save.",
+      "ja_JP": "スロットAの空き容量が不足しているため保存できません。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_NO_SPACE_HINT": {
+      "zh_CN": "请清理不需要的旧文件，或切换至插槽 B 完成保存。",
+      "en_US": "Delete unused files or switch to Slot B to save your progress.",
+      "ja_JP": "不要なファイルを削除するか、スロットBへ切り替えてください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_CARD_SIZE_251": {
+      "zh_CN": "虚拟记忆卡容量：251 块（2 MB 标准）",
+      "en_US": "Virtual Card Capacity: 251 Blocks (2 MB)",
+      "ja_JP": "仮想カード容量：251ブロック（2 MB）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_CARD_SIZE_1019": {
+      "zh_CN": "虚拟记忆卡容量：1019 块（8 MB 大容量）",
+      "en_US": "Virtual Card Capacity: 1019 Blocks (8 MB)",
+      "ja_JP": "仮想カード容量：1019ブロック（8 MB）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_CARD_SIZE_2043": {
+      "zh_CN": "虚拟记忆卡容量：2043 块（16 MB 扩展）",
+      "en_US": "Virtual Card Capacity: 2043 Blocks (16 MB)",
+      "ja_JP": "仮想カード容量：2043ブロック（16 MB）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_FORMAT_PROMPT": {
+      "zh_CN": "检测到未初始化的记忆卡插槽，是否立即格式化？",
+      "en_US": "Uninitialized memory card detected. Format it now?",
+      "ja_JP": "未初期化のメモリーカードです。フォーマットしますか？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_FORMAT_WARN": {
+      "zh_CN": "警告：格式化将清空该虚拟记忆卡上的全部文件且不可撤销。",
+      "en_US": "Warning: formatting erases all files on this virtual card permanently.",
+      "ja_JP": "警告：フォーマットするとこのカード内の全データが消去されます。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_FORMAT_CONFIRM": {
+      "zh_CN": "确认格式化虚拟记忆卡",
+      "en_US": "Confirm Format Memory Card",
+      "ja_JP": "フォーマットを実行する",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_FORMAT_CANCEL": {
+      "zh_CN": "取消格式化并返回",
+      "en_US": "Cancel Format",
+      "ja_JP": "キャンセルして戻る",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_FORMAT_DONE": {
+      "zh_CN": "虚拟记忆卡格式化完成，已建立 GVFJ08 存档目录。",
+      "en_US": "Virtual memory card formatted and ready for GVFJ08 saves.",
+      "ja_JP": "フォーマットが完了し、GVFJ08セーブ領域を作成しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_FORMAT_FAIL": {
+      "zh_CN": "格式化失败：目标路径无写入权限或磁盘已满。",
+      "en_US": "Format failed: target path is read-only or disk is full.",
+      "ja_JP": "フォーマットに失敗しました。書き込み権限または空き容量を確認してください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_SAVE_WRITE_OK": {
+      "zh_CN": "游戏进度已安全写入记忆卡插槽 A。",
+      "en_US": "Game progress saved safely to Memory Card Slot A.",
+      "ja_JP": "ゲーム進行をメモリーカード スロットAへ保存しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_SAVE_WRITE_FAIL": {
+      "zh_CN": "保存失败：原子写入校验未通过，原有存档已受保护。",
+      "en_US": "Save failed: atomic write verification failed; prior save preserved.",
+      "ja_JP": "保存に失敗しました。直前のセーブデータは保護されています。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_LOAD_OK": {
+      "zh_CN": "已读取红侠乔存档，当前进度与解锁项已恢复。",
+      "en_US": "Viewtiful Joe save loaded; progress and unlocks restored.",
+      "ja_JP": "セーブデータを読み込みました。進行状況と解放要素を復元しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_LOAD_EMPTY": {
+      "zh_CN": "记忆卡插槽 A 暂无红侠乔存档，是否创建新档？",
+      "en_US": "No Viewtiful Joe save found in Slot A. Create a new file?",
+      "ja_JP": "スロットAにセーブデータがありません。新規作成しますか？",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_OVERWRITE_ASK": {
+      "zh_CN": "目标存档槽位已存在记录，是否覆盖保存？",
+      "en_US": "This save slot already contains data. Overwrite it?",
+      "ja_JP": "このスロットには既存データがあります。上書きしますか？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_DELETE_ASK": {
+      "zh_CN": "确定要删除所选红侠乔存档文件吗？",
+      "en_US": "Delete the selected Viewtiful Joe save file?",
+      "ja_JP": "選択したセーブファイルを削除してもよろしいですか？",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_DELETE_DONE": {
+      "zh_CN": "已删除选定存档，并自动保留一份恢复点备份。",
+      "en_US": "Selected save deleted; an automatic recovery backup was kept.",
+      "ja_JP": "選択したセーブを削除し、自動復旧用バックアップを保持しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_COPY_A_TO_B": {
+      "zh_CN": "将存档从插槽 A 复制至插槽 B",
+      "en_US": "Copy Save from Slot A to Slot B",
+      "ja_JP": "スロットAからスロットBへコピー",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_COPY_B_TO_A": {
+      "zh_CN": "将存档从插槽 B 复制至插槽 A",
+      "en_US": "Copy Save from Slot B to Slot A",
+      "ja_JP": "スロットBからスロットAへコピー",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_COPY_DONE": {
+      "zh_CN": "双槽存档复制完成，校验和完全一致。",
+      "en_US": "Slot-to-slot save copy complete with matching checksums.",
+      "ja_JP": "スロット間のコピーが完了し、チェックサムの一致を確認しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_AUTOSAVE_ON": {
+      "zh_CN": "章节结算自动存档已启用",
+      "en_US": "End-of-Episode Autosave Enabled",
+      "ja_JP": "エピソード終了時のオートセーブ有効",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_AUTOSAVE_TIP": {
+      "zh_CN": "每次通关后自动写入安全快照，不影响手动槽位。",
+      "en_US": "Writes a safe snapshot after each clear without touching manual slots.",
+      "ja_JP": "クリア後に安全なスナップショットを自動保存します。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_READONLY_ERR": {
+      "zh_CN": "虚拟记忆卡文件处于只读状态，请解除只读属性后重试。",
+      "en_US": "Virtual memory card file is read-only; clear the attribute and retry.",
+      "ja_JP": "仮想カードが読み取り専用です。属性を解除して再試行してください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_LOCK_CONTENTION": {
+      "zh_CN": "检测到另一实例正在占用此记忆卡，已阻止并发写入。",
+      "en_US": "Another instance is using this memory card; concurrent write blocked.",
+      "ja_JP": "別プロセスがこのカードを使用中のため同時書き込みを防止しました。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_CORRUPT_HEADER": {
+      "zh_CN": "存档完整性校验与损坏恢复",
+      "en_US": "Save Integrity and Corruption Recovery",
+      "ja_JP": "セーブ整合性チェック・破損復旧",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_CORRUPT_DETECTED": {
+      "zh_CN": "检测到记忆卡插槽 A 存档校验和异常，文件可能已损坏。",
+      "en_US": "Checksum mismatch detected in Slot A save; the file may be corrupted.",
+      "ja_JP": "スロットAのセーブでチェックサム異常を検出しました。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_CORRUPT_DIR_ERR": {
+      "zh_CN": "虚拟记忆卡目录区损坏，正在尝试读取镜像备份目录。",
+      "en_US": "Card directory block damaged; attempting secondary directory recovery.",
+      "ja_JP": "ディレクトリ領域が破損しています。予備ディレクトリから復旧を試みます。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_CORRUPT_FAT_ERR": {
+      "zh_CN": "区块分配表（FAT）校验不一致，已切换到安全备份表。",
+      "en_US": "Block allocation table mismatch; switched to secondary backup FAT.",
+      "ja_JP": "ブロック管理表の不一致を検出し、予備FATへ切り替えました。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_BACKUP_FOUND": {
+      "zh_CN": "已发现最近一次健康自动备份快照，是否立即恢复？",
+      "en_US": "A verified healthy automatic backup snapshot was found. Restore it now?",
+      "ja_JP": "直近の正常な自動バックアップが見つかりました。今すぐ復元しますか？",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_BACKUP_NONE": {
+      "zh_CN": "未找到可用备份快照，只能重新初始化存档或导入 GCI 文件。",
+      "en_US": "No healthy backup snapshot found; reinitialize or import a GCI file.",
+      "ja_JP": "利用可能なバックアップがありません。初期化かGCI読み込みを行ってください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_BACKUP_RESTORE_BTN": {
+      "zh_CN": "恢复最近健康备份",
+      "en_US": "Restore Last Healthy Backup",
+      "ja_JP": "直近の正常バックアップを復元",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_BACKUP_RESTORE_OK": {
+      "zh_CN": "备份快照已恢复至插槽 A，红侠乔进度与解锁项完好无损！",
+      "en_US": "Backup restored to Slot A; all Viewtiful Joe progress and unlocks intact!",
+      "ja_JP": "バックアップをスロットAへ復元しました。進行データはすべて無事です！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_BACKUP_RESTORE_FAIL": {
+      "zh_CN": "备份恢复失败：备份文件校验未通过。",
+      "en_US": "Backup restore failed: snapshot checksum verification failed.",
+      "ja_JP": "復元に失敗しました。バックアップの検証に通りませんでした。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_BACKUP_ROLLING_INFO": {
+      "zh_CN": "系统每次保存都会轮换保留最近 5 份带时间戳的健康快照。",
+      "en_US": "The manager keeps a rolling ring of the last 5 verified timestamped backups.",
+      "ja_JP": "保存のたびに検証済みバックアップを最新5世代まで自動ローテーション保持します。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SAVE_BACKUP_CREATE_NOW": {
+      "zh_CN": "立即创建手动安全备份",
+      "en_US": "Create Manual Backup Snapshot Now",
+      "ja_JP": "手動バックアップを今すぐ作成",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_BACKUP_CREATE_OK": {
+      "zh_CN": "手动备份快照已创建并通过 SHA-256 校验。",
+      "en_US": "Manual backup snapshot created and verified with SHA-256.",
+      "ja_JP": "手動バックアップを作成しSHA-256検証を完了しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_BACKUP_LIST_TITLE": {
+      "zh_CN": "可用历史备份快照列表",
+      "en_US": "Available Backup Snapshots",
+      "ja_JP": "利用可能なバックアップ履歴",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_BACKUP_QUARANTINE": {
+      "zh_CN": "损坏的原文件已隔离归档，不会覆盖您的健康备份。",
+      "en_US": "Corrupted source file quarantined safely without overwriting healthy backups.",
+      "ja_JP": "破損ファイルは隔離保管され、正常なバックアップは上書きされません。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_ATOMIC_COMMIT_OK": {
+      "zh_CN": "原子临时文件落盘并重命名成功，防断电保护生效。",
+      "en_US": "Atomic temp-file flush and rename succeeded; power-loss guard active.",
+      "ja_JP": "一時ファイル経由のアトミック保存が完了しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_CRC_VERIFY_BTN": {
+      "zh_CN": "执行全卡校验和扫描",
+      "en_US": "Run Full Card Checksum Scan",
+      "ja_JP": "カード全体の整合性スキャンを実行",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_CRC_VERIFY_PASS": {
+      "zh_CN": "扫描完成：插槽 A 与插槽 B 所有存档区块均 100 percent 完好。",
+      "en_US": "Scan complete: all save blocks in Slots A and B are 100 percent intact.",
+      "ja_JP": "スキャン完了：スロットA・Bの全ブロックが正常です。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_CRC_VERIFY_WARN": {
+      "zh_CN": "扫描发现 1 个异常区块，已自动标记并建议恢复备份。",
+      "en_US": "Scan flagged 1 damaged block; backup restoration is recommended.",
+      "ja_JP": "異常ブロックを1件検出しました。バックアップ復元を推奨します。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_HEADER_GAMEID_OK": {
+      "zh_CN": "存档头标识匹配：GVFJ08（CAPCOM）。",
+      "en_US": "Save header matches: GVFJ08 (CAPCOM).",
+      "ja_JP": "セーブヘッダー一致：GVFJ08（CAPCOM）。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_HEADER_GAMEID_BAD": {
+      "zh_CN": "存档头游戏编号不匹配，已拒绝加载以防状态错乱。",
+      "en_US": "Save header game ID mismatch; load rejected to prevent state corruption.",
+      "ja_JP": "ゲームID不一致のため読み込みを拒否しました。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_UNLOCK_SYNC_OK": {
+      "zh_CN": "已恢复角色解锁状态（希尔维娅、魔剑阿拉斯托尔、蓝队长）。",
+      "en_US": "Character unlocks restored (Silvia, Alastor, Captain Blue).",
+      "ja_JP": "キャラクター解放状態（シルヴィア、アラストル、キャプテン・ブルー）を復元しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SAVE_DIFF_UNLOCK_OK": {
+      "zh_CN": "已恢复难度解锁标志（V-Rated / Ultra V-Rated）。",
+      "en_US": "Difficulty unlock flags restored (V-Rated / Ultra V-Rated).",
+      "ja_JP": "難易度解放フラグ（V-Rated・Ultra V-Rated）を復元しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_SAVE_BANNER_ICON_OK": {
+      "zh_CN": "记忆卡横幅与动画图标元数据校验正常。",
+      "en_US": "Memory card banner and icon metadata validated.",
+      "ja_JP": "メモリーカードバナーとアイコン情報を確認しました。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_TIMESTAMP_LABEL": {
+      "zh_CN": "最后保存时间戳",
+      "en_US": "Last Saved Timestamp",
+      "ja_JP": "最終保存日時",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_EPISODE_PROGRESS": {
+      "zh_CN": "当前章节进度摘要",
+      "en_US": "Episode Progress Summary",
+      "ja_JP": "エピソード進行状況",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_VPOINTS_BALANCE": {
+      "zh_CN": "当前持有 V 点数",
+      "en_US": "Current V-Points Balance",
+      "ja_JP": "所持Vポイント",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_DIFFICULTY_TAG": {
+      "zh_CN": "存档难度等级",
+      "en_US": "Save Difficulty Tier",
+      "ja_JP": "セーブ難易度",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_CHARACTER_TAG": {
+      "zh_CN": "当前游玩角色",
+      "en_US": "Active Playable Character",
+      "ja_JP": "使用キャラクター",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_CLEAN_SHUTDOWN_OK": {
+      "zh_CN": "上次退出时所有存档缓冲均正常提交。",
+      "en_US": "All save buffers committed cleanly on last exit.",
+      "ja_JP": "前回終了時にすべてのセーブバッファが正常に書き込まれました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_CRASH_RECOVERY_PROMPT": {
+      "zh_CN": "检测到上次会话非正常终止，已校验最新存档完好无损。",
+      "en_US": "Previous session ended unexpectedly; latest save verified intact.",
+      "ja_JP": "前回の異常終了を検出しましたが、最新セーブは正常です。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_MIGRATE_LEGACY_OK": {
+      "zh_CN": "已将旧版配置目录中的记忆卡安全迁移至当前配置区。",
+      "en_US": "Legacy memory card migrated safely to the active profile directory.",
+      "ja_JP": "旧フォルダの仮想メモリーカードを現在のプロファイルへ移行しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_CLOUD_SYNC_WARN": {
+      "zh_CN": "检测到云同步锁冲突，已延迟写入并保护本地备份。",
+      "en_US": "Cloud sync file lock detected; write deferred to protect local backup.",
+      "ja_JP": "クラウド同期の競合を検出し、ローカル保護のため書き込みを待機しました。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_DISK_LOW_WARN": {
+      "zh_CN": "本地磁盘可用空间偏低，建议保留至少 64 MB 供存档快照使用。",
+      "en_US": "Low disk space; keep at least 64 MB free for atomic save snapshots.",
+      "ja_JP": "ディスク空き容量が少なくなっています。64 MB以上の空きを確保してください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_RECOVERY_LOG_SAVED": {
+      "zh_CN": "存档修复与校验诊断记录已写入日志目录。",
+      "en_US": "Save repair and verification log written to diagnostics folder.",
+      "ja_JP": "セーブ修復ログを診断フォルダへ出力しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_RESET_FACTORY_ASK": {
+      "zh_CN": "是否清空本地虚拟记忆卡并恢复初始空白状态？",
+      "en_US": "Reset local virtual memory cards to a clean blank state?",
+      "ja_JP": "仮想メモリーカードを初期の空状態へ戻しますか？",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_RESET_FACTORY_DONE": {
+      "zh_CN": "虚拟记忆卡已重置，旧卡镜像已自动归档至备份目录。",
+      "en_US": "Virtual cards reset; prior images archived to the backup folder.",
+      "ja_JP": "仮想カードを初期化しました。旧イメージはバックアップへ退避済みです。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_SLOT_SWAP_BTN": {
+      "zh_CN": "互换插槽 A 与插槽 B 虚拟卡",
+      "en_US": "Swap Slot A and Slot B Cards",
+      "ja_JP": "スロットAとBのカードを入れ替え",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_SLOT_SWAP_DONE": {
+      "zh_CN": "已完成记忆卡插槽 A 与插槽 B 互换。",
+      "en_US": "Memory Card Slot A and Slot B swapped cleanly.",
+      "ja_JP": "スロットAとスロットBのカードを入れ替えました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_GCI_SECTION": {
+      "zh_CN": "GCI 单文件存档导入与导出",
+      "en_US": "GCI Save File Import and Export",
+      "ja_JP": "GCIセーブのインポート・エクスポート",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_GCI_EXPORT_BTN": {
+      "zh_CN": "导出为标准 GCI 文件",
+      "en_US": "Export Standard GCI File",
+      "ja_JP": "標準GCIファイルとして書き出し",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_GCI_EXPORT_TIP": {
+      "zh_CN": "将当前红侠乔存档导出为跨平台兼容的单个 GCI 文件，便于长期保管。",
+      "en_US": "Exports your Viewtiful Joe save as a portable single-file GCI archive.",
+      "ja_JP": "現在のセーブを互換性の高い単一GCIファイルとして書き出します。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_GCI_EXPORT_OK": {
+      "zh_CN": "GCI 存档文件导出成功，头部校验与数据块完整。",
+      "en_US": "GCI save exported cleanly with verified header and payload blocks.",
+      "ja_JP": "GCIファイルの書き出しが完了しました。ヘッダーとデータも正常です。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_GCI_EXPORT_FAIL": {
+      "zh_CN": "GCI 导出失败：无法写入目标目录。",
+      "en_US": "GCI export failed: unable to write to the destination folder.",
+      "ja_JP": "GCI書き出しに失敗しました。保存先フォルダを確認してください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_GCI_IMPORT_BTN": {
+      "zh_CN": "导入外部 GCI 存档文件",
+      "en_US": "Import External GCI Save File",
+      "ja_JP": "外部GCIセーブを読み込み",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_GCI_IMPORT_TIP": {
+      "zh_CN": "支持导入您从原版主机或备份工具提取的合法 GVFJ08 GCI 文件。",
+      "en_US": "Imports legal GVFJ08 GCI files backed up from your original console.",
+      "ja_JP": "実機などからバックアップした正規GVFJ08のGCIを読み込めます。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_GCI_IMPORT_OK": {
+      "zh_CN": "GCI 存档已成功导入记忆卡插槽 A 并通过完整性验证。",
+      "en_US": "GCI save imported into Slot A and passed integrity checks.",
+      "ja_JP": "GCIセーブをスロットAへ正常に読み込みました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_GCI_IMPORT_CONFLICT": {
+      "zh_CN": "插槽 A 已存在同名 GVFJ08 文件，选择覆盖或改导入插槽 B。",
+      "en_US": "A GVFJ08 save already exists in Slot A; overwrite or import to Slot B.",
+      "ja_JP": "スロットAに同名ファイルがあります。上書きかスロットBを選択してください。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_GCI_BAD_SIZE": {
+      "zh_CN": "无效的 GCI 文件：文件大小不是 8192 字节块与 64 字节头之和。",
+      "en_US": "Invalid GCI file: size does not match 64-byte header plus 8192-byte blocks.",
+      "ja_JP": "無効なGCIです。64バイトヘッダーと8192バイト単位に一致しません。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_GCI_BAD_MAGIC": {
+      "zh_CN": "无法识别的 GCI 头部结构，请确认文件未损坏且未压缩。",
+      "en_US": "Unrecognized GCI header; verify the file is uncompressed and intact.",
+      "ja_JP": "GCIヘッダーを認識できません。非圧縮かつ正常なファイルか確認してください。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_GCI_WRONG_GAME": {
+      "zh_CN": "该 GCI 文件不属于红侠乔（非 GVFJ08 / GVJE08 / GVJP08）。",
+      "en_US": "This GCI file does not belong to Viewtiful Joe (not GVFJ08/GVJE08/GVJP08).",
+      "ja_JP": "このGCIはビューティフル ジョー用ではありません。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_GCI_REGION_WARN": {
+      "zh_CN": "检测到跨区 GCI 存档（美版/欧版），仅在兼容模式下尝试读取。",
+      "en_US": "Cross-region GCI detected (US/EU); loading under compatibility inspection.",
+      "ja_JP": "別リージョン（北米・欧州版）のGCIです。互換検査モードで読み込みます。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_GCI_MAKER_OK": {
+      "zh_CN": "厂商代码校验通过：08（CAPCOM）。",
+      "en_US": "Maker code verified: 08 (CAPCOM).",
+      "ja_JP": "メーカーコード確認済み：08（CAPCOM）。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_GCI_BLOCKS_INFO": {
+      "zh_CN": "GCI 区块占用：3 块（24 KiB 有效数据）。",
+      "en_US": "GCI block footprint: 3 blocks (24 KiB payload).",
+      "ja_JP": "GCI使用容量：3ブロック（24 KiBデータ）。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_GCI_FILENAME_INFO": {
+      "zh_CN": "内部存档文件名已按标准 ASCII 规则校验。",
+      "en_US": "Internal save filename validated against standard ASCII rules.",
+      "ja_JP": "内部セーブファイル名を標準ASCII規約で検証しました。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_GCI_PREVIEW_TITLE": {
+      "zh_CN": "GCI 文件导入前预览",
+      "en_US": "GCI Pre-Import Inspection",
+      "ja_JP": "GCI読み込み前プレビュー",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_GCI_PREVIEW_CONFIRM": {
+      "zh_CN": "确认导入至选定插槽",
+      "en_US": "Confirm Import to Selected Slot",
+      "ja_JP": "選択スロットへ読み込み確定",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_GCI_PREVIEW_CANCEL": {
+      "zh_CN": "取消导入",
+      "en_US": "Cancel Import",
+      "ja_JP": "読み込みをキャンセル",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_GCI_BATCH_EXPORT": {
+      "zh_CN": "批量导出整张虚拟卡内全部 GCI",
+      "en_US": "Batch-Export All GCI Files on Card",
+      "ja_JP": "カード内すべてのGCIを一括書き出し",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_GCI_BATCH_OK": {
+      "zh_CN": "批量 GCI 导出完成，已生成校验清单。",
+      "en_US": "Batch GCI export complete with verification manifest.",
+      "ja_JP": "GCI一括書き出しと検証マニフェスト生成が完了しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_GCI_RAW_DUMP_BTN": {
+      "zh_CN": "导出整卡 RAW 镜像副本",
+      "en_US": "Export Full Raw Card Copy",
+      "ja_JP": "仮想カード全体のRAW複製を書き出し",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_GCI_RAW_DUMP_OK": {
+      "zh_CN": "整张虚拟记忆卡 RAW 备份副本已导出。",
+      "en_US": "Full virtual memory card RAW backup copy exported.",
+      "ja_JP": "仮想メモリーカードのRAWバックアップを書き出しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_GCI_RAW_IMPORT_BTN": {
+      "zh_CN": "导入外部 RAW 虚拟记忆卡镜像",
+      "en_US": "Import External RAW Card Image",
+      "ja_JP": "外部RAW仮想カードを読み込み",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_GCI_RAW_IMPORT_OK": {
+      "zh_CN": "外部 RAW 虚拟卡已挂载并完成只读预检。",
+      "en_US": "External RAW memory card mounted after read-only preflight check.",
+      "ja_JP": "外部RAW仮想カードの事前検査を完了しマウントしました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_GCI_RAW_BAD_LEN": {
+      "zh_CN": "无效的 RAW 记忆卡镜像长度，须为标准 512 KB 至 16 MB 规格。",
+      "en_US": "Invalid RAW card size; must match standard 512 KB to 16 MB formats.",
+      "ja_JP": "無効なRAWカード容量です。512 KBから16 MBの標準規格のみ対応します。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_GCI_ENCODING_SJIS": {
+      "zh_CN": "存档注释编码：Shift-JIS（日版复活版 GVFJ08）。",
+      "en_US": "Save comment encoding: Shift-JIS (JP Revival GVFJ08).",
+      "ja_JP": "セーブコメント文字コード：Shift-JIS（日本版GVFJ08）。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_GCI_ENCODING_ANSI": {
+      "zh_CN": "存档注释编码：Windows-1252（美版/欧版）。",
+      "en_US": "Save comment encoding: Windows-1252 (US/EU).",
+      "ja_JP": "セーブコメント文字コード：Windows-1252（北米・欧州版）。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_GCI_CHECKSUM_RECALC": {
+      "zh_CN": "已重新计算存档块校验和并写入原子备份。",
+      "en_US": "Recalculated save block checksum and committed atomic backup.",
+      "ja_JP": "セーブチェックサムを再計算し安全に保存しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_GCI_PERMS_INFO": {
+      "zh_CN": "存档权限标志：允许正常复制与移动。",
+      "en_US": "Save permission flags: copy and move permitted.",
+      "ja_JP": "セーブ権限フラグ：コピーおよび移動可能。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_GCI_NO_FILE_SEL": {
+      "zh_CN": "尚未选择任何 GCI 文件。",
+      "en_US": "No GCI file selected.",
+      "ja_JP": "GCIファイルが選択されていません。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_GCI_PATH_TRAVERSAL": {
+      "zh_CN": "检测到非法路径字符，已拒绝本次导入操作。",
+      "en_US": "Invalid path traversal sequence detected; import rejected.",
+      "ja_JP": "不正なパス指定を検出したため読み込みを拒否しました。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_GCI_EMPTY_CARD": {
+      "zh_CN": "当前虚拟记忆卡内没有可导出的红侠乔存档。",
+      "en_US": "No Viewtiful Joe save exists on this card to export.",
+      "ja_JP": "書き出し可能なビューティフル ジョーのセーブがありません。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_GCI_BACKUP_BEFORE": {
+      "zh_CN": "导入前已自动备份原插槽 A 存档。",
+      "en_US": "Existing Slot A save was backed up automatically before import.",
+      "ja_JP": "読み込み前にスロットAの既存データを自動バックアップしました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_SAVE_GCI_SLOT_TARGET_A": {
+      "zh_CN": "导入目标：记忆卡插槽 A",
+      "en_US": "Import Target: Memory Card Slot A",
+      "ja_JP": "読み込み先：メモリーカード スロットA",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_GCI_SLOT_TARGET_B": {
+      "zh_CN": "导入目标：记忆卡插槽 B",
+      "en_US": "Import Target: Memory Card Slot B",
+      "ja_JP": "読み込み先：メモリーカード スロットB",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_GCI_VERIFY_HASH": {
+      "zh_CN": "导入文件 SHA-256 指纹已记录至本地审计日志。",
+      "en_US": "Imported file SHA-256 fingerprint logged for local audit.",
+      "ja_JP": "読み込んだファイルのSHA-256ハッシュを監査ログへ記録しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_SAVE_GCI_DONE_HINT": {
+      "zh_CN": "现在可直接在标题界面选择读取存档继续冒险！",
+      "en_US": "You can now load your imported save directly from the Title Screen!",
+      "ja_JP": "タイトル画面からそのままロードして冒険を再開できます！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

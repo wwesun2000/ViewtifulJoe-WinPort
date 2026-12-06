@@ -1,0 +1,903 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_patch_w6_11_capblue_routes",
+  "game_id": "GVFJ08",
+  "entries": {
+    "W6_BLUE_CAMPAIGN_TITLE": {
+      "zh_CN": "蓝队长篇：传奇导演的银幕复出之战",
+      "en_US": "Captain Blue Route: The Legend Director's Comeback",
+      "ja_JP": "キャプテン・ブルー編：伝説監督の銀幕復帰戦",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_CAMPAIGN_SUBTITLE": {
+      "zh_CN": "重执导筒与雷霆披风，亲身示范何谓教科书级英雄演出！",
+      "en_US": "Reclaiming chair and thunder cape to model textbook heroics!",
+      "ja_JP": "メガホンと雷マントを再び纏い、手本となるヒーロー劇を見せる！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_INTRO_01": {
+      "zh_CN": "开机！各位剧组同仁，蓝队长亲自下场示范第一镜走位！",
+      "en_US": "Action! Attention crew, Captain Blue takes point for Take One!",
+      "ja_JP": "アクション！スタッフ諸君、キャプテン・ブルー自ら第一カットを示す！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_INTRO_02": {
+      "zh_CN": "红侠乔，站到监视器旁好好看，老爷子的身手可一点没生锈！",
+      "en_US": "Viewtiful Joe, watch the monitor closely. This veteran is still sharp!",
+      "ja_JP": "ジョー、モニターの横でよく見ておけ。老兵の腕は錆びておらんぞ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_INTRO_03": {
+      "zh_CN": "希尔维娅，灯光师就拜托你把聚光灯打在爸爸的披风上啦！",
+      "en_US": "Silvia, cue the key light right onto your old man's cape!",
+      "ja_JP": "シルヴィア、照明係としてパパのマントへスポットライトを頼むぞ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_EP1_01": {
+      "zh_CN": "导演评述第一集：霓虹剧院的布景，是我三十年前亲手画的分镜。",
+      "en_US": "Commentary Ep.1: I storyboarded this neon theater thirty years ago.",
+      "ja_JP": "監督解説1話：このネオン劇場の美術は三十年前に私が描いた絵コンテだ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_EP1_02": {
+      "zh_CN": "注意背景里的老式售票亭，当年我们用实景微缩模型拍了三天三夜。",
+      "en_US": "Notice the vintage ticket booth—shot with practical miniatures for days.",
+      "ja_JP": "背景の旧式券売所に注目だ、当時は精巧なミニチュアで三昼夜撮った。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_EP1_03": {
+      "zh_CN": "查尔斯三世的出场吊威亚角度很讲究，从屋顶斜切最显压迫感。",
+      "en_US": "Charles III's wirework angle from the eaves maximizes gothic tension.",
+      "ja_JP": "チャールズ3世のワイヤー降下角度は屋根から斜めに入れるのが一番映える。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_EP2_01": {
+      "zh_CN": "导演评述第二集：火焰街头的爆破戏，火药量精确到毫秒同步。",
+      "en_US": "Commentary Ep.2: Every street blast here is timed to the millisecond.",
+      "ja_JP": "監督解説2話：炎上街の爆破シーンは火薬の点火までコンマ秒で同期した。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_EP2_02": {
+      "zh_CN": "浩克·戴维森的战斧音效，是用铁砧撞击声叠加低频鼓点录制的。",
+      "en_US": "Hulk Davidson's axe SFX layered an anvil strike over deep taiko drums.",
+      "ja_JP": "ハルクの戦斧音は金床の打撃音に重低音ドラムを重ねて収録したのだ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_EP2_03": {
+      "zh_CN": "摄影机贴地推进能把火光拉成漫画速度线，这就是特摄的魔力！",
+      "en_US": "A low tracking shot stretches flames into comic speedlines. Pure magic!",
+      "ja_JP": "ローアングル移動撮影で炎が漫画の集中線になる、これぞ特撮の魔法だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_EP3_01": {
+      "zh_CN": "导演评述第三集：两百万里海底潜艇，全靠蓝色滤镜营造深海氛围。",
+      "en_US": "Commentary Ep.3: Deep-sea mood comes from layered cobalt lens filters.",
+      "ja_JP": "監督解説3話：深海潜水艦の質感は幾重ものコバルトフィルターで演出した。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_EP3_02": {
+      "zh_CN": "格兰·布鲁斯的水池特技用了双层玻璃，既安全又能拍出巨浪特写。",
+      "en_US": "Gran Bruce's tank used twin-pane glass for safe tidal wave close-ups.",
+      "ja_JP": "グラン・ブルースの水槽は二重ガラス構造で安全な大波ズームを実現した。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_EP4_01": {
+      "zh_CN": "导演评述第四集：大逃亡片场的探照灯，致敬黑白悬疑经典光影。",
+      "en_US": "Commentary Ep.4: Escape searchlights pay homage to noir suspense.",
+      "ja_JP": "監督解説4話：大脱出スタジオの探照灯は古典ノワール映画への敬意だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_EP4_02": {
+      "zh_CN": "另一位乔的镜像对决，核心在于让正反双方的剪影在构图上对称。",
+      "en_US": "Another Joe's mirror bout hinges on symmetrical hero silhouettes.",
+      "ja_JP": "アナザージョー戦の要は、光と影のシルエットを左右対称に組む構図だ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_EP5_01": {
+      "zh_CN": "导演评述第五集：午夜雷霆之子的片场，全剧组都听着摇滚乐赶工。",
+      "en_US": "Commentary Ep.5: The crew built Midnight Thunderboy to loud rock riffs.",
+      "ja_JP": "監督解説5話：真夜中の雷鳴スタジオはロックを流しながら組み上げたぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_EP5_02": {
+      "zh_CN": "烈焰狮子王的熔岩池用了热风鼓风机，连演员的披风都自带气场！",
+      "en_US": "Fire Leo's magma pit used thermal blowers so every cape billowed!",
+      "ja_JP": "ファイヤーレオの溶岩池は熱風送風機でマントが自然に翻る仕掛けだ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_EP6_01": {
+      "zh_CN": "导演评述第六集：豪勇五杰连战，是致敬黄金年代连番决斗的巅峰。",
+      "en_US": "Commentary Ep.6: Five rematches honor golden-age boss gauntlets.",
+      "ja_JP": "監督解説6話：荒野の五人連戦は黄金時代の連続決闘劇へのオマージュだ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_EP6_02": {
+      "zh_CN": "魔剑阿拉斯托尔客串进场那一段，剪辑室里所有人都拍案叫绝。",
+      "en_US": "When Alastor crashed the cut, the entire editing room cheered aloud.",
+      "ja_JP": "アラストル乱入のカットは編集室の全員が机を叩いて絶賛したぞ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_EP7_01": {
+      "zh_CN": "导演评述第七集：轨道电梯与星辰穹顶，是我毕生最宏大的构想。",
+      "en_US": "Commentary Ep.7: The orbital lift and dome were my grandest vision.",
+      "ja_JP": "監督解説7話：軌道エレベーターと星光ドームは我が畢生の大構想だ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_EP7_02": {
+      "zh_CN": "亲自迎战镜中的蓝王？哈哈，这大概是影史上最奇特的自我审片！",
+      "en_US": "Facing King Blue myself? Haha, cinema's strangest self-critique!",
+      "ja_JP": "鏡のキング・ブルーと対決とはな！映画史上最も奇妙な自己試写会だ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_EP7_03": {
+      "zh_CN": "全片杀青！蓝队长收起导筒，感谢观众陪老夫走完这趟银幕之旅。",
+      "en_US": "That is a wrap! Captain Blue thanks every fan for joining this reel.",
+      "ja_JP": "クランクアップ！キャプテン・ブルーの銀幕旅に付き合ってくれて感謝する。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_CUT_01": {
+      "zh_CN": "卡！反派站位偏左两尺，重来一遍，我要完美的黄金分割构图！",
+      "en_US": "Cut! Villain drifted two feet left. Reset for golden-ratio framing!",
+      "ja_JP": "カット！悪役の立ち位置がズレている、黄金比構図で撮り直しだ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_CUT_02": {
+      "zh_CN": "好极了！这记雷电连招的节奏感完全不用后期配音修补！",
+      "en_US": "Splendid! That thunder combo rhythm needs zero post-production ADR!",
+      "ja_JP": "素晴らしい！今の雷撃コンボはアフレコ修正不要の完璧な間合いだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_CUT_03": {
+      "zh_CN": "摄影机推进！记住，英雄转身时披风必须迎风展开成四十五度！",
+      "en_US": "Push the dolly in! A hero's cape must flare forty-five degrees on turn!",
+      "ja_JP": "カメラ寄れ！ヒーローの振り返りはマントが四十五度に開くのが鉄則だ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_CUT_04": {
+      "zh_CN": "场记打板！蓝队长特别加长版，现在正式开拍！",
+      "en_US": "Clap the slate! Captain Blue's extended director's cut rolls now!",
+      "ja_JP": "カチンコ鳴らせ！キャプテン・ブルー特別完全版、ただいま撮影開始！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_BLUE_DIR_CUT_05": {
+      "zh_CN": "音响组注意，雷击落地时把 Dolby Pro Logic II 低音推满！",
+      "en_US": "Sound crew, push Dolby Pro Logic II bass full on lightning impact!",
+      "ja_JP": "音響班、落雷の瞬間にドルビープロロジックIIの重低音を上げろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_CUT_06": {
+      "zh_CN": "哈哈，这记特写定格可以直接印成巨幅首映海报挂在影院门口！",
+      "en_US": "Haha, print that Zoom freeze-frame straight onto the premiere poster!",
+      "ja_JP": "ハハッ、今のズーム静止画はそのまま初日公開ポスターに使えるぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_CUT_07": {
+      "zh_CN": "别慌，年轻的演员们，NG 也是拍出传世佳作的必经之路。",
+      "en_US": "Easy, young cast. Every timeless classic begins with a few bloopers.",
+      "ja_JP": "焦るな若者たち、NGを重ねてこそ不朽の名作が生まれるのだ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_CUT_08": {
+      "zh_CN": "记住，观众爱看的不是冰冷的特效，而是角色眼中的滚烫信念！",
+      "en_US": "Audiences do not cheer cold VFX—they cheer the fire in a hero's eyes!",
+      "ja_JP": "観客が愛するのは冷たいVFXではない、瞳に宿る熱い信念なのだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_CUT_09": {
+      "zh_CN": "这一镜一镜到底零剪辑，动作电影的纯粹魅力就在这里！",
+      "en_US": "One unbroken long take! That is the pure thrill of action cinema!",
+      "ja_JP": "ワンカット長回しノー編集！アクション映画の真髄はここにある！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_CUT_10": {
+      "zh_CN": "蓝队长路线提示：自带空中滑翔与雷电陷阱，战术控场能力极强。",
+      "en_US": "Captain Blue Tip: Features aerial glide and thunder traps for control.",
+      "ja_JP": "キャプテン・ブルー編ヒント：空中滑空と雷トラップで戦場制御に優れる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_BLUE_DIR_CUT_11": {
+      "zh_CN": "场务准备下一卷胶片，蓝队长还要带大家挑战更高评价！",
+      "en_US": "Grips, load the next reel! Captain Blue aims for an even higher rank!",
+      "ja_JP": "次のフィルムを装填せよ、さらなる高評価を目指して撮影続行だ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_DIR_CUT_12": {
+      "zh_CN": "VIEWTIFUL! 导演本人盖章认证的年度最佳动作镜头！",
+      "en_US": "VIEWTIFUL! Director-certified action shot of the year!",
+      "ja_JP": "VIEWTIFUL! 監督自ら太鼓判を押す今年最高のアクションカットだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_BLUE_DIR_CUT_13": {
+      "zh_CN": "AWESOME! 构图、打光与节奏三项全优！",
+      "en_US": "AWESOME! Framing, lighting, and tempo all top marks!",
+      "ja_JP": "AWESOME! 構図・照明・テンポすべて文句なしの満点だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_BLUE_DIR_CUT_14": {
+      "zh_CN": "COOL! 老牌特摄英雄的优雅反击！",
+      "en_US": "COOL! Textbook counter from a veteran tokusatsu hero!",
+      "ja_JP": "COOL! ベテラン特撮ヒーローの優雅なる反撃だ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_BLUE_DIR_CUT_15": {
+      "zh_CN": "AMAZING! 雷霆万钧，直接把票房拉爆！",
+      "en_US": "AMAZING! Thunderous impact that blows the box office wide open!",
+      "ja_JP": "AMAZING! 雷霆万鈞、興行記録を吹き飛ばす迫力だ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_BLUE_DIR_CUT_16": {
+      "zh_CN": "K.O.! 干脆利落，完美收镜！",
+      "en_US": "K.O.! Crisp and decisive. Print that take!",
+      "ja_JP": "K.O.! 鮮やかに決着、今のテイクでOKだ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_BLUE_TRIVIA_01": {
+      "zh_CN": "片场冷知识一：黄金年代特摄英雄的红色围巾，最初是为了衬托跳跃轨迹。",
+      "en_US": "Film Trivia 1: Classic hero scarves were designed to highlight jump arcs.",
+      "ja_JP": "映画豆知識1：古典特撮の赤いマフラーは跳躍の軌跡を際立たせる工夫だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_02": {
+      "zh_CN": "片场冷知识二：每秒二十四帧的电影胶片，在慢动作下能放大四倍冲击张力。",
+      "en_US": "Film Trivia 2: Standard 24-frame reels gain fourfold tension in Slow.",
+      "ja_JP": "映画豆知識2：毎秒24コマのフィルムはスロー演出で迫力が四倍に膨らむ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_03": {
+      "zh_CN": "片场冷知识三：特写镜头原本用于捕捉表情，在动作片里则化作必杀前奏。",
+      "en_US": "Film Trivia 3: Close-ups began for emotion, then became finisher cues.",
+      "ja_JP": "映画豆知識3：ズームインは本来表情用だが、活劇では必殺技の合図になる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_04": {
+      "zh_CN": "片场冷知识四：赛璐璐漫画粗黑描边能确保角色在爆炸火光中依然清晰。",
+      "en_US": "Film Trivia 4: Bold comic ink outlines keep heroes crisp amid blasts.",
+      "ja_JP": "映画豆知識4：太いコミック輪郭線は爆発の閃光の中でも主役を際立たせる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_05": {
+      "zh_CN": "片场冷知识五：标准 4:3 画幅曾是电视特摄黄金比例，如今 16:9 更显辽阔。",
+      "en_US": "Film Trivia 5: Classic 4:3 ruled TV tokusatsu; 16:9 widens the stage.",
+      "ja_JP": "映画豆知識5：かつて4:3が特撮の定番だったが、16:9は戦場を広く見せる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_06": {
+      "zh_CN": "片场冷知识六：超宽 21:9 银幕比例源自经典宽银幕史诗大片。",
+      "en_US": "Film Trivia 6: Ultra-wide 21:9 stems from epic silver-screen cinema.",
+      "ja_JP": "映画豆知識6：超ワイド21:9画幅は往年のシネマスコープ大作に由来する。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_07": {
+      "zh_CN": "片场冷知识七：片场打板不仅记录场次，更是同步画面与音轨的关键信号。",
+      "en_US": "Film Trivia 7: The clapperboard syncs picture frames with audio reels.",
+      "ja_JP": "映画豆知識7：カチンコはカット番号だけでなく映像と音声の同期合図だ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_08": {
+      "zh_CN": "片场冷知识八：经典英雄变身姿势通常控制在三拍之内，确保干脆利落。",
+      "en_US": "Film Trivia 8: Iconic transformation poses fit cleanly in three beats.",
+      "ja_JP": "映画豆知識8：名作の変身ポーズは三拍子以内に収めるのが黄金律だ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_09": {
+      "zh_CN": "片场冷知识九：老式胶片在高温强光下偶尔出现颗粒闪烁，反而充满质感。",
+      "en_US": "Film Trivia 9: Vintage film grain under hot lamps adds warm texture.",
+      "ja_JP": "映画豆知識9：旧式フィルムの粒子ノイズは熱い照明の下で独特の質感を生む。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_10": {
+      "zh_CN": "片场冷知识十：Six Machine 的设计草图灵感源自七十年代合体超级战舰。",
+      "en_US": "Film Trivia 10: Six Machine drafts drew from 1970s combining battleships.",
+      "ja_JP": "映画豆知識10：シックスマシンの原案は70年代合体戦艦から着想を得た。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_11": {
+      "zh_CN": "片场冷知识十一：反派登场前的逆光剪影，能让观众在两秒内记住角色轮廓。",
+      "en_US": "Film Trivia 11: Backlit villain silhouettes etch iconic shapes in seconds.",
+      "ja_JP": "映画豆知識11：悪役登場の逆光シルエットは二秒で観客の記憶に刻まれる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_12": {
+      "zh_CN": "片场冷知识十二：动作戏里的顿帧定格，是把打击重量传递给观众的秘诀。",
+      "en_US": "Film Trivia 12: Hit-stop freeze frames convey true impact weight to fans.",
+      "ja_JP": "映画豆知識12：打撃の瞬間のヒットストップこそ拳の重みを伝える秘訣だ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_13": {
+      "zh_CN": "片场冷知识十三：真正的特技演员从不依赖替身完成招牌落地姿势。",
+      "en_US": "Film Trivia 13: True action leads never hand off their signature landing.",
+      "ja_JP": "映画豆知識13：真のアクション俳優は決めポーズの着地を代役に任せない。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_14": {
+      "zh_CN": "片场冷知识十四：V-Watch 的表盘齿轮其实是微型胶片卷轴机构。",
+      "en_US": "Film Trivia 14: The V-Watch dial gears are actually micro film spools.",
+      "ja_JP": "映画豆知識14：Vウォッチ文字盤の歯車は極小フィルムリール機構なのだ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_15": {
+      "zh_CN": "片场冷知识十五：优秀配乐在 Boss 转阶段时升调半音，瞬间拉满紧张感。",
+      "en_US": "Film Trivia 15: Raising the score a half-step on phase two builds hype.",
+      "ja_JP": "映画豆知識15：ボス第二形態でBGMを半音上げると緊張感が一気に高まる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_16": {
+      "zh_CN": "片场冷知识十六：片场爆米花的香气，曾拯救过无数熬夜剪辑的导演。",
+      "en_US": "Film Trivia 16: Fresh booth popcorn has saved countless late-night edits.",
+      "ja_JP": "映画豆知識16：映写室のポップコーンの香りは幾多の徹夜編集を救ったぞ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_17": {
+      "zh_CN": "片场冷知识十七：每部英雄系列都有一位亦敌亦友的劲敌来磨砺主角。",
+      "en_US": "Film Trivia 17: Every hero saga needs a sharp rival to forge the lead.",
+      "ja_JP": "映画豆知識17：あらゆる英雄譚には主役を鍛え上げる好敵手が必要不可欠だ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_18": {
+      "zh_CN": "片场冷知识十八：灯光师最怕反派把聚光灯打碎，预算表会当场报警！",
+      "en_US": "Film Trivia 18: Gaffers dread villains smashing lamps—budgets scream!",
+      "ja_JP": "映画豆知識18：悪役が照明を割ると予算表が悲鳴を上げるので要注意だ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_19": {
+      "zh_CN": "片场冷知识十九：经典双人合击镜头，需要两位演员精准同步起跳帧。",
+      "en_US": "Film Trivia 19: Twin team-up shots demand frame-exact jump timing.",
+      "ja_JP": "映画豆知識19：名作のタッグ合体技は二人の跳躍フレーム完全一致が要だ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_20": {
+      "zh_CN": "片场冷知识二十：当年拍蓝队长初登场时，光是雷电披风就改了十二稿。",
+      "en_US": "Film Trivia 20: Captain Blue's debut thunder cape took twelve revisions.",
+      "ja_JP": "映画豆知識20：キャプテン・ブルー初登場の雷マントは十二回も描き直した。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_21": {
+      "zh_CN": "片场冷知识二十一：逐行扫描让高速挥拳的边缘再无隔行锯齿干扰。",
+      "en_US": "Film Trivia 21: Progressive Scan keeps high-speed punches razor clean.",
+      "ja_JP": "映画豆知識21：プログレッシブモードなら高速連打の輪郭もくっきり鮮明だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_22": {
+      "zh_CN": "片场冷知识二十二：把危机化解于微笑之间，是老派英雄最迷人的修养。",
+      "en_US": "Film Trivia 22: Defusing peril with a calm grin is classic hero grace.",
+      "ja_JP": "映画豆知識22：危機を笑顔で切り抜ける余裕こそ往年ヒーローの美学だ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_23": {
+      "zh_CN": "片场冷知识二十三：好电影的结尾彩蛋，永远为热爱它的人留着一盏灯。",
+      "en_US": "Film Trivia 23: A great post-credits scene leaves a light on for fans.",
+      "ja_JP": "映画豆知識23：名作のエンドロール後は、愛する観客へ常に灯を残すものだ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_24": {
+      "zh_CN": "片场冷知识二十四：彩虹 V 评价象征时间、防御与创意三者的完美统一。",
+      "en_US": "Film Trivia 24: Rainbow-V unites speed, defense, and flair in harmony.",
+      "ja_JP": "映画豆知識24：レインボーVは速さ・守り・華麗さの三位一体を象徴する。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_25": {
+      "zh_CN": "片场冷知识二十五：高空坠落戏的秘诀，是把摄像机倒置以制造失重错觉。",
+      "en_US": "Film Trivia 25: Flipping the camera rig sells weightless skyfall thrills.",
+      "ja_JP": "映画豆知識25：高空落下シーンはカメラを逆さにして無重力感を演出する。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_26": {
+      "zh_CN": "片场冷知识二十六：每一卷胶片盒上的编号，都铭记着剧组洒下的汗水。",
+      "en_US": "Film Trivia 26: Every stamped film can honors the crew's shared sweat.",
+      "ja_JP": "映画豆知識26：フィルム缶の通し番号すべてにスタッフの汗が刻まれている。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_27": {
+      "zh_CN": "片场冷知识二十七：在无骷髅提示的终极难度里，听声辨位就是导演直觉。",
+      "en_US": "Film Trivia 27: Without skull cues on top difficulty, audio guides you.",
+      "ja_JP": "映画豆知識27：ドクロ表示のない最高難度では音で読む監督の勘が頼りだ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_28": {
+      "zh_CN": "片场冷知识二十八：实景爆炸与漫画拟声词叠加，能瞬间引爆银幕张力。",
+      "en_US": "Film Trivia 28: Layering comic SFX over blasts doubles screen energy.",
+      "ja_JP": "映画豆知識28：爆破にコミック擬音を重ねることで銀幕の迫力が倍増する。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_29": {
+      "zh_CN": "片场冷知识二十九：粉红冲击炸弹的配色灵感，源自希尔维娅最爱的糖果。",
+      "en_US": "Film Trivia 29: Shocking Pink's palette came from Silvia's favorite candy.",
+      "ja_JP": "映画豆知識29：ショッキングピンクの配色はシルヴィアお気に入りの飴が元だ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_30": {
+      "zh_CN": "片场冷知识三十：回旋镖弧线飞回掌心那刻，记得配上一声清脆响指。",
+      "en_US": "Film Trivia 30: Snap your fingers crisply when the Voomerang returns.",
+      "ja_JP": "映画豆知識30：ブーメランが手元へ戻る瞬間に指を鳴らすと格好がつくぞ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_31": {
+      "zh_CN": "片场冷知识三十一：哪怕只是三秒过场，蓝队长也绝不允许敷衍交差。",
+      "en_US": "Film Trivia 31: Even a three-second bridge shot earns Captain Blue's care.",
+      "ja_JP": "映画豆知識31：たとえ三秒の繋ぎカットでもキャプテン・ブルーは手を抜かぬ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_32": {
+      "zh_CN": "片场冷知识三十二：影院散场后的热烈讨论，才是动作片真正的续篇。",
+      "en_US": "Film Trivia 32: Lively lobby chatter after credits is the real sequel.",
+      "ja_JP": "映画豆知識32：上映後のロビーでの熱い語らいこそ映画の本当の続編だ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRIVIA_33": {
+      "zh_CN": "片场冷知识三十三：随时在记忆卡插槽 A 备份珍贵胶片，是老导演的好习惯。",
+      "en_US": "Film Trivia 33: Backing up reels on Memory Card Slot A is director wisdom.",
+      "ja_JP": "映画豆知識33：メモリーカード スロットAへのこまめな保存は名監督の嗜みだ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_BLUE_TRIVIA_34": {
+      "zh_CN": "片场冷知识三十四：只要还有观众期待奇迹，电影城的大门就永远敞开。",
+      "en_US": "Film Trivia 34: While fans await magic, Movieland's gates stay wide open.",
+      "ja_JP": "映画豆知識34：奇跡を待つ観客がいる限り、ムービーランドの門は永遠に開く。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRAP_CAST_01": {
+      "zh_CN": "雷霆陷阱布设！踏入蓝队长雷阵的敌兵都将无所遁形！",
+      "en_US": "Thunder Trap set! Any foe stepping into Captain Blue's grid is caught!",
+      "ja_JP": "雷トラップ設置！キャプテン・ブルーの雷陣に踏み込む敵は逃さぬ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_BLUE_TRAP_CAST_02": {
+      "zh_CN": "苍穹落雷！在慢动作下精准锁定头顶雷云，一击麻痹全场！",
+      "en_US": "Sky Thunderbolt! Lock storm clouds in Slow to paralyze the room!",
+      "ja_JP": "蒼穹の落雷！スローで雷雲を精密誘導し周囲一帯を麻痺させろ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_BLUE_TRAP_CAST_03": {
+      "zh_CN": "高压电弧网展开！先封锁走位，再以披风重击收网！",
+      "en_US": "High-voltage net deployed! Seal escape routes, then sweep with cape!",
+      "ja_JP": "高圧電弧ネット展開！退路を断ってからマント強撃で一網打尽だ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRAP_CAST_04": {
+      "zh_CN": "连锁导雷触发！多名杂兵同时触电，连击倍率节节攀升！",
+      "en_US": "Chain lightning triggered! Multiple foes shocked as combos climb!",
+      "ja_JP": "連鎖導雷が発動！複数の敵が同時感電しコンボ倍率が急上昇！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_BLUE_TRAP_CAST_05": {
+      "zh_CN": "雷球浮游陷阱就位，触碰即刻引爆强力硬直！",
+      "en_US": "Floating thunder orb armed—contact triggers instant heavy stun!",
+      "ja_JP": "浮遊雷球トラップ配置完了、接触と同時に強烈な硬直を誘発！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_BLUE_TRAP_CAST_06": {
+      "zh_CN": "接招吧！蓝队长招牌雷鸣冲击波，把地面敌阵尽数震飞！",
+      "en_US": "Take this! Captain Blue's thunder shockwave scatters ground ranks!",
+      "ja_JP": "食らえ！キャプテン・ブルー自慢の雷鳴衝撃波で地上部隊を一掃だ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRAP_GLIDE_01": {
+      "zh_CN": "雷霆披风展开！长按跳跃键可在片场上空优雅滑翔！",
+      "en_US": "Thunder Cape unfurled! Hold jump to glide gracefully above the set!",
+      "ja_JP": "雷マント展開！ジャンプ長押しでスタジオ上空を優雅に滑空できる！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_BLUE_TRAP_GLIDE_02": {
+      "zh_CN": "空中滑翔期间亦可布下雷霆陷阱，从天而降掌控全局！",
+      "en_US": "Drop Thunder Traps mid-glide to command the arena from above!",
+      "ja_JP": "空中滑空中も雷トラップを投下可能、上空から戦局を完全掌握せよ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_BLUE_TRAP_GLIDE_03": {
+      "zh_CN": "披风滑翔能轻松越过深海棘刺与熔岩鸿沟，省去多余绕路。",
+      "en_US": "Cape gliding sails cleanly over deep-sea spikes and magma gaps.",
+      "ja_JP": "マント滑空なら深海の棘や溶岩の裂け目も軽々と飛び越えられる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_BLUE_TRAP_TIP_01": {
+      "zh_CN": "蓝队长战术一：在 Boss 冲锋路线上提前埋设雷霆陷阱可打断霸体。",
+      "en_US": "Blue Tip 1: Plant Thunder Traps on boss charge lanes to break armor.",
+      "ja_JP": "ブルー戦術1：ボスの突進経路に雷トラップを先置きし強襲を中断せよ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_BLUE_TRAP_TIP_02": {
+      "zh_CN": "蓝队长战术二：雷击命中后切 Mach Speed 追击，可触发炫目电火连爆。",
+      "en_US": "Blue Tip 2: Chain Mach Speed after thunder hits for blazing spark bursts.",
+      "ja_JP": "ブルー戦術2：雷撃命中後にマッハスピード追撃で電火の連鎖爆発を起こせ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_BLUE_TRAP_TIP_03": {
+      "zh_CN": "蓝队长战术三：特写状态下施放苍穹落雷，覆盖半径与眩晕时长翻倍。",
+      "en_US": "Blue Tip 3: Casting Sky Thunderbolt in Zoom doubles radius and stun.",
+      "ja_JP": "ブルー戦術3：ズームイン中の蒼穹落雷は範囲と気絶時間が大幅に強化。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_BLUE_TRAP_TIP_04": {
+      "zh_CN": "蓝队长战术四：蓝队长不自带常规慢动作以外的位移，善用滑翔拉扯距离。",
+      "en_US": "Blue Tip 4: Use cape glide spacing smartly alongside Slow control.",
+      "ja_JP": "ブルー戦術4：マント滑空で間合いを巧みに調整しつつスローで制圧せよ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_BLUE_TRAP_TIP_05": {
+      "zh_CN": "蓝队长战术五：同时布置三枚雷球陷阱形成三角雷区，杂兵一触即溃。",
+      "en_US": "Blue Tip 5: Triangle-place three thunder orbs to melt incoming waves.",
+      "ja_JP": "ブルー戦術5：雷球三つを三角配置すれば押し寄せる雑兵群が一瞬で崩れる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_BLUE_TRAP_TIP_06": {
+      "zh_CN": "蓝队长战术六：对空中使用雷弧挑击，可将飞行兵直接拽落雷阵。",
+      "en_US": "Blue Tip 6: Snag aerial troopers with arc whips straight into traps.",
+      "ja_JP": "ブルー戦術6：空中敵へ雷弧を当てれば地上の雷陣へ一気に引きずり落とせる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_BLUE_TRAP_TIP_07": {
+      "zh_CN": "蓝队长战术七：面对查尔斯三世俯冲时，脚下预埋雷阵即可稳健反制。",
+      "en_US": "Blue Tip 7: Pre-lay a thunder grid beneath you to punish Charles III.",
+      "ja_JP": "ブルー戦術7：チャールズ3世の急降下には足元への雷陣先置きが鉄壁だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_BLUE_TRAP_TIP_08": {
+      "zh_CN": "蓝队长战术八：在深海片场施放雷电陷阱，水波传导将扩大麻痹判定。",
+      "en_US": "Blue Tip 8: Water stage ripples help spread thunder trap stun zones.",
+      "ja_JP": "ブルー戦術8：深海スタジオでは水面伝導により雷トラップの制圧力が増す。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_BLUE_TRAP_TIP_09": {
+      "zh_CN": "蓝队长战术九：警惕 VFX 槽消耗，连续布阵时务必预留闪避缓冲。",
+      "en_US": "Blue Tip 9: Watch VFX drain when chaining traps—keep dodge reserve.",
+      "ja_JP": "ブルー戦術9：連続設置時のVFX消費に注意し回避用の余力を必ず残せ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_BLUE_TRAP_TIP_10": {
+      "zh_CN": "蓝队长战术十：购入 VFX 涡轮充能器后，雷阵覆盖率将达到导演级巅峰！",
+      "en_US": "Blue Tip 10: VFX Turbo Charger elevates trap uptime to director tier!",
+      "ja_JP": "ブルー戦術10：VFXターボチャージャー習得で雷陣の回転率が劇的に向上！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_BLUE_TRAP_WARN_BURNOUT": {
+      "zh_CN": "警告！雷霆充能过载，VFX 恢复前请依靠精准闪避周旋！",
+      "en_US": "Warning! Thunder Burnout active. Rely on sharp dodges until charged!",
+      "ja_JP": "警告！雷チャージ過負荷、VFX回復まで的確な回避で凌ぎ切れ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_BLUE_TRAP_HUD_READY": {
+      "zh_CN": "雷霆披风蓄电完成！随时可以发动苍穹落雷！",
+      "en_US": "Thunder Cape fully charged! Sky Thunderbolt ready to cast!",
+      "ja_JP": "雷マント蓄電完了！いつでも蒼穹の落雷を放てるぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_BLUE_TRAP_HUD_STUN": {
+      "zh_CN": "敌兵陷入雷电麻痹！导演指令：立刻特写追击！",
+      "en_US": "Foes paralyzed by thunder! Director's cue: Zoom In and punish!",
+      "ja_JP": "敵が雷麻痺に陥った！監督指示：ただちにズームイン追撃だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_BLUE_TRAP_HUD_CHAIN3": {
+      "zh_CN": "三连雷阵引爆！片场电光璀璨夺目！",
+      "en_US": "Triple thunder grid detonated! Dazzling arcs light the stage!",
+      "ja_JP": "三連雷陣が炸裂！スタジオが眩い電光に包まれた！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_BLUE_TRAP_VOICE_01": {
+      "zh_CN": "哼哼，踩中老爷子亲手布下的雷霆陷阱，滋味不好受吧？",
+      "en_US": "Heh, stepped right into my handmade Thunder Trap, did you?",
+      "ja_JP": "フフン、老兵お手製の雷トラップを踏んだ心地はどうだ？",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRAP_VOICE_02": {
+      "zh_CN": "抬头看云层！雷电可从不敲门就直接登场！",
+      "en_US": "Watch the clouds! Lightning never knocks before making an entrance!",
+      "ja_JP": "雲を見上げろ！雷はノックもせず銀幕へ飛び込むものだぞ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRAP_VOICE_03": {
+      "zh_CN": "一记披风横扫，再补一道落雷定格，干净利落！",
+      "en_US": "One cape sweep into a thunder freeze-frame—clean and classic!",
+      "ja_JP": "マント一閃からの落雷フリーズ、実に見事な殺陣だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRAP_VOICE_04": {
+      "zh_CN": "年轻的反派们，光靠蛮力可破不了老导演的控场雷阵！",
+      "en_US": "Young villains, brute force alone cannot break a director's grid!",
+      "ja_JP": "若造悪役どもよ、力押しだけでは老監督の雷陣は破れんぞ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRAP_VOICE_05": {
+      "zh_CN": "电光交织成舞台聚光灯，这一幕绝对稳拿满分评价！",
+      "en_US": "Lightning weaves the stage spotlights—guaranteed top marks here!",
+      "ja_JP": "電光がスポットライトを織り成す、満点評価は確実だな！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRAP_VOICE_06": {
+      "zh_CN": "滑翔降落！披风纹丝不乱，尽显传奇英雄风范！",
+      "en_US": "Glide touchdown! Cape spotless in true legendary hero fashion!",
+      "ja_JP": "滑空着地！マントに乱れ一つなし、伝説の風格ここにあり！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_BLUE_TRAP_RANK_RV": {
+      "zh_CN": "Rainbow-V！大师级执导与雷霆实战，堪称影史教科书！",
+      "en_US": "Rainbow-V! Masterclass direction and thunder combat for the ages!",
+      "ja_JP": "レインボーV！巨匠の演出と雷撃実戦、まさに映画史の教科書だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_BLUE_TRAP_RANK_V": {
+      "zh_CN": "V 级评价！稳健而华丽，蓝队长对这一镜非常满意。",
+      "en_US": "Rank V! Poised and flashy. Captain Blue approves this take.",
+      "ja_JP": "ランクV！堅実かつ華麗、キャプテン・ブルーも大満足の一本だ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_BLUE_TRAP_RANK_A": {
+      "zh_CN": "A 级评价！发挥不错，多用雷阵连爆就能稳摘 V 级。",
+      "en_US": "Rank A! Solid cut. Chain a few more thunder traps for Rank V.",
+      "ja_JP": "ランクA！良い出来だ、雷陣の連鎖を増やせばVは目前ぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_BLUE_TRAP_RANK_B": {
+      "zh_CN": "B 级评价！整体过关，但镜头张力还可以再拉高几分。",
+      "en_US": "Rank B! Passing cut, yet the framing can pack even more punch.",
+      "ja_JP": "ランクB！合格点だが、画面の緊張感はさらに高められるはずだ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_BLUE_TRAP_RANK_C": {
+      "zh_CN": "C 级评价！走位略显生疏，重温一遍闪避与陷阱配合吧。",
+      "en_US": "Rank C! Footwork felt rusty. Rehearse dodge-and-trap timing.",
+      "ja_JP": "ランクC！立ち回りがやや硬いな、回避と罠の連携を復習せよ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_BLUE_TRAP_RANK_D": {
+      "zh_CN": "D 级评价！这一镜必须剪掉重拍，绝不能让老影迷失望！",
+      "en_US": "Rank D! Leave this take on the cutting floor and reshoot cleanly!",
+      "ja_JP": "ランクD！このカットは没だ、往年のファンを失望させるわけにはいかぬ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_BLUE_TRAP_SHOP_GREET": {
+      "zh_CN": "来到 V-Watch 商店补给器材，预算充足才能拍出大制作！",
+      "en_US": "Restocking gear at V-Watch Shop—proper kit makes a blockbuster!",
+      "ja_JP": "Vウォッチショップで機材補給だ、万全の備えこそ超大作の要！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_BLUE_TRAP_SHOP_BUY": {
+      "zh_CN": "好装备！这下雷霆披风的演出效果又上了一个台阶。",
+      "en_US": "Fine gear! The thunder cape's stage presence just leveled up.",
+      "ja_JP": "良い機材だ！雷マントの演出効果が一段と引き立ったぞ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_BLUE_TRAP_SHOP_POOR": {
+      "zh_CN": "经费暂时吃紧，先去片场打几场高评价连击赚足 V 点数吧。",
+      "en_US": "Budget is tight—earn more V-Points with high-grade combos on set.",
+      "ja_JP": "予算が少し足りんか、高評価コンボでVポイントを稼いでこよう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_BLUE_TRAP_PAUSE_01": {
+      "zh_CN": "片场暂停！给摄影机换卷胶片，蓝队长稍后继续开拍。",
+      "en_US": "Set paused! Swap the film reel and Captain Blue resumes shortly.",
+      "ja_JP": "撮影一時停止！フィルムを交換してすぐ再開するぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_BLUE_TRAP_CONTINUE": {
+      "zh_CN": "蓝队长怎会在此谢幕？整理披风，好戏现在重开！",
+      "en_US": "Captain Blue bow out here? Straighten the cape—the show goes on!",
+      "ja_JP": "キャプテン・ブルーがここで退場するか！マントを直し再開だ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

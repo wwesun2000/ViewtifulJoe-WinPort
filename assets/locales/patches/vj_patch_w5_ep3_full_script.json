@@ -1,0 +1,904 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w5_ep3_full_script_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 112,
+  "entries": {
+    "W5_EP3S_SUB_INTRO_01": {
+      "zh_CN": "红侠乔：这艘潜艇也太大了吧！外壳全都是铆钉和鱼雷发射管！",
+      "en_US": "Viewtiful Joe: This submarine is gigantic! Rivets and torpedo tubes as far as the eye can see!",
+      "ja_JP": "ビューティフル ジョー：なんてバカでかい潜水艦だ！リベットと魚雷発射管だらけじゃねえか！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_SUB_INTRO_02": {
+      "zh_CN": "希尔维娅：乔，你潜入潜艇前舱了吗？我被关在深海指挥室里，周围全是海水！",
+      "en_US": "Silvia: Joe, did you breach the forward hull? I'm locked in the deep bridge surrounded by ocean!",
+      "ja_JP": "シルヴィア：ジョー、前部区画に潜入できた？私は深海司令室に閉じ込められてるの！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_SUB_INTRO_03": {
+      "zh_CN": "红侠乔：坚持住，希尔维娅！就算水压再高，也压不垮红侠乔的热血！",
+      "en_US": "Viewtiful Joe: Hang tight, Silvia! No ocean pressure can crush Viewtiful Joe's burning spirit!",
+      "ja_JP": "ビューティフル ジョー：待ってろ、シルヴィア！どんな水圧も俺の熱い魂は潰せないぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_SUB_INTRO_04": {
+      "zh_CN": "蓝队长：注意水下舱室的浮力与阀门机关，灵活切换慢动作与 Mach Speed。",
+      "en_US": "Captain Blue: Watch the buoyancy and flood valves down here. Alternate Slow and Mach Speed.",
+      "ja_JP": "キャプテン・ブルー：海中区画の浮力と注水バルブに注意しろ。スローとマッハスピードを使い分けろ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_SUB_INTRO_05": {
+      "zh_CN": "警报：船舱发生局部进水！请在安全舱门关闭前迅速抵达高处平台。",
+      "en_US": "Warning: Hull compartment flooding! Reach the upper catwalk before the bulkhead seals.",
+      "ja_JP": "警告：区画内へ浸水発生！隔壁が閉鎖される前に上層キャットウォークへ移動せよ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_SUB_INTRO_06": {
+      "zh_CN": "红侠乔：水淹走廊？好啊，正好给我的红侠滑铲加点水花特效！",
+      "en_US": "Viewtiful Joe: Flooded corridor? Sweet—adds extra splash effects to my hero slide!",
+      "ja_JP": "ビューティフル ジョー：浸水した通路か？ちょうどいい、スライディングに水しぶき演出を足してやる！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_SUB_INTRO_07": {
+      "zh_CN": "提示：水下舱室中跳跃滞空时间会变长，更容易衔接空中连击。",
+      "en_US": "Tip: Submerged chambers extend jump hang-time, making aerial combos easier to chain.",
+      "ja_JP": "ヒント：水没区画ではジャンプの滞空時間が延び、空中コンボを繋げやすくなる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_SUB_INTRO_08": {
+      "zh_CN": "潜艇卫兵：警报！那个红色面罩的家伙闯进鱼雷甲板了，快启动防御炮塔！",
+      "en_US": "Sub Guard: Alert! The red-masked intruder breached the torpedo deck—activate defense turrets!",
+      "ja_JP": "潜水艦警備兵：警報！赤い仮面の侵入者が魚雷甲板に現れた！防衛タレットを起動せよ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_SUB_INTRO_09": {
+      "zh_CN": "红侠乔：防御炮塔？来吧，看我用慢动作把炮弹原封不动地踢回去！",
+      "en_US": "Viewtiful Joe: Defense turrets? Bring it—I'll kick every shell right back in Slow!",
+      "ja_JP": "ビューティフル ジョー：防衛タレットだと？スローで砲弾をそのまま蹴り返してやるぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_SUB_INTRO_10": {
+      "zh_CN": "战术提示：用慢动作观察炮弹轨迹，迎面击打即可反弹摧毁装甲炮塔！",
+      "en_US": "Tactical Tip: Read cannon shells in Slow and strike them back to wreck armored turrets!",
+      "ja_JP": "戦術ヒント：スローで砲弾の軌道を見極め、打ち返せば装甲タレットを破壊できる！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_SUB_INTRO_11": {
+      "zh_CN": "炮弹精准反弹！装甲舱门被炸开了一道耀眼的突破口！",
+      "en_US": "Direct shell deflection! The armored bulkhead blasts open into a clear breach!",
+      "ja_JP": "砲弾の打ち返し成功！装甲隔壁が吹き飛び、突破口が開かれた！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_SUB_INTRO_12": {
+      "zh_CN": "希尔维娅：哇，整艘潜艇都在震动！你刚才是不是把鱼雷室拆了？",
+      "en_US": "Silvia: Whoa, the whole sub just shook! Did you just remodel the torpedo bay?",
+      "ja_JP": "シルヴィア：きゃっ、潜水艦全体が揺れたわ！今、魚雷室を吹き飛ばしたの？",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_SUB_INTRO_13": {
+      "zh_CN": "红侠乔：别担心，我只是帮 Jadow 重新装修了一下通风管道而已！",
+      "en_US": "Viewtiful Joe: Relax, I just helped Jadow open up their ventilation layout a bit!",
+      "ja_JP": "ビューティフル ジョー：心配すんな、ジャドーの換気ダクトをちょっと広げてやっただけさ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_SUB_INTRO_14": {
+      "zh_CN": "机关线索：高压蒸汽管道每三秒喷射一次，开启慢动作穿过间隙。",
+      "en_US": "Puzzle Clue: High-pressure steam vents burst every three seconds. Slip through with Slow.",
+      "ja_JP": "仕掛けヒント：高圧蒸気パイプは3秒ごとに噴き出す。スローを使って隙間を抜けよう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_SUB_INTRO_15": {
+      "zh_CN": "前舱压载水箱已排空，通往动力炉与格纳库的升降平台现已通电。",
+      "en_US": "Forward ballast drained. The lift linking the reactor and hangar deck is now powered.",
+      "ja_JP": "前部バラスト排水完了。動力炉と格納庫を結ぶリフトに電力が復旧した。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_SUB_INTRO_16": {
+      "zh_CN": "蓝队长：前面传来沉重的金属脚步声，乔……看来有老熟人在等你。",
+      "en_US": "Captain Blue: Heavy metallic footsteps ahead, Joe... Looks like an old rival is waiting.",
+      "ja_JP": "キャプテン・ブルー：前方から重い金属の足音だ、ジョー……見覚えのある強敵が待っているぞ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_HULK_REMATCH_01": {
+      "zh_CN": "浩克·戴维森：哼哼哼……红毛小子，没想到这么快又见面了吧！",
+      "en_US": "Hulk Davidson: Hahaha... Red runt! Didn't expect our rematch so soon, did ya?!",
+      "ja_JP": "ハルク・デビッドソン：フハハハ……赤い小僧め、こんなに早く再戦できるとはな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_HULK_REMATCH_02": {
+      "zh_CN": "红侠乔：浩克·戴维森？！上次没把你打服，这次居然躲到潜艇里当门卫了？",
+      "en_US": "Viewtiful Joe: Hulk Davidson?! Still sore from last time, so they put you on sub guard duty?",
+      "ja_JP": "ビューティフル ジョー：ハルク・デビッドソン！？前回の借りを返しに潜水艦の門番かよ？",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_HULK_REMATCH_03": {
+      "zh_CN": "浩克·戴维森：闭嘴！本大爷这次装上了新型火焰战斧和追踪导弹，准备受死吧！",
+      "en_US": "Hulk Davidson: Shut it! I upgraded to a blazing battleaxe and homing missiles—eat steel!",
+      "ja_JP": "ハルク・デビッドソン：黙れ！今回は新型の火炎戦斧と追尾ミサイルを積んだんだ、覚悟しろ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_HULK_REMATCH_04": {
+      "zh_CN": "红侠乔：升级装备就能赢吗？在真正的红侠面前，火焰只会让镜头更燃！",
+      "en_US": "Viewtiful Joe: Upgrades won't save you! Flames only make my hero close-ups look hotter!",
+      "ja_JP": "ビューティフル ジョー：装備強化で勝てると思うな！炎なんて俺のアップを盛り上げる演出だぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_HULK_REMATCH_05": {
+      "zh_CN": "中场强敌战：浩克·戴维森（烈焰重装再战）",
+      "en_US": "MID-BOSS REMATCH: Hulk Davidson (Blazing Heavy Armor)",
+      "ja_JP": "中ボス再戦：ハルク・デビッドソン（烈火重装リマッチ）",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP3S_HULK_REMATCH_06": {
+      "zh_CN": "战术提示：浩克·戴维森发射追踪导弹时，用慢动作把导弹踢回他身上！",
+      "en_US": "Tactical Tip: When Hulk Davidson fires homing missiles, kick them right back in Slow!",
+      "ja_JP": "戦術ヒント：ハルク・デビッドソンが追尾ミサイルを撃ったらスローで蹴り返せ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_HULK_REMATCH_07": {
+      "zh_CN": "警报：火焰战斧横扫带有灼烧判定！看准头顶警示标识果断下蹲或起跳！",
+      "en_US": "Warning: The flaming axe sweep burns on contact! Read the skull mark and dodge cleanly!",
+      "ja_JP": "警告：火炎戦斧の薙ぎ払いは炎上判定付き！頭上の警告を見て確実に回避しろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_HULK_REMATCH_08": {
+      "zh_CN": "浩克·戴维森：尝尝这招——烈焰犀牛冲锋！把你连同舱壁一起撞扁！",
+      "en_US": "Hulk Davidson: Take this—Blazing Rhino Charge! I'll flatten you against the hull!",
+      "ja_JP": "ハルク・デビッドソン：食らえ——ブレイジングライノ・チャージ！隔壁ごと押し潰してやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_HULK_REMATCH_09": {
+      "zh_CN": "导弹反弹命中！浩克·戴维森的烈焰护甲暂时熄火，快发动特写连击！",
+      "en_US": "Missile deflected! Hulk Davidson's flame armor sputters out—unleash Zoom In combos!",
+      "ja_JP": "ミサイル跳ね返し命中！ハルク・デビッドソンの炎装甲が消えた、今すぐズームイン連撃だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_HULK_REMATCH_10": {
+      "zh_CN": "红侠乔：怎么样，大块头？自己发射的导弹味道不错吧！",
+      "en_US": "Viewtiful Joe: How's that, big guy? Taste of your own rocket fuel feel good?",
+      "ja_JP": "ビューティフル ジョー：どうだデカブツ、自分のミサイルの味は最高だろ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_HULK_REMATCH_11": {
+      "zh_CN": "浩克·戴维森：可恶的小虫子！居然敢用我的导弹炸我的铁甲！我要把这里烧成火海！",
+      "en_US": "Hulk Davidson: Pesky bug! Using my own missiles against my armor?! I'll torch this whole deck!",
+      "ja_JP": "ハルク・デビッドソン：この小蠅め！俺のミサイルで装甲を焦がすとは！甲板ごと焼き払ってやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_HULK_REMATCH_12": {
+      "zh_CN": "希尔维娅：乔，当心！格纳库温度急剧上升，千万别被逼到墙角！",
+      "en_US": "Silvia: Watch out, Joe! Hangar heat is spiking—don't let him pin you in the corner!",
+      "ja_JP": "シルヴィア：気をつけて、ジョー！格納庫の温度が急上昇してるわ、隅に追い詰められないで！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_HULK_REMATCH_13": {
+      "zh_CN": "蓝队长：用 Mach Speed 绕到他背后发动速攻，就能打断他的蓄力重劈！",
+      "en_US": "Captain Blue: Flank behind him with Mach Speed to interrupt his charged overhead cleave!",
+      "ja_JP": "キャプテン・ブルー：マッハスピードで背後に回り込めば溜め斬りを中断させられるぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_HULK_REMATCH_14": {
+      "zh_CN": "红侠乔：收到！极速残影加红侠重拳，这记反杀绝对够味！",
+      "en_US": "Viewtiful Joe: Got it! Mach Speed afterimages plus a crimson haymaker—pure cinema!",
+      "ja_JP": "ビューティフル ジョー：了解！マッハスピードの残像と真っ赤な強打、最高のカウンターだ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_HULK_REMATCH_15": {
+      "zh_CN": "浩克·戴维森：呜哇！我的战斧脱手了……这小子的力气怎么越来越离谱！",
+      "en_US": "Hulk Davidson: Gwah! My axe slipped... How is this pipsqueak getting even stronger?!",
+      "ja_JP": "ハルク・デビッドソン：うわっ！戦斧が弾かれた……こいつ、前よりパワーが上がってやがる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_HULK_REMATCH_16": {
+      "zh_CN": "红侠乔：因为每一场硬仗都在让我变得更 Viewtiful！接招吧！",
+      "en_US": "Viewtiful Joe: Because every tough scene only makes me more Viewtiful! Take this!",
+      "ja_JP": "ビューティフル ジョー：激しい戦いをくぐるたび、俺はもっとViewtifulになるのさ！くらえ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_HULK_REMATCH_17": {
+      "zh_CN": "浩克·戴维森：可恶……格兰·布鲁斯老大不会放过你的……他在深海舱等着吞了你……",
+      "en_US": "Hulk Davidson: Curse you... Boss Gran Bruce won't let you slide... He'll swallow you whole...",
+      "ja_JP": "ハルク・デビッドソン：くそっ……グラン・ブルースの旦那が黙っちゃいねえ……深海で丸呑みだ……",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_HULK_REMATCH_18": {
+      "zh_CN": "浩克·戴维森再度败北！格纳库尽头的深海闸门缓缓开启。",
+      "en_US": "Hulk Davidson defeated once more! The deep-sea floodgate at the hangar's end unlocks.",
+      "ja_JP": "ハルク・デビッドソンを再び撃破！格納庫の奥にある深海ゲートがゆっくり開いた。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_HULK_REMATCH_19": {
+      "zh_CN": "希尔维娅：干得好，乔！连强化后的浩克·戴维森都不是你的对手！",
+      "en_US": "Silvia: Amazing, Joe! Even an upgraded Hulk Davidson couldn't slow you down!",
+      "ja_JP": "シルヴィア：すごいわ、ジョー！パワーアップしたハルク・デビッドソンまで倒しちゃうなんて！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_HULK_REMATCH_20": {
+      "zh_CN": "红侠乔：热身结束！接下来就去会会那条自称深海霸王的大鲨鱼吧！",
+      "en_US": "Viewtiful Joe: Warm-up's over! Now let's go meet that self-proclaimed deep-sea shark king!",
+      "ja_JP": "ビューティフル ジョー：準備運動は終わりだ！次は深海の覇王気取りのデカザメとご対面だぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_HULK_REMATCH_21": {
+      "zh_CN": "机关线索：鱼雷装填轨道需要用 Mach Speed 推动开关，让鱼雷击穿阻塞岩壁。",
+      "en_US": "Puzzle Clue: Strike the rail switch with Mach Speed to launch a torpedo through the bulkhead.",
+      "ja_JP": "仕掛けヒント：マッハスピードで魚雷レールを起動し、封鎖された隔壁を魚雷で吹き飛ばそう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_HULK_REMATCH_22": {
+      "zh_CN": "重型鱼雷发射成功！通往潜艇主指挥舱的航道已彻底打通。",
+      "en_US": "Heavy torpedo impact! The route into the submarine's main command deck is wide open.",
+      "ja_JP": "大型魚雷が命中！潜水艦のメイン司令区画への進路が完全に開通した。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_HULK_REMATCH_23": {
+      "zh_CN": "警报：外部深海探测到巨型生物阴影正在高速逼近主观察窗！",
+      "en_US": "Alert: Massive biological silhouette closing rapidly on the main observation viewport!",
+      "ja_JP": "警告：外部深海にて巨大生物の影がメイン展望窓へ高速接近中！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_HULK_REMATCH_24": {
+      "zh_CN": "已保存临时检查点：深海潜艇主指挥舱入口。",
+      "en_US": "Checkpoint reached: Deep-Sea Submarine Main Command Deck Entrance.",
+      "ja_JP": "チェックポイント到達：深海潜水艦・メイン司令区画入口。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_INTRO_01": {
+      "zh_CN": "格兰·布鲁斯：嗷呜哈哈！终于游进本大爷的领海了啊，红色的小饵料！",
+      "en_US": "Gran Bruce: Gwahaha! Finally swam into my waters, didn't ya, little red snack?!",
+      "ja_JP": "グラン・ブルース：ガハハハ！ようやく俺様の海域に泳ぎ着いたな、赤い小魚め！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_INTRO_02": {
+      "zh_CN": "红侠乔：你就是 Six Majin 的格兰·布鲁斯？这口钢牙看着真够凶的！",
+      "en_US": "Viewtiful Joe: So you're Gran Bruce of the Six Majin? Talk about a mean set of chompers!",
+      "ja_JP": "ビューティフル ジョー：あんたがSix Majinのグラン・ブルースか？すげえ鋼の牙だな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_INTRO_03": {
+      "zh_CN": "格兰·布鲁斯：哼，查尔斯和浩克那两个蠢货输给你，只能怪他们不够狠辣！",
+      "en_US": "Gran Bruce: Hmph! Charles and Hulk lost 'cause they went soft—I'll crunch you in one bite!",
+      "ja_JP": "グラン・ブルース：ふん、チャールズもハルクも甘ちゃんだから負けたのさ！俺様は一口で噛み砕くぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_INTRO_04": {
+      "zh_CN": "希尔维娅：乔，小心！格兰·布鲁斯能把整间水下大厅灌满海水，还能召唤水雷！",
+      "en_US": "Silvia: Careful, Joe! Gran Bruce can flood the whole chamber and summon naval mines!",
+      "ja_JP": "シルヴィア：気をつけて、ジョー！グラン・ブルースは区画を水没させて機雷を撒いてくるわ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_INTRO_05": {
+      "zh_CN": "红侠乔：水雷？那不就是免费送上门的爆破道具吗！我最擅长用道具抢戏了！",
+      "en_US": "Viewtiful Joe: Sea mines? Free explosive props! I love working props into my fight scenes!",
+      "ja_JP": "ビューティフル ジョー：機雷だって？タダの爆破小道具じゃねえか！小道具使いは俺の十八番だぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_INTRO_06": {
+      "zh_CN": "格兰·布鲁斯：少嘴硬了！深海巨鲨的利齿可不会听你念台词！准备开饭吧！",
+      "en_US": "Gran Bruce: Quit yapping! The jaws of the deep don't wait for hero speeches—dinner time!",
+      "ja_JP": "グラン・ブルース：減らず口はそこまでだ！深海ザメの牙は台詞を待っちゃくれねえ！食らいついてやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_INTRO_07": {
+      "zh_CN": "红侠乔：开饭？抱歉，今天的压轴大菜是红侠铁拳！Henshin-a-Go-Go, Baby！",
+      "en_US": "Viewtiful Joe: Dinner? Sorry pal, today's special is a knuckle sandwich! Henshin-a-Go-Go, Baby!",
+      "ja_JP": "ビューティフル ジョー：ディナーだと？今日のメインは紅の鉄拳だ！ヘンシン・ア・ゴー・ゴー、ベイビー！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_INTRO_08": {
+      "zh_CN": "首领战：格兰·布鲁斯（Six Majin 深海狂鲨）",
+      "en_US": "BOSS BATTLE: Gran Bruce (Six Majin Deep-Sea Shark)",
+      "ja_JP": "ボス戦：グラン・ブルース（Six Majin・深海狂ザメ）",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP3S_BRUCE_FIGHT_01": {
+      "zh_CN": "战术提示：当格兰·布鲁斯张开巨口冲锋时，将漂浮水雷踢进他嘴里引发重创！",
+      "en_US": "Tactical Tip: Kick floating sea mines into Gran Bruce's open jaws during his lunge!",
+      "ja_JP": "戦術ヒント：グラン・ブルースが大口を開けて突進してきたら浮遊機雷を口へ蹴り込め！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_02": {
+      "zh_CN": "警报：格兰·布鲁斯跃出水面发动重压！开启慢动作拉开安全距离！",
+      "en_US": "Warning: Gran Bruce leaps out for a heavy slam! Trigger Slow to clear the splash zone!",
+      "ja_JP": "警告：グラン・ブルースが水面から飛び出しプレス攻撃！スローで安全圏へ離脱しろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_03": {
+      "zh_CN": "格兰·布鲁斯：尝尝深海怒涛吧！把你卷进漩涡里转个天昏地暗！",
+      "en_US": "Gran Bruce: Ride the abyssal tidal wave! Let's spin you dizzy in my whirlpool!",
+      "ja_JP": "グラン・ブルース：深海の怒涛を味わえ！渦潮に巻き込んで目を回させてやるぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_04": {
+      "zh_CN": "水雷在格兰·布鲁斯口中引爆！他彻底露出破绽，趁机用特写连击重创他！",
+      "en_US": "Mine detonated inside Gran Bruce's jaws! He's wide open—pour on Zoom In combos!",
+      "ja_JP": "機雷がグラン・ブルースの口内で炸裂！大チャンスだ、ズームイン連撃を叩き込め！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_05": {
+      "zh_CN": "格兰·布鲁斯：咳咳……好辣！你这家伙居然敢把带刺的水雷塞进本大爷嘴里！",
+      "en_US": "Gran Bruce: Cough... Spicy! You crazy runt, shoving a spiky mine down my throat!",
+      "ja_JP": "グラン・ブルース：ゴホッ……辛ええ！トゲ付き機雷を俺様の口に放り込みやがったな！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_06": {
+      "zh_CN": "红侠乔：这叫红侠特制爆辣寿司，免费加量，再请你多吃几颗！",
+      "en_US": "Viewtiful Joe: Call it Viewtiful extra-spicy sushi—plenty more where that came from!",
+      "ja_JP": "ビューティフル ジョー：名付けてビューティフル激辛寿司だ！おかわりはいくらでもあるぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_07": {
+      "zh_CN": "警报：水流涡旋加速！在水下切勿盲目耗尽 VFX 能量，留力应对突袭。",
+      "en_US": "Warning: Currents accelerating! Conserve VFX energy underwater to answer sudden lunges.",
+      "ja_JP": "警告：水流の渦が加速！水中ではVFXゲージを温存し、急襲に備えて戦おう。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_08": {
+      "zh_CN": "格兰·布鲁斯：别得意忘形！看我用尾鳍震碎整座观察舱的防弹玻璃！",
+      "en_US": "Gran Bruce: Don't get cocky! One tail whip and I'll shatter this whole observation deck!",
+      "ja_JP": "グラン・ブルース：調子に乗るなよ！尾びれ一撃で展望デッキごと粉砕してやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_09": {
+      "zh_CN": "希尔维娅：乔，观察窗出现裂纹了！快趁他甩尾后的硬直一口气拿下他！",
+      "en_US": "Silvia: Joe, the viewport is cracking! Punish the recovery after his tail whip right now!",
+      "ja_JP": "シルヴィア：ジョー、窓にヒビが入ってる！尾びれの硬直を狙って一気に決めて！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_10": {
+      "zh_CN": "蓝队长：干得漂亮，乔！慢动作重拳配合水雷连锁，连深海狂鲨也招架不住！",
+      "en_US": "Captain Blue: Fine work, Joe! Slow punches plus mine chains overwhelm even the sea shark!",
+      "ja_JP": "キャプテン・ブルー：見事だ、ジョー！スロー強打と機雷の連鎖なら深海ザメも防げない！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_11": {
+      "zh_CN": "格兰·布鲁斯：吼啊啊！我的背鳍……本大爷可是深海无敌的格兰·布鲁斯啊！",
+      "en_US": "Gran Bruce: Rraaagh! My fin... I'm Gran Bruce, undefeated terror of the deep!",
+      "ja_JP": "グラン・ブルース：ぐおおお！俺の背びれが……この深海無敵のグラン・ブルース様が！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_12": {
+      "zh_CN": "红侠乔：深海霸王的戏份到此为止！让你见识真正的红色浪潮吧！",
+      "en_US": "Viewtiful Joe: Your reign of the deep ends here! Ride the real crimson wave!",
+      "ja_JP": "ビューティフル ジョー：深海覇王の出番はここまでだ！本物の紅の波を食らいな！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_13": {
+      "zh_CN": "最终阶段：格兰·布鲁斯连续召唤三枚水雷并高速扑咬！保持冷静反击！",
+      "en_US": "Final Phase: Gran Bruce deploys triple mines with rapid lunges! Stay calm and counter!",
+      "ja_JP": "最終フェーズ：グラン・ブルースが機雷3連投と高速噛みつきを発動！冷静に反撃せよ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_14": {
+      "zh_CN": "终结一击命中！格兰·布鲁斯被轰出指挥舱，沉入深海暗流之中！",
+      "en_US": "Finishing blow landed! Gran Bruce is blasted clear out of the deck into the abyss!",
+      "ja_JP": "トドメの一撃が炸裂！グラン・ブルースは司令室から吹き飛び深海へと沈んだ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_15": {
+      "zh_CN": "格兰·布鲁斯：可恶的红侠乔……等到了蓝色港口……另一位乔会让你尝尝镜像的恐惧……",
+      "en_US": "Gran Bruce: Damn you, Viewtiful Joe... At Blue Harbor, Another Joe will mirror your doom...",
+      "ja_JP": "グラン・ブルース：覚えてろビューティフル ジョー……青い港でアナザージョーがお前を待つ……",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_16": {
+      "zh_CN": "格兰·布鲁斯已被击败！潜艇紧急浮航程序自动启动！",
+      "en_US": "Gran Bruce defeated! Submarine emergency surfacing sequence engaged!",
+      "ja_JP": "グラン・ブルースを撃破！潜水艦の緊急浮上シークエンスが自動起動した！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_17": {
+      "zh_CN": "红侠乔：呼，差点就真成鲨鱼点心了！等等，他刚才说的「另一位乔」是谁？",
+      "en_US": "Viewtiful Joe: Phew, almost became shark bait! Wait—who did he mean by 'Another Joe'?",
+      "ja_JP": "ビューティフル ジョー：ふう、危うくサメの餌になるところだったぜ！待てよ、アナザージョーって誰だ？",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_18": {
+      "zh_CN": "希尔维娅：潜艇正在全速上浮！我看到海面上出现了蓝色港口的灯塔灯光！",
+      "en_US": "Silvia: The sub is surfacing fast! I can see the lighthouse beacons of Blue Harbor ahead!",
+      "ja_JP": "シルヴィア：潜水艦が急浮上してるわ！海の上に青い港の灯台が見えてきた！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_19": {
+      "zh_CN": "蓝队长：提高警惕，乔。另一位乔拥有与你如出一辙的 VFX 招式，绝非普通杂兵。",
+      "en_US": "Captain Blue: Stay alert, Joe. Another Joe mirrors your own VFX moves—no ordinary foe.",
+      "ja_JP": "キャプテン・ブルー：警戒を怠るな、ジョー。アナザージョーはお前と同じVFX技を使う強敵だ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_20": {
+      "zh_CN": "红侠乔：冒牌货也敢自称乔？哼，银幕上只能有一个红侠乔，我去拆穿他！",
+      "en_US": "Viewtiful Joe: A copycat calling himself Joe? Only one star fits this screen—I'll prove it!",
+      "ja_JP": "ビューティフル ジョー：偽物がジョーを名乗るだと？スクリーンに主役は一人で十分だ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_21": {
+      "zh_CN": "警报：潜艇上浮冲击即将到来，抓稳甲板护栏准备跃上蓝色港口码头！",
+      "en_US": "Alert: Surfacing impact imminent! Brace on deck and prepare to leap onto Blue Harbor pier!",
+      "ja_JP": "警告：浮上の衝撃が来るぞ！甲板で体勢を整え、青い港の桟橋へ飛び移る準備をしろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_22": {
+      "zh_CN": "希尔维娅：抓紧了，乔！我们马上就要冲破海面了！",
+      "en_US": "Silvia: Hold on tight, Joe! We're about to breach the surface!",
+      "ja_JP": "シルヴィア：しっかり掴まって、ジョー！もうすぐ海面を突き破るわ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_23": {
+      "zh_CN": "潜艇冲破巨浪浮出水面！月光洒满蓝色港口的钢铁船坞。",
+      "en_US": "The submarine bursts through the waves! Moonlight bathes the steel docks of Blue Harbor.",
+      "ja_JP": "潜水艦が荒波を割って浮上！月光が青い港の鉄骨ドックを照らし出す。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_24": {
+      "zh_CN": "第 3 集「2000000 Leagues Under the Sea」全区画制压完成。",
+      "en_US": "Episode 3 '2000000 Leagues Under the Sea' all compartments cleared.",
+      "ja_JP": "エピソード3「2000000 Leagues Under the Sea」全区画の制圧を完了。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_25": {
+      "zh_CN": "红侠乔：呼吸到海风的感觉真棒！不过港口警报怎么突然响起来了？",
+      "en_US": "Viewtiful Joe: Fresh sea air feels great! Wait—why are the harbor sirens blaring?",
+      "ja_JP": "ビューティフル ジョー：潮風が最高だぜ！って、なんで港のサイレンが鳴り響いてるんだ？",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_26": {
+      "zh_CN": "港口广播：发现红色入侵者，蓝色港口即刻进入全面封锁状态！",
+      "en_US": "Harbor PA: Red intruder spotted! Blue Harbor is entering immediate total lockdown!",
+      "ja_JP": "港湾放送：赤い侵入者を確認！青い港はこれより全面封鎖体制へ移行する！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_27": {
+      "zh_CN": "希尔维娅：不好，我又被吊车抓走了！乔，快沿着港口货柜追过来！",
+      "en_US": "Silvia: Oh no, a crane grabbed my pod again! Joe, follow me across the harbor containers!",
+      "ja_JP": "シルヴィア：大変、またクレーンで運ばれちゃった！ジョー、港のコンテナを追ってきて！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_28": {
+      "zh_CN": "红侠乔：别怕，希尔维娅！下一场戏就在蓝色港口开拍，我马上赶到！",
+      "en_US": "Viewtiful Joe: Don't worry, Silvia! Next scene's at Blue Harbor—I'm right behind you!",
+      "ja_JP": "ビューティフル ジョー：心配するな、シルヴィア！次の舞台は青い港だ、すぐに追いつくぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_29": {
+      "zh_CN": "蓝队长：在进入港口前，记得去 V-Watch 商店补给生命上限与招式。",
+      "en_US": "Captain Blue: Before hitting the docks, stock up on Life Up and moves at the V-Watch Shop.",
+      "ja_JP": "キャプテン・ブルー：港へ向かう前にVウォッチショップでライフアップや技を整えておけ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_30": {
+      "zh_CN": "红侠乔：没问题！攒了这么多 V 点数，正好买几招帅气的新绝技！",
+      "en_US": "Viewtiful Joe: You bet! With all these V-Points, I'm grabbing some slick new moves!",
+      "ja_JP": "ビューティフル ジョー：もちろんだ！貯めたVポイントで最高の新技を買ってやるぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_31": {
+      "zh_CN": "提示：水下战斗积累的闪避手感同样适用于港口的高速狙击战。",
+      "en_US": "Tip: The dodge rhythm honed underwater carries straight into the harbor's fast gunfights.",
+      "ja_JP": "ヒント：水中戦で磨いた回避のリズムは港での高速銃撃戦でもそのまま活きる。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_32": {
+      "zh_CN": "潜艇日志：主炮塔已瘫痪，深海压载系统恢复稳定。",
+      "en_US": "Submarine Log: Main turrets disabled; deep ballast systems stabilized.",
+      "ja_JP": "潜水艦ログ：主砲タレット無力化、深海バラスト系統の安定を確認。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_33": {
+      "zh_CN": "红侠乔：再见了，大鲨鱼和铁潜艇！蓝色港口，红侠乔来也！",
+      "en_US": "Viewtiful Joe: So long, shark and tin can! Blue Harbor, here comes Viewtiful Joe!",
+      "ja_JP": "ビューティフル ジョー：あばよ、デカザメと鉄の潜水艦！青い港へ、いざ出撃だ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_34": {
+      "zh_CN": "第 3 集通关！解锁深海潜艇档案与格兰·布鲁斯战斗记录。",
+      "en_US": "Episode 3 Clear! Unlocked Submarine Archives and Gran Bruce battle dossier.",
+      "ja_JP": "エピソード3クリア！深海潜水艦アーカイブとグラン・ブルース戦記録を解放。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_35": {
+      "zh_CN": "提示：在更高难度下，格兰·布鲁斯的扑咬前摇更短，需提前预判。",
+      "en_US": "Tip: On higher difficulties, Gran Bruce's lunge telegraph shortens—anticipate early.",
+      "ja_JP": "ヒント：高難度ではグラン・ブルースの予備動作が短くなるため早めの予測が重要だ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_BRUCE_FIGHT_36": {
+      "zh_CN": "蓝队长：下一战的对手与你旗鼓相当，做好迎接镜像对决的准备吧！",
+      "en_US": "Captain Blue: Your next rival matches you blow for blow—brace for a mirror showdown!",
+      "ja_JP": "キャプテン・ブルー：次の相手はお前と互角の使い手だ。鏡合わせの決闘に備えろ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_EP3_SHOP_TIP_01": {
+      "zh_CN": "商店建议：购买受身（Ukemi）可在被水雷或冲锋击飞时迅速稳住身形。",
+      "en_US": "Shop Tip: Ukemi lets you recover cleanly in midair after mines or heavy charges.",
+      "ja_JP": "ショップ助言：ウケミを習得すれば機雷や突進で吹き飛ばされても素早く体勢を立て直せる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP3S_EP3_SHOP_TIP_02": {
+      "zh_CN": "商店建议：升级 VFX 涡轮充能器，大幅缩短水下连战时的能量恢复间隔。",
+      "en_US": "Shop Tip: Upgrade VFX Turbo Charger to cut energy recovery downtime between sub fights.",
+      "ja_JP": "ショップ助言：VFXターボチャージャーを強化すれば海中連戦のゲージ回復が大幅に速まる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP3S_EP3_SHOP_TIP_03": {
+      "zh_CN": "商店建议：解锁炽热百烈拳（Red Hot One Hundred），在首领眩晕时爆发极高伤害。",
+      "en_US": "Shop Tip: Unlock Red Hot One Hundred for massive burst damage on stunned bosses.",
+      "ja_JP": "ショップ助言：レッドホットワンハンドレッドを解放すればボス気絶時に絶大な火力を出せる。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP3S_EP3_SHOP_TIP_04": {
+      "zh_CN": "商店建议：购入回旋镖（Voomerang）可远程引爆漂浮水雷或击落高空敌人。",
+      "en_US": "Shop Tip: Voomerang detonates floating mines at range and clips airborne enemies.",
+      "ja_JP": "ショップ助言：ブーメランがあれば遠距離から浮遊機雷を起爆し、空中の敵も落とせる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP3S_EP3_RANK_RAINBOW": {
+      "zh_CN": "评价 Rainbow-V：深海动作片封神之作！零失误制霸潜艇与巨鲨！",
+      "en_US": "Rank Rainbow-V: Deep-sea action perfection! Flawless mastery over sub and shark!",
+      "ja_JP": "ランク レインボーV：深海アクションの最高傑作！潜水艦と巨大ザメを完全制覇！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP3S_EP3_RANK_V": {
+      "zh_CN": "评价 V：酣畅淋漓的深海激战，水雷反击与速度控制无可挑剔！",
+      "en_US": "Rank V: Thrilling underwater action with crisp mine counters and sharp pacing!",
+      "ja_JP": "ランクV：爽快極まる深海バトル！機雷カウンターとスピード制御が光ったぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP3S_EP3_RANK_A": {
+      "zh_CN": "评价 A：出色的潜艇突围，缩短首领战耗时即可摘得 V 评价。",
+      "en_US": "Rank A: Strong submarine breakout! Trim boss clear time to claim Rank V.",
+      "ja_JP": "ランクA：見事な潜水艦突破だ。ボス戦のタイムを縮めればランクVに届くぞ。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP3S_EP3_RANK_B": {
+      "zh_CN": "评价 B：稳健击败浩克·戴维森与格兰·布鲁斯，继续打磨连击节奏吧。",
+      "en_US": "Rank B: Solid victories over Hulk Davidson and Gran Bruce. Keep polishing combos!",
+      "ja_JP": "ランクB：ハルクとグラン・ブルースを堅実に撃破。さらにコンボのキレを高めよう。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP3S_EP3_RANK_C": {
+      "zh_CN": "评价 C：深海压迫感十足，多利用慢动作反弹炮弹与水雷能大幅降低风险。",
+      "en_US": "Rank C: Tough deep-sea pressure! Use Slow to deflect shells and mines more safely.",
+      "ja_JP": "ランクC：深海の重圧に苦戦したな。スローで砲弾や機雷を跳ね返せば安全に戦えるぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP3S_EP3_STAT_HEADER": {
+      "zh_CN": "第 3 集片场结算：深海潜艇激战与格兰·布鲁斯对决记录",
+      "en_US": "Episode 3 Stage Results: Submarine Siege & Gran Bruce Confrontation",
+      "ja_JP": "エピソード3 リザルト：深海潜水艦激闘＆グラン・ブルース戦の記録",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP3S_EP3_RETRY_HULK": {
+      "zh_CN": "要重新挑战浩克·戴维森的格纳库再战吗？",
+      "en_US": "Retry the hangar deck rematch against Hulk Davidson?",
+      "ja_JP": "ハルク・デビッドソンとの格納庫再戦にやり直しますか？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_EP3S_EP3_RETRY_BRUCE": {
+      "zh_CN": "要重新挑战格兰·布鲁斯的深海指挥室决战吗？",
+      "en_US": "Retry the deep-sea bridge battle against Gran Bruce?",
+      "ja_JP": "グラン・ブルースとの深海司令室決戦に再挑戦しますか？",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_EP3S_EP3_SAVE_PROMPT": {
+      "zh_CN": "是否将第 3 集通关进度保存至记忆卡插槽 A？",
+      "en_US": "Save Episode 3 clear progress to Memory Card Slot A?",
+      "ja_JP": "エピソード3のクリアデータをメモリーカード スロットAに保存しますか？",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W5_EP3S_EP3_NEXT_EPISODE": {
+      "zh_CN": "下一集预告：第 4 集「A Tall Order」蓝色港口突围即将开拍！",
+      "en_US": "Next Episode: Episode 4 'A Tall Order' at Blue Harbor begins filming!",
+      "ja_JP": "次回予告：エピソード4「A Tall Order」青い港の脱出劇が開演！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP3S_EP3_ARCHIVE_01": {
+      "zh_CN": "潜艇档案：这艘巨型潜艇代号「铁鲸」，承担着 Jadow 海底运输与兵力投送任务。",
+      "en_US": "Sub Archive: Codenamed Iron Whale, this giant sub handles Jadow's undersea troop transport.",
+      "ja_JP": "潜水艦アーカイブ：コードネーム「鉄鯨」。ジャドーの海底輸送と兵力展開を担う巨大艦だ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_EP3_ARCHIVE_02": {
+      "zh_CN": "潜艇档案：浩克·戴维森在首战失利后加装了火焰战斧与导弹仓，执意找红侠乔复仇。",
+      "en_US": "Sub Archive: After his first defeat, Hulk Davidson mounted flame gear to seek revenge on Joe.",
+      "ja_JP": "潜水艦アーカイブ：初戦で敗れたハルク・デビッドソンは火炎装備を増設しジョーへの雪辱を期した。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_EP3_ARCHIVE_03": {
+      "zh_CN": "潜艇档案：格兰·布鲁斯是 Six Majin 的水战专家，擅长借助水压与浮游水雷封锁退路。",
+      "en_US": "Sub Archive: Gran Bruce is the Six Majin's naval ace, trapping foes with currents and mines.",
+      "ja_JP": "潜水艦アーカイブ：グラン・ブルースはSix Majinの水戦の猛者で、水流と機雷で退路を断つ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_EP3_ARCHIVE_04": {
+      "zh_CN": "潜艇档案：主观察窗采用多层防爆玻璃，但仍难以承受狂暴巨鲨的连续尾击。",
+      "en_US": "Sub Archive: Multi-layer blast glass shields the bridge, yet cracks under Bruce's tail slams.",
+      "ja_JP": "潜水艦アーカイブ：司令室の多重防爆ガラスも、激昂した巨ザメの尾撃連打には耐えきれない。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_EP3_ARCHIVE_05": {
+      "zh_CN": "潜艇档案：鱼雷室的红色导轨开关可通过高速冲击启动，是突破封锁舱壁的关键。",
+      "en_US": "Sub Archive: The torpedo bay's red rail switch triggers under rapid strikes to breach walls.",
+      "ja_JP": "潜水艦アーカイブ：魚雷室の赤いスイッチは高速連打で作動し、封鎖隔壁突破の鍵となる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_EP3_HUD_FLOOD_WARN": {
+      "zh_CN": "舱室水位警报：高水位区域",
+      "en_US": "FLOOD ALERT: High Water Zone",
+      "ja_JP": "浸水警報：高水位エリア",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP3S_EP3_HUD_PRESSURE_OK": {
+      "zh_CN": "船体水压状态：稳定",
+      "en_US": "HULL PRESSURE: Nominal",
+      "ja_JP": "船体水圧：安定",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP3S_EP3_HUD_MINE_ACTIVE": {
+      "zh_CN": "水雷激活：可反击",
+      "en_US": "SEA MINE ACTIVE: Counterable",
+      "ja_JP": "機雷作動中：反撃可能",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP3S_EP3_HUD_TURRET_DOWN": {
+      "zh_CN": "防御炮塔已摧毁",
+      "en_US": "DEFENSE TURRET DESTROYED",
+      "ja_JP": "防衛タレット破壊",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP3S_EP3_HUD_BALLAST_CLEAR": {
+      "zh_CN": "压载舱排水完成",
+      "en_US": "BALLAST DRAIN COMPLETE",
+      "ja_JP": "バラスト排水完了",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W5_EP3S_EP3_COMMS_STATIC_01": {
+      "zh_CN": "希尔维娅：滋滋……深海干扰有点强……乔，听到就眨两下眼……不对，回复我！",
+      "en_US": "Silvia: Bzzzt... Deep-sea static is heavy... Joe, blink twice—wait, just answer me!",
+      "ja_JP": "シルヴィア：ザザッ……深海のノイズが強いわ……ジョー、聞こえたら返事して！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_EP3_COMMS_STATIC_02": {
+      "zh_CN": "红侠乔：收到收到！不管潜多深，英雄的无线电永远满格！",
+      "en_US": "Viewtiful Joe: Copy that! No matter how deep we dive, a hero's radio stays full bars!",
+      "ja_JP": "ビューティフル ジョー：了解だ！どんな深海でもヒーローの無線はバリ3だぜ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_EP3_COMMS_STATIC_03": {
+      "zh_CN": "蓝队长：注意观察水泡流向，它能指引你找到隐藏在水底的补给箱。",
+      "en_US": "Captain Blue: Follow rising bubble streams—they point straight to sunken supply crates.",
+      "ja_JP": "キャプテン・ブルー：泡の流れを追え。海底に沈んだ補給箱の場所を教えてくれるぞ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W5_EP3S_EP3_COMMS_STATIC_04": {
+      "zh_CN": "红侠乔：连气泡都在帮我打光指路，看来大海也站在正义这一边！",
+      "en_US": "Viewtiful Joe: Even the bubbles are lighting my path—guess the ocean roots for justice!",
+      "ja_JP": "ビューティフル ジョー：泡まで道案内してくれるなんて、海も正義の味方ってわけだ！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

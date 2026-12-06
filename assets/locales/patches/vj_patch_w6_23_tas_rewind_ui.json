@@ -1,0 +1,903 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_patch_w6_23_tas_rewind_ui",
+  "game_id": "GVFJ08",
+  "entries": {
+    "W6_TASD_TITLE_MAIN": {
+      "zh_CN": "TAS 精确录像与回溯控制台",
+      "en_US": "TAS Precision Recording & Rewind Console",
+      "ja_JP": "TAS精密録画＆巻き戻しコンソール",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_MODE_IDLE": {
+      "zh_CN": "TAS 状态：待机",
+      "en_US": "TAS Mode: Idle",
+      "ja_JP": "TAS状態：待機中",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_MODE_RECORDING": {
+      "zh_CN": "TAS 状态：录制 .dtm 中",
+      "en_US": "TAS Mode: Recording .dtm",
+      "ja_JP": "TAS状態：.dtm録画中",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_MODE_PLAYBACK": {
+      "zh_CN": "TAS 状态：回放 .dtm 中",
+      "en_US": "TAS Mode: Playing .dtm",
+      "ja_JP": "TAS状態：.dtm再生中",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_MODE_READONLY": {
+      "zh_CN": "回放模式：只读锁定（防止误覆盖输入）",
+      "en_US": "Playback Mode: Read-Only Locked",
+      "ja_JP": "再生モード：読取専用ロック",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_MODE_READWRITE": {
+      "zh_CN": "回放模式：读写接管（读档即可续录）",
+      "en_US": "Playback Mode: Read-Write (Load State to Resume)",
+      "ja_JP": "再生モード：書込可（ロードで再録画）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_BTN_START_REC": {
+      "zh_CN": "开始录制新 .dtm 录像",
+      "en_US": "Start Recording New .dtm Movie",
+      "ja_JP": "新規.dtm録画を開始",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_BTN_STOP_REC": {
+      "zh_CN": "停止并保存 .dtm 录像",
+      "en_US": "Stop & Save .dtm Movie",
+      "ja_JP": ".dtm録画を停止して保存",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_BTN_PLAY_DTM": {
+      "zh_CN": "载入并回放 .dtm 录像",
+      "en_US": "Load & Play .dtm Movie",
+      "ja_JP": ".dtmを読み込んで再生",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_BTN_TOGGLE_RW": {
+      "zh_CN": "切换只读与续录模式",
+      "en_US": "Toggle Read-Only / Read-Write Mode",
+      "ja_JP": "読取専用／書込可を切替",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_BTN_FRAME_ADV": {
+      "zh_CN": "逐帧步进（+1 帧）",
+      "en_US": "Frame Advance (+1 Frame)",
+      "ja_JP": "コマ送り（+1フレーム）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_BTN_PAUSE_TOGGLE": {
+      "zh_CN": "暂停或恢复模拟时钟",
+      "en_US": "Pause / Resume Simulation Clock",
+      "ja_JP": "シミュレーション一時停止／再開",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_BTN_REWIND_HOLD": {
+      "zh_CN": "按住实时倒带回溯",
+      "en_US": "Hold for Real-Time Rewind",
+      "ja_JP": "長押しでリアルタイム巻き戻し",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_BTN_REWIND_STEP": {
+      "zh_CN": "单步回溯至上一个关键帧",
+      "en_US": "Step Back to Previous Keyframe",
+      "ja_JP": "前のキーフレームへ1段階戻る",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_SPEED_25": {
+      "zh_CN": "模拟速度：25 percent（四分之一速）",
+      "en_US": "Simulation Speed: 25 percent",
+      "ja_JP": "実行速度：25 percent",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_SPEED_50": {
+      "zh_CN": "模拟速度：50 percent（半速）",
+      "en_US": "Simulation Speed: 50 percent",
+      "ja_JP": "実行速度：50 percent",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_SPEED_100": {
+      "zh_CN": "模拟速度：100 percent（标准 60 帧）",
+      "en_US": "Simulation Speed: 100 percent (60 FPS)",
+      "ja_JP": "実行速度：100 percent（標準60FPS）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_SPEED_200": {
+      "zh_CN": "模拟速度：200 percent（倍速快进）",
+      "en_US": "Simulation Speed: 200 percent (Fast-Forward)",
+      "ja_JP": "実行速度：200 percent（倍速早送り）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_HUD_FRAME_COUNTER": {
+      "zh_CN": "当前帧：{cur} / 总帧数：{total}",
+      "en_US": "Frame: {cur} / {total}",
+      "ja_JP": "フレーム：{cur} / {total}",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_HUD_RERECO_COUNT": {
+      "zh_CN": "重录次数：{count}",
+      "en_US": "Rerecord Count: {count}",
+      "ja_JP": "追記回数：{count}回",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_HUD_LAG_FRAMES": {
+      "zh_CN": "卡顿丢帧计数：{lag}",
+      "en_US": "Lag Frame Counter: {lag}",
+      "ja_JP": "ラグフレーム数：{lag}",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_HUD_LAG_INDICATOR": {
+      "zh_CN": "本帧未轮询手柄（LAG）",
+      "en_US": "No Controller Poll This Frame (LAG)",
+      "ja_JP": "入力未ポーリング（LAG）",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_HUD_INPUT_DISPLAY": {
+      "zh_CN": "手柄按键实时显示",
+      "en_US": "Live Controller Input Overlay",
+      "ja_JP": "コントローラー入力リアルタイム表示",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_HUD_STICK_XY": {
+      "zh_CN": "左摇杆坐标：X {x} · Y {y}",
+      "en_US": "Main Stick: X {x} / Y {y}",
+      "ja_JP": "メインスティック：X {x}・Y {y}",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_HUD_CSTICK_XY": {
+      "zh_CN": "C 摇杆坐标：X {x} · Y {y}",
+      "en_US": "C-Stick: X {x} / Y {y}",
+      "ja_JP": "Cスティック：X {x}・Y {y}",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_HUD_TRIGGERS_LR": {
+      "zh_CN": "模拟扳机：L {l} · R {r}",
+      "en_US": "Analog Triggers: L {l} / R {r}",
+      "ja_JP": "トリガー：L {l}・R {r}",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_HUD_VFX_FLAGS": {
+      "zh_CN": "VFX 激活标志：慢动作 / Mach Speed / 特写",
+      "en_US": "VFX Active Flags: Slow / Mach Speed / Zoom",
+      "ja_JP": "VFX状態：スロー／マッハスピード／ズーム",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_HUD_RNG_SEED": {
+      "zh_CN": "确定性随机数种子：{seed}",
+      "en_US": "Deterministic RNG Seed: {seed}",
+      "ja_JP": "決定論RNGシード：{seed}",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_HUD_HERO_POS": {
+      "zh_CN": "红侠乔坐标：X {x} · Y {y}",
+      "en_US": "Joe Position: X {x} / Y {y}",
+      "ja_JP": "ジョー座標：X {x}・Y {y}",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_HUD_HERO_VEL": {
+      "zh_CN": "红侠乔速度：VX {vx} · VY {vy}",
+      "en_US": "Joe Velocity: VX {vx} / VY {vy}",
+      "ja_JP": "ジョー速度：VX {vx}・VY {vy}",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_HUD_CANCEL_WIN": {
+      "zh_CN": "动作取消窗口：已开启",
+      "en_US": "Cancel Window: OPEN",
+      "ja_JP": "キャンセル受付：開放中",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_HUD_IFRAMES": {
+      "zh_CN": "无敌帧剩余：{frames} 帧",
+      "en_US": "Invincibility Remaining: {frames}f",
+      "ja_JP": "無敵フレーム残り：{frames}F",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_HUD_DODGE_GRACE": {
+      "zh_CN": "闪避反击宽限期：{frames} 帧",
+      "en_US": "Dodge Counter Grace: {frames}f",
+      "ja_JP": "回避カウンター猶予：{frames}F",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_HUD_BOSS_HP": {
+      "zh_CN": "首领精确血量：{hp} / {max_hp}",
+      "en_US": "Boss Exact HP: {hp} / {max_hp}",
+      "ja_JP": "ボス厳密HP：{hp} / {max_hp}",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_HUD_IGT_CLOCK": {
+      "zh_CN": "游戏内精确计时：{time}",
+      "en_US": "Exact In-Game Timer: {time}",
+      "ja_JP": "ゲーム内精密タイマー：{time}",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_HUD_REC_BADGE": {
+      "zh_CN": "● 正在录制",
+      "en_US": "● REC",
+      "ja_JP": "● 録画中",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_HUD_PLAY_BADGE": {
+      "zh_CN": "▶ 正在回放",
+      "en_US": "▶ PLAY",
+      "ja_JP": "▶ 再生中",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_HUD_REW_BADGE": {
+      "zh_CN": "◀◀ 正在回溯",
+      "en_US": "◀◀ REWIND",
+      "ja_JP": "◀◀ 巻き戻し中",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_SLOT_01": {
+      "zh_CN": "即时存档槽 01",
+      "en_US": "Savestate Slot 01",
+      "ja_JP": "ステートスロット 01",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_SLOT_02": {
+      "zh_CN": "即时存档槽 02",
+      "en_US": "Savestate Slot 02",
+      "ja_JP": "ステートスロット 02",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_SLOT_03": {
+      "zh_CN": "即时存档槽 03",
+      "en_US": "Savestate Slot 03",
+      "ja_JP": "ステートスロット 03",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_SLOT_04": {
+      "zh_CN": "即时存档槽 04",
+      "en_US": "Savestate Slot 04",
+      "ja_JP": "ステートスロット 04",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_SLOT_05": {
+      "zh_CN": "即时存档槽 05",
+      "en_US": "Savestate Slot 05",
+      "ja_JP": "ステートスロット 05",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_SLOT_06": {
+      "zh_CN": "即时存档槽 06",
+      "en_US": "Savestate Slot 06",
+      "ja_JP": "ステートスロット 06",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_SLOT_07": {
+      "zh_CN": "即时存档槽 07",
+      "en_US": "Savestate Slot 07",
+      "ja_JP": "ステートスロット 07",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_SLOT_08": {
+      "zh_CN": "即时存档槽 08",
+      "en_US": "Savestate Slot 08",
+      "ja_JP": "ステートスロット 08",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_SLOT_09": {
+      "zh_CN": "即时存档槽 09",
+      "en_US": "Savestate Slot 09",
+      "ja_JP": "ステートスロット 09",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_SLOT_10": {
+      "zh_CN": "即时存档槽 10",
+      "en_US": "Savestate Slot 10",
+      "ja_JP": "ステートスロット 10",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_SLOT_EMPTY": {
+      "zh_CN": "空槽位（尚未保存快照）",
+      "en_US": "Empty Slot (No Snapshot)",
+      "ja_JP": "空きスロット（未保存）",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_SLOT_SAVED": {
+      "zh_CN": "已将第 {frame} 帧快照写入槽位 {slot}。",
+      "en_US": "Saved frame {frame} snapshot to Slot {slot}.",
+      "ja_JP": "フレーム{frame}をスロット{slot}へ保存しました。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_TASD_SLOT_LOADED": {
+      "zh_CN": "已读取槽位 {slot} 快照（第 {frame} 帧）。",
+      "en_US": "Loaded Slot {slot} snapshot (Frame {frame}).",
+      "ja_JP": "スロット{slot}をロード（フレーム{frame}）。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_TASD_SLOT_LOCKED": {
+      "zh_CN": "槽位 {slot} 已加锁，无法覆盖写入。",
+      "en_US": "Slot {slot} is locked against overwrite.",
+      "ja_JP": "スロット{slot}は保護中のため上書き不可です。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_TASD_SLOT_UNLOCKED": {
+      "zh_CN": "已解除槽位 {slot} 的防误覆盖锁。",
+      "en_US": "Unlocked overwrite protection on Slot {slot}.",
+      "ja_JP": "スロット{slot}の上書き保護を解除しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_TASD_SLOT_TAG_BOSS": {
+      "zh_CN": "标签：首领战开局",
+      "en_US": "Tag: Boss Fight Entry",
+      "ja_JP": "タグ：ボス戦開始",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_SLOT_TAG_SKIP": {
+      "zh_CN": "标签：穿墙与路线跳过",
+      "en_US": "Tag: Route Skip Setup",
+      "ja_JP": "タグ：ルート短縮セットアップ",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_SLOT_TAG_SHOP": {
+      "zh_CN": "标签：V-Watch 商店规划",
+      "en_US": "Tag: V-Watch Shop Split",
+      "ja_JP": "タグ：Vウォッチショップ分岐",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_SLOT_TAG_COMBO": {
+      "zh_CN": "标签：高分连击刷点",
+      "en_US": "Tag: High-Score Combo Lab",
+      "ja_JP": "タグ：高得点コンボ検証",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_SLOT_UNDO_LOAD": {
+      "zh_CN": "撤销上次读档并回到读档前帧",
+      "en_US": "Undo Last Load State",
+      "ja_JP": "直前のステートロードを取り消す",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_SLOT_COMPARE_CRC": {
+      "zh_CN": "比对两个存档槽的内存确定性校验值",
+      "en_US": "Compare Determinism CRC Between Two Slots",
+      "ja_JP": "2つのスロット間で決定論CRCを比較",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_SLOT_CRC_MATCH": {
+      "zh_CN": "状态哈希完全一致，零脱同步偏差。",
+      "en_US": "State Hash Identical: Zero Desync Drift.",
+      "ja_JP": "状態ハッシュ完全一致、同期ズレなし。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_TASD_REW_ENABLED": {
+      "zh_CN": "实时回溯缓冲：已启用",
+      "en_US": "Real-Time Rewind Buffer: Enabled",
+      "ja_JP": "リアルタイム巻き戻しバッファ：有効",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_REW_DISABLED": {
+      "zh_CN": "实时回溯缓冲：已关闭",
+      "en_US": "Real-Time Rewind Buffer: Disabled",
+      "ja_JP": "リアルタイム巻き戻しバッファ：無効",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_REW_DEPTH_SEC": {
+      "zh_CN": "最大可回溯时长：{sec} 秒",
+      "en_US": "Max Rewind History: {sec} Seconds",
+      "ja_JP": "最大巻き戻し履歴：{sec}秒",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_REW_INTERVAL": {
+      "zh_CN": "关键帧采样间隔：每 {frames} 帧一次",
+      "en_US": "Keyframe Capture Interval: Every {frames} Frames",
+      "ja_JP": "キーフレーム取得間隔：{frames}フレーム毎",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_REW_MEM_USED": {
+      "zh_CN": "回溯环形缓冲区占用：{mb} MB",
+      "en_US": "Rewind Ring Buffer Usage: {mb} MB",
+      "ja_JP": "巻き戻しリングバッファ消費：{mb} MB",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_REW_REACHED_START": {
+      "zh_CN": "已回溯至缓冲区最早记录点。",
+      "en_US": "Reached earliest snapshot in rewind buffer.",
+      "ja_JP": "巻き戻しバッファの最古地点に到達しました。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_TASD_REW_EMPTY": {
+      "zh_CN": "当前尚无可供回溯的历史帧。",
+      "en_US": "No rewind history available yet.",
+      "ja_JP": "巻き戻し可能な履歴がまだありません。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_TASD_REW_RESUMED": {
+      "zh_CN": "已在第 {frame} 帧结束倒带并恢复控制。",
+      "en_US": "Rewind ended at frame {frame}: control restored.",
+      "ja_JP": "フレーム{frame}で巻き戻し終了、操作を再開。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_TASD_REW_BRANCH_CREATED": {
+      "zh_CN": "检测到输入改写，已创建新时间线分支。",
+      "en_US": "Input Diverged: Created New Timeline Branch.",
+      "ja_JP": "入力分岐を検出、新タイムラインを作成しました。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_TASD_REW_CLEAR_BUF": {
+      "zh_CN": "清空回溯环形缓冲区并释放内存",
+      "en_US": "Clear Rewind Buffer & Free Memory",
+      "ja_JP": "巻き戻しバッファを消去してメモリ解放",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_REW_COMPRESS_ZSTD": {
+      "zh_CN": "快照增量压缩：快速差分模式",
+      "en_US": "Snapshot Delta Compression: Fast Diff Mode",
+      "ja_JP": "スナップショット差分圧縮：高速モード",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_REW_AUDIO_MUTE": {
+      "zh_CN": "倒带期间自动静音以避免音频爆音",
+      "en_US": "Auto-Mute Audio During Rewind",
+      "ja_JP": "巻き戻し中はノイズ防止のため自動消音",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_REW_VFX_WARN": {
+      "zh_CN": "提示：在 VFX 慢动作期间倒带会保持精确帧相位。",
+      "en_US": "Note: Rewinding during VFX Slow preserves exact phase.",
+      "ja_JP": "注意：VFXスロー中の巻き戻しも位相を厳密保持。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TASD_REW_AUTO_CHECKPOINT": {
+      "zh_CN": "进入新关卡房间时自动落盘检查点",
+      "en_US": "Auto-Snapshot on Every New Stage Room",
+      "ja_JP": "新エリア進入時に自動でスナップショット作成",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_REW_MEM_CAP_WARN": {
+      "zh_CN": "回溯内存已达上限，旧关键帧将自动循环覆盖。",
+      "en_US": "Rewind memory cap reached: oldest frames recycled.",
+      "ja_JP": "巻き戻しメモリ上限到達、古い履歴から循環上書き。",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_TASD_REW_DISABLE_IN_RTA": {
+      "zh_CN": "竞速认证模式下已自动锁定禁用倒带功能。",
+      "en_US": "Rewind automatically locked off in RTA Verified Mode.",
+      "ja_JP": "RTA認証モードでは巻き戻し機能が自動ロックされます。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_TASD_REW_SCRUB_BAR": {
+      "zh_CN": "时间轴拖动条：按左右键精确定位关键帧",
+      "en_US": "Timeline Scrubber: Use Left/Right to Seek Keyframes",
+      "ja_JP": "タイムラインシーク：左右キーで精密移動",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_REW_BOOKMARK_ADD": {
+      "zh_CN": "在当前帧添加回溯书签",
+      "en_US": "Bookmark Current Frame in Rewind Timeline",
+      "ja_JP": "現在フレームに巻き戻しブックマークを追加",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_DTM_HEADER_OK": {
+      "zh_CN": ".dtm 文件头校验通过（GVFJ08 标准 256 字节头）。",
+      "en_US": ".dtm Header Valid (Standard 256-Byte GVFJ08 Header).",
+      "ja_JP": ".dtmヘッダ検証完了（GVFJ08標準256バイト）。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_TASD_DTM_BAD_MAGIC": {
+      "zh_CN": "无效录像文件：缺少 DTM 魔数标识。",
+      "en_US": "Invalid Movie File: Missing DTM Magic Signature.",
+      "ja_JP": "無効な録画ファイル：DTMマジック署名が欠落。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_TASD_DTM_GAMEID_ERR": {
+      "zh_CN": "游戏标识不匹配：该 .dtm 并非 GVFJ08 录像。",
+      "en_US": "Game ID Mismatch: This .dtm Is Not for GVFJ08.",
+      "ja_JP": "ゲームID不一致：GVFJ08用の.dtmではありません。",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_TASD_DTM_EOF_REACHED": {
+      "zh_CN": ".dtm 录像已回放至最后一帧，控制权已交还玩家。",
+      "en_US": ".dtm Playback Reached End: Control Returned to Player.",
+      "ja_JP": ".dtm再生が最終フレームに到達、操作権を返還。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_TASD_DTM_DESYNC_ALERT": {
+      "zh_CN": "脱同步警告：第 {frame} 帧状态校验与录像记录不符！",
+      "en_US": "Desync Alert: State Mismatch at Frame {frame}!",
+      "ja_JP": "同期ズレ警告：フレーム{frame}で状態不一致！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_TASD_DTM_START_POWERON": {
+      "zh_CN": "录制起点：冷启动开机（全确定性）",
+      "en_US": "Recording Origin: Clean Power-On Boot",
+      "ja_JP": "録画起点：コールドブート（完全決定論）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_DTM_START_SAVESTATE": {
+      "zh_CN": "录制起点：从即时存档续录",
+      "en_US": "Recording Origin: Resumed from Savestate",
+      "ja_JP": "録画起点：ステートセーブから開始",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_DTM_AUTHOR_FIELD": {
+      "zh_CN": "录像作者：{author}",
+      "en_US": "Movie Author: {author}",
+      "ja_JP": "録画制作者：{author}",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_DTM_PORT_MASK": {
+      "zh_CN": "激活控制器端口掩码：{mask}",
+      "en_US": "Active Controller Port Mask: {mask}",
+      "ja_JP": "有効コントローラーポートマスク：{mask}",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_DTM_TICK_RATE": {
+      "zh_CN": "时间基准：固定 60 Hz 垂直同步步进",
+      "en_US": "Timebase: Fixed 60 Hz VSync Step",
+      "ja_JP": "時間基準：固定60Hz垂直同期ステップ",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_DTM_EXPORT_CSV": {
+      "zh_CN": "导出逐帧输入表（CSV 格式）",
+      "en_US": "Export Frame-by-Frame Input Log (CSV)",
+      "ja_JP": "フレーム別入力ログをCSV出力",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_DTM_IMPORT_MACRO": {
+      "zh_CN": "导入宏指令序列（如炽热百烈拳连发）",
+      "en_US": "Import Macro Sequence (e.g., Red Hot Flurry)",
+      "ja_JP": "マクロ入力をインポート（百烈拳連打など）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_DTM_AUTOFIRE_A": {
+      "zh_CN": "自动连发：A 键（隔帧触发）",
+      "en_US": "Autofire: A Button (Alternating Frames)",
+      "ja_JP": "連射設定：Aボタン（1フレーム毎）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_DTM_AUTOFIRE_Y": {
+      "zh_CN": "自动连发：Y 键（拳击连打）",
+      "en_US": "Autofire: Y Button (Punch Mash)",
+      "ja_JP": "連射設定：Yボタン（パンチ連打）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_DTM_AUTOFIRE_X": {
+      "zh_CN": "自动连发：X 键（踢击连打）",
+      "en_US": "Autofire: X Button (Kick Mash)",
+      "ja_JP": "連射設定：Xボタン（キック連打）",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_DTM_HOLD_SLOW": {
+      "zh_CN": "锁定按住 L 键（持续慢动作）",
+      "en_US": "Latch Hold: L Trigger (Continuous Slow)",
+      "ja_JP": "ホールド固定：Lトリガー（常時スロー）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_DTM_HOLD_MACH": {
+      "zh_CN": "锁定按住 R 键（持续 Mach Speed）",
+      "en_US": "Latch Hold: R Trigger (Continuous Mach Speed)",
+      "ja_JP": "ホールド固定：Rトリガー（常時マッハ）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_DTM_HOLD_ZOOM": {
+      "zh_CN": "锁定按住 Z 键（持续特写镜头）",
+      "en_US": "Latch Hold: Z Button (Continuous Zoom In)",
+      "ja_JP": "ホールド固定：Zボタン（常時ズームイン）",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_DTM_SAVE_CONFIRM": {
+      "zh_CN": "录像已成功写入 {path}，总计 {frames} 帧。",
+      "en_US": "Movie saved to {path} ({frames} total frames).",
+      "ja_JP": "録画を{path}へ保存完了（全{frames}フレーム）。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_TASD_DTM_TRUNCATE_WARN": {
+      "zh_CN": "确定截断第 {frame} 帧之后的全部后续输入吗？",
+      "en_US": "Truncate all recorded inputs after frame {frame}?",
+      "ja_JP": "フレーム{frame}以降の入力をすべて破棄しますか？",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W6_TASD_LAB_TITLE": {
+      "zh_CN": "连段与首领帧数实验室",
+      "en_US": "Combo & Boss Frame Data Lab",
+      "ja_JP": "コンボ＆ボスフレーム研究室",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_LAB_HITBOX_ON": {
+      "zh_CN": "攻击判定框与受击框叠加：已开启",
+      "en_US": "Hitbox & Hurtbox Overlay: Enabled",
+      "ja_JP": "攻撃＆被弾判定ボックス表示：有効",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_LAB_HITBOX_OFF": {
+      "zh_CN": "攻击判定框与受击框叠加：已关闭",
+      "en_US": "Hitbox & Hurtbox Overlay: Disabled",
+      "ja_JP": "攻撃＆被弾判定ボックス表示：無効",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_LAB_SKULL_TIMER": {
+      "zh_CN": "骷髅预警倒计时显示（支持 Ultra V-Rated 练习）",
+      "en_US": "Skull Telegraph Countdown (Ultra V-Rated Practice)",
+      "ja_JP": "ドクロ予兆カウント表示（Ultra V-Rated練習用）",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_LAB_UKEMI_FLASH": {
+      "zh_CN": "受身最佳帧窗口高亮提示",
+      "en_US": "Highlight Optimal Ukemi Frame Window",
+      "ja_JP": "ウケミ最適フレーム窓をハイライト表示",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_LAB_VFX_LOCK": {
+      "zh_CN": "无限 VFX 槽（仅限练习实验室）",
+      "en_US": "Infinite VFX Gauge (Practice Lab Only)",
+      "ja_JP": "VFXゲージ無限（練習ラボ専用）",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_LAB_HP_LOCK": {
+      "zh_CN": "锁定红侠乔生命值（防误死）",
+      "en_US": "Lock Joe Health (Prevent Accidental KO)",
+      "ja_JP": "ジョーの体力固定（不意のKOを防止）",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_LAB_RESET_ROOM": {
+      "zh_CN": "一键重置当前房间与首领血量",
+      "en_US": "Instant Reset Current Room & Boss HP",
+      "ja_JP": "現在エリアとボスHPを即座にリセット",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W6_TASD_LAB_TIP_CHARLES": {
+      "zh_CN": "实验室笔记：查尔斯三世俯冲前 24 帧可触发慢动作特写反击。",
+      "en_US": "Lab Note: Charles III dive opens a 24-frame Slow Zoom counter.",
+      "ja_JP": "メモ：チャールズ3世の急降下は24F前にスローズーム反撃可能。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TASD_LAB_TIP_HULK": {
+      "zh_CN": "实验室笔记：浩克·戴维森的导弹可在慢动作下击回破盾。",
+      "en_US": "Lab Note: Deflect Hulk Davidson missiles in Slow to shatter armor.",
+      "ja_JP": "メモ：ハルクのミサイルはスローで弾き返して装甲破壊。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TASD_LAB_TIP_LEO": {
+      "zh_CN": "实验室笔记：烈焰狮子王旋转攻击需按高低顺序连续闪避五次。",
+      "en_US": "Lab Note: Dodge Fire Leo spin five times in alternating height.",
+      "ja_JP": "メモ：ファイヤーレオの回転攻撃は上下5連続回避で無力化。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TASD_LAB_TIP_SILVIA": {
+      "zh_CN": "实验室笔记：希尔维娅的回放特效可叠加双倍伤害判定。",
+      "en_US": "Lab Note: Silvia Replay VFX stacks double hitboxes cleanly.",
+      "ja_JP": "メモ：シルヴィアのリプレイVFXは2重ヒット判定を生成。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TASD_LAB_TIP_ALASTOR": {
+      "zh_CN": "实验室笔记：魔剑阿拉斯托尔空中连击具有更高浮空修正。",
+      "en_US": "Lab Note: Alastor air combos carry higher juggle lift scaling.",
+      "ja_JP": "メモ：アラストルの空中コンボは浮き補正が高く維持しやすい。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W6_TASD_LAB_TIP_BLUE": {
+      "zh_CN": "实验室笔记：蓝队长的全屏落雷可通过即时存档反复练习无伤走位。",
+      "en_US": "Lab Note: Use savestates to drill no-damage Captain Blue spacing.",
+      "ja_JP": "メモ：ステートセーブでキャプテン・ブルー無傷回避を反復練習。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}

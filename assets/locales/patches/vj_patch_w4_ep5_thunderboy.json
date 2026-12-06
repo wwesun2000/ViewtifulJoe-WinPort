@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "patch_id": "vj_w4_ep5_thunderboy_v1",
+  "game_id": "GVFJ08",
+  "entry_count": 96,
+  "entries": {
+    "W4_EP5_TOWER_01": {
+      "zh_CN": "第 5 幕：午夜雷霆！<04>闪电撕裂乌云，巨型高压电梯井耸入云霄。",
+      "en_US": "Episode 5: The Midnight Thunderboy!<04>Lightning splits the storm around the giant tower.",
+      "ja_JP": "第5話：真夜中のサンダーボーイ！<04>稲妻が雷雲を裂き、高圧エレベーター塔が聳え立つ。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_TOWER_02": {
+      "zh_CN": "红侠乔：哇哦，这闪电比电影首映礼的闪光灯还要刺眼十倍！",
+      "en_US": "Viewtiful Joe: Whoa, this lightning beats premiere flashbulbs ten to one!",
+      "ja_JP": "ビューティフル ジョー：うわっ、この稲妻はプレミア試写会のフラッシュより眩しいぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_TOWER_03": {
+      "zh_CN": "高压电梯井正高速上升，四周导电轨不时劈下紫色电弧！",
+      "en_US": "The shaft lift rockets upward as violet arcs crackle along the rails!",
+      "ja_JP": "高圧エレベーターが急上昇！周囲の帯電レールから紫の電撃が走るぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_TOWER_04": {
+      "zh_CN": "提示：电弧落下前地面会亮起警告纹路，开启慢动作即可轻松错位躲开！",
+      "en_US": "Tip: Floor warning lines flash before each arc—trigger Slow to sidestep cleanly!",
+      "ja_JP": "ヒント：電撃が落ちる前に床が光るぞ。スローで余裕をもってかわし切れ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_TOWER_05": {
+      "zh_CN": "货梯在中途被电磁闸锁住！先清空空降的 Jadow 突击小队重启电梯！",
+      "en_US": "Electromagnetic locks halt the lift! Clear the Jadow ambush squad to resume ascent!",
+      "ja_JP": "電磁ロックでリフトが停止！降下したジャドー奇襲部隊を一掃して再起動しろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_TOWER_06": {
+      "zh_CN": "小心电梯井两侧飞来的悬浮兵格尔哈特，用空中连击（Air Joe）将它们击落！",
+      "en_US": "Watch for Gelhart troopers flanking the shaft—knock them down with Air Joe!",
+      "ja_JP": "エレベーターの両脇から迫る飛行兵ゲルハルトを、エアジョーで撃ち落とせ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_TOWER_07": {
+      "zh_CN": "电磁锁解除！电梯继续向雷霆之塔中层火箭发射平台攀升！",
+      "en_US": "Mag-locks released! The elevator climbs toward the mid-tower rocket gantry!",
+      "ja_JP": "電磁ロック解除！リフトは中層のロケット発射プラットフォームへ上昇を再開した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_TOWER_08": {
+      "zh_CN": "中层发射台布满巨型导火索与推进火箭，火花正顺着引线飞速蔓延！",
+      "en_US": "Giant fuses and booster rockets line the gantry as sparks race down the cords!",
+      "ja_JP": "中層の発射台には巨大な導火線とロケットが並び、火花が猛スピードで走っている！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_TOWER_09": {
+      "zh_CN": "机关提示：按住 Mach Speed 跑过火炬让红侠乔浑身燃起赤焰，再去点燃火箭引信！",
+      "en_US": "Puzzle Tip: Blaze through torches with Mach Speed to ignite and light rocket fuses!",
+      "ja_JP": "仕掛けヒント：マッハスピードで松明の炎を纏い、ロケットの導火線へ点火しろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_TOWER_10": {
+      "zh_CN": "火箭引擎点火成功！轰鸣声中巨大的推进器撞碎了上层密封铁门！",
+      "en_US": "Rocket boosters ignited! The roaring thruster smashes the upper blast bulkhead!",
+      "ja_JP": "ロケット点火成功！轟音とともに推進機が上層の防爆扉を粉砕した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_TOWER_11": {
+      "zh_CN": "注意：若导火索燃烧太快，可开启慢动作延缓引爆倒计时以便跳上安全平台！",
+      "en_US": "Note: If a fuse burns too fast, hold Slow to stretch the countdown and jump clear!",
+      "ja_JP": "注意：導火線の燃え方が速すぎる時は、スローで起爆を遅らせて安全な足場へ移れ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_TOWER_12": {
+      "zh_CN": "一排带电活塞正交替伸缩，结合慢动作与二段跳穿过狭窄机械走廊。",
+      "en_US": "Charged pistons fire in sequence—combine Slow and Double Jump through the shaft.",
+      "ja_JP": "帯電ピストンが交互に伸縮している。スローと二段ジャンプで機械通路を突破しろ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_TOWER_13": {
+      "zh_CN": "隐藏通道就藏在三号火箭架下方，滑铲钻入可收获金色 V 点数箱！",
+      "en_US": "A secret alcove sits under Rocket Bay 3—slide beneath for a golden V-Points chest!",
+      "ja_JP": "第3ロケット架台の下に隠し部屋あり！スライディングで金のVポイント箱を取れ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_TOWER_14": {
+      "zh_CN": "蓝队长通讯：干得漂亮，乔！前方就是通往火山核心片场的最后一座高速电梯！",
+      "en_US": "Captain Blue on comms: Nice hustle, Joe! One last express lift leads to the magma set!",
+      "ja_JP": "キャプテン・ブルー通信：いいぞジョー！この高速リフトの先が溶岩コアのセットだ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_TOWER_15": {
+      "zh_CN": "希尔维娅的声音从广播里响起：乔！这里热得像火山口一样，快小心那头火狮子！",
+      "en_US": "Silvia cries over the PA: Joe! It is blazing hot up here—watch out for that fire lion!",
+      "ja_JP": "放送からシルヴィアの声が届く：ジョー！ここは火口みたいに熱いわ、炎のライオンに気をつけて！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_TOWER_16": {
+      "zh_CN": "红侠乔：放心吧，希尔维娅！不管多烫的火焰都融化不了我的英雄之心！",
+      "en_US": "Viewtiful Joe: Do not worry, Silvia! No flame on earth can melt a hero's spirit!",
+      "ja_JP": "ビューティフル ジョー：任せろシルヴィア！どんな業火も俺のヒーロー魂は溶かせねえ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_TOWER_17": {
+      "zh_CN": "高速电梯冲破云层，四周温度骤然飙升，岩浆瀑布在玻璃幕墙外奔涌！",
+      "en_US": "The express lift pierces the clouds as magma waterfalls cascade beyond the glass!",
+      "ja_JP": "高速リフトが雲を突き抜けると、ガラス壁の外を溶岩の滝が流れ落ちていた！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_TOWER_18": {
+      "zh_CN": "重装盾兵罗司基与重炮兵克罗玛蒂联手堵住了电梯出口！",
+      "en_US": "Rosky shielders and Cromarty gunners team up to barricade the elevator exit!",
+      "ja_JP": "盾兵ロスキーと重砲兵クロマティがタッグを組んでリフト出口を塞いでいる！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_TOWER_19": {
+      "zh_CN": "提示：反弹克罗玛蒂的炮弹可以直接击破罗司基的厚重盾牌！",
+      "en_US": "Tip: Deflecting Cromarty's cannonball shatters Rosky's heavy shield in one hit!",
+      "ja_JP": "ヒント：クロマティの砲弾を跳ね返せば、ロスキーの厚い盾も一撃で砕けるぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_TOWER_20": {
+      "zh_CN": "电梯出口的精英小队全部击破！恢复汉堡与大量红色 V 胶片掉落！",
+      "en_US": "Exit elite squad cleared! Cheeseburgers and crimson V-Films rain across the deck!",
+      "ja_JP": "出口のエリート部隊を撃破！回復バーガーと赤いVフィルムが降り注ぐ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_TOWER_21": {
+      "zh_CN": "火箭燃料舱的三根主引信全部接通，巨大升降台轰隆升至火山穹顶！",
+      "en_US": "All three rocket fuses link up as the grand platform thunders into the magma dome!",
+      "ja_JP": "3本の主導火線が繋がり、巨大昇降台が轟音とともに溶岩ドームへせり上がる！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_TOWER_22": {
+      "zh_CN": "火山穹顶前检查点已激活，建议先检查 VFX 槽与生命回复道具。",
+      "en_US": "Pre-magma dome checkpoint active—check your VFX gauge and recovery items.",
+      "ja_JP": "溶岩ドーム前のチェックポイント起動。VFXゲージと回復アイテムを確認しておこう。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP5_TOWER_23": {
+      "zh_CN": "踏入圆形熔岩祭坛，滚烫的热浪把空气扭曲得如同电影胶片融化一般。",
+      "en_US": "Step onto the molten ring where scorching heat warps the air like melting celluloid.",
+      "ja_JP": "円形の溶岩祭壇へ足を踏み入れると、灼熱の陽炎がフィルムのように空気を歪める。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_TOWER_24": {
+      "zh_CN": "祭坛中央的岩浆柱冲天而起，一头身披五道烈焰光环的巨狮威严现身！",
+      "en_US": "A pillar of lava erupts as a colossal lion clad in five flame rings steps forth!",
+      "ja_JP": "祭壇中央から溶岩柱が吹き上がり、5重の炎環を纏う巨獅子が威厳とともに現れた！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_TOWER_25": {
+      "zh_CN": "烈焰狮子王：吼哦哦哦！凡人小辈，竟敢闯入本王的烈焰熔炉！",
+      "en_US": "Fire Leo: Roooar! Mortal upstart, you dare trespass in my blazing crucible?!",
+      "ja_JP": "ファイヤーレオ：ガオオオオ！小童め、この王の灼熱炉へ足を踏み入れるとはな！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_TOWER_26": {
+      "zh_CN": "红侠乔：哇，这狮子自带五圈烤肉火环，难怪刚才热得直冒汗！",
+      "en_US": "Viewtiful Joe: Whoa, five rings of barbecue fire! No wonder it is boiling up here!",
+      "ja_JP": "ビューティフル ジョー：うわ、5重の炎リング付きかよ！そりゃ暑くて汗も噴き出すわけだ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_TOWER_27": {
+      "zh_CN": "Six Majin 烈焰霸王——烈焰狮子王，震撼降临！",
+      "en_US": "Blazing sovereign of the Six Majin—Fire Leo ignites the arena!",
+      "ja_JP": "Six Majin（六魔人）の炎帝——ファイヤーレオ、灼熱の降臨！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_TOWER_28": {
+      "zh_CN": "烈焰狮子王：准备化作灰烬吧，红衣小子！让你见识真正的岩浆之怒！",
+      "en_US": "Fire Leo: Prepare to turn to ash, red boy! Witness the true wrath of magma!",
+      "ja_JP": "ファイヤーレオ：灰になる覚悟はいいか、赤い小僧！真の溶岩の怒りを味わえ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_LEO_01": {
+      "zh_CN": "Boss 战术：烈焰狮子王身周环绕 5 道烈焰护盾，护盾未灭前切忌盲目硬撞！",
+      "en_US": "Boss Tip: Fire Leo carries 5 flame rings—do not rush blindly while his armor burns!",
+      "ja_JP": "ボス戦術：ファイヤーレオは5重の炎の輪を纏う。鎧が消えるまで無策に突っ込むな！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_LEO_02": {
+      "zh_CN": "烈焰狮子王化作火球高速翻滚冲刺，看准时机开启 Mach Speed 追击或慢动作闪避！",
+      "en_US": "Fire Leo curls into a blazing wheel—read the rush with Slow or counter his skid!",
+      "ja_JP": "ファイヤーレオが火球となって高速突進！スロー回避か直後の隙を狙え！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_LEO_03": {
+      "zh_CN": "漂亮反击！烈焰狮子王的护体火环熄灭了一道，还剩 4 道烈焰护盾！",
+      "en_US": "Clean counter! One flame ring extinguished—4 rings remain around Fire Leo!",
+      "ja_JP": "見事な反撃！炎の輪を1つ吹き消したぞ、残る炎の鎧はあと4重だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_LEO_04": {
+      "zh_CN": "烈焰狮子王：吼！有点门道，竟能吹熄本王的护身火环！",
+      "en_US": "Fire Leo: Grr! Not bad, you actually snuffed out one of my sacred flame rings!",
+      "ja_JP": "ファイヤーレオ：グォッ！やるな、我が炎の輪を1つ吹き消すとは！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_LEO_05": {
+      "zh_CN": "提示：烈焰狮子王每次高速扑咬后都会发出连续上下段利爪连击，务必盯紧骷髅提示！",
+      "en_US": "Tip: Fire Leo chains high and low claw swipes—keep your eyes locked on the skull cues!",
+      "ja_JP": "ヒント：ファイヤーレオの連続爪撃は上下段が混ざる。ドクロ表示を絶対に見逃すな！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_LEO_06": {
+      "zh_CN": "五连完美闪避！烈焰狮子王用力过猛陷入眩晕，护体火焰瞬间全灭！",
+      "en_US": "Five straight dodges! Fire Leo overextends into a dizzy stun—all flames extinguished!",
+      "ja_JP": "5連続ジャスト回避！ファイヤーレオが目を回し、炎の鎧が一気に消え去った！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_LEO_07": {
+      "zh_CN": "破盾成功！趁烈焰狮子王露出本体的宝贵窗口，全力发动慢动作加特写连击！",
+      "en_US": "Armor peeled! Unleash Slow plus Zoom In combos while Fire Leo is completely exposed!",
+      "ja_JP": "炎の鎧を剥がしたぞ！今こそスロー＆ズームインの全力コンボを叩き込め！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_LEO_08": {
+      "zh_CN": "红侠乔：没有火圈护体，你就是一只毛茸茸的大猫啦——炽热百烈拳！",
+      "en_US": "Viewtiful Joe: Without those fire rings you are just a big kitty—Red Hot One Hundred!",
+      "ja_JP": "ビューティフル ジョー：炎が消えりゃただのデカいネコだぜ——レッドホットワンハンドレッド！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_LEO_09": {
+      "zh_CN": "烈焰狮子王：可恶！本王绝不会被你当成马戏团的跳火圈狮子！",
+      "en_US": "Fire Leo: Insolent! I will never be mocked like some circus lion jumping through hoops!",
+      "ja_JP": "ファイヤーレオ：おのれ！サーカスの玉乗りライオン扱いされて黙っていられるか！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_LEO_10": {
+      "zh_CN": "警告！烈焰狮子王跃至熔岩祭坛边缘，开始召唤漫天熔岩陨石雨！",
+      "en_US": "Warning! Fire Leo leaps to the rim and summons a scorching magma meteor shower!",
+      "ja_JP": "警告！ファイヤーレオが祭壇の縁へ跳び、灼熱の溶岩メテオを降り注がせるぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_LEO_11": {
+      "zh_CN": "Boss 战术：落下的熔岩陨石在慢动作下可以被红侠乔一拳轰向烈焰狮子王！",
+      "en_US": "Boss Tip: Falling magma meteors can be punched straight back at Fire Leo in Slow!",
+      "ja_JP": "ボス戦術：落ちてくる溶岩メテオはスローで殴り返し、ファイヤーレオへぶつけろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_LEO_12": {
+      "zh_CN": "一记精准慢动作回击！滚烫陨石直中狮首，瞬间剥落两道烈焰火环！",
+      "en_US": "Direct Slow counter! The blazing meteor clocks Fire Leo and strips two flame rings!",
+      "ja_JP": "会心のスロー返し！溶岩弾が頭部に直撃し、炎の輪を2重まとめて吹き飛ばした！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_LEO_13": {
+      "zh_CN": "烈焰狮子王咆哮着猛击地面，岩浆喷泉沿着祭坛地板呈波浪状涌起！",
+      "en_US": "Fire Leo slams the deck, sending rolling lava geysers across the arena floor!",
+      "ja_JP": "ファイヤーレオが床を叩き、溶岩の間欠泉が波のように足元へ迫ってくる！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_LEO_14": {
+      "zh_CN": "连续二段跳并配合空中滞留躲过岩浆喷泉，切忌落入灼热地面！",
+      "en_US": "Chain Double Jumps and aerial hang-time to stay above the erupting lava geysers!",
+      "ja_JP": "二段ジャンプと空中攻撃の滞空で溶岩噴泉をかわし、床に触れないようにしろ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_LEO_15": {
+      "zh_CN": "烈焰狮子王重新点亮火环并进入第二阶段，利爪连击速度大幅提升！",
+      "en_US": "Fire Leo reignites his rings for Phase Two—claw combos now strike much faster!",
+      "ja_JP": "ファイヤーレオが炎環を再点火し第2フェーズへ！爪撃のスピードが急上昇したぞ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_LEO_16": {
+      "zh_CN": "提示：在烈焰狮子王释放冲锋火焰前，丢出粉红冲击炸弹并用慢动作引爆可打断施法！",
+      "en_US": "Tip: Toss Shocking Pink and trigger Slow before his flame rush to interrupt the charge!",
+      "ja_JP": "ヒント：突進前にショッキングピンクを置いてスロー起爆すれば、動きを止められるぞ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_LEO_17": {
+      "zh_CN": "烈焰狮子王：轰天烈焰咆哮！让整座午夜雷霆塔一起燃烧吧！",
+      "en_US": "Fire Leo: Magma Burst Roar! Let the whole Midnight Thunder Tower burn with us!",
+      "ja_JP": "ファイヤーレオ：マグマバースト咆哮！このサンダー塔ごと燃やし尽くしてやる！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_LEO_18": {
+      "zh_CN": "灼热火浪横扫全场！立刻开启慢动作跃至最高点避开中心冲击！",
+      "en_US": "A wall of fire sweeps the ring! Trigger Slow and jump high to clear the shockwave!",
+      "ja_JP": "灼熱の火柱がアリーナを薙ぎ払う！スローで最高点へ跳んで衝撃をかわし切れ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_LEO_19": {
+      "zh_CN": "红侠乔在半空漂亮翻身落地：哈，这点温度连爆米花都烤不熟呢！",
+      "en_US": "Viewtiful Joe sticks the landing: Ha, that heat would barely pop my popcorn!",
+      "ja_JP": "ビューティフル ジョーが華麗に着地：ハッ、その程度じゃポップコーンも弾けねえぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_LEO_20": {
+      "zh_CN": "蓝队长通讯：太棒了，乔！烈焰狮子王的体力已经跌破三分之一，坚持住！",
+      "en_US": "Captain Blue on comms: Brilliant, Joe! Fire Leo is below a third of his health—push on!",
+      "ja_JP": "キャプテン・ブルー通信：見事だジョー！ファイヤーレオの体力は残り3分の1だ、押し切れ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_LEO_21": {
+      "zh_CN": "最后狂暴阶段：烈焰狮子王展开高速七连扑击，全神贯注完成闪避反击！",
+      "en_US": "Final frenzy: Fire Leo unleashes a seven-hit pounce chain—focus and dodge every strike!",
+      "ja_JP": "最終猛攻：ファイヤーレオの7連続飛びかかり！全神経を集中して回避カウンターを決めろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_LEO_22": {
+      "zh_CN": "七连闪避全中！金光炸裂，烈焰狮子王轰然倒地露出最后破绽！",
+      "en_US": "All seven dodges nailed! Golden sparks burst as Fire Leo crashes wide open!",
+      "ja_JP": "7連続回避完全成功！黄金の閃光とともにファイヤーレオが崩れ落ちた！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_LEO_23": {
+      "zh_CN": "红侠乔：谢幕演出时间到——慢动作加特写终极必杀！",
+      "en_US": "Viewtiful Joe: Curtain call time—Slow plus Zoom ultimate finisher!",
+      "ja_JP": "ビューティフル ジョー：カーテンコールの時間だ——スロー＆ズーム究極フィニッシュ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_LEO_24": {
+      "zh_CN": "轰隆巨响！漫天火焰被红侠乔的冲击波瞬间吹熄，化作绚丽星火！",
+      "en_US": "Thunderous impact! Viewtiful Joe's shockwave blows every flame into dazzling sparks!",
+      "ja_JP": "轟音一閃！ジョーの衝撃波がすべての業火を吹き消し、まばゆい星屑へ変えた！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_LEO_25": {
+      "zh_CN": "K.O.! 烈焰狮子王仰天长叹，庞大的身躯轰然倒在冷却的岩浆石台上！",
+      "en_US": "K.O.! Fire Leo lets out a final roar and collapses onto the cooling obsidian deck!",
+      "ja_JP": "K.O.! ファイヤーレオが雄叫びを残し、冷えゆく溶岩祭壇へ堂々と倒れ伏した！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_LEO_26": {
+      "zh_CN": "烈焰狮子王：痛快……多少年没遇到过如此炽热的对手了……",
+      "en_US": "Fire Leo: Glorious... it has been ages since I faced a spirit burning this bright...",
+      "ja_JP": "ファイヤーレオ：見事だ……これほど熱く燃える魂と戦ったのは何年ぶりか……",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_LEO_27": {
+      "zh_CN": "烈焰狮子王：去吧，红侠乔！在前方等待你的是 Six Majin 全部精英的终极试炼！",
+      "en_US": "Fire Leo: Go forth, Viewtiful Joe! The full gauntlet of the Six Majin awaits ahead!",
+      "ja_JP": "ファイヤーレオ：行け、ビューティフル ジョー！先にはSix Majin（六魔人）の総力戦が待つ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_LEO_28": {
+      "zh_CN": "熔岩穹顶的防爆门缓缓升起，清凉的夜风吹散了满室硝烟。",
+      "en_US": "The dome blast doors rise, letting cool midnight air sweep away the smoke.",
+      "ja_JP": "溶岩ドームの防爆扉が開き、涼しい夜風が戦場の硝煙を吹き払っていく。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_LEO_29": {
+      "zh_CN": "红侠乔抹了把汗：真是一场硬仗！不过希尔维娅，我离你只剩最后两步了！",
+      "en_US": "Viewtiful Joe wipes his brow: Tough fight! Hold on Silvia, only two reels left!",
+      "ja_JP": "ジョーは汗を拭う：手強い相手だったぜ！だがシルヴィア、あと少しで必ず助け出す！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_LEO_30": {
+      "zh_CN": "击败烈焰狮子王赢得海量 V 点数，并解锁烈焰狮子王片场图鉴条目！",
+      "en_US": "Massive V-Points earned and Fire Leo's Gallery profile unlocked!",
+      "ja_JP": "ファイヤーレオ撃破で大量のVポイント獲得！ギャラリー資料も解放された！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP5_LEO_31": {
+      "zh_CN": "第 5 幕“午夜雷霆”圆满杀青！正在结算你的高难度 Boss 战表现。",
+      "en_US": "Episode 5 'The Midnight Thunderboy' wrapped! Tallying your Clear Rank.",
+      "ja_JP": "第5話「真夜中のサンダーボーイ」クランクアップ！クリア評価を集計中。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP5_LEO_32": {
+      "zh_CN": "提醒：下一幕将连续迎战历代 Boss 车轮战，强烈建议在 V-Watch 商店补满道具！",
+      "en_US": "Warning: The next episode features a Boss Gauntlet—stock up at the V-Watch Shop!",
+      "ja_JP": "警告：次話は歴代ボス連戦だ！Vウォッチショップで回復や技を万全に整えろ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_LEO_33": {
+      "zh_CN": "蓝队长通讯：能够单挑击败烈焰狮子王，你的名字必将载入 Movieland 史册！",
+      "en_US": "Captain Blue on comms: Beating Fire Leo solo puts your name in Movieland history!",
+      "ja_JP": "キャプテン・ブルー通信：ファイヤーレオを一人で下すとは、ムービーランド史に残る快挙だ！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_LEO_34": {
+      "zh_CN": "远方天际升起一道贯穿云层的金色光柱，终极决战片场正在缓缓显形。",
+      "en_US": "A golden pillar of light pierces the distant clouds as the finale set emerges.",
+      "ja_JP": "彼方の夜空に黄金の光柱が立ち昇り、最終決戦のスタジオが姿を現し始める。",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_LEO_35": {
+      "zh_CN": "按确认键前往结算界面与 V-Watch 商店，整备迎接第 6 幕巅峰车轮战。",
+      "en_US": "Press Confirm for tally and the V-Watch Shop before Episode 6's grand gauntlet.",
+      "ja_JP": "決定ボタンで集計とショップへ進み、第6話の頂上決戦連戦に備えよう。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_LEO_36": {
+      "zh_CN": "提示：若在 Ultra V-Rated（终极）挑战烈焰狮子王，请通过动作前摇听声辨位闪避。",
+      "en_US": "Tip: On Ultra V-Rated, read Fire Leo's animations and roar cues without skull icons.",
+      "ja_JP": "ヒント：Ultra V-Ratedではドクロ非表示のため、予備動作と咆哮で回避を見極めろ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_CLEAR_01": {
+      "zh_CN": "烈焰狮子王无伤破盾达成！获得额外 S 级电影演出加分！",
+      "en_US": "Flawless flame-armor break on Fire Leo! Extra cinematic bonus awarded!",
+      "ja_JP": "ファイヤーレオの炎鎧をノーミス破壊！特別シネマボーナス獲得！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP5_CLEAR_02": {
+      "zh_CN": "本幕 V 胶片收集率与连击评价已同步写入存档统计。",
+      "en_US": "Episode 5 V-Film recovery and combo ratings have been logged to your profile.",
+      "ja_JP": "第5話のVフィルム回収率とコンボ評価をプロフィール統計へ記録しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP5_CLEAR_03": {
+      "zh_CN": "是否将第 5 幕通关数据保存至记忆卡插槽 A？",
+      "en_US": "Save your Episode 5 clear data to Memory Card Slot A?",
+      "ja_JP": "第5話のクリアデータをメモリーカード スロットAに保存しますか？",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP5_CLEAR_04": {
+      "zh_CN": "记忆卡插槽 A 写入完毕，CRC32 与 `.bak` 备份同步更新。",
+      "en_US": "Memory Card Slot A saved—CRC32 checksum and .bak backup updated.",
+      "ja_JP": "メモリーカード スロットA保存完了。CRC32と.bakバックアップを更新しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP5_CLEAR_05": {
+      "zh_CN": "下集预告：第 6 幕“六魔人大决战”！",
+      "en_US": "Next Episode Preview: Episode 6 'The Magnificent Five'!",
+      "ja_JP": "次回予告：第6話「華麗なる五大決戦」！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_CLEAR_06": {
+      "zh_CN": "查尔斯三世、浩克·戴维森、格兰·布鲁斯、另一位乔与烈焰狮子王将全员返场！",
+      "en_US": "Charles III, Hulk Davidson, Gran Bruce, Another Joe, and Fire Leo all return!",
+      "ja_JP": "チャールズ3世、ハルク、グラン・ブルース、アナザージョー、ファイヤーレオが総出演！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_CLEAR_07": {
+      "zh_CN": "这是一场考验所有 VFX 技巧的连续车轮战，每一战结束后都会掉落补给汉堡。",
+      "en_US": "This continuous gauntlet tests every VFX skill—fresh burgers drop after each duel.",
+      "ja_JP": "全VFX技術を問う連続ボス戦だ！各戦の勝利後には回復バーガーが出現するぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_CLEAR_08": {
+      "zh_CN": "商店推荐：务必携带“Take 2”并强化“VFX 涡轮充能器”以保持全程续航！",
+      "en_US": "Shop Advice: Pack Take 2 and max VFX Turbo Charger for full gauntlet endurance!",
+      "ja_JP": "ショップ推奨：テイク2の携帯とVFXターボチャージャー強化で連戦を乗り切れ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_CLEAR_09": {
+      "zh_CN": "红侠乔活动着手腕：一次打包重温五位老熟人？正合我意！",
+      "en_US": "Viewtiful Joe cracks his knuckles: A five-boss reunion reel? Count me in!",
+      "ja_JP": "ジョーは手首を鳴らす：5人の馴染みの悪役と一気に対決か？望むところだぜ！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_CLEAR_10": {
+      "zh_CN": "蓝队长通讯：撑过这场车轮战，就能揭开 Jadow 幕后首领的真正面目！",
+      "en_US": "Captain Blue on comms: Clear this gauntlet to unmask Jadow's true mastermind!",
+      "ja_JP": "キャプテン・ブルー通信：この連戦を突破すれば、ジャドーの黒幕の正体が明かされる！",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_CLEAR_11": {
+      "zh_CN": "提示：善用回旋镖（Voomerang）与粉红冲击炸弹可在车轮战中大幅压缩用时。",
+      "en_US": "Tip: Mixing Voomerang and Shocking Pink shaves precious seconds off gauntlet splits.",
+      "ja_JP": "ヒント：ブーメランとショッキングピンクを組み合わせれば連戦タイムを大幅短縮できる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_CLEAR_12": {
+      "zh_CN": "提示：每场 Boss 战结束后若生命值已满，额外汉堡会自动转化为 V 点数奖励！",
+      "en_US": "Tip: Picking up burgers at full health converts them straight into bonus V-Points!",
+      "ja_JP": "ヒント：体力満タンでバーガーを取ると、自動的にボーナスVポイントへ変換されるぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_CLEAR_13": {
+      "zh_CN": "雷霆之塔的暴雨渐渐停歇，金色星轨指向宇宙电梯基地。",
+      "en_US": "The storm over Thunder Tower clears as golden starlight points to the orbital lift.",
+      "ja_JP": "サンダー塔の嵐が止み、黄金の星明かりが宇宙エレベーター基地を指し示す。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_CLEAR_14": {
+      "zh_CN": "希尔维娅的影像在空中短暂浮现：乔，别被他们吓倒，我相信你一定能赢！",
+      "en_US": "Silvia's image flickers briefly: Joe, stay brave—I know you can beat them all!",
+      "ja_JP": "空中にシルヴィアの映像が浮かぶ：ジョー、負けないで！あなたなら絶対勝てるわ！",
+      "palette": "AlertYellow",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_CLEAR_15": {
+      "zh_CN": "红侠乔竖起大拇指：看好了，希尔维娅！这会是影史上最帅的一条长镜头！",
+      "en_US": "Viewtiful Joe gives a thumbs-up: Watch close, Silvia—best one-take reel in history!",
+      "ja_JP": "ジョーは親指を立てる：見てろよシルヴィア！映画史上最高にイカした長回しを見せてやる！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_CLEAR_16": {
+      "zh_CN": "魔剑阿拉斯托尔的低语在风中回荡：有趣的红衣人类，期待你在高难度下与我交锋……",
+      "en_US": "Alastor's whisper drifts on the wind: Intriguing human—meet me on higher ranks...",
+      "ja_JP": "魔剣アラストルの囁きが風に響く：面白い人間だ……高難度で再び剣を交えよう……",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_CLEAR_17": {
+      "zh_CN": "小贴士：通关 Adult（标准）后将解锁 V-Rated（高难）及隐藏角色魔剑阿拉斯托尔线索。",
+      "en_US": "Tip: Clearing Adult unlocks V-Rated and opens the path toward playable Alastor.",
+      "ja_JP": "豆知識：AdultクリアでV-Ratedが解放され、アラストル解放への道が開かれる。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_CLEAR_18": {
+      "zh_CN": "小贴士：开启 16:9 宽屏视野时，可更早观察到车轮战 Boss 从版边发起的冲锋。",
+      "en_US": "Tip: 16:9 widescreen framing lets you spot edge-of-screen boss rushes earlier.",
+      "ja_JP": "豆知識：16:9ワイド画面なら、画面端からのボス突進をより早く察知できるぞ。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_CLEAR_19": {
+      "zh_CN": "已将第 5 幕最佳通关时间与连击数同步至本地战绩记录。",
+      "en_US": "Episode 5 best clear time and max combo have been recorded locally.",
+      "ja_JP": "第5話のベストクリアタイムと最大コンボをローカル記録へ保存しました。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP5_CLEAR_20": {
+      "zh_CN": "距离 Movieland 终局大决战仅一步之遥，全速冲刺吧！",
+      "en_US": "Movieland's grand finale is just ahead—charge forward at full throttle!",
+      "ja_JP": "ムービーランド最終決戦まであと一歩だ！フルスロットルで突き進め！",
+      "palette": "HeroRed",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_CLEAR_21": {
+      "zh_CN": "按确认键直接步入第 6 幕 Boss 车轮战竞技场。",
+      "en_US": "Press Confirm to step directly into Episode 6's Boss Gauntlet Arena.",
+      "ja_JP": "決定ボタンで第6話・ボス連戦アリーナへ直接入場します。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_CLEAR_22": {
+      "zh_CN": "按取消键返回 V-Watch 商店做最后一次技能与道具补给。",
+      "en_US": "Press Cancel to revisit the V-Watch Shop for final upgrades and supplies.",
+      "ja_JP": "キャンセルでVウォッチショップへ戻り、最後の技強化と補給を行います。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_CLEAR_23": {
+      "zh_CN": "检查点系统将在车轮战每击败一名 Boss 后自动为您保存中继节点。",
+      "en_US": "Checkpoints automatically register between each defeated gauntlet boss.",
+      "ja_JP": "連戦中、ボスを1体倒すごとに自動で中間チェックポイントが記録されます。",
+      "palette": "SystemCyan",
+      "page_tag": "04",
+      "scope": "SystemPrompt"
+    },
+    "W4_EP5_CLEAR_24": {
+      "zh_CN": "祝你好运，红侠乔！整个电影院的观众都在为你欢呼喝彩！",
+      "en_US": "Good luck, Viewtiful Joe! The whole theater crowd is cheering for you!",
+      "ja_JP": "健闘を祈る、ビューティフル ジョー！劇場中の観客が君に声援を送っているぞ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_CLEAR_25": {
+      "zh_CN": "第一战即将重逢的对手是银色古堡的吸血鬼绅士——查尔斯三世。",
+      "en_US": "Round One of the gauntlet rematches Silver Castle's gentleman—Charles III.",
+      "ja_JP": "連戦の第1試合はシルバー城の紳士——チャールズ3世との再戦だ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_CLEAR_26": {
+      "zh_CN": "第二战对手为深海基地的烈焰犀牛——浩克·戴维森。",
+      "en_US": "Round Two pits you once more against the flaming rhino—Hulk Davidson.",
+      "ja_JP": "第2試合は海底基地の炎のサイ——ハルク・デビッドソンが立ち塞がる。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_CLEAR_27": {
+      "zh_CN": "第三战对手为深海巨鲨——格兰·布鲁斯，善用浮游水雷速战速决。",
+      "en_US": "Round Three returns Gran Bruce—use sea mines in Slow for a brisk win.",
+      "ja_JP": "第3試合は深海ザメ——グラン・ブルース。機雷をスローで返して速攻を狙え。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_CLEAR_28": {
+      "zh_CN": "第四战对手为暗影宿敌——另一位乔，看穿分身一举制胜。",
+      "en_US": "Round Four rematches Another Joe—spot the real clone to take the lead.",
+      "ja_JP": "第4試合は影のライバル——アナザージョー。分身を見抜いて一気に決めろ。",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_CLEAR_29": {
+      "zh_CN": "第五战对手为刚刚激战过的烈焰狮子王，趁手感火热再破火环！",
+      "en_US": "Round Five brings back Fire Leo—use your fresh rhythm to peel his rings again!",
+      "ja_JP": "第5試合は先ほど倒したファイヤーレオ。熱い勘が冴えているうちに炎環を砕け！",
+      "palette": "DialogueWhite",
+      "page_tag": "04",
+      "scope": "FunctionalMenu"
+    },
+    "W4_EP5_CLEAR_30": {
+      "zh_CN": "五场经典战役连轴上演，唯有真正的动作大师能拿下彩虹 V！",
+      "en_US": "Five iconic battles back-to-back—only a true action master claims Rainbow-V!",
+      "ja_JP": "5大名勝負の連続上演！真のアクションマスターだけがレインボーVを掴み取る！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_CLEAR_31": {
+      "zh_CN": "放映室灯光熄灭，第六卷胶片伴随激昂铜管乐正式转动！",
+      "en_US": "Booth lights dim as Reel Six begins rolling to a triumphant brass fanfare!",
+      "ja_JP": "映写室の灯りが落ち、勇壮なブラスとともに第6巻が回り始める！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    },
+    "W4_EP5_CLEAR_32": {
+      "zh_CN": "第 5 幕全剧终！准备迎接第 6 幕“六魔人大决战”！",
+      "en_US": "End of Episode 5! Brace yourself for Episode 6: The Magnificent Five!",
+      "ja_JP": "第5話完！第6話「華麗なる五大決戦」へ突入だ！",
+      "palette": "VfxGold",
+      "page_tag": "04",
+      "scope": "StoryDialogue"
+    }
+  }
+}
