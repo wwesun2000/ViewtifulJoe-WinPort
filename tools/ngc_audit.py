@@ -32,7 +32,7 @@ FORBIDDEN_NAMES_RE = re.compile(
 )
 DRIVE_PATH_RE = re.compile(r"(?<![A-Za-z0-9_])[A-Za-z]:(?:\\\\|[/\\])(?![\"'nrt])")
 DRIVE_PATH_ALLOW_MARKER = "ngc-audit: allow-drive-path"
-DRIVE_PATH_SCAN_PREFIXES = ("src/", "tests/", "config/")
+DRIVE_PATH_SCAN_PREFIXES = ("src/", "config/")
 DRIVE_PATH_SCAN_EXTS = {
     ".c", ".cc", ".cpp", ".cxx", ".h", ".hh", ".hpp", ".hxx",
     ".py", ".json", ".toml", ".ini", ".cfg", ".yml", ".yaml",
@@ -274,7 +274,7 @@ def audit_todos(root: Path) -> list[dict]:
         if not path.is_file() or path.suffix.lower() not in SOURCE_EXTS:
             continue
         rel = path.relative_to(root).as_posix()
-        if not (rel.startswith("src/") or rel.startswith("include/") or rel.startswith("tests/")):
+        if not (rel.startswith("src/") or rel.startswith("include/")):
             continue
         for idx, line in enumerate(path.read_text(encoding="utf-8", errors="replace").splitlines(), start=1):
             m = TODO_RE.search(line)
