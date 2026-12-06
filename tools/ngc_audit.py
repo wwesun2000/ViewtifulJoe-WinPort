@@ -27,7 +27,7 @@ FORBIDDEN_EXTS = {
     ".eff", ".bkr", ".sbb", ".tpl", ".blk", ".pcm", ".h4m", ".mt2", ".dat",
 }
 FORBIDDEN_NAMES_RE = re.compile(
-    r"(main\.dol|apploader\.img|opening\.bnr|ipl.*\.bin|dsp_.*\.bin|.*bios.*)",
+    r"(main\.dol|apploader\.img|opening\.bnr|ipl.*\.bin|dsp_.*\.bin|.*bios.*\.(?:bin|rom|img|raw|dol))",
     re.IGNORECASE,
 )
 DRIVE_PATH_RE = re.compile(r"(?<![A-Za-z0-9_])[A-Za-z]:(?:\\\\|[/\\])(?![\"'nrt])")
