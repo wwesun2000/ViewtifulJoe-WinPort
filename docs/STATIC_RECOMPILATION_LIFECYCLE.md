@@ -32,7 +32,7 @@ User-Provided ISO/GCM (Runtime Stream Only)
 
 At runtime, `IsoStreamReader` streams the GameCube disc header and `main.dol` directly into the 24 MiB big-endian `MEM1` buffer (`kGcRamBase = 0x80000000`). Low `MEM1` offsets below `0x00003100` hold Dolphin OS boot vectors and BI2 metadata and are write-protected against invalid guest writes.
 
-Verified `GVFJ08` Rev 0 global anchors (see [`re_anchors_phase4_gameplay.json`](../re_data/re_anchors_phase4_gameplay.json)):
+Verified `GVFJ08` Rev 0 global anchors (generated locally in gitignored `re_data/re_anchors_phase4_gameplay.json`):
 
 | Anchor | Verified Address | Role |
 | :--- | :--- | :--- |

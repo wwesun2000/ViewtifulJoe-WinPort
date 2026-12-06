@@ -32,7 +32,7 @@
 
 运行时由 `IsoStreamReader` 直接从用户本地镜像将盘头与 `main.dol` 流式载入 24 MiB 大端 `MEM1` 缓冲区（`kGcRamBase = 0x80000000`）。`0x00003100` 以下的低地址区域保存 Dolphin OS 启动向量与 BI2 元数据，受写保护限制。
 
-已验证的 `GVFJ08` Rev 0 全局锚点（源自 [`re_anchors_phase4_gameplay.json`](../re_data/re_anchors_phase4_gameplay.json)）：
+已验证的 `GVFJ08` Rev 0 全局锚点（由本地受 `.gitignore` 保护的 `re_data/re_anchors_phase4_gameplay.json` 生成）：
 
 | 锚点符号 | 已验证地址 | 作用说明 |
 | :--- | :--- | :--- |
