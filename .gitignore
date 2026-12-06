@@ -80,6 +80,10 @@ src/decompiled/*
 !src/decompiled/CMakeLists.txt
 !src/decompiled/vj_decomp_*.hpp
 !src/decompiled/vj_decomp_*.cpp
+!src/decompiled/vj_lift_*.hpp
+!src/decompiled/vj_lift_*.cpp
+!src/decompiled/vj_recomp_*.hpp
+!src/decompiled/vj_recomp_*.cpp
 src/decompiled_hl/
 *.eff
 *.bkr
